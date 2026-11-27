@@ -2,66 +2,6 @@
   {
     "venue": "Subterranean",
     "room": null,
-    "title": "Small Brown Bike (with Criteria, Just a Fire)",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/small-brown-bike/701935?afflky=BKBGManagementCo",
-    "status": null
-  },
-  {
-    "venue": "Subterranean",
-    "room": null,
-    "title": "The Kilans (with Carver Jones)",
-    "date": "2026-11-20",
-    "doors": "17:30",
-    "start": "18:30",
-    "url": "https://wl.seetickets.us/event/the-kilans-could-you-keep-it-dark-tour/700613?afflky=BKBGManagementCo",
-    "status": null
-  },
-  {
-    "venue": "Subterranean",
-    "room": null,
-    "title": "Godchain (with Cherry Decay, Highdiver)",
-    "date": "2026-11-20",
-    "doors": "18:00",
-    "start": "18:30",
-    "url": "https://wl.seetickets.us/event/godchain/704904?afflky=BKBGManagementCo",
-    "status": null
-  },
-  {
-    "venue": "Subterranean",
-    "room": null,
-    "title": "Garden Home (with Solemn Grey, Rotundos, Maldita Sea!, Local Boy Meets God)",
-    "date": "2026-11-21",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://wl.seetickets.us/event/garden-home/707210?afflky=BKBGManagementCo",
-    "status": null
-  },
-  {
-    "venue": "Subterranean",
-    "room": null,
-    "title": "Kingdom Of Giants (with Deadlands, Holy Wars, Night Rider)",
-    "date": "2026-11-22",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://wl.seetickets.us/event/kingdom-of-giants/700926?afflky=BKBGManagementCo",
-    "status": null
-  },
-  {
-    "venue": "Subterranean",
-    "room": null,
-    "title": "Geordie Kieffer (with Liam Taylor)",
-    "date": "2026-11-23",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/geordie-kieffer/704070?afflky=BKBGManagementCo",
-    "status": null
-  },
-  {
-    "venue": "Subterranean",
-    "room": null,
     "title": "New Divine (with WOOF, Zercher, Violet Waves)",
     "date": "2026-11-27",
     "doors": "19:00",
@@ -142,6 +82,16 @@
   {
     "venue": "Subterranean",
     "room": null,
+    "title": "Oddysseys (with Damager, Persian Cowboy, The Sea Ghouls)",
+    "date": "2026-12-07",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/odd-night-out-a-benefit-show-for-the-orange-tent-project/712097?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Subterranean",
+    "room": null,
     "title": "King Tuff & Sheer Mag (with Mod Lang)",
     "date": "2026-12-08",
     "doors": "19:00",
@@ -182,6 +132,16 @@
   {
     "venue": "Subterranean",
     "room": null,
+    "title": "Rural Internet (with ilysm, ava online, otm.)",
+    "date": "2026-12-11",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/rural-internet/712452?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Subterranean",
+    "room": null,
     "title": "Weekend Nachos (with Sector, Spent Case, Cyclops, Crashout, Pure Hatred)",
     "date": "2026-12-12",
     "doors": "17:00",
@@ -202,7 +162,17 @@
   {
     "venue": "Subterranean",
     "room": null,
-    "title": "SosMula",
+    "title": "Wounded Touch (with Blistered Spirit, LUCA, Shouldered)",
+    "date": "2026-12-13",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/wounded-touch/712184?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Subterranean",
+    "room": null,
+    "title": "SosMula (with Ricky Hil, DJ Jacky P)",
     "date": "2026-12-14",
     "doors": "19:00",
     "start": "20:00",
@@ -222,11 +192,31 @@
   {
     "venue": "Subterranean",
     "room": null,
+    "title": "JOHNNASCUS (with Blind Equation, Casper Mcfadden, Cocojoey)",
+    "date": "2026-12-17",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://wl.seetickets.us/event/johnnascus/712448?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Subterranean",
+    "room": null,
     "title": "Joe Gorka (with Measuring Marigolds, Tariq Shihadah)",
     "date": "2026-12-18",
     "doors": "18:00",
     "start": "18:30",
     "url": "https://wl.seetickets.us/event/joe-gorka/709686?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Subterranean",
+    "room": null,
+    "title": "Mindfully Blind (with ktwheels, The Matriarch)",
+    "date": "2026-12-19",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/mindfully-blind/712130?afflky=BKBGManagementCo",
     "status": null
   },
   {
@@ -252,7 +242,7 @@
   {
     "venue": "Subterranean",
     "room": null,
-    "title": "Alan Vuong",
+    "title": "Alan Vuong (with Morning Silk)",
     "date": "2027-01-07",
     "doors": "19:00",
     "start": "20:00",
@@ -297,6 +287,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/st-julien/709310?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Subterranean",
+    "room": null,
+    "title": "Thatcherblackwood (with Starri)",
+    "date": "2027-01-29",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/thatcherblackwood/712183?afflky=BKBGManagementCo",
     "status": null
   },
   {
@@ -427,6 +427,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://wl.seetickets.us/event/maaps/711291?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Subterranean",
+    "room": null,
+    "title": "Sydney Ross Mitchell",
+    "date": "2027-05-20",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://wl.seetickets.us/event/sydney-ross-mitchell-the-veil-is-thinner-on-tour/709630?afflky=BKBGManagementCo",
     "status": null
   }
 ]

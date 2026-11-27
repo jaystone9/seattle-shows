@@ -1,86 +1,6 @@
 [
   {
     "venue": "The Showbox",
-    "room": "Showbox at the Market",
-    "title": "Lil Tracy (with special guests)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.showboxpresents.com/events/detail/1644690",
-    "status": null
-  },
-  {
-    "venue": "The Showbox",
-    "room": "Showbox at the Market",
-    "title": "Baby Smoove",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.showboxpresents.com/events/detail/1610757",
-    "status": null
-  },
-  {
-    "venue": "The Showbox",
-    "room": "Showbox SoDo",
-    "title": "Thundercat (with fera)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.showboxpresents.com/events/detail/1516580",
-    "status": null
-  },
-  {
-    "venue": "The Showbox",
-    "room": "Showbox SoDo",
-    "title": "Song Dongye",
-    "date": "2026-11-21",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.showboxpresents.com/events/detail/1617020",
-    "status": "postponed"
-  },
-  {
-    "venue": "The Showbox",
-    "room": "Showbox at the Market",
-    "title": "Jai Wolf (with Conrad.)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.showboxpresents.com/events/detail/1495149",
-    "status": null
-  },
-  {
-    "venue": "The Showbox",
-    "room": "Showbox SoDo",
-    "title": "GWAR (with Midnight, Mac Sabbath, Nailed Shut)",
-    "date": "2026-11-23",
-    "doors": null,
-    "start": "19:45",
-    "url": "https://www.showboxpresents.com/events/detail/1423219",
-    "status": null
-  },
-  {
-    "venue": "The Showbox",
-    "room": "Showbox SoDo",
-    "title": "SAOSIN (with Silent Planet, Like Moths to Flames, Save Us)",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.showboxpresents.com/events/detail/1433012",
-    "status": null
-  },
-  {
-    "venue": "The Showbox",
-    "room": "Showbox at the Market",
-    "title": "Boston Manor (with Ben Quad, Super Sometimes)",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.showboxpresents.com/events/detail/1462887",
-    "status": null
-  },
-  {
-    "venue": "The Showbox",
     "room": "Showbox SoDo",
     "title": "The Amity Affliction (with blessthefall, Orthodox, Buried in Spring)",
     "date": "2026-11-27",
@@ -92,7 +12,7 @@
   {
     "venue": "The Showbox",
     "room": "Showbox at the Market",
-    "title": "DENNETT",
+    "title": "DENNETT (with Kuroneko)",
     "date": "2026-11-27",
     "doors": null,
     "start": "21:00",
@@ -102,7 +22,7 @@
   {
     "venue": "The Showbox",
     "room": "Showbox SoDo",
-    "title": "TVBOO (with Doctor P, Ozztin)",
+    "title": "TVBOO (with Doctor P, TwoPercent, Ozztin)",
     "date": "2026-11-28",
     "doors": null,
     "start": "21:00",
@@ -361,6 +281,16 @@
   },
   {
     "venue": "The Showbox",
+    "room": "Showbox SoDo",
+    "title": "DJ Meredith Marks (with Rowan Ruthless)",
+    "date": "2027-01-16",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.showboxpresents.com/events/detail/1608407",
+    "status": null
+  },
+  {
+    "venue": "The Showbox",
     "room": "Showbox at the Market",
     "title": "Bad Suns - Disappear Here: A 10 Year Celebration",
     "date": "2027-01-28",
@@ -412,7 +342,7 @@
   {
     "venue": "The Showbox",
     "room": "Showbox SoDo",
-    "title": "Alan Walker - Legends of Atlantis Tour",
+    "title": "Alan Walker - Legends of Atlantis Tour (with Telykast)",
     "date": "2027-03-03",
     "doors": "19:00",
     "start": "20:00",
@@ -491,12 +421,42 @@
   },
   {
     "venue": "The Showbox",
+    "room": "Showbox at the Market",
+    "title": "The Protomen",
+    "date": "2027-03-18",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.showboxpresents.com/events/detail/1714502",
+    "status": null
+  },
+  {
+    "venue": "The Showbox",
+    "room": "Showbox at the Market",
+    "title": "The Protomen",
+    "date": "2027-03-19",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.showboxpresents.com/events/detail/1714503",
+    "status": null
+  },
+  {
+    "venue": "The Showbox",
     "room": "Showbox SoDo",
     "title": "Noga Erez",
     "date": "2027-03-20",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.showboxpresents.com/events/detail/1699788",
+    "status": null
+  },
+  {
+    "venue": "The Showbox",
+    "room": "Showbox at the Market",
+    "title": "The Protomen",
+    "date": "2027-03-20",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.showboxpresents.com/events/detail/1714504",
     "status": null
   },
   {
@@ -557,6 +517,16 @@
     "doors": null,
     "start": "21:00",
     "url": "https://www.showboxpresents.com/events/detail/1694869",
+    "status": null
+  },
+  {
+    "venue": "The Showbox",
+    "room": "Showbox SoDo",
+    "title": "HOL! Presents: RIPDUBSTEP North America Tour (with VKTM, Finnuh)",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.showboxpresents.com/events/detail/1707426",
     "status": null
   },
   {
@@ -737,6 +707,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.showboxpresents.com/events/detail/1661462",
+    "status": null
+  },
+  {
+    "venue": "The Showbox",
+    "room": "Showbox SoDo",
+    "title": "Angus & Julia Stone",
+    "date": "2027-05-26",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.showboxpresents.com/events/detail/1688258",
     "status": null
   }
 ]

@@ -1,86 +1,6 @@
 [
   {
     "venue": "Neumos",
-    "room": null,
-    "title": "Julien Baker (with Great Grandpa)",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/julien-baker-tickets-1595867",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
-    "title": "Hot Bodies in Motion (with How to Be Human)",
-    "date": "2026-11-20",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/hot-bodies-in-motion-tickets-1688762",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "Julien Baker (with Great Grandpa)",
-    "date": "2026-11-20",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/julien-baker-tickets-1596348",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
-    "title": "1 Umbrella",
-    "date": "2026-11-21",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/1-umbrella-tickets-1608447",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "Julien Baker (with Great Grandpa)",
-    "date": "2026-11-21",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/julien-baker-tickets-1596350",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "Amtrac (with Sloane Motion)",
-    "date": "2026-11-22",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/amtrac-tickets-1575402",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "Emma Ruth Rundle (with Cinder Well)",
-    "date": "2026-11-24",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/emma-ruth-rundle-tickets-1535118",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
-    "title": "Sap (with Sludge Mother)",
-    "date": "2026-11-25",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/sap-tickets-1580336",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
     "room": "Barboza",
     "title": "Boydream (with divusar, divaria)",
     "date": "2026-11-28",
@@ -101,22 +21,22 @@
   },
   {
     "venue": "Neumos",
-    "room": null,
-    "title": "feeble little horse (with MOP)",
-    "date": "2026-12-03",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/feeble-little-horse-tickets-1459430",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
     "room": "Barboza",
     "title": "Tommy Fleece (with Reserv)",
     "date": "2026-12-03",
     "doors": "19:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/tommy-fleece-tickets-1596352",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "feeble little horse (with MOP)",
+    "date": "2026-12-03",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/feeble-little-horse-tickets-1459430",
     "status": null
   },
   {
@@ -181,22 +101,22 @@
   },
   {
     "venue": "Neumos",
-    "room": null,
-    "title": "Ripe",
-    "date": "2026-12-08",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/ripe-tickets-1585380",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
     "room": "Barboza",
     "title": "Jeremiah Chiu",
     "date": "2026-12-08",
     "doors": "19:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/jeremiah-chiu-tickets-1608435",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Ripe (with Bonkonomics)",
+    "date": "2026-12-08",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/ripe-tickets-1585380",
     "status": null
   },
   {
@@ -261,22 +181,22 @@
   },
   {
     "venue": "Neumos",
-    "room": null,
-    "title": "Takuya Nakamura (with RP Boo)",
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/takuya-nakamura-tickets-1601822",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
     "room": "Barboza",
     "title": "Esebree (with Leo Kraz, MessiDeLaCH, Doble D)",
     "date": "2026-12-17",
     "doors": "19:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/esebree-tickets-1696811",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Takuya Nakamura (with RP Boo)",
+    "date": "2026-12-17",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/takuya-nakamura-tickets-1601822",
     "status": null
   },
   {
@@ -337,6 +257,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.neumos.com/events/detail/anna-von-hausswolff-tickets-1364330",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Bazaar (with Black Ends, Stoneyard, Pleasantbusstop)",
+    "date": "2027-01-14",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/bazaar-tickets-1704263",
     "status": null
   },
   {
@@ -442,7 +372,17 @@
   {
     "venue": "Neumos",
     "room": null,
-    "title": "Winona Fighter",
+    "title": "BabyTron",
+    "date": "2027-02-05",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/babytron-tickets-1714068",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Winona Fighter (with Max Diaz)",
     "date": "2027-02-06",
     "doors": "19:00",
     "start": null,
@@ -462,7 +402,7 @@
   {
     "venue": "Neumos",
     "room": "Barboza",
-    "title": "Paris Jackson",
+    "title": "Paris Jackson (with Identity Crisis)",
     "date": "2027-02-12",
     "doors": "18:00",
     "start": null,
@@ -692,7 +632,7 @@
   {
     "venue": "Neumos",
     "room": null,
-    "title": "Hans Williams",
+    "title": "Hans Williams (with lighthearted)",
     "date": "2027-03-20",
     "doors": "20:00",
     "start": null,
@@ -882,6 +822,16 @@
   {
     "venue": "Neumos",
     "room": null,
+    "title": "Stomach Book (with Shteppi, Aren't We Amphibians)",
+    "date": "2027-04-10",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/stomach-book-tickets-1714499",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
     "title": "Destroy Boys (with Illuminati Hotties, The Rat Utopia Experiment)",
     "date": "2027-04-13",
     "doors": "18:00",
@@ -1027,6 +977,16 @@
     "doors": "20:00",
     "start": null,
     "url": "https://www.neumos.com/events/detail/the-liminanas-tickets-1396774",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Knives",
+    "date": "2027-05-26",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/knives-tickets-1704246",
     "status": null
   }
 ]

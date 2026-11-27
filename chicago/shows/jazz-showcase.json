@@ -2,76 +2,6 @@
   {
     "venue": "Jazz Showcase",
     "room": null,
-    "title": "Cyrus Chestnut Trio",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jazzshowcase.com/nowplaying/cyrus-chestnut-c3mt3",
-    "status": null
-  },
-  {
-    "venue": "Jazz Showcase",
-    "room": null,
-    "title": "Cyrus Chestnut Trio",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jazzshowcase.com/nowplaying/cyrus-chestnut-c3mt3",
-    "status": null
-  },
-  {
-    "venue": "Jazz Showcase",
-    "room": null,
-    "title": "Cyrus Chestnut Trio",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jazzshowcase.com/nowplaying/cyrus-chestnut-c3mt3",
-    "status": null
-  },
-  {
-    "venue": "Jazz Showcase",
-    "room": null,
-    "title": "Cyrus Chestnut Trio",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jazzshowcase.com/nowplaying/cyrus-chestnut-c3mt3",
-    "status": null
-  },
-  {
-    "venue": "Jazz Showcase",
-    "room": null,
-    "title": "Dakarai Barclay Quintet",
-    "date": "2026-11-23",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jazzshowcase.com/nowplaying/dakarai-barclay-fjj3f-mjkgh-ptxn9-zxre9-nc92x-9efrm",
-    "status": null
-  },
-  {
-    "venue": "Jazz Showcase",
-    "room": null,
-    "title": "Kyle Swan Quartet",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jazzshowcase.com/nowplaying/kyle-swan-8h6zm-733my-nj8ac-c3r9z-acgjm-4f7ke-hn9cx-csmax-kt4f4",
-    "status": null
-  },
-  {
-    "venue": "Jazz Showcase",
-    "room": null,
-    "title": "Sabertooth Organ Quartet",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jazzshowcase.com/nowplaying/sabertooth-t8kcr-ce59t-x2geb-p8es4-nzh6e-3j5nt",
-    "status": null
-  },
-  {
-    "venue": "Jazz Showcase",
-    "room": null,
     "title": "Justin Robinson Quintet",
     "date": "2026-11-26",
     "doors": null,
@@ -407,6 +337,206 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.jazzshowcase.com/nowplaying/marquishill-composerscollective-tsbw5-jpmpe-jjh5a-9n8m8",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Victor Garcia Quartet",
+    "date": "2027-01-07",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/victor-garcia",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Victor Garcia Quartet",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/victor-garcia",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Victor Garcia Quartet",
+    "date": "2027-01-09",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/victor-garcia",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Victor Garcia Quartet",
+    "date": "2027-01-10",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/victor-garcia",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Luciano Antonio Octet",
+    "date": "2027-01-21",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/luciano-antonio-octet",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Luciano Antonio Octet",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/luciano-antonio-octet",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Luciano Antonio Octet",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/luciano-antonio-octet",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Luciano Antonio Octet",
+    "date": "2027-01-24",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/luciano-antonio-octet",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Geof Bradfield Quintet",
+    "date": "2027-01-28",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/geof-bradfield-quintet-ke72z-a587l-rtk37-sbtwc",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Geof Bradfield Quintet",
+    "date": "2027-01-29",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/geof-bradfield-quintet-ke72z-a587l-rtk37-sbtwc",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Geof Bradfield Quintet",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/geof-bradfield-quintet-ke72z-a587l-rtk37-sbtwc",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Geof Bradfield Quintet",
+    "date": "2027-01-31",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/geof-bradfield-quintet-ke72z-a587l-rtk37-sbtwc",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Alexander McLean Project",
+    "date": "2027-02-11",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/alexander-mclean-project-022025-8yecr-622st",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Alexander McLean Project",
+    "date": "2027-02-12",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/alexander-mclean-project-022025-8yecr-622st",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Alexander McLean Project",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/alexander-mclean-project-022025-8yecr-622st",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Alexander McLean Project",
+    "date": "2027-02-14",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/alexander-mclean-project-022025-8yecr-622st",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Miguel de la Cerna Trio",
+    "date": "2027-02-25",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/miguel-de-la-cerna-edaeb",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Miguel de la Cerna Trio",
+    "date": "2027-02-26",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/miguel-de-la-cerna-edaeb",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Miguel de la Cerna Trio",
+    "date": "2027-02-27",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/miguel-de-la-cerna-edaeb",
+    "status": null
+  },
+  {
+    "venue": "Jazz Showcase",
+    "room": null,
+    "title": "Miguel de la Cerna Trio",
+    "date": "2027-02-28",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jazzshowcase.com/nowplaying/miguel-de-la-cerna-edaeb",
     "status": null
   }
 ]

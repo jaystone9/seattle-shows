@@ -2,56 +2,6 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Boyfriend (with Lauren Ruth Ward)",
-    "date": "2026-11-20",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-20-2026-boyfriend/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": "Upstairs",
-    "title": "feral (with Bruno Baby)",
-    "date": "2026-11-20",
-    "doors": "21:00",
-    "start": "21:00",
-    "url": "https://lh-st.com/shows/11-20-2026-meet-me-upstairs/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "The Foxtrots (with Goldheart, Mountaintop, Blu Carpet Authority, Jack Riedy & The Dealbreakers)",
-    "date": "2026-11-23",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://lh-st.com/shows/11-23-2026-high-five/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Kent Avenue Carpool (with Lace for Leisure, Nature Club)",
-    "date": "2026-11-24",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-24-2026-kent-avenue-carpool/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Socially Acceptable (with Getting Started, Sun Queen)",
-    "date": "2026-11-25",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-25-2026-the-socially-acceptable-band/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
     "title": "Catie Turner (with Kiss Bang)",
     "date": "2026-11-27",
     "doors": "19:30",
@@ -272,6 +222,16 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "MIRIAH (with Ausar, DJ Ca$h Era)",
+    "date": "2026-12-21",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/12-21-2026-miriah/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "Josh Spinner (with Mondegreen, Nick Wilkinson)",
     "date": "2026-12-22",
     "doors": "19:30",
@@ -422,7 +382,7 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Max Fry",
+    "title": "Max Fry (with Flowerbabe, COOL HEAT)",
     "date": "2027-01-29",
     "doors": "19:00",
     "start": "20:00",
@@ -682,6 +642,16 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Dan Carney",
+    "date": "2027-03-23",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-23-2027-dan-carney/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "Cassandra Coleman",
     "date": "2027-03-25",
     "doors": "19:30",
@@ -717,6 +687,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/03-28-2027-dj-suzy/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Uncle Strut",
+    "date": "2027-04-07",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-07-2027-uncle-strut/",
     "status": null
   },
   {

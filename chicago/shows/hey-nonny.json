@@ -2,46 +2,6 @@
   {
     "venue": "Hey Nonny",
     "room": null,
-    "title": "Duke Tumatoe",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/duke-tumatoe-20-nov",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
-    "title": "Luke Winslow-King",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/luke-winslow-king-21-nov",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
-    "title": "Sunshine Boys",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/sunshine-boys-22-nov",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
-    "title": "John Primer",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/john-primer-24-nov",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
     "title": "Abram Collier Nonet: Christmas with the Abram Collier Nonet",
     "date": "2026-12-01",
     "doors": null,
@@ -232,6 +192,16 @@
   {
     "venue": "Hey Nonny",
     "room": null,
+    "title": "Todd Kessler Band",
+    "date": "2027-01-20",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.heynonny.com/shows/todd-kessler-band-20-jan",
+    "status": null
+  },
+  {
+    "venue": "Hey Nonny",
+    "room": null,
     "title": "Jesse Clegg & Msaki",
     "date": "2027-01-21",
     "doors": null,
@@ -247,6 +217,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://www.heynonny.com/shows/sawyer-fredericks-26-jan",
+    "status": null
+  },
+  {
+    "venue": "Hey Nonny",
+    "room": null,
+    "title": "Dan Ponce",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.heynonny.com/shows/dan-ponce-30-jan",
     "status": null
   }
 ]

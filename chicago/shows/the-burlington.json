@@ -92,11 +92,31 @@
   {
     "venue": "The Burlington",
     "room": null,
+    "title": "Breathing Light",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43538847-breathing-light-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
     "title": "Rat Hole",
     "date": "2027-01-05",
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43524465-rat-hole-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Pouch",
+    "date": "2027-01-12",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43531499-pouch-at-burlington-bar",
     "status": null
   },
   {

@@ -1,36 +1,6 @@
 [
   {
     "venue": "Benaroya Hall",
-    "room": "Taper Auditorium",
-    "title": "Seattle Symphony: Mozart's Requiem with Xian",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://bachtrack.com/concert-event/mozarts-requiem-with-xian-seattle-symphony-benaroya-hall-s-mark-taper-auditorium-19-november-2026/436350",
-    "status": null
-  },
-  {
-    "venue": "Benaroya Hall",
-    "room": "Taper Auditorium",
-    "title": "Seattle Symphony: Mozart's Requiem with Xian",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://bachtrack.com/concert-event/mozarts-requiem-with-xian-seattle-symphony-benaroya-hall-s-mark-taper-auditorium-19-november-2026/436350",
-    "status": null
-  },
-  {
-    "venue": "Benaroya Hall",
-    "room": "Taper Auditorium",
-    "title": "Seattle Symphony: Mozart's Requiem with Xian",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "14:00",
-    "url": "https://bachtrack.com/concert-event/mozarts-requiem-with-xian-seattle-symphony-benaroya-hall-s-mark-taper-auditorium-19-november-2026/436350",
-    "status": null
-  },
-  {
-    "venue": "Benaroya Hall",
     "room": "Nordstrom Recital Hall",
     "title": "Seattle Chamber Music Society: Balourdet Quartet & Marc-André Hamelin",
     "date": "2026-12-06",
@@ -382,6 +352,16 @@
   {
     "venue": "Benaroya Hall",
     "room": "Taper Auditorium",
+    "title": "Leslie Odom, Jr.",
+    "date": "2027-03-25",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://songkick.com/concerts/43530932-leslie-odom-jr-at-benaroya-hall",
+    "status": null
+  },
+  {
+    "venue": "Benaroya Hall",
+    "room": "Taper Auditorium",
     "title": "Seattle Symphony: Yeol Eum Son",
     "date": "2027-03-31",
     "doors": null,
@@ -521,6 +501,16 @@
   },
   {
     "venue": "Benaroya Hall",
+    "room": "Taper Auditorium",
+    "title": "The Wailin' Jennys",
+    "date": "2027-05-09",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.jambase.com/show/the-wailin-jennys-benaroya-hall-20270509",
+    "status": null
+  },
+  {
+    "venue": "Benaroya Hall",
     "room": "Raisbeck Music Center",
     "title": "Seattle Symphony Musicians: Beethoven & Beach",
     "date": "2027-05-11",
@@ -557,6 +547,26 @@
     "doors": null,
     "start": "20:00",
     "url": "https://bachtrack.com/concert-event/alisa-weilerstein-and-inon-barnatan-play-chopin-shostakovich-benaroya-hall-raisbeck-music-center-15-may-2027/436559",
+    "status": null
+  },
+  {
+    "venue": "Benaroya Hall",
+    "room": "Taper Auditorium",
+    "title": "Seattle Symphony: Anna Lapwood with the Seattle Symphony",
+    "date": "2027-05-20",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://bachtrack.com/22/291/view/436562",
+    "status": null
+  },
+  {
+    "venue": "Benaroya Hall",
+    "room": "Nordstrom Recital Hall",
+    "title": "Seattle Chamber Music Society: James Ehnes & Orion Weiss",
+    "date": "2027-05-23",
+    "doors": null,
+    "start": "14:00",
+    "url": "https://www.seattlechambermusic.org/events/james-ehnes-orion-weiss/",
     "status": null
   }
 ]

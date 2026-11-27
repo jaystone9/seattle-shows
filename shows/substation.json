@@ -2,46 +2,6 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "Josh Baker (with Sammy D)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.eventbrite.com/e/josh-baker-tickets-1984154265821",
-    "status": "sold out"
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "Josh Baker (with Sammy D)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.eventbrite.com/e/josh-baker-night-2-tickets-1991493549817",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "Emancipator (with Shrimpnose, Lapa)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.eventbrite.com/e/emancipator-tickets-1995149991332",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "Skream",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.eventbrite.com/e/skream-open-to-close-tickets-1999719040481",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
     "title": "Feed Me (with Jawns, Dash30)",
     "date": "2026-11-27",
     "doors": null,
@@ -52,7 +12,7 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "Dorian Electra (DJ Set)",
+    "title": "Dorian Electra (DJ Set) (with Wax Witch, DJ Nicotine)",
     "date": "2026-11-28",
     "doors": null,
     "start": "21:00",
@@ -112,6 +72,16 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "London Elektricity (with Kid Hops, Smytti, Miya Maya)",
+    "date": "2026-12-08",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.eventbrite.com/e/london-elektricity-tickets-2005484803032",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "Alison's Halo (with Cathedral Bells)",
     "date": "2026-12-09",
     "doors": "19:00",
@@ -132,7 +102,7 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "Anaya",
+    "title": "Anaya (with MĀGIKA)",
     "date": "2026-12-10",
     "doors": null,
     "start": "21:00",
@@ -142,7 +112,7 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "Jantsen (with Chozen, BLOSSM, Sunshine Bloomed)",
+    "title": "Jantsen (with Chozen, BLOSSM)",
     "date": "2026-12-11",
     "doors": null,
     "start": "22:00",
@@ -202,6 +172,16 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "DLR (with Kid Hops, June_Birnie)",
+    "date": "2026-12-20",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.eventbrite.com/e/dlr-tickets-2004628258083",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "The Glitch Mob (with Sam Binga, Klippee)",
     "date": "2026-12-31",
     "doors": null,
@@ -222,7 +202,7 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "Conjurer (with Armed for Apocalypse)",
+    "title": "Conjurer (with Armed for Apocalypse, Smearing, Cherub Chains)",
     "date": "2027-01-02",
     "doors": null,
     "start": "19:00",
@@ -277,6 +257,16 @@
     "doors": null,
     "start": "21:00",
     "url": "https://www.eventbrite.com/e/dillinja-tickets-2003678179372",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Sander Van Doorn (with Chase C, JUJU)",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.eventbrite.com/e/sander-van-doorn-tickets-2005104649984",
     "status": null
   },
   {
@@ -337,6 +327,16 @@
     "doors": null,
     "start": "21:00",
     "url": "https://www.eventbrite.com/e/damian-lazarus-tickets-2003473714813",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "HAG",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.eventbrite.com/e/hag-tickets-2005041350654",
     "status": null
   },
   {

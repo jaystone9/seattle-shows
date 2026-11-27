@@ -2,26 +2,6 @@
   {
     "venue": "The Depot",
     "room": null,
-    "title": "The Pranksters",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.ticketmaster.com/the-pranksters-salt-lake-city-utah-11-24-2026/event/1E006551FB67E538",
-    "status": null
-  },
-  {
-    "venue": "The Depot",
-    "room": null,
-    "title": "Krush",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.ticketmaster.com/krush-salt-lake-city-utah-11-25-2026/event/1E0065510DF92CBB",
-    "status": null
-  },
-  {
-    "venue": "The Depot",
-    "room": null,
     "title": "Senses Fail Presents Still Searching",
     "date": "2026-11-27",
     "doors": null,
@@ -52,7 +32,7 @@
   {
     "venue": "The Depot",
     "room": null,
-    "title": "Frost Children",
+    "title": "Frost Children (with kuru)",
     "date": "2026-12-02",
     "doors": null,
     "start": "19:00",
@@ -72,7 +52,7 @@
   {
     "venue": "The Depot",
     "room": null,
-    "title": "DragonForce",
+    "title": "DragonForce (with Ensiferum, Rhapsody of Fire)",
     "date": "2026-12-09",
     "doors": null,
     "start": "18:30",
@@ -247,6 +227,26 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.ticketmaster.com/palaye-royale-salt-lake-city-utah-05-06-2027/event/1E00653ED837E4CF",
+    "status": null
+  },
+  {
+    "venue": "The Depot",
+    "room": null,
+    "title": "Tori Kelly (with HILLARI)",
+    "date": "2027-05-09",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43519859-tori-kelly-at-depot",
+    "status": null
+  },
+  {
+    "venue": "The Depot",
+    "room": null,
+    "title": "John Michael Howell",
+    "date": "2027-05-25",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43513343-john-michael-howell-at-depot",
     "status": null
   }
 ]

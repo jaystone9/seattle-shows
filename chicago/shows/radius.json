@@ -2,46 +2,6 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "Adiel (with AEREA, Clara Cuvé, Valentina Cappellari)",
-    "date": "2026-11-20",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1562047/adiel-aerea-live-clara-cuve-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
-    "title": "Prospa (with Locky, Isabella, KDAY)",
-    "date": "2026-11-20",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1521592/prospa-present-prophecy-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
-    "title": "Madeon (with Anamanaguchi, Folie, avas)",
-    "date": "2026-11-21",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1438115/madeon-presents-victory-live-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
-    "title": "Bonobo (with Anish Kumar)",
-    "date": "2026-11-25",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1480948/bonobo-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
     "title": "Ben Klock (with Rødhad, Chlär, Neux)",
     "date": "2026-11-27",
     "doors": "21:30",
@@ -107,6 +67,16 @@
     "doors": "22:00",
     "start": null,
     "url": "https://www.axs.com/events/1567524/eric-prydz-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "Mika Heggemann, Davyboi, Emilija & Alt8 (with Dirtymoney, Nevaeh)",
+    "date": "2026-12-12",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1705164/mika-heggemann-davyboi-emilija-alt8-tickets?skin=radius",
     "status": null
   },
   {
@@ -292,6 +262,16 @@
   {
     "venue": "Radius",
     "room": null,
+    "title": "Dennis Cruz",
+    "date": "2027-01-16",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1718705/dennis-cruz-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
     "title": "WONHO",
     "date": "2027-01-18",
     "doors": "18:30",
@@ -427,6 +407,16 @@
     "doors": "22:00",
     "start": null,
     "url": "https://www.axs.com/events/1686681/lsdream-bee-here-now-tour-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "ADÉLA",
+    "date": "2027-04-20",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1718687/adela-tickets?skin=radius",
     "status": null
   }
 ]

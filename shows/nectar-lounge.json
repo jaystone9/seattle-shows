@@ -2,46 +2,6 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
-    "title": "Hard Maybe (with Bad Peanut, Sugar Bones)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/hard-maybe-with-bad-peanut-sugar-bones-208901",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
-    "title": "Garaj Mahal feat. Andy Coe (2 sets)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/garaj-mahal-feat-andy-coe-2-sets--204167",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
-    "title": "Polyrhythmics (2 sets)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/polyrhythmics-2-sets--197884",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
-    "title": "Persephone Darke (with Rainbow Jackson, No Monaco, Athena)",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/persephone-darke-with-rainbow-jackson-no-monaco-athena-208315",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
     "title": "Head Hurt (with Red Reaction, Side Hustle)",
     "date": "2026-11-29",
     "doors": null,
@@ -252,6 +212,16 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
+    "title": "Crack Sabbath (2 sets) feat. Skerik, Keith Lowe, Ron Weinstein, Mike Stone",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/crack-sabbath-2-sets-feat-skerik-keith-lowe-ron-weinstein-mike-stone-213513",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
     "title": "Banshee Tree (with Panda Conspiracy, Left on Tenth)",
     "date": "2027-01-24",
     "doors": null,
@@ -372,6 +342,16 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
+    "title": "Manic Focus (with Father Funk, Willdabeast)",
+    "date": "2027-03-12",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/manic-focus-with-father-funk-willdabeast-215759",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
     "title": "Kash'd Out (with Cydeways, A-Mac)",
     "date": "2027-03-24",
     "doors": null,
@@ -382,11 +362,31 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
+    "title": "Larry and His Flask (with Kids On Fire, Aage Birch)",
+    "date": "2027-03-27",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/larry-and-his-flask-with-kids-on-fire-aage-birch-215714",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
     "title": "Babes in Canyon (with Smokey Brights, Camp Bedford)",
     "date": "2027-04-01",
     "doors": null,
     "start": "19:00",
     "url": "https://www.tixr.com/groups/nectarlounge/events/babes-in-canyon-with-smokey-brights-camp-bedford-213937",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "Trio Mandili (with Special Guests)",
+    "date": "2027-05-23",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/trio-mandili-with-special-guests-208631",
     "status": null
   }
 ]

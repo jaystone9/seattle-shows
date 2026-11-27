@@ -2,56 +2,6 @@
   {
     "venue": "Symphony Center",
     "room": null,
-    "title": "Chicago Symphony Orchestra: Jaap van Zweden & Vadim Gluzman",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/cso/jaap-van-zweden-vadim-gluzman/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Chicago Symphony Orchestra: Jaap van Zweden & Vadim Gluzman",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/cso/jaap-van-zweden-vadim-gluzman/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Chicago Symphony Orchestra: Jaap van Zweden & Vadim Gluzman",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/cso/jaap-van-zweden-vadim-gluzman/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Nemanja Radulović & Double Sens",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "15:00",
-    "url": "https://chicagosymphony.org/performances/26-27/chamber-music/nemanja-radulovic-double-sens/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Music of the Baroque: Bach's Mass in B Minor",
-    "date": "2026-11-23",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/rentals/music-of-the-baroque/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
     "title": "Vienna Boys Choir",
     "date": "2026-11-28",
     "doors": null,
@@ -857,6 +807,46 @@
     "doors": null,
     "start": "19:00",
     "url": "https://chicagosymphony.org/performances/26-27/civic/civic-fellows-chicago-refugee-coalition/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Tan Dun: Water Concerto & Marco Polo",
+    "date": "2027-05-20",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/tan-dun-water-concerto-marco-polo/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Tan Dun: Water Concerto & Marco Polo",
+    "date": "2027-05-21",
+    "doors": null,
+    "start": "13:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/tan-dun-water-concerto-marco-polo/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Tan Dun: Water Concerto & Marco Polo",
+    "date": "2027-05-22",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/tan-dun-water-concerto-marco-polo/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Two Pianos (with Jean-Yves Thibaudet, Michael Feinstein)",
+    "date": "2027-05-24",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://chicagosymphony.org/performances/26-27/featured/two-pianos-who-could-ask-for-anything-more/",
     "status": null
   }
 ]

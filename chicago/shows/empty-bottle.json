@@ -2,76 +2,6 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Packaging (with Discus, Leo)",
-    "date": "2026-11-19",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/packaging-discus-leo-empty-bottle-tickets/14977183",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Wild Zero",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.songkick.com/concerts/43513093-wild-zero-at-empty-bottle",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Blue Earth Sound (with PXM, Ferny)",
-    "date": "2026-11-21",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/blue-earth-sound-album-release-empty-bottle-tickets/14344354",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Kathryn Mohr (with Lula Asplund, Anna Johnson)",
-    "date": "2026-11-22",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/kathryn-mohr-lula-asplund-empty-bottle-tickets/14415094",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "The Part Timers (with Prathloons, Petsit)",
-    "date": "2026-11-23",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/free-monday-w-the-part-empty-bottle-tickets/14413284",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Rivkah Reyes (with mozey)",
-    "date": "2026-11-24",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/rivkah-reyes-mozey-empty-bottle-tickets/14304284",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Jaff Graffner (with Earl Gary, AJ, Jacob Ciocci)",
-    "date": "2026-11-25",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/jaff-graffner-album-release-show-empty-bottle-tickets/14325374",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
     "title": "Petey USA (with Linus Hablot)",
     "date": "2026-11-27",
     "doors": "21:00",
@@ -127,6 +57,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/krampusnacht-feat-wild-earp-empty-bottle-tickets/14376194",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "PB (with Starr Banks, Shiksa)",
+    "date": "2026-12-04",
+    "doors": "21:00",
+    "start": "22:00",
+    "url": "https://www.ticketweb.com/event/strapped-the-musical-featuring-pb-empty-bottle-tickets/14453074",
     "status": null
   },
   {
@@ -272,6 +212,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Sean",
+    "date": "2026-12-22",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43513206-sean-at-empty-bottle",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Avantist (with Beastii, Flash Flash Comfort)",
     "date": "2026-12-23",
     "doors": "20:00",
@@ -372,6 +322,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Stalled",
+    "date": "2027-01-21",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43540302-stalled-at-empty-bottle",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Willi Carlisle",
     "date": "2027-01-23",
     "doors": "20:00",
@@ -452,6 +412,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Rose City Band",
+    "date": "2027-03-10",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43532448-rose-city-band-at-empty-bottle",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Jake Xerxes Fussell",
     "date": "2027-03-13",
     "doors": "20:00",
@@ -502,6 +472,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Adrian Sherwood",
+    "date": "2027-04-06",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43527101-adrian-sherwood-at-empty-bottle",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Fenne Lily (with villagerrr)",
     "date": "2027-04-08",
     "doors": "20:00",
@@ -522,11 +502,21 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Gyasi",
+    "title": "Gyasi (with Daisychain)",
     "date": "2027-04-15",
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/gyasi-empty-bottle-tickets/14402164",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Dummy (with Touch Girl Apple Blossom)",
+    "date": "2027-04-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43522558-dummy-at-empty-bottle",
     "status": null
   },
   {

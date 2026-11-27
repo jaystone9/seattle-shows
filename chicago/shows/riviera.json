@@ -2,46 +2,6 @@
   {
     "venue": "Riviera Theatre",
     "room": null,
-    "title": "The Jayhawks (with Kathleen Edwards)",
-    "date": "2026-11-19",
-    "doors": "18:00",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1490281/sanctuary-park-tour-celebrating-40-years-of-the-jayhawks-tickets?skin=riviera",
-    "status": null
-  },
-  {
-    "venue": "Riviera Theatre",
-    "room": null,
-    "title": "Dalvin La Melodia",
-    "date": "2026-11-20",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1592084/dalvin-la-melodia-tickets?skin=riviera",
-    "status": null
-  },
-  {
-    "venue": "Riviera Theatre",
-    "room": null,
-    "title": "Ax and the Hatchetmen (with John-Robert)",
-    "date": "2026-11-21",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1449334/ax-and-the-hatchetmen-the-late-checkout-tour-2026-tickets?skin=riviera",
-    "status": null
-  },
-  {
-    "venue": "Riviera Theatre",
-    "room": null,
-    "title": "Jorja Smith (with Wesley Joseph)",
-    "date": "2026-11-23",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1541842/jorja-smith-tickets?skin=riviera",
-    "status": null
-  },
-  {
-    "venue": "Riviera Theatre",
-    "room": null,
     "title": "Whitechapel (with Chelsea Grin, The Acacia Strain, Netherwalker)",
     "date": "2026-11-28",
     "doors": "16:00",
@@ -207,6 +167,26 @@
     "doors": "18:30",
     "start": "20:00",
     "url": "https://www.axs.com/events/1674894/ocean-alley-north-america-y27-tickets?skin=riviera",
+    "status": null
+  },
+  {
+    "venue": "Riviera Theatre",
+    "room": null,
+    "title": "Angus & Julia Stone",
+    "date": "2027-05-20",
+    "doors": "18:00",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1690370/angus-julia-stone-tickets?skin=riviera",
+    "status": null
+  },
+  {
+    "venue": "Riviera Theatre",
+    "room": null,
+    "title": "Valery Meladze",
+    "date": "2027-05-23",
+    "doors": "17:30",
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1399818/valery-meladze-tickets?skin=riviera",
     "status": null
   }
 ]

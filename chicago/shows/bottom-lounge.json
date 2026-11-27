@@ -2,16 +2,6 @@
   {
     "venue": "Bottom Lounge",
     "room": null,
-    "title": "Michigander (with Wildermiss)",
-    "date": "2026-11-20",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.ticketweb.com/event/michigander-bottom-lounge-tickets/14896153",
-    "status": null
-  },
-  {
-    "venue": "Bottom Lounge",
-    "room": null,
     "title": "Your Arms Are My Cocoon (with Febuary, Sadness, Blind Equation, Abriction)",
     "date": "2026-11-29",
     "doors": "17:00",
@@ -47,6 +37,16 @@
     "doors": "17:30",
     "start": "18:30",
     "url": "https://www.ticketweb.com/event/honey-revenge-x-dead-poet-bottom-lounge-tickets/14335174",
+    "status": null
+  },
+  {
+    "venue": "Bottom Lounge",
+    "room": null,
+    "title": "She's Alive (with The Requirements, Violet Waves, One Armed Boxer)",
+    "date": "2026-12-12",
+    "doors": "18:30",
+    "start": "19:00",
+    "url": "https://bottomlounge.com/shows/second-shot-toy-drive-show-december-12-2026-805857/",
     "status": null
   },
   {
@@ -307,6 +307,16 @@
     "doors": "18:00",
     "start": "19:00",
     "url": "https://bottomlounge.com/shows/john-michael-howell-the-poet-tour-may-18-2027-799194/",
+    "status": null
+  },
+  {
+    "venue": "Bottom Lounge",
+    "room": null,
+    "title": "Cleopatrick",
+    "date": "2027-05-20",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://do312.com/events/2027/5/20/cleopatrick-tickets",
     "status": null
   }
 ]

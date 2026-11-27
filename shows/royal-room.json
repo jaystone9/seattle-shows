@@ -2,46 +2,6 @@
   {
     "venue": "The Royal Room",
     "room": null,
-    "title": "The Infinite Guitar: Pierre Bensusan 2026 USA Tour",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/pierre-bensusan-2026/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Jefferson Rose's 50th Birthday Celebration",
-    "date": "2026-11-23",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/jefferson-rose-50th-birthday/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Opera On Tap",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/opera-on-tap-112426/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Karin Kajita Jazz Quintet (with Broadway in Blue)",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/karin-kajita-jazz-quintet-broadway-in-blue/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
     "title": "Django Jazz Christmas (with Ranger and the Re-Arrangers)",
     "date": "2026-11-28",
     "doors": null,
@@ -127,6 +87,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://theroyalroomseattle.com/event/24th-annual-holiday-hootenanny-and-sing-a-long-night-1/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Taytonic Album Release",
+    "date": "2026-12-12",
+    "doors": null,
+    "start": "23:00",
+    "url": "https://theroyalroomseattle.com/event/taytonic-album-release/",
     "status": null
   },
   {
@@ -307,6 +277,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://theroyalroomseattle.com/event/the-bushwick-book-club-odyssey/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Mbrascatu",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/mbrascatu/",
     "status": null
   },
   {

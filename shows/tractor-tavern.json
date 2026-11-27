@@ -2,81 +2,11 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
-    "title": "Sallie Ford & The Sound Outside (with Maita)",
-    "date": "2026-11-19",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://app.opendate.io/e/sallie-ford-the-sound-outside-w-maita-november-19-2026-778921",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "KEXP Presents: The Cactus Blossoms - Night One (with Devin Champlin)",
-    "date": "2026-11-20",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/kexp-presents-the-cactus-blossoms-tractor-tickets/14231604?pl=tractor&REFID=clientsitewp",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "KEXP Presents: The Cactus Blossoms - Night Two (with Devin Champlin)",
-    "date": "2026-11-21",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/kexp-presents-the-cactus-blossoms-tractor-tickets/14231644?pl=tractor&REFID=clientsitewp",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "Jim Lauderdale (with Amanda Winterhalter)",
-    "date": "2026-11-22",
-    "doors": "17:30",
-    "start": "18:00",
-    "url": "https://www.ticketweb.com/event/jim-lauderdale-w-guests-partially-tractor-tickets/14337024?pl=tractor&REFID=clientsitewp",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "Ballard Food Bank Benefit: Mike Frazier & Friends (with Hayden Everett, Left Hand Smoke, Chico Detour, Townsend's Solitaire)",
-    "date": "2026-11-24",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://app.opendate.io/e/ballard-food-bank-benefit-featuring-mike-frazier-friends-hosted-by-dj-troy-nelson-november-24-2026-761657",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "Dusty 45s (with Heels to the Hardwood)",
-    "date": "2026-11-25",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/dusty-45s-w-heels-to-tractor-tickets/14360404?pl=tractor&REFID=clientsitewp",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
     "title": "Cascade Cody & The Warshington Apples (with The Wayside, Matney Cook)",
     "date": "2026-11-27",
     "doors": "19:30",
     "start": "20:00",
     "url": "https://app.opendate.io/e/cascade-cody-the-warshington-apples-x-the-wayside-x-matney-cook-november-27-2026-779368",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "CUPCAKE (with Brake Down, Salt Horse)",
-    "date": "2026-11-29",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://app.opendate.io/e/cupcake-x-brake-down-x-salt-horse-november-29-2026-796406",
     "status": null
   },
   {
@@ -224,8 +154,8 @@
     "room": null,
     "title": "Betsy Olson Band (with Grant Steele, Hank Lemon)",
     "date": "2026-12-17",
-    "doors": "19:30",
-    "start": "20:00",
+    "doors": "19:00",
+    "start": "19:30",
     "url": "https://app.opendate.io/e/betsy-olson-band-x-grant-steele-x-hank-lemon-december-17-2026-799658",
     "status": null
   },
@@ -497,6 +427,16 @@
     "doors": "19:30",
     "start": "20:30",
     "url": "https://app.opendate.io/e/southall-w-guests-march-20-2027-779345",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "D.A.N. (JP)",
+    "date": "2027-03-27",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43323850-dan-jp-at-tractor-tavern",
     "status": null
   },
   {

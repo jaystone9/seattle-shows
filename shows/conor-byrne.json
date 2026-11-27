@@ -2,56 +2,6 @@
   {
     "venue": "Conor Byrne Pub",
     "room": null,
-    "title": "Moving in Slow (with Good Grief, Raegan Leilani)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do206.com/events/2026/11/19/jill-mccracken-good-grief-raegan-leilani-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Aage Birch (with Scott Strickland, Shaun Crawford & The Reasons)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://do206.com/events/2026/11/20/aage-birch-scott-strickland-shaun-crawford-the-reasons-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Orchard Ladder - Album Release (with Wiseacre, Bellflower)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://do206.com/events/2026/11/21/orchard-ladder-album-release-wiseacre-bellflower-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Lushy",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "16:00",
-    "url": "https://do206.com/events/2026/11/22/lushy-matinee-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Sam n' Aimz (with False Hemlock, DJ Bre)",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://do206.com/events/2026/11/25/sam-n-aimz-false-hemlock-dj-bre-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
     "title": "The Rainieros (matinee)",
     "date": "2026-11-28",
     "doors": null,
@@ -172,6 +122,16 @@
   {
     "venue": "Conor Byrne Pub",
     "room": null,
+    "title": "Gigs4U Showcase: Jillian Mixon (with David Johnson, Angie Lynn) (matinee)",
+    "date": "2026-12-20",
+    "doors": null,
+    "start": "15:30",
+    "url": "https://do206.com/events/2026/12/20/gigs4u-showcase-matinee-with-jillian-mixon-david-johnson-angie-lynn-tickets",
+    "status": null
+  },
+  {
+    "venue": "Conor Byrne Pub",
+    "room": null,
     "title": "Patrick Porter & Shane Leinster (Surf the Pines) (with Brian Burke) (matinee)",
     "date": "2026-12-27",
     "doors": null,
@@ -202,6 +162,16 @@
   {
     "venue": "Conor Byrne Pub",
     "room": null,
+    "title": "Irish Music Monday: Crabs in the Skillet",
+    "date": "2027-01-25",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://do206.com/events/2027/1/25/irish-music-monday-crabs-in-the-skillet-tickets",
+    "status": null
+  },
+  {
+    "venue": "Conor Byrne Pub",
+    "room": null,
     "title": "Black Nite Crash (with Lovv Hums, Swedey)",
     "date": "2027-01-30",
     "doors": null,
@@ -217,6 +187,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://app.opendate.io/e/bess-atwell-at-conor-byrne-pub-march-12-2027-778526",
+    "status": null
+  },
+  {
+    "venue": "Conor Byrne Pub",
+    "room": null,
+    "title": "Lena Rich (with Adira Sharkey, Zara Alexandra, Ray Wolff)",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/lena-rich-conor-byrne-pub-20270402",
     "status": null
   }
 ]

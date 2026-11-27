@@ -2,16 +2,6 @@
   {
     "venue": "The Commonwealth Room",
     "room": null,
-    "title": "Peter Cain",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thestateroompresents.com/state-room-presents/peter-cain",
-    "status": null
-  },
-  {
-    "venue": "The Commonwealth Room",
-    "room": null,
     "title": "Bryan Andrews",
     "date": "2026-12-04",
     "doors": null,
@@ -157,6 +147,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://thestateroompresents.com/state-room-presents/charley-crockett-2",
+    "status": null
+  },
+  {
+    "venue": "The Commonwealth Room",
+    "room": null,
+    "title": "John Splithoff",
+    "date": "2027-05-22",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://thestateroompresents.com/state-room-presents/john-splithoff-3",
     "status": null
   }
 ]

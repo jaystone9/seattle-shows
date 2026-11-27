@@ -2,71 +2,11 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
-    "title": "Dax (with Gifted Hands)",
-    "date": "2026-11-21",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.ticketmaster.com/dax-the-anger-management-tour-chicago-illinois-11-21-2026/event/040064ACE9FBEAB8",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Yung Gravy",
-    "date": "2026-11-22",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.ticketmaster.com/yung-gravy-the-joyrider-tour-chicago-illinois-11-22-2026/event/040065144F25B87C",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Amorphis & Insomnium (with Hinayana)",
-    "date": "2026-11-23",
-    "doors": "18:30",
-    "start": null,
-    "url": "https://www.ticketmaster.com/amorphis-insomnium-chicago-illinois-11-23-2026/event/04006518F16C09DD",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Turnover (with Nothing, Trauma Ray)",
-    "date": "2026-11-25",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.ticketmaster.com/turnover-down-on-earth-tour-chicago-illinois-11-25-2026/event/04006555DC37B264",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
     "title": "The Pineapple Thief",
     "date": "2026-11-27",
     "doors": "19:00",
     "start": null,
     "url": "https://www.ticketmaster.com/the-pineapple-thief-chicago-illinois-11-27-2026/event/04006486E389D6C9",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Gnarls Barkley (with Duckwrth)",
-    "date": "2026-11-28",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.ticketmaster.com/gnarls-barkley-to-whom-it-still-chicago-illinois-11-28-2026/event/0400652F238BFB33",
-    "status": "cancelled"
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Ume",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": null,
-    "url": "https://songkick.com/concerts/43504064-ume-at-house-of-blues-chicago",
     "status": null
   },
   {
@@ -144,9 +84,9 @@
     "room": null,
     "title": "Infected Mushroom",
     "date": "2027-01-29",
-    "doors": null,
+    "doors": "19:00",
     "start": null,
-    "url": "https://songkick.com/concerts/43523386-infected-mushroom-at-house-of-blues-chicago",
+    "url": "https://www.ticketmaster.com/infected-mushroom-chicago-illinois-01-29-2027/event/04006565F5CDC306",
     "status": null
   },
   {
@@ -372,16 +312,6 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
-    "title": "Tracy",
-    "date": "2027-04-22",
-    "doors": null,
-    "start": null,
-    "url": "https://songkick.com/concerts/43519874-tracy-at-house-of-blues-chicago",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
     "title": "The Growlers",
     "date": "2027-04-24",
     "doors": "19:00",
@@ -424,7 +354,7 @@
     "room": null,
     "title": "Palaye Royale (with Beauty School Dropout)",
     "date": "2027-05-01",
-    "doors": null,
+    "doors": "18:00",
     "start": null,
     "url": "https://songkick.com/concerts/43447164-palaye-royale-at-house-of-blues-chicago",
     "status": null
@@ -442,9 +372,19 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
+    "title": "The Amy Winehouse Band",
+    "date": "2027-05-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43500195-amy-winehouse-band-at-house-of-blues-chicago",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
     "title": "Frank Turner & the Sleeping Souls (with Skinny Lister, Beans on Toast)",
     "date": "2027-05-06",
-    "doors": null,
+    "doors": "17:00",
     "start": null,
     "url": "https://songkick.com/concerts/43486580-frank-turner-at-house-of-blues-chicago",
     "status": null
@@ -454,7 +394,7 @@
     "room": null,
     "title": "Frank Turner & the Sleeping Souls (with Skinny Lister, Beans on Toast)",
     "date": "2027-05-07",
-    "doors": null,
+    "doors": "18:00",
     "start": null,
     "url": "https://songkick.com/concerts/43486585-frank-turner-at-house-of-blues-chicago",
     "status": null
@@ -474,7 +414,7 @@
     "room": null,
     "title": "NSQK",
     "date": "2027-05-11",
-    "doors": null,
+    "doors": "18:00",
     "start": null,
     "url": "https://songkick.com/concerts/43491636-nsqk-at-house-of-blues-chicago",
     "status": null
@@ -484,7 +424,7 @@
     "room": null,
     "title": "NSQK",
     "date": "2027-05-12",
-    "doors": null,
+    "doors": "18:00",
     "start": null,
     "url": "https://songkick.com/concerts/43484895-nsqk-at-house-of-blues-chicago",
     "status": null
@@ -494,7 +434,7 @@
     "room": null,
     "title": "Hazlett (with Lighthearted)",
     "date": "2027-05-13",
-    "doors": null,
+    "doors": "19:00",
     "start": null,
     "url": "https://songkick.com/concerts/43275302-hazlett-at-house-of-blues-chicago",
     "status": null

@@ -2,27 +2,7 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Gary Numan (with TREMOURS)",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/gary-numan/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "Senses Fail (with Initiate, Koyo)",
-    "date": "2026-11-24",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.stgpresents.org/events/senses-fail/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "Haley Heynderickx",
+    "title": "Haley Heynderickx (with Abbey Blackwell)",
     "date": "2026-11-27",
     "doors": "19:00",
     "start": "20:00",
@@ -432,11 +412,21 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Haute & Freddy",
-    "date": "2027-05-19",
+    "title": "Hazlett",
+    "date": "2027-05-25",
     "doors": "19:00",
     "start": "20:00",
-    "url": "https://www.stgpresents.org/events/haute-and-freddy/",
+    "url": "https://www.stgpresents.org/events/hazlett-2027/",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "John Splithoff",
+    "date": "2027-05-26",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/john-splithoff/",
     "status": null
   }
 ]

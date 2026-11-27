@@ -2,56 +2,6 @@
   {
     "venue": "SPACE",
     "room": null,
-    "title": "Anthony Geraci",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/anthony-geraci-album-release-party-space-tickets/14232934",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "The Flat Five",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.ticketweb.com/event/the-flat-five-space-tickets/14302214",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "Steve Poltz",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/steve-poltz-space-tickets/14261914",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "John McEuen",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.ticketweb.com/event/john-mceuen-a-career-retrospective-space-tickets/14290574",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "Nick Moss Band (with Dennis Gruenling)",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.ticketweb.com/event/nick-moss-band-feat-dennis-space-tickets/14363104",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
     "title": "Susan Werner",
     "date": "2026-11-28",
     "doors": null,
@@ -94,7 +44,7 @@
     "room": null,
     "title": "Jimmy Farace Quartet: A Swinging Christmas (with Anna Donnelly)",
     "date": "2026-12-01",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://www.ticketweb.com/event/a-swinging-christmas-the-jimmy-space-tickets/14415034",
     "status": null
@@ -234,7 +184,7 @@
     "room": null,
     "title": "Joel Paterson Hi-Fi Christmas (with Oscar Wilson)",
     "date": "2026-12-20",
-    "doors": null,
+    "doors": "17:00",
     "start": "18:00",
     "url": "https://www.ticketweb.com/event/joel-paterson-hi-fi-christmas-space-tickets/14391534",
     "status": null
@@ -254,7 +204,7 @@
     "room": null,
     "title": "Ouray",
     "date": "2026-12-21",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://www.ticketweb.com/event/ouray-space-tickets/14391614",
     "status": null
@@ -294,7 +244,7 @@
     "room": null,
     "title": "Mark Lavengood",
     "date": "2027-01-02",
-    "doors": null,
+    "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/mark-lavengood-space-tickets/14424444",
     "status": null
@@ -304,7 +254,7 @@
     "room": null,
     "title": "New Jazz Underground",
     "date": "2027-01-07",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://www.ticketweb.com/event/new-jazz-underground-space-tickets/14425554",
     "status": null
@@ -314,7 +264,7 @@
     "room": null,
     "title": "Chicken Bone",
     "date": "2027-01-08",
-    "doors": null,
+    "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/chicken-bone-space-tickets/14428494",
     "status": null
@@ -322,9 +272,19 @@
   {
     "venue": "SPACE",
     "room": null,
+    "title": "Chicago Soul Jazz Collective (with Dee Alexander)",
+    "date": "2027-01-10",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.ticketweb.com/event/chicago-soul-jazz-collective-w-space-tickets/14443324",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
     "title": "Freddie Dixon Blues Band",
     "date": "2027-01-11",
-    "doors": null,
+    "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/blue-monday-freddie-dixon-blues-space-tickets/15053163",
     "status": null
@@ -432,11 +392,41 @@
   {
     "venue": "SPACE",
     "room": null,
+    "title": "Liquid Soul",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/liquid-soul-space-tickets/14451254",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
     "title": "Tray Wellington Band & Jared Rabin Band",
     "date": "2027-01-31",
-    "doors": null,
+    "doors": "18:00",
     "start": "19:00",
     "url": "https://www.ticketweb.com/event/tray-wellington-band-and-jared-space-tickets/14409144",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Kahil El'Zabar's Ethnic Heritage Ensemble",
+    "date": "2027-02-01",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.ticketweb.com/event/kahil-elzabars-ethnic-heritage-ensemble-space-tickets/14443994",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Shemekia Copeland",
+    "date": "2027-02-05",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/shemekia-copeland-space-tickets/14443274",
     "status": null
   },
   {
@@ -454,7 +444,7 @@
     "room": null,
     "title": "Buckwheat Zydeco Jr. & The Ils Sont Partis Band",
     "date": "2027-02-07",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://www.ticketweb.com/event/buckwheat-zydeco-jr-and-the-space-tickets/14424744",
     "status": null
@@ -467,6 +457,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://www.ticketweb.com/event/american-patchwork-quartet-space-tickets/14328884",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Brian Dunne",
+    "date": "2027-02-17",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.ticketweb.com/event/brian-dunne-space-tickets/15056873",
     "status": null
   },
   {

@@ -2,46 +2,6 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "Mister Blank - Album Release Show (with The Fabulous Downey Brothers, MuerteMen)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/mister-blank-album-release-show-with-the-fabulous-downey-brothers-muertemen-206332",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
-    "title": "Bombargo (with Dylan Chambers)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/bombargo-with-dylan-chambers-193980",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
-    "title": "Left Turn on Blue (with The Underhills)",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/left-turn-on-blue-and-the-underhills-206330",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
-    "title": "Hidden Honky Tonk (with Alex Evangelista, Owen Thayer, Sonny Parker, Dutch Hudson, Van Wheeler, Country Dave Harmonson and the Hen House Band)",
-    "date": "2026-11-25",
-    "doors": "19:00",
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/hidden-honky-tonk-a-local-country-music-showcase-213754",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
     "title": "Russian Blue (with Ghost Fetish, Fruit Juice)",
     "date": "2026-11-27",
     "doors": null,
@@ -72,16 +32,6 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "Skerik & Mike Stone present the music of Charles Mingus (with Jason Cressey, Geoff Harper)",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "17:30",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/skerik-mike-stone-present-the-music-of-charles-mingus-213311",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
     "title": "The Jaws of Brooklyn (with Heavy Bloom, McKenna Esteb)",
     "date": "2026-12-05",
     "doors": null,
@@ -92,11 +42,11 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "Lau Noah & Adam Neely",
+    "title": "Lau Noah & Adam Neely (with Robert Leslie)",
     "date": "2026-12-06",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/adam-neely-of-sungazer-x-lau-noah-193753",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/adam-neely-of-sungazer-x-lau-noah-with-robert-leslie-193753",
     "status": null
   },
   {
@@ -252,11 +202,31 @@
   {
     "venue": "Hidden Hall",
     "room": null,
+    "title": "Absolutist (with Foxcult, Ocean Ghost, Ives Gold)",
+    "date": "2027-01-31",
+    "doors": null,
+    "start": "18:30",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/absolutist-with-foxcult-ocean-ghost-ives-gold-216213",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
     "title": "Honeybear (with Annie J, CrossRhythm Trio)",
     "date": "2027-02-04",
     "doors": null,
     "start": "19:00",
     "url": "https://www.tixr.com/groups/hiddenhall/events/honeybear-with-annie-j-crossrhythm-trio-214832",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Skerik & Mike Stone present the music of Charles Mingus (with Jason Cressey, Geoff Harper)",
+    "date": "2027-02-05",
+    "doors": null,
+    "start": "17:30",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/skerik-mike-stone-present-the-music-of-charles-mingus-213311",
     "status": null
   },
   {

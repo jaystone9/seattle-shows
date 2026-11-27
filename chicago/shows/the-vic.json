@@ -2,36 +2,6 @@
   {
     "venue": "The Vic",
     "room": null,
-    "title": "Charlie Zaa",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1580334/charlie-zaa-tickets?skin=thevic",
-    "status": null
-  },
-  {
-    "venue": "The Vic",
-    "room": null,
-    "title": "Giant Rooks (with Gatlin)",
-    "date": "2026-11-21",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1434662/giant-rooks-tickets?skin=thevic",
-    "status": null
-  },
-  {
-    "venue": "The Vic",
-    "room": null,
-    "title": "DANNA",
-    "date": "2026-11-22",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1586430/danna-the-bedroom-sessions-us-tour-tickets?skin=thevic",
-    "status": null
-  },
-  {
-    "venue": "The Vic",
-    "room": null,
     "title": "BoDeans (with Freddy Jones Band)",
     "date": "2026-11-27",
     "doors": "18:00",
@@ -102,7 +72,7 @@
   {
     "venue": "The Vic",
     "room": null,
-    "title": "Public Image Ltd (with Plague Vendor)",
+    "title": "Public Image Ltd (with Poppy Jean Crawford)",
     "date": "2027-02-12",
     "doors": "18:30",
     "start": "19:30",
@@ -172,7 +142,7 @@
   {
     "venue": "The Vic",
     "room": null,
-    "title": "Goldie Boutilier",
+    "title": "Goldie Boutilier (with Cailin Russo)",
     "date": "2027-03-25",
     "doors": "18:30",
     "start": "19:30",
@@ -182,7 +152,7 @@
   {
     "venue": "The Vic",
     "room": null,
-    "title": "Gang of Youths",
+    "title": "Gang of Youths (with The Sophs)",
     "date": "2027-03-27",
     "doors": "19:00",
     "start": "20:00",
@@ -224,7 +194,7 @@
     "room": null,
     "title": "Enjambre",
     "date": "2027-05-09",
-    "doors": null,
+    "doors": "19:00",
     "start": "20:00",
     "url": "https://www.axs.com/events/1676779/enjambre-2027-us-canada-tour-tickets?skin=thevic",
     "status": null
@@ -234,9 +204,19 @@
     "room": null,
     "title": "Mass of the Fermenting Dregs",
     "date": "2027-05-10",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://www.axs.com/events/1544420/mass-of-the-fermenting-dregs-tickets?skin=thevic",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
+    "title": "The Airborne Toxic Event",
+    "date": "2027-05-26",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1438996/the-airborne-toxic-event-tickets?skin=thevic",
     "status": null
   }
 ]

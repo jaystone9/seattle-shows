@@ -2,26 +2,6 @@
   {
     "venue": "The Paramount Theatre",
     "room": null,
-    "title": "Straight No Chaser",
-    "date": "2026-11-19",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.stgpresents.org/events/straight-no-chaser/",
-    "status": null
-  },
-  {
-    "venue": "The Paramount Theatre",
-    "room": null,
-    "title": "Scott Bradlee's Postmodern Jukebox",
-    "date": "2026-11-24",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/scott-bradlees-postmodern-jukebox/",
-    "status": null
-  },
-  {
-    "venue": "The Paramount Theatre",
-    "room": null,
     "title": "Trivium (with In Flames, Orbit Culture, Frozen Soul)",
     "date": "2026-12-09",
     "doors": "17:30",
@@ -277,6 +257,16 @@
     "doors": "18:30",
     "start": "19:30",
     "url": "https://www.stgpresents.org/events/two-door-cinema-club/",
+    "status": null
+  },
+  {
+    "venue": "The Paramount Theatre",
+    "room": null,
+    "title": "Haute & Freddy",
+    "date": "2027-05-19",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/haute-and-freddy/",
     "status": null
   }
 ]

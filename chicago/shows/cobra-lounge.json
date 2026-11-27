@@ -2,76 +2,6 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
-    "title": "Strawberry Girls (with Andrës, Parachute Day, When We Was Kids)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "18:30",
-    "url": "https://do312.com/events/2026/11/19/strawberry-girls-andres-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Ghostwoman (with Croaker)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://do312.com/events/2026/11/20/ghostwoman-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Full Nelson (with The Love Lost)",
-    "date": "2026-11-20",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://songkick.com/concerts/43489222-full-nelson-at-cobra-lounge",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Cxpital (with Hemlock Row)",
-    "date": "2026-11-21",
-    "doors": "21:00",
-    "start": null,
-    "url": "https://songkick.com/concerts/43492731-cxpital-at-cobra-lounge",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Pure Hatred (with Soaked in Torment, Curb Stomp the Opposition, On Dirt, Wall of Flesh, Constant Pain)",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "17:30",
-    "url": "https://do312.com/events/2026/11/22/pure-hatred-soaked-in-torment-curb-stomp-the-opposition-on-dirt-wall-of-flesh-constant-pain-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Devil Master (with Baazlvaat, Jail, Glorious Descent)",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://do312.com/events/2026/11/24/devil-master-baazlvaat-jail-glorious-descent-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "The Mainliners (with The Nu-Viles)",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://do312.com/events/2026/11/25/the-mainliners-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
     "title": "Modele",
     "date": "2026-11-27",
     "doors": "21:00",
@@ -112,6 +42,16 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
+    "title": "Iron Chic (with Time Thieves, Royal Dog)",
+    "date": "2026-12-03",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://do312.com/events/2026/12/3/iron-chic-time-thieves-royal-dog-war-on-x-mas-pre-show-tickets",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
     "title": "Lady Radiator (with Helen 55, Upon Your Dead Body)",
     "date": "2026-12-04",
     "doors": null,
@@ -122,7 +62,7 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
-    "title": "I Am The Avalanche (with Matt Embree)",
+    "title": "I Am The Avalanche (with Matt Embree, Bad Luck.)",
     "date": "2026-12-05",
     "doors": null,
     "start": "18:30",
@@ -252,6 +192,16 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
+    "title": "Dia Jane (with Same Old Story, One Armed Boxer, Goldwaite)",
+    "date": "2027-01-02",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://do312.com/events/2027/1/2/dia-jane-same-old-story-one-armed-boxer-goldwaite-tickets",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
     "title": "Black Cross Hotel (with Vivid Vessel, Slugscape, Sledgehammer)",
     "date": "2027-01-16",
     "doors": null,
@@ -347,6 +297,16 @@
     "doors": null,
     "start": "18:00",
     "url": "https://do312.com/events/2027/5/8/snotty-nose-rez-kids-chloe-star-blxck-punks-tickets",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
+    "title": "Knives",
+    "date": "2027-05-23",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://do312.com/events/2027/5/23/knives-tickets",
     "status": null
   }
 ]

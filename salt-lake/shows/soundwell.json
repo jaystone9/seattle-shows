@@ -2,26 +2,6 @@
   {
     "venue": "Soundwell",
     "room": null,
-    "title": "Shwayze (with Asher Roth, Chiddy Bang)",
-    "date": "2026-11-20",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.eventliveus.com/event/10482",
-    "status": null
-  },
-  {
-    "venue": "Soundwell",
-    "room": null,
-    "title": "Ollie",
-    "date": "2026-11-21",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.eventliveus.com/event/10464",
-    "status": null
-  },
-  {
-    "venue": "Soundwell",
-    "room": null,
     "title": "Yheti b2b Toadface Sleight of Sound Tour (with Flintwick)",
     "date": "2026-11-27",
     "doors": "21:00",
@@ -77,6 +57,26 @@
     "doors": "21:00",
     "start": null,
     "url": "https://www.eventliveus.com/event/10600/midnightt",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
+    "title": "Neumonic (with Boomsayer b2b Ryouup?)",
+    "date": "2026-12-18",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://www.eventliveus.com/event/10632/neumonic",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
+    "title": "Moontricks NYE (with Redfoot)",
+    "date": "2026-12-31",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://www.eventliveus.com/event/10637/moontricks",
     "status": null
   },
   {

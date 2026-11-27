@@ -2,26 +2,6 @@
   {
     "venue": "Ramova Theatre",
     "room": null,
-    "title": "AHEE",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.tixr.com/groups/ramovatheatre/events/ahee-186855",
-    "status": null
-  },
-  {
-    "venue": "Ramova Theatre",
-    "room": null,
-    "title": "Black Label Society",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/ramovatheatre/events/black-label-society-206605",
-    "status": null
-  },
-  {
-    "venue": "Ramova Theatre",
-    "room": null,
     "title": "Tchami",
     "date": "2026-11-27",
     "doors": null,
@@ -67,6 +47,16 @@
     "doors": null,
     "start": "22:00",
     "url": "https://www.tixr.com/groups/ramovatheatre/events/jkyl-hyde-190271",
+    "status": null
+  },
+  {
+    "venue": "Ramova Theatre",
+    "room": "Loft",
+    "title": "Roy Davis Jr.",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.tixr.com/groups/ramovatheatre/events/nye-2027-with-roy-davis-jr--215944",
     "status": null
   },
   {

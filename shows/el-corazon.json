@@ -2,36 +2,6 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Fear Factory (with Darkest Hour, Brotality, Lacabra)",
-    "date": "2026-11-20",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.elcorazonseattle.com/shows/fear-factory-cybernetic-domination-tour-2026-20-nov",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Psycroptic (with Inferi, Cognitive, Summoning the Lich)",
-    "date": "2026-11-21",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.elcorazonseattle.com/shows/psycroptic-21-nov",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Distant (with Heavy//Hitter, Torn Open, Katywentmissing, Gouged)",
-    "date": "2026-11-25",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.elcorazonseattle.com/shows/distant-into-despair-usa-tour-2026-25-nov",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
     "title": "Bodysnatcher (with Gideon, Psycho-Frame, Volatile Ways)",
     "date": "2026-11-28",
     "doors": "18:00",
@@ -62,16 +32,6 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Instant Crush (with Palettes, Pastel Faces, Honeyed)",
-    "date": "2026-12-06",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://www.elcorazonseattle.com/shows/instant-crush-palettes-pastel-faces-honeyed-06-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
     "title": "MISSIO (with Ryan Oakes, Wrung)",
     "date": "2026-12-11",
     "doors": "19:30",
@@ -87,6 +47,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/ignite-w-year-of-the-cobra-13-dec",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "The Home Team (with Instant Crush, Palettes, Pine Box)",
+    "date": "2026-12-17",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/the-home-team-17-dec",
     "status": null
   },
   {
@@ -157,6 +127,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/reverend-horton-heat-the-sub-pop-years-12-feb",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Beyond Creation (with Decrepit Birth, Vulvodynia)",
+    "date": "2027-02-16",
+    "doors": "18:30",
+    "start": "19:00",
+    "url": "https://www.elcorazonseattle.com/shows/beyond-creation-the-aura-15th-anniversary-tour-live-in-its-entirety-16-feb",
     "status": null
   },
   {
@@ -297,6 +277,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/haiden-henderson-the-dumblond-tour-11-may",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Vandenberg (with Vinnie Moore, Marco Mendoza, Deraps)",
+    "date": "2027-05-22",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/vandenberg-my-whitesnake-years-22-may",
     "status": null
   }
 ]

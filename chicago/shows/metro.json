@@ -2,46 +2,6 @@
   {
     "venue": "Metro",
     "room": null,
-    "title": "Protomartyr (with J.R.C.G.)",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/87748083/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
-    "title": "ADULT. & A Place To Bury Strangers (with DANA)",
-    "date": "2026-11-20",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.etix.com/ticket/p/94922930/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
-    "title": "Neurosis (with Mr. Phylzzz)",
-    "date": "2026-11-21",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/62434680/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
-    "title": "Neurosis (with Primitive Man)",
-    "date": "2026-11-22",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/89437623/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
     "title": "Pegboy (with Mary Jam, Rumblehawk)",
     "date": "2026-11-28",
     "doors": "19:00",
@@ -77,7 +37,7 @@
     "doors": "18:30",
     "start": "19:30",
     "url": "https://www.etix.com/ticket/p/61122941/?partner_id=100",
-    "status": "sold out"
+    "status": null
   },
   {
     "venue": "Metro",
@@ -92,7 +52,7 @@
   {
     "venue": "Metro",
     "room": null,
-    "title": "The Lawrence Arms: 12th Annual War on Xmas (with Iron Chic, Restoyer)",
+    "title": "The Lawrence Arms: 12th Annual War on Xmas (with Iron Chic, Restroyer)",
     "date": "2026-12-04",
     "doors": "19:00",
     "start": "20:00",
@@ -137,7 +97,7 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.etix.com/ticket/p/44359293/?partner_id=100",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Metro",
@@ -162,7 +122,7 @@
   {
     "venue": "Metro",
     "room": null,
-    "title": "Clarion (with Cheerleader Roadkill, This House is Creaking)",
+    "title": "Clarion (with Cheerleader Roadkill, OK Cool, This House is Creaking)",
     "date": "2027-01-28",
     "doors": "17:30",
     "start": "18:30",
@@ -197,22 +157,22 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.etix.com/ticket/p/58390050/?partner_id=100",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Metro",
     "room": null,
     "title": "Haywire (with Dark Thoughts, GVLLOW)",
     "date": "2027-03-25",
-    "doors": "19:00",
-    "start": null,
+    "doors": "17:30",
+    "start": "19:00",
     "url": "https://www.etix.com/ticket/p/64246206/?partner_id=100",
     "status": null
   },
   {
     "venue": "Metro",
     "room": null,
-    "title": "Chapterhouse (with shes green)",
+    "title": "Chapterhouse (with she's green)",
     "date": "2027-03-27",
     "doors": "19:00",
     "start": "20:00",
@@ -232,11 +192,51 @@
   {
     "venue": "Metro",
     "room": null,
-    "title": "Elder",
+    "title": "Stomach Book (with shteppi, Aren't We Amphibians)",
+    "date": "2027-04-02",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/49563792/?partner_id=100",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "HYUKOH",
+    "date": "2027-04-05",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.etix.com/ticket/p/57195650/?partner_id=100",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "AKRIILA",
+    "date": "2027-04-07",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.etix.com/ticket/p/59036207/?partner_id=100",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "Elder (with Blackwater Holylight)",
     "date": "2027-04-14",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43498692-elder-at-metro",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.etix.com/ticket/p/62542843/?partner_id=100",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "The Chats (with Chain Whip, Gymshorts)",
+    "date": "2027-04-21",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.etix.com/ticket/p/94284589/?partner_id=100",
     "status": null
   },
   {
@@ -244,9 +244,19 @@
     "room": null,
     "title": "John Splithoff",
     "date": "2027-04-24",
-    "doors": "20:00",
+    "doors": "19:00",
     "start": "20:00",
     "url": "https://www.etix.com/ticket/p/64428138/?partner_id=100",
     "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "The Radio Dept.",
+    "date": "2027-05-11",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.etix.com/ticket/p/83607086/?partner_id=100",
+    "status": "sold out"
   }
 ]

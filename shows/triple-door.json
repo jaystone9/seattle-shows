@@ -2,56 +2,6 @@
   {
     "venue": "The Triple Door",
     "room": null,
-    "title": "Oz Noy Trio featuring Dave Weckl & Brian Charette",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6546502?feature_id=923529&occurrence_id=760377855",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "3rd Secret (acoustic)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6717781?feature_id=923529&occurrence_id=778142757",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "Trace Bundy",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thetripledoor.net/go/events/6714754?feature_id=923529&occurrence_id=777882364",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "Janis Siegel",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6698292?feature_id=923529&occurrence_id=776071861",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "Joel Astley and Ben Rice & the PDX Hustle",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6793415?feature_id=923529&occurrence_id=786318388",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
     "title": "The Paperboys",
     "date": "2026-11-27",
     "doors": null,
@@ -467,6 +417,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://thetripledoor.net/go/events/6818220?feature_id=923529&occurrence_id=788913730",
+    "status": null
+  },
+  {
+    "venue": "The Triple Door",
+    "room": null,
+    "title": "Dirty Projectors (solo)",
+    "date": "2027-05-21",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://thetripledoor.net/go/events/6805274?feature_id=923529&occurrence_id=787487050",
     "status": null
   }
 ]

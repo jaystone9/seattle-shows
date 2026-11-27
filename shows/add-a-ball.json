@@ -2,16 +2,6 @@
   {
     "venue": "Add-a-Ball",
     "room": null,
-    "title": "Where's Beth (with Blackstock, Verboten)",
-    "date": "2026-11-22",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.eventbrite.com/e/2003896188443",
-    "status": null
-  },
-  {
-    "venue": "Add-a-Ball",
-    "room": null,
     "title": "Guest Directors (with Bridal Veil, Silver Ships Plastic Oceans)",
     "date": "2026-11-27",
     "doors": "20:00",
@@ -62,11 +52,41 @@
   {
     "venue": "Add-a-Ball",
     "room": null,
+    "title": "Tinsley (with Decent Sleep, Mallard)",
+    "date": "2027-01-23",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://tickets.venuepilot.com/e/tinsely-2027-01-23-add-a-ball-amusements-seattle-ed2e27",
+    "status": null
+  },
+  {
+    "venue": "Add-a-Ball",
+    "room": null,
+    "title": "Smoker Dad (with Family Worship Center, Acapulco Lips)",
+    "date": "2027-02-05",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://tickets.venuepilot.com/e/smoker-dad-2027-02-05-add-a-ball-amusements-seattle-f0c3e2",
+    "status": null
+  },
+  {
+    "venue": "Add-a-Ball",
+    "room": null,
     "title": "Danz CM (with Mt Fog)",
     "date": "2027-02-12",
     "doors": "20:00",
     "start": "21:00",
     "url": "https://tickets.venuepilot.com/e/danz-cm-2027-02-12-add-a-ball-amusements-seattle-0740e4",
+    "status": null
+  },
+  {
+    "venue": "Add-a-Ball",
+    "room": null,
+    "title": "Select Level (with Rayon, Reverse Death)",
+    "date": "2027-02-27",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://tickets.venuepilot.com/e/select-level-2027-02-27-add-a-ball-amusements-seattle-38acb3",
     "status": null
   }
 ]

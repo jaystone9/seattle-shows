@@ -2,76 +2,6 @@
   {
     "venue": "FitzGerald's",
     "room": null,
-    "title": "Jaik Willis",
-    "date": "2026-11-19",
-    "doors": "17:00",
-    "start": "19:00",
-    "url": "https://www.ticketweb.com/event/jaik-willis-one-man-band-fitzgeralds-sidebar-tickets/14373734",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
-    "title": "Dom Flemons",
-    "date": "2026-11-19",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/dom-flemons-returns-to-fitzgeralds-fitzgeralds-nightclub-tickets/15019123",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
-    "title": "Sonora Macondelica",
-    "date": "2026-11-19",
-    "doors": "17:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/pachanka-music-culture-presents-sonora-fitzgeralds-sidebar-tickets/14441354",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
-    "title": "Craig Finn & The Band of Forgiveness",
-    "date": "2026-11-20",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/craig-finn-the-band-fitzgeralds-nightclub-tickets/14200454",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
-    "title": "Craig Finn & The Band of Forgiveness",
-    "date": "2026-11-21",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/craig-finn-the-band-fitzgeralds-nightclub-tickets/14200474",
-    "status": "sold out"
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
-    "title": "The Fran Banish Trio",
-    "date": "2026-11-21",
-    "doors": "17:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/saturday-night-in-the-sidebar-fitzgeralds-sidebar-tickets/14325804",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
-    "title": "Joe Policastro & Friends",
-    "date": "2026-11-25",
-    "doors": "17:00",
-    "start": "19:00",
-    "url": "https://www.ticketweb.com/event/joe-policastro-friends-in-fitzgeralds-sidebar-tickets/14373804",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
     "title": "Gerald Dowd Band",
     "date": "2026-11-27",
     "doors": "17:00",
@@ -132,11 +62,21 @@
   {
     "venue": "FitzGerald's",
     "room": null,
+    "title": "Giovany Revelle",
+    "date": "2026-12-03",
+    "doors": "17:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/pachanka-music-culture-presents-giovany-fitzgeralds-sidebar-tickets/15070133",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
     "title": "Joey Acopiado",
     "date": "2026-12-04",
     "doors": "17:00",
     "start": "20:30",
-    "url": "https://www.ticketweb.com/event/friday-night-in-the-sidebar-fitzgeralds-sidebar-tickets/14373884",
+    "url": "https://www.ticketweb.com/event/joey-acopiado-ep-release-show-fitzgeralds-sidebar-tickets/14373884",
     "status": null
   },
   {
@@ -172,11 +112,31 @@
   {
     "venue": "FitzGerald's",
     "room": null,
+    "title": "SabioCanto",
+    "date": "2026-12-10",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/pachanka-music-culture-presents-sabiocanto-fitzgeralds-sidebar-tickets/15073323",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
     "title": "The Steepwater Band",
     "date": "2026-12-11",
     "doors": "19:30",
     "start": "20:30",
     "url": "https://www.ticketweb.com/event/the-steepwater-band-down-fitzgeralds-nightclub-tickets/14367344",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Imperial Sound",
+    "date": "2026-12-12",
+    "doors": "17:00",
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/saturday-night-in-the-sidebar-fitzgeralds-sidebar-tickets/15060433",
     "status": null
   },
   {
@@ -227,7 +187,7 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/motown-holiday-dance-party-ft-fitzgeralds-nightclub-tickets/14381004",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "FitzGerald's",
@@ -252,6 +212,16 @@
   {
     "venue": "FitzGerald's",
     "room": null,
+    "title": "Kabir Dalawari",
+    "date": "2026-12-30",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/wednesday-night-jazz-w-kabir-fitzgeralds-sidebar-tickets/15073343",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
     "title": "Eric Lindell & The West Side Summer League",
     "date": "2026-12-31",
     "doors": "20:00",
@@ -262,11 +232,31 @@
   {
     "venue": "FitzGerald's",
     "room": null,
+    "title": "Environmental Encroachment",
+    "date": "2026-12-31",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/new-years-eve-in-the-fitzgeralds-sidebar-tickets/15059053",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
     "title": "Henry Carpender",
     "date": "2027-01-06",
     "doors": "17:00",
     "start": "19:00",
     "url": "https://www.ticketweb.com/event/henry-carpender-live-in-the-fitzgeralds-sidebar-tickets/14374464",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "ERFnLO (with Tash)",
+    "date": "2027-01-08",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.ticketweb.com/event/friday-night-in-sidebar-w-fitzgeralds-sidebar-tickets/15073313",
     "status": null
   },
   {
@@ -382,6 +372,36 @@
   {
     "venue": "FitzGerald's",
     "room": null,
+    "title": "The New Heartaches",
+    "date": "2027-02-05",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.ticketweb.com/event/friday-night-in-the-sidebar-fitzgeralds-sidebar-tickets/15056393",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Miles Nielsen & The Rusted Hearts",
+    "date": "2027-02-06",
+    "doors": "19:30",
+    "start": "20:30",
+    "url": "https://www.ticketweb.com/event/saturday-night-in-the-club-fitzgeralds-nightclub-tickets/14452974",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "CJ Chenier & The Red Hot Louisiana Band",
+    "date": "2027-02-09",
+    "doors": "20:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/mardi-gras-celebration-w-cj-fitzgeralds-nightclub-tickets/14453054",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
     "title": "Chris Greene Quartet",
     "date": "2027-02-10",
     "doors": "17:00",
@@ -462,6 +482,26 @@
   {
     "venue": "FitzGerald's",
     "room": null,
+    "title": "Henry Carpender",
+    "date": "2027-03-03",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/henry-carpender-live-in-the-fitzgeralds-sidebar-tickets/15070503",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Chris Greene Quartet",
+    "date": "2027-03-10",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/the-chris-greene-quartet-in-fitzgeralds-sidebar-tickets/15070593",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
     "title": "Nora O'Connor (with Steve Dawson, Diane Christiansen)",
     "date": "2027-03-11",
     "doors": "19:30",
@@ -477,6 +517,66 @@
     "doors": "17:00",
     "start": "20:30",
     "url": "https://www.ticketweb.com/event/friday-night-in-the-sidebar-fitzgeralds-sidebar-tickets/15056413",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Joel Paterson Trio",
+    "date": "2027-03-17",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/joel-paterson-trio-in-the-fitzgeralds-patio-tickets/15070643",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Joe Policastro & Friends",
+    "date": "2027-03-24",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/joe-policastro-friends-in-fitzgeralds-sidebar-tickets/15070703",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Henry Carpender",
+    "date": "2027-04-07",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/henry-carpender-live-in-the-fitzgeralds-sidebar-tickets/15070803",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Chris Greene Quartet",
+    "date": "2027-04-14",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/the-chris-greene-quartet-in-fitzgeralds-sidebar-tickets/15070883",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Joel Paterson Trio",
+    "date": "2027-04-21",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/joel-paterson-trio-in-the-fitzgeralds-patio-tickets/15070963",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Joe Policastro & Friends",
+    "date": "2027-04-28",
+    "doors": "17:00",
+    "start": "19:00",
+    "url": "https://www.ticketweb.com/event/joe-policastro-friends-in-fitzgeralds-sidebar-tickets/15071003",
     "status": null
   },
   {

@@ -2,16 +2,6 @@
   {
     "venue": "Black Lodge",
     "room": null,
-    "title": "Endless Joy (with Coping Method)",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://dice.fm/event/8ed2bw-aaa-fest-endless-joy-coping-method-friends-19th-nov-the-black-lodge-seattle-tickets",
-    "status": null
-  },
-  {
-    "venue": "Black Lodge",
-    "room": null,
     "title": "Fashion Change (with Brainwash Victims, Civil Event, Cherub Chains, Agony Corrodes)",
     "date": "2026-12-04",
     "doors": null,
@@ -92,11 +82,31 @@
   {
     "venue": "Black Lodge",
     "room": null,
+    "title": "Almost November (with World Record, Dear Eleanor, Cement Creek, thedaybeforewemet)",
+    "date": "2026-12-20",
+    "doors": null,
+    "start": "18:30",
+    "url": "https://app.discotech.me/events/38324755-almost-november-world-record-more-at-the-black-lodge",
+    "status": null
+  },
+  {
+    "venue": "Black Lodge",
+    "room": null,
     "title": "Robo Pumpkin (with Women in Peril, Big Day Out, No Leaders, Please!)",
     "date": "2027-01-13",
     "doors": null,
     "start": "19:00",
     "url": "https://dice.fm/event/6aea4e8353eca80001b9eeae",
+    "status": null
+  },
+  {
+    "venue": "Black Lodge",
+    "room": null,
+    "title": "Marinero (with St. Yuma, OK Bucko)",
+    "date": "2027-01-20",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://do206.com/events/2027/1/20/marinero-st-yuma-ok-bucko-tickets",
     "status": null
   },
   {

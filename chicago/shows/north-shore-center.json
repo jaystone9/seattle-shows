@@ -1,22 +1,22 @@
 [
   {
     "venue": "North Shore Center for the Performing Arts",
-    "room": null,
-    "title": "Music of the Baroque: Bach's Mass in B Minor (Jane Glover)",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.ticketmaster.com/event/07006521D43261B9",
-    "status": null
-  },
-  {
-    "venue": "North Shore Center for the Performing Arts",
     "room": "North Theatre",
     "title": "Stella Cole",
     "date": "2026-12-02",
     "doors": null,
     "start": "19:30",
     "url": "https://www.ticketmaster.com/event/0700650C90CBDB17",
+    "status": null
+  },
+  {
+    "venue": "North Shore Center for the Performing Arts",
+    "room": null,
+    "title": "Chicago Gay Men's Chorus: Silver & Gold",
+    "date": "2026-12-06",
+    "doors": null,
+    "start": "15:00",
+    "url": "https://www.ticketmaster.com/event/0700654815CDBB6C",
     "status": null
   },
   {

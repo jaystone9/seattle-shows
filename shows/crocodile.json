@@ -2,36 +2,6 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Jamila Woods: 10 Years of HEAVN",
-    "date": "2026-11-20",
-    "doors": "17:00",
-    "start": "18:00",
-    "url": "https://calendar.thecrocodile.com/shows/jamila-woods-10-years-of-heavn-20-nov",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": "Hotel Crocodile",
-    "title": "Lenny Voter - Record Release Show (with Brandon Grumbles, David Coppin Lanegan, Naked Days, Evangelos Lassos, Sonora Enjambre, Starbird, Ttwopercentmilk)",
-    "date": "2026-11-20",
-    "doors": "18:00",
-    "start": "18:00",
-    "url": "https://calendar.thecrocodile.com/shows/lenny-voter-record-release-peren-votolato-photo-show-20-nov",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
-    "title": "2DEAD BOYZ x The Underachievers: NO1LIVESFOREVER Tour (with Dizzy Wright)",
-    "date": "2026-11-21",
-    "doors": "17:00",
-    "start": "18:00",
-    "url": "https://calendar.thecrocodile.com/shows/2dead-boyz-x-the-underachievers-no1livesforever-tour-21-nov",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
     "title": "Jalen Ngonda: Doctrine of Love Tour (with Brooke Combe)",
     "date": "2026-11-28",
     "doors": "17:00",
@@ -42,7 +12,7 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Buck Meek",
+    "title": "Buck Meek (with Kisser)",
     "date": "2026-12-02",
     "doors": "19:00",
     "start": "20:00",
@@ -91,8 +61,18 @@
   },
   {
     "venue": "The Crocodile",
+    "room": "Hotel Crocodile",
+    "title": "Como Qué - Lobby Session & Night Market",
+    "date": "2026-12-11",
+    "doors": "18:00",
+    "start": "18:00",
+    "url": "https://calendar.thecrocodile.com/shows/the-como-que-lobby-session-night-market-11-dec",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
     "room": null,
-    "title": "Magenta Wave",
+    "title": "Magenta Wave (with Clover, Makenna DeCaro)",
     "date": "2026-12-20",
     "doors": "19:00",
     "start": "20:00",
@@ -262,6 +242,16 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Dogpark",
+    "date": "2027-03-26",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://calendar.thecrocodile.com/shows/dogpark-26-mar",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "ACTORS (with Hallows, The Discussion)",
     "date": "2027-03-27",
     "doors": "17:00",
@@ -347,6 +337,26 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://calendar.thecrocodile.com/shows/midnight-generation-rooted-tour-2027-16-may",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "The Aces",
+    "date": "2027-05-21",
+    "doors": "17:00",
+    "start": "18:00",
+    "url": "https://calendar.thecrocodile.com/shows/the-aces-21-may",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "TWO LANES",
+    "date": "2027-05-22",
+    "doors": "17:00",
+    "start": "18:00",
+    "url": "https://calendar.thecrocodile.com/shows/two-lanes-22-may",
     "status": null
   }
 ]

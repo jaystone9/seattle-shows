@@ -2,26 +2,6 @@
   {
     "venue": "Park West",
     "room": null,
-    "title": "The Smithereens (with The Handcuffs)",
-    "date": "2026-11-21",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1622814/the-smithereens-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
-    "title": "JoJo",
-    "date": "2026-11-24",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1610512/jojo-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
     "title": "bleood",
     "date": "2026-11-29",
     "doors": "19:00",
@@ -67,6 +47,16 @@
     "doors": "18:30",
     "start": "19:30",
     "url": "https://www.axs.com/events/1655383/babyfxce-e-the-xperience-tour-tickets?skin=parkwest",
+    "status": null
+  },
+  {
+    "venue": "Park West",
+    "room": null,
+    "title": "DJ Meredith Marks (with FINN)",
+    "date": "2026-12-18",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1610957/dj-meredith-marks-tickets?skin=parkwest",
     "status": null
   },
   {
@@ -154,9 +144,19 @@
     "room": null,
     "title": "Jason Cheny",
     "date": "2027-03-05",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://www.axs.com/events/1622820/jason-cheny-tickets?skin=parkwest",
+    "status": null
+  },
+  {
+    "venue": "Park West",
+    "room": null,
+    "title": "The Robert Cray Band",
+    "date": "2027-03-06",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1694763/the-robert-cray-band-tickets?skin=parkwest",
     "status": null
   },
   {
@@ -167,6 +167,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.axs.com/events/1651924/ayra-starr-starrgirl-world-tour-tickets?skin=parkwest",
+    "status": null
+  },
+  {
+    "venue": "Park West",
+    "room": null,
+    "title": "Lotus",
+    "date": "2027-04-10",
+    "doors": "19:30",
+    "start": "20:30",
+    "url": "https://www.axs.com/events/1705128/an-evening-with-lotus-tickets?skin=parkwest",
     "status": null
   }
 ]

@@ -2,36 +2,6 @@
   {
     "venue": "Garcia's",
     "room": null,
-    "title": "Mountain Grass Unit",
-    "date": "2026-11-20",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/mountain-grass-unit-chicago-illinois-11-20-2026/event/040064CCD18BE424",
-    "status": null
-  },
-  {
-    "venue": "Garcia's",
-    "room": null,
-    "title": "Mountain Grass Unit",
-    "date": "2026-11-21",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/mountain-grass-unit-chicago-illinois-11-21-2026/event/040064CCD18EE430",
-    "status": null
-  },
-  {
-    "venue": "Garcia's",
-    "room": null,
-    "title": "Hot Like Mars",
-    "date": "2026-11-25",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/hot-like-mars-chicago-illinois-11-25-2026/event/04006518D353CF51",
-    "status": null
-  },
-  {
-    "venue": "Garcia's",
-    "room": null,
     "title": "The Werks (with Big Blitz)",
     "date": "2026-11-27",
     "doors": "18:30",
@@ -222,6 +192,16 @@
   {
     "venue": "Garcia's",
     "room": null,
+    "title": "Frank Catalano ft. Jimmy Chamberlin",
+    "date": "2026-12-22",
+    "doors": "18:30",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/frank-catalano-ft-jimmy-chamberlain-chicago-illinois-12-22-2026/event/04006577ABDD530E",
+    "status": null
+  },
+  {
+    "venue": "Garcia's",
+    "room": null,
     "title": "G. Love & Special Sauce (with Todd Carey)",
     "date": "2027-01-08",
     "doors": "18:30",
@@ -377,6 +357,26 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketmaster.com/trever-m-keith-and-lilly-hiatt-chicago-illinois-03-16-2027/event/0400656BEE03F2A2",
+    "status": null
+  },
+  {
+    "venue": "Garcia's",
+    "room": null,
+    "title": "Kendall Street Company",
+    "date": "2027-03-25",
+    "doors": "18:30",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/kendall-street-company-chicago-illinois-03-25-2027/event/04006577A1DA4533",
+    "status": null
+  },
+  {
+    "venue": "Garcia's",
+    "room": null,
+    "title": "Kneebody",
+    "date": "2027-04-07",
+    "doors": "18:30",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/kneebody-chicago-illinois-04-07-2027/event/0400657206B9E20B",
     "status": null
   },
   {

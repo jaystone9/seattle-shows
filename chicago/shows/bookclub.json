@@ -2,39 +2,9 @@
   {
     "venue": "Bookclub",
     "room": null,
-    "title": "Harvey Lightyear (with Oddysseys, The Paper Cups, Ms. Bvll Heather)",
-    "date": "2026-11-19",
-    "doors": "17:00",
-    "start": "20:00",
-    "url": "https://bookclubchi.com/event/harvey-lightyear-oddysseys-the-paper-cups-ms-bvll-heather/bookclub/",
-    "status": null
-  },
-  {
-    "venue": "Bookclub",
-    "room": null,
-    "title": "Middle Child (with Cyrus Chrome, Lil Jul)",
-    "date": "2026-11-22",
-    "doors": "17:00",
-    "start": "20:00",
-    "url": "https://bookclubchi.com/event/middle-child-cyrus-chrome-lil-jul-guesst/bookclub/",
-    "status": null
-  },
-  {
-    "venue": "Bookclub",
-    "room": null,
-    "title": "bim+bo (with Andréa Ranae)",
-    "date": "2026-11-23",
-    "doors": "17:00",
-    "start": "20:30",
-    "url": "https://bookclubchi.com/event/bimbo-andr%c3%a9a-ranae/bookclub/",
-    "status": null
-  },
-  {
-    "venue": "Bookclub",
-    "room": null,
     "title": "Tony Piedra (with Suavé, Luke Gomez, JRDAMOBSTA)",
     "date": "2026-11-27",
-    "doors": null,
+    "doors": "19:00",
     "start": "20:00",
     "url": "https://bookclubchi.com/event/lucid-mobz-experience/bookclub/",
     "status": null
@@ -44,7 +14,7 @@
     "room": null,
     "title": "Jon Walker, William Beckett & Mark Rose (all-ages matinee)",
     "date": "2026-11-28",
-    "doors": null,
+    "doors": "13:00",
     "start": "14:00",
     "url": "https://bookclubchi.com/event/jon-walker-william-beckett-mark-rose-songs-stories-conversation-the-family-matin%c3%a9e/bookclub/",
     "status": null
@@ -54,7 +24,7 @@
     "room": null,
     "title": "Jon Walker, William Beckett & Mark Rose",
     "date": "2026-11-28",
-    "doors": null,
+    "doors": "18:00",
     "start": "19:00",
     "url": "https://bookclubchi.com/event/jon-walker-william-beckett-mark-rose-songs-stories-conversation-the-18-primetime-show/bookclub/",
     "status": null
@@ -92,6 +62,16 @@
   {
     "venue": "Bookclub",
     "room": null,
+    "title": "Jess Write (with Chris Michael, Cedric Sean)",
+    "date": "2026-12-05",
+    "doors": "14:30",
+    "start": "15:00",
+    "url": "https://bookclubchi.com/event/jess-write-running-it-back/bookclub/",
+    "status": null
+  },
+  {
+    "venue": "Bookclub",
+    "room": null,
     "title": "Megadad (with Davey and the Midnights)",
     "date": "2026-12-05",
     "doors": "17:00",
@@ -107,6 +87,26 @@
     "doors": "17:00",
     "start": "19:30",
     "url": "https://bookclubchi.com/event/midwest-beefcake-cosmic-jaywalkers-dupree/bookclub/",
+    "status": null
+  },
+  {
+    "venue": "Bookclub",
+    "room": null,
+    "title": "Liyahh Maccaveli (with THE AMBIΛNCE, Devvy Saij)",
+    "date": "2026-12-14",
+    "doors": "17:00",
+    "start": "20:00",
+    "url": "https://bookclubchi.com/event/chicagos-rising-star/bookclub/",
+    "status": null
+  },
+  {
+    "venue": "Bookclub",
+    "room": null,
+    "title": "When The Sun Sets (with Marina City, Mel Senese)",
+    "date": "2027-02-19",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://bookclubchi.com/event/when-the-sun-sets-marina-city-mel-senese/bookclub/",
     "status": null
   }
 ]

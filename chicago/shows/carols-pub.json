@@ -32,6 +32,26 @@
   {
     "venue": "Carol's Pub",
     "room": null,
+    "title": "Ginger Road",
+    "date": "2026-12-05",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://songkick.com/concerts/43480113-ginger-road-at-carols-pub",
+    "status": "cancelled"
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "Rachel Schumacher",
+    "date": "2026-12-05",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://songkick.com/concerts/43524448-rachel-schumacher-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
     "title": "The Simple Remedy",
     "date": "2026-12-12",
     "doors": null,
@@ -47,7 +67,7 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/greylan-james-presents-wedding-season-carols-pub-tickets/14361314",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Carol's Pub",
@@ -84,9 +104,19 @@
     "room": null,
     "title": "Knockaround the Clock: A New Year's Eve Party w/ The Knockaround Band",
     "date": "2026-12-31",
-    "doors": null,
+    "doors": "20:00",
     "start": "21:30",
     "url": "https://www.ticketweb.com/event/new-years-eve-party-with-carols-pub-tickets/14380234",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "Brandon Good",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://songkick.com/concerts/43536496-brandon-good-at-carols-pub",
     "status": null
   },
   {
@@ -95,17 +125,17 @@
     "title": "John Hollier & the Rêverie",
     "date": "2027-02-05",
     "doors": null,
-    "start": null,
+    "start": "21:00",
     "url": "https://www.songkick.com/concerts/43508323-john-hollier-and-the-reverie-at-carols-pub",
     "status": null
   },
   {
     "venue": "Carol's Pub",
     "room": null,
-    "title": "Matt Schuster",
+    "title": "Matt Schuster (with Brody Clementi)",
     "date": "2027-02-12",
     "doors": null,
-    "start": null,
+    "start": "20:00",
     "url": "https://www.songkick.com/concerts/43461212-matt-schuster-at-carols-pub",
     "status": null
   },
@@ -115,7 +145,7 @@
     "title": "Philip Bowen and Low Gap w/ Tori Miller",
     "date": "2027-02-19",
     "doors": null,
-    "start": null,
+    "start": "20:00",
     "url": "https://www.songkick.com/concerts/43509754-philip-bowen-at-carols-pub",
     "status": null
   },
@@ -125,7 +155,7 @@
     "title": "McCoy Moore",
     "date": "2027-02-25",
     "doors": null,
-    "start": null,
+    "start": "20:00",
     "url": "https://www.songkick.com/concerts/43485473-mccoy-moore-at-carols-pub",
     "status": null
   },
@@ -135,29 +165,29 @@
     "title": "Corduroy Cadets",
     "date": "2027-02-26",
     "doors": null,
-    "start": null,
+    "start": "21:00",
     "url": "https://www.songkick.com/concerts/43511033-corduroy-cadets-at-carols-pub",
     "status": null
   },
   {
     "venue": "Carol's Pub",
     "room": null,
-    "title": "Kaitlin Butts",
+    "title": "Kaitlin Butts (with Keyland)",
     "date": "2027-02-27",
-    "doors": "20:00",
-    "start": null,
+    "doors": null,
+    "start": "20:00",
     "url": "https://www.songkick.com/concerts/43514599-kaitlin-butts-at-carols-pub",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Carol's Pub",
     "room": null,
-    "title": "Kaitlin Butts",
+    "title": "Kaitlin Butts (with Keyland)",
     "date": "2027-02-28",
-    "doors": "20:00",
-    "start": null,
+    "doors": null,
+    "start": "20:00",
     "url": "https://www.songkick.com/concerts/43527400-kaitlin-butts-at-carols-pub",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Carol's Pub",
@@ -165,7 +195,7 @@
     "title": "Kaylee Rose",
     "date": "2027-04-16",
     "doors": null,
-    "start": null,
+    "start": "21:00",
     "url": "https://www.songkick.com/concerts/43487790-kaylee-rose-at-carols-pub",
     "status": null
   },
@@ -175,7 +205,7 @@
     "title": "Dalton and the Sheriffs",
     "date": "2027-05-01",
     "doors": null,
-    "start": null,
+    "start": "21:30",
     "url": "https://www.songkick.com/concerts/43510971-dalton-and-the-sheriffs-at-carols-pub",
     "status": null
   }

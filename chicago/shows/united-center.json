@@ -2,41 +2,21 @@
   {
     "venue": "United Center",
     "room": null,
-    "title": "Stevie Wonder",
-    "date": "2026-11-21",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.unitedcenter.com/events/2026/11/21/stevie-wonder-songs-in-the-key-of-life-performances-50th-anniversary-tour/",
-    "status": null
-  },
-  {
-    "venue": "United Center",
-    "room": null,
-    "title": "John Summit (with Cassian, Jackie Hollander)",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.unitedcenter.com/events/2026/11/24/john-summit-ctrl-escape-arena-tour/",
-    "status": null
-  },
-  {
-    "venue": "United Center",
-    "room": null,
-    "title": "John Summit (with Cassian)",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.unitedcenter.com/events/2026/11/24/john-summit-ctrl-escape-arena-tour/",
-    "status": null
-  },
-  {
-    "venue": "United Center",
-    "room": null,
     "title": "Brent Faiyaz",
     "date": "2026-11-30",
     "doors": "18:30",
     "start": "20:00",
     "url": "https://www.unitedcenter.com/events/2026/11/30/brent-faiyaz-i-spent-the-night-with-brent-faiyaz/",
+    "status": null
+  },
+  {
+    "venue": "United Center",
+    "room": null,
+    "title": "KATSEYE",
+    "date": "2027-01-06",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/katseye-the-wildworld-tour-chicago-illinois-01-06-2027/event/040064ABAC947B12",
     "status": null
   },
   {
@@ -97,6 +77,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://songkick.com/concerts/43503909-feid-at-united-center",
+    "status": null
+  },
+  {
+    "venue": "United Center",
+    "room": null,
+    "title": "Feid",
+    "date": "2027-03-19",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/feid-ferxxo-the-green-star-tour-chicago-illinois-03-19-2027/event/040065697E6D217D",
     "status": null
   },
   {

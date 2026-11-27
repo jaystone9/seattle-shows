@@ -1,86 +1,6 @@
 [
   {
     "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Switchfoot (with Anberlin)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1436210",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "State Champs (with Cartel, Taylor Acorn, Like Roses)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1485590",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
-    "title": "TVBOO (with TwoPercent, Ozztin)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1536704",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "SAOSIN (with Silent Planet, Like Moths to Flames, Save Us)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1438505",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
-    "title": "almost monday (with feeltrip.)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.axs.com/events/1497621/almost-monday-tickets",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
-    "title": "Adelitas Way (with Kingdom Collapse, Aranda)",
-    "date": "2026-11-22",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1548200",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
-    "title": "2DEAD BOYZ x The Underachievers (with Dizzy Wright)",
-    "date": "2026-11-23",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1608432",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Clara La San (with Sausha)",
-    "date": "2026-11-24",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1566312",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
     "room": "The Grand",
     "title": "Boston Manor (with Ben Quad, Super Sometimes)",
     "date": "2026-11-27",
@@ -652,6 +572,16 @@
   {
     "venue": "The Complex",
     "room": "The Grand",
+    "title": "Charlie Green",
+    "date": "2027-05-07",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43494268-charlie-green-at-grand-the-complex",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": "The Grand",
     "title": "Midnight Generation",
     "date": "2027-05-12",
     "doors": null,
@@ -667,6 +597,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.axs.com/events/1660142/our-last-night-tickets",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": null,
+    "title": "Hazlett",
+    "date": "2027-05-21",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.jambase.com/show/hazlett-the-complex-20270521",
     "status": null
   }
 ]

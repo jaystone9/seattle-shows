@@ -2,46 +2,6 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "Denise Julia",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/denise-julia/703203",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
-    "title": "Liim",
-    "date": "2026-11-22",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://wl.seetickets.us/event/liim/705778",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
-    "title": "Jady",
-    "date": "2026-11-24",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/jady/695934",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
-    "title": "The Blind Staggers (with Ditch Witch, Jeff Schaller and the Long Way Home)",
-    "date": "2026-11-25",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/the-blind-staggers/708614",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
     "title": "The Palmer Squares (with Kastaway, Bob Rok)",
     "date": "2026-11-28",
     "doors": "19:00",
@@ -57,6 +17,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/levi-bloom/703335",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Splice Series: Dan Galat, Kelly Quesada, Jason Roebke & Peter Maunu",
+    "date": "2026-12-02",
+    "doors": "20:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/splice-series/712347",
     "status": null
   },
   {
@@ -122,6 +92,36 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
+    "title": "Barricade (with Claim Ursa, Skinblasted, stix n stones)",
+    "date": "2026-12-13",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://wl.seetickets.us/event/barricade/712445",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Fugu Dugu (with Olya Prohrorva's Soviet Jazz)",
+    "date": "2026-12-14",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/slavic-winter-holiday-party/712327",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "No Info (with Nick Von, Yin Waster)",
+    "date": "2026-12-17",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/no-info/712089",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
     "title": "The Dog & Everything (with Andrew Volpe from Ludo, Champions)",
     "date": "2026-12-19",
     "doors": "18:00",
@@ -137,6 +137,26 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/pat-mccurdy/709736",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Dadderall",
+    "date": "2026-12-26",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/an-evening-with-dadderall/712135",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Social Cig (with Totally Cashed, DURTNAP, Pure Intention, Whelmed)",
+    "date": "2027-01-09",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/social-cig/709436",
     "status": null
   },
   {
@@ -287,6 +307,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/trophy-wife/711440",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Love Letter",
+    "date": "2027-03-28",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://wl.seetickets.us/event/love-letter/711798",
     "status": null
   },
   {

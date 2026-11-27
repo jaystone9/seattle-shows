@@ -2,36 +2,6 @@
   {
     "venue": "Avondale Music Hall",
     "room": null,
-    "title": "Resentvul",
-    "date": "2026-11-20",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/resentvul/708399?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
-    "title": "Ovrkast.",
-    "date": "2026-11-21",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/ovrkast/706505?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
-    "title": "Yuki Chiba",
-    "date": "2026-11-22",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/yuki-chiba/699693?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
     "title": "2Dead Boyz & The Underachievers",
     "date": "2026-11-28",
     "doors": null,
@@ -41,17 +11,17 @@
   },
   {
     "venue": "Avondale Music Hall",
-    "room": null,
+    "room": "Backline",
     "title": "REXV2",
     "date": "2026-11-29",
     "doors": "19:00",
-    "start": null,
+    "start": "20:00",
     "url": "https://wl.eventim.us/event/rexv2/709169?afflky=AvondaleMusicHall",
     "status": null
   },
   {
     "venue": "Avondale Music Hall",
-    "room": null,
+    "room": "Backline",
     "title": "Midwxst",
     "date": "2026-11-30",
     "doors": null,
@@ -124,7 +94,7 @@
     "room": null,
     "title": "Filth",
     "date": "2026-12-11",
-    "doors": null,
+    "doors": "21:30",
     "start": "21:30",
     "url": "https://wl.eventim.us/event/filth/710878?afflky=AvondaleMusicHall",
     "status": null
@@ -137,6 +107,16 @@
     "doors": null,
     "start": null,
     "url": "https://wl.eventim.us/event/autumn/710216?afflky=AvondaleMusicHall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
+    "title": "Babytron",
+    "date": "2027-01-28",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.eventim.us/event/babytron/711947?afflky=AvondaleMusicHall",
     "status": null
   },
   {
@@ -187,6 +167,16 @@
     "doors": null,
     "start": null,
     "url": "https://wl.eventim.us/event/forever-deaf-fest/696938?afflky=AvondaleMusicHall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
+    "title": "Lasso",
+    "date": "2027-05-22",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.eventim.us/event/lasso-una-mas-y-nos-vamos-tour/712314?afflky=AvondaleMusicHall",
     "status": null
   }
 ]

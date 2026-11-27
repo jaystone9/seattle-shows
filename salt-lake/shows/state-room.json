@@ -2,26 +2,6 @@
   {
     "venue": "The State Room",
     "room": null,
-    "title": "Tommy Castro and The Painkillers",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thestateroompresents.com/state-room-presents/tommy-castro-and-the-painkillers",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
-    "title": "Goodnight, Texas",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://thestateroompresents.com/state-room-presents/goodnight-texas",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
     "title": "Cat Clyde & Dean Johnson",
     "date": "2026-11-27",
     "doors": null,
@@ -292,6 +272,16 @@
   {
     "venue": "The State Room",
     "room": null,
+    "title": "Drakulas",
+    "date": "2027-04-17",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://thestateroompresents.com/state-room-presents/drakulas",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
     "title": "The Palms",
     "date": "2027-04-24",
     "doors": null,
@@ -317,6 +307,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://thestateroompresents.com/state-room-presents/the-arcadian-wild-2",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Babes in Canyon",
+    "date": "2027-05-21",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://thestateroompresents.com/state-room-presents/babes-in-canyon",
     "status": null
   }
 ]

@@ -4,9 +4,19 @@
     "room": null,
     "title": "Heldscalla (with Ocasta, Absenter, Programmes)",
     "date": "2026-11-28",
-    "doors": null,
+    "doors": "20:00",
     "start": null,
-    "url": "https://www.songkick.com/venues/1659243-kraken-bar-and-lounge",
+    "url": "https://www.songkick.com/concerts/43444739-heldscalla-at-kraken-bar-and-lounge",
+    "status": null
+  },
+  {
+    "venue": "The Kraken Bar & Lounge",
+    "room": null,
+    "title": "Mutual Shock (with Hot Hail!, The Neins)",
+    "date": "2026-12-18",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43520035-mutual-shock-at-kraken-bar-and-lounge",
     "status": null
   }
 ]

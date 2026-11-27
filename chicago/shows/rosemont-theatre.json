@@ -52,6 +52,16 @@
   {
     "venue": "Rosemont Theatre",
     "room": null,
+    "title": "Viva La Federacion",
+    "date": "2027-02-27",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/event/04006573C5A7AC76",
+    "status": null
+  },
+  {
+    "venue": "Rosemont Theatre",
+    "room": null,
     "title": "Morat",
     "date": "2027-03-05",
     "doors": null,
@@ -107,6 +117,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketmaster.com/event/040065319815C1C0",
+    "status": null
+  },
+  {
+    "venue": "Rosemont Theatre",
+    "room": null,
+    "title": "Forever Queens: Ivy Queen, Nina Sky",
+    "date": "2027-04-24",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/event/04006573CBCFB73A",
     "status": null
   },
   {

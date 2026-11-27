@@ -2,46 +2,6 @@
   {
     "venue": "Thalia Hall",
     "room": null,
-    "title": "Edgar Alejandro",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/edgar-alejandro-thalia-hall-tickets/14240144",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "Squirrel Flower (with Sour Widows, Free Range)",
-    "date": "2026-11-20",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/20/squirrel-flower-with-sour-widows-tickets",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "They Are Gutting a Body of Water (with Truth Club)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/21/they-are-gutting-a-body-of-water-in-the-round-tickets",
-    "status": "cancelled"
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "Venna (with Khal!l)",
-    "date": "2026-11-25",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/25/venna-tickets",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
     "title": "Pigface (with En Esch, I Speak Machine)",
     "date": "2026-11-27",
     "doors": null,
@@ -163,16 +123,6 @@
     "venue": "Thalia Hall",
     "room": null,
     "title": "Dogs In A Pile",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/12/17/dogs-in-a-pile-tickets-0znjn3j",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "Dogs In A Pile",
     "date": "2026-12-18",
     "doors": null,
     "start": "19:30",
@@ -225,7 +175,7 @@
     "title": "Classicks Never Die Fest (with Smino, Ravyn Lenae, Monte Booker, Femdot., Kai Crewsade)",
     "date": "2027-01-17",
     "doors": null,
-    "start": "19:30",
+    "start": "18:30",
     "url": "https://do312.com/events/2027/1/17/classicks-never-die-fest-tickets",
     "status": null
   },
@@ -294,9 +244,9 @@
     "room": null,
     "title": "JOHNNYSWIM",
     "date": "2027-02-08",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43507855-johnnyswim-at-thalia-hall",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/2/8/johnnyswim-one-day-worktapes-tour-tickets",
     "status": null
   },
   {
@@ -404,9 +354,9 @@
     "room": null,
     "title": "Teenage Fanclub",
     "date": "2027-03-27",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43522464-teenage-fanclub-at-thalia-hall",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/3/27/teenage-fanclub-tickets",
     "status": null
   },
   {
@@ -474,9 +424,9 @@
     "room": null,
     "title": "The White Buffalo",
     "date": "2027-04-14",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43510961-white-buffalo-at-thalia-hall",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/4/14/the-white-buffalo-tickets",
     "status": null
   },
   {
@@ -547,6 +497,26 @@
     "doors": null,
     "start": "20:00",
     "url": "https://do312.com/events/2027/5/8/clap-your-hands-say-yeah-tickets",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
+    "title": "Madra Salach",
+    "date": "2027-05-10",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43523116-madra-salach-at-thalia-hall",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
+    "title": "Racing Mount Pleasant",
+    "date": "2027-05-21",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43523130-racing-mount-pleasant-at-thalia-hall",
     "status": null
   }
 ]

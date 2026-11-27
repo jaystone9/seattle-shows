@@ -2,21 +2,11 @@
   {
     "venue": "Outset",
     "room": null,
-    "title": "Headache (with amr*, Spectacular Diagnostics)",
-    "date": "2026-11-20",
+    "title": "Black House Radio",
+    "date": "2026-11-28",
     "doors": null,
-    "start": "18:30",
-    "url": "https://hive.co/l/261120headache",
-    "status": null
-  },
-  {
-    "venue": "Outset",
-    "room": null,
-    "title": "Matt Hansen (with Conall Cafferty)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "18:30",
-    "url": "https://hive.co/l/261121matt-hansen",
+    "start": "21:00",
+    "url": "https://www.ticketmaster.com/event/0400653A3ED617F0",
     "status": null
   },
   {
@@ -67,6 +57,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketmaster.com/event/0400650A38836F1A",
+    "status": null
+  },
+  {
+    "venue": "Outset",
+    "room": null,
+    "title": "Dinamarca (with Meth Math)",
+    "date": "2026-12-12",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43532092-dinamarca-at-outset",
     "status": null
   },
   {

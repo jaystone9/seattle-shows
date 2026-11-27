@@ -2,26 +2,6 @@
   {
     "venue": "Sleeping Village",
     "room": null,
-    "title": "Magi Merlin (with MVTE)",
-    "date": "2026-11-19",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://link.dice.fm/c75d116cd83b",
-    "status": null
-  },
-  {
-    "venue": "Sleeping Village",
-    "room": null,
-    "title": "Mamas Gun (with Kendra Morris)",
-    "date": "2026-11-21",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://link.dice.fm/Nfcc2fd0c7b8",
-    "status": null
-  },
-  {
-    "venue": "Sleeping Village",
-    "room": null,
     "title": "Tommy Bravos (with Uma Bloo, Liska!)",
     "date": "2026-11-28",
     "doors": null,
@@ -62,7 +42,7 @@
   {
     "venue": "Sleeping Village",
     "room": null,
-    "title": "Eliza McLamb",
+    "title": "Eliza McLamb (with Lily Konigsberg)",
     "date": "2026-12-11",
     "doors": null,
     "start": "21:00",
@@ -77,6 +57,26 @@
     "doors": null,
     "start": "21:00",
     "url": "https://link.dice.fm/o0897c11bc45",
+    "status": null
+  },
+  {
+    "venue": "Sleeping Village",
+    "room": null,
+    "title": "Doss (with CFCF)",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.songkick.com/concerts/43527274-doss-at-sleeping-village",
+    "status": "cancelled"
+  },
+  {
+    "venue": "Sleeping Village",
+    "room": null,
+    "title": "tenmonthsummer (with North Coast, Co-Stanza)",
+    "date": "2027-01-14",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.songkick.com/concerts/43536070-tenmonthsummer-at-sleeping-village",
     "status": null
   },
   {

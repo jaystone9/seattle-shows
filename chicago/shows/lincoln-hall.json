@@ -2,56 +2,6 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Koastle (with Geo Smith, Lovepark)",
-    "date": "2026-11-19",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-19-2026-koastle/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Freak Slug (with Mila Degray, Lucky)",
-    "date": "2026-11-20",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-20-2026-freak-slug/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Surprise Chef (with Ben Hackett)",
-    "date": "2026-11-21",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-21-2026-surprise-chef/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Lee Emi (with Cal in Red)",
-    "date": "2026-11-22",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-22-2026-lee-emi/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Stella Lefty (with Grace Enger)",
-    "date": "2026-11-23",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-23-2026-stella-lefty/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
     "title": "Father of Peace (with Roe Kapara)",
     "date": "2026-11-28",
     "doors": "19:00",
@@ -102,7 +52,7 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Henhouse Prowlers (with The Steel Wheels)",
+    "title": "Henhouse Prowlers (with The Steel Wheels, Aaron Kelly)",
     "date": "2026-12-11",
     "doors": "18:00",
     "start": "19:00",
@@ -537,6 +487,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/04-11-2027-76th-street/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "PISS",
+    "date": "2027-04-14",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-14-2027-piss/",
     "status": null
   },
   {

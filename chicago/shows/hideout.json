@@ -2,66 +2,6 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Yr Knives (with TRAYSH, Puzzle House)",
-    "date": "2026-11-19",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/yr-knives-traysh-puzzle-house-19-nov",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Bri Bagwell",
-    "date": "2026-11-20",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/bri-bagwell-20-nov",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Mike Baggetta & Eli Winter Trio",
-    "date": "2026-11-21",
-    "doors": "18:30",
-    "start": "19:00",
-    "url": "https://www.hideoutchicago.com/shows/mike-baggetta-eli-winter-co-headline-21-nov",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Heat On - Release Show (with Dragonfruit, Original Time Demonstrations)",
-    "date": "2026-11-22",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/heat-on-release-show-with-dragonfruit-original-time-demonstrations-22-nov",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "3000 B.C. - EP Release Show (with Understudy, Instrument, Fallen Angels)",
-    "date": "2026-11-23",
-    "doors": "21:00",
-    "start": "21:00",
-    "url": "https://www.hideoutchicago.com/shows/torn-light-presents-3000-b-c-ep-release-show-with-understudy-instrument-fallen-angels-23-nov",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Mucca Pazza - Hideout 30th Kick-Off",
-    "date": "2026-11-25",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/hideout-30th-kick-off-with-mucca-pazza-25-nov",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
     "title": "Al Scorch's Big Fantastical Residency",
     "date": "2026-11-27",
     "doors": "19:30",
@@ -82,11 +22,21 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Jimmy Cicero",
+    "title": "Jimmy Cicero (with Jessica Viscius, DJ Tim Kinsella)",
     "date": "2026-12-02",
     "doors": "20:30",
     "start": "21:00",
     "url": "https://www.hideoutchicago.com/shows/jimmy-cicero-02-dec",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Brandon Good (with Trophy Wife, Local 'Shine)",
+    "date": "2026-12-03",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://www.hideoutchicago.com/shows/the-singer-the-song-03-dec",
     "status": null
   },
   {
@@ -317,6 +267,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.hideoutchicago.com/shows/joseph-night-2-13-feb",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Joseph [Night 3]",
+    "date": "2027-02-14",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://www.hideoutchicago.com/shows/joseph-10-year-anniversary-i-m-alone-no-you-re-not-night-3-14-feb",
     "status": null
   },
   {
