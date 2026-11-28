@@ -10253,5 +10253,445 @@
     ],
     "confirmed": "2026-11-22",
     "source": "claude"
+  },
+  "Pete Yorn": {
+    "genres": [
+      "Indie & Rock",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "L'Rain": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Adam Neely": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Ben Dunnill": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "London Elektricity": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Miss May I": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Born Of Osiris": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "CeCe Winans": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Mark Guiliana": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Dean Johnson": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Cat Clyde": {
+    "genres": [
+      "Funk & Blues",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Me First and the Gimme Gimmes": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "[IVY]": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Oliverse": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Robber Robber": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Mason Jennings": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Ignite": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Robert Glasper": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "9Million": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Dead Poet Society": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Westside Boogie": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Swervedriver": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "JD McPherson": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "The Home Team": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Austeria": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Train Breaks Down": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Project Pat": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "ZULAN": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Iron Chic": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Seth Troxler": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Mineral": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "King Tuff": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Sheer Mag": {
+    "genres": [
+      "Indie & Rock",
+      "Pop"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Interpol": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Modest Mouse": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Solo Kei": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Rural Internet": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Dinamarca": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Cyril Neville": {
+    "genres": [
+      "Funk & Blues",
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Trace Mountains": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Preservation Hall Jazz Band": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "SosMula": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Deceased": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Dino Gala": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "JOHNNASCUS": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Cherry Poppin' Daddies": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Into It. Over It.": {
+    "genres": [
+      "Indie & Rock",
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "moe.": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Meek Mill": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "The Local Honeys": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Svdden Death": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Delvon Lamarr Organ Trio": {
+    "genres": [
+      "Funk & Blues",
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Blood Orchid": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Bugsy": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Mustard Plug": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Lou Gramm": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Advance Base": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Saba": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Victor Wooten": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Milk & Bone": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "Patterson Hood": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
+  },
+  "The Grouch": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-28",
+    "source": "lastfm"
   }
 }

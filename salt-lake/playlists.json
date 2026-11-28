@@ -3,23 +3,29 @@
   "name": "2 Week Soundcheck · Salt Lake City",
   "id": "4RWUBB0RLOD8qQ6bkCfMA3",
   "url": "https://open.spotify.com/playlist/4RWUBB0RLOD8qQ6bkCfMA3",
-  "start": "2026-11-22",
-  "end": "2026-12-05",
-  "songs": 153,
-  "artists": 52,
+  "start": "2026-11-29",
+  "end": "2026-12-12",
+  "songs": 162,
+  "artists": 54,
   "per_artist": 3,
   "standing": true,
   "skipped": [
-   "The Pranksters",
-   "Valhalla",
-   "A Mat and Savanna Christmas",
-   "The Fretliners",
-   "CAMO",
    "Maximum Unlimited",
-   "Kurt Bestor",
-   "Over Under",
-   "Amelia McLelland Band"
+   "Amelia McLelland Band",
+   "Lesser Moose",
+   "Midnight T"
   ]
+ },
+ {
+  "name": "2 Week Soundcheck · Salt Lake City: Nov 29–Dec 12",
+  "id": "0SeZjCJN4qwDGnTxPW4bxS",
+  "url": "https://open.spotify.com/playlist/0SeZjCJN4qwDGnTxPW4bxS",
+  "start": "2026-11-29",
+  "end": "2026-12-12",
+  "songs": 162,
+  "artists": 54,
+  "per_artist": 3,
+  "archive": true
  },
  {
   "name": "2 Week Soundcheck · Salt Lake City: Nov 22–Dec 5",

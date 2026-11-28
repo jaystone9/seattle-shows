@@ -1,0 +1,494 @@
+{
+ "date": "2026-11-28",
+ "window": "2026-11-29/2026-12-19",
+ "by": "Thursday prep, finished Sat Nov 28",
+ "note": "Last.fm artist.getinfo + gettoptags (autocorrect) for every headliner Nov 29–Dec 19 not yet in genres.json; genre_tags.py proposals; auto-confirmed only when status ok AND the Last.fm name matches the query. The rest wait on the Genre Review page (week 2026-11-29). Six case-variants of names already in genres.json (MISSIO, Rhye, Syd, HARBOUR, Father Of Peace, Thoughts On Bowling) keep the existing decision. Fourteen auto-confirms were withheld as same-name risks and sent to review: Appleseed, Baby Jane, Blossom, Che, Cutie, Dxrkknght, Filth, Friendship, Girlfriends, Gorilla Glue, Late Night Thoughts, Pretoria, Ripe, The National Forest.",
+ "decisions": {
+  "Pete Yorn": [
+   "Indie & Rock",
+   "Folk & Country"
+  ],
+  "L'Rain": [
+   "Indie & Rock"
+  ],
+  "Adam Neely": [
+   "Electronic"
+  ],
+  "Ben Dunnill": [
+   "Jazz, World & Classical"
+  ],
+  "London Elektricity": [
+   "Electronic"
+  ],
+  "Miss May I": [
+   "Punk & Metal"
+  ],
+  "Born Of Osiris": [
+   "Punk & Metal"
+  ],
+  "CeCe Winans": [
+   "Jazz, World & Classical"
+  ],
+  "Mark Guiliana": [
+   "Jazz, World & Classical"
+  ],
+  "Dean Johnson": [
+   "Folk & Country"
+  ],
+  "Cat Clyde": [
+   "Funk & Blues",
+   "Folk & Country"
+  ],
+  "Me First and the Gimme Gimmes": [
+   "Punk & Metal"
+  ],
+  "[IVY]": [
+   "Electronic"
+  ],
+  "Oliverse": [
+   "Electronic"
+  ],
+  "Robber Robber": [
+   "Indie & Rock"
+  ],
+  "Mason Jennings": [
+   "Folk & Country"
+  ],
+  "Ignite": [
+   "Punk & Metal"
+  ],
+  "Robert Glasper": [
+   "Jazz, World & Classical"
+  ],
+  "9Million": [
+   "Indie & Rock"
+  ],
+  "Dead Poet Society": [
+   "Indie & Rock"
+  ],
+  "Westside Boogie": [
+   "Hip-hop & R&B"
+  ],
+  "Swervedriver": [
+   "Indie & Rock"
+  ],
+  "JD McPherson": [
+   "Indie & Rock"
+  ],
+  "The Home Team": [
+   "Punk & Metal"
+  ],
+  "Austeria": [
+   "Electronic"
+  ],
+  "Train Breaks Down": [
+   "Punk & Metal"
+  ],
+  "Project Pat": [
+   "Hip-hop & R&B"
+  ],
+  "ZULAN": [
+   "Electronic"
+  ],
+  "Iron Chic": [
+   "Punk & Metal"
+  ],
+  "Seth Troxler": [
+   "Electronic"
+  ],
+  "Mineral": [
+   "Punk & Metal"
+  ],
+  "King Tuff": [
+   "Indie & Rock"
+  ],
+  "Sheer Mag": [
+   "Indie & Rock",
+   "Pop"
+  ],
+  "Interpol": [
+   "Indie & Rock"
+  ],
+  "Modest Mouse": [
+   "Indie & Rock"
+  ],
+  "Solo Kei": [
+   "Pop"
+  ],
+  "Rural Internet": [
+   "Hip-hop & R&B"
+  ],
+  "Dinamarca": [
+   "Electronic"
+  ],
+  "Cyril Neville": [
+   "Funk & Blues",
+   "Hip-hop & R&B"
+  ],
+  "Trace Mountains": [
+   "Indie & Rock"
+  ],
+  "Preservation Hall Jazz Band": [
+   "Jazz, World & Classical"
+  ],
+  "SosMula": [
+   "Hip-hop & R&B"
+  ],
+  "Deceased": [
+   "Punk & Metal"
+  ],
+  "Dino Gala": [
+   "Punk & Metal"
+  ],
+  "JOHNNASCUS": [
+   "Punk & Metal"
+  ],
+  "Cherry Poppin' Daddies": [
+   "Jazz, World & Classical"
+  ],
+  "Into It. Over It.": [
+   "Indie & Rock",
+   "Punk & Metal"
+  ],
+  "moe.": [
+   "Indie & Rock"
+  ],
+  "Meek Mill": [
+   "Hip-hop & R&B"
+  ],
+  "The Local Honeys": [
+   "Folk & Country"
+  ],
+  "Svdden Death": [
+   "Electronic"
+  ],
+  "Delvon Lamarr Organ Trio": [
+   "Funk & Blues",
+   "Jazz, World & Classical"
+  ],
+  "Blood Orchid": [
+   "Indie & Rock"
+  ],
+  "Bugsy": [
+   "Hip-hop & R&B"
+  ],
+  "Mustard Plug": [
+   "Punk & Metal"
+  ],
+  "Lou Gramm": [
+   "Indie & Rock"
+  ],
+  "Advance Base": [
+   "Indie & Rock"
+  ],
+  "Saba": [
+   "Hip-hop & R&B"
+  ],
+  "Victor Wooten": [
+   "Jazz, World & Classical"
+  ],
+  "Milk & Bone": [
+   "Indie & Rock"
+  ],
+  "Patterson Hood": [
+   "Folk & Country"
+  ],
+  "The Grouch": [
+   "Hip-hop & R&B"
+  ]
+ },
+ "review": [
+  "Lunar Pilots",
+  "Head Hurt",
+  "Lost Footage",
+  "WillyPete",
+  "Reinhold Richards",
+  "Afterbirth Pulp",
+  "Great Jade Labyrinth",
+  "ViperMad",
+  "Map of the Woulds",
+  "Savannah Pope",
+  "Little Venom",
+  "Tripe",
+  "The Dusty 45s",
+  "Drop the Star",
+  "Fashion Change",
+  "Sara Camille",
+  "The Kings and Queens of King County",
+  "Good Job",
+  "Summercoat",
+  "Trask",
+  "Cherrie Adams",
+  "Lau Noah",
+  "I-90 Fiasco",
+  "Monty",
+  "Two Runner",
+  "The Dread Crew Of Oddwood",
+  "The Lichen Hearts",
+  "Benzo",
+  "Clean Fight",
+  "Terra Nobody",
+  "Far Reaches",
+  "Vanilla Abstract",
+  "Anaya",
+  "That 1 Guy",
+  "End of Dayz",
+  "Como Qué",
+  "Uncle Daddy & the King Tide",
+  "Blü Egyptian",
+  "Casi",
+  "Love So Deep",
+  "The Tripwires",
+  "Cofgod",
+  "Faith in Strangers",
+  "More The Merrier",
+  "Don Piano",
+  "BendreTheGiant",
+  "Someone's Daughter",
+  "Taytonic",
+  "Isabella Isherwood",
+  "CRAB",
+  "EgoPump",
+  "Power Strip",
+  "Last Minute Maybes",
+  "Honey Revenge",
+  "Tracey Nelson",
+  "Mikey Flores",
+  "Loose Wing",
+  "Mitch and his Merry Melody Makers",
+  "Esebree",
+  "Rascal Rae",
+  "BASIC",
+  "Betsy Olson Band",
+  "Whiting Tennis",
+  "Colonies",
+  "Junhee",
+  "Crack Sabbath",
+  "Mutual Shock",
+  "King Youngblood",
+  "Storm Boy",
+  "Adipocere",
+  "The Big Dark",
+  "DVD Bonus",
+  "The Sons of Rainier",
+  "Cherry Decay",
+  "Unfinished",
+  "xSoakedintormentx",
+  "damsel.",
+  "Joe Glass",
+  "MadameStarlet",
+  "Autofill",
+  "Stefan Hillesheim",
+  "Uniflora",
+  "The Generic Version",
+  "Ronnie Acoustic",
+  "Jimmy Farace Quartet",
+  "Atheena",
+  "Bum Rush",
+  "Dyslexicon",
+  "Henry Carpender",
+  "Noah Aronson & The Or Collective",
+  "Levi Bloom",
+  "Rachel Farr",
+  "Mayn Groove",
+  "Pat McCurdy",
+  "Kayo",
+  "Jimmy Cicero",
+  "Inoculous",
+  "Home by 3",
+  "Flip Phone",
+  "voidtheory",
+  "Giovany Revelle",
+  "Brandon Good",
+  "La Croix Mystique",
+  "Toadvine",
+  "Lee Ketch",
+  "Superfun Yeah Yeah Rocketship",
+  "Carnivore Mommy",
+  "Impulsive Hearts",
+  "Too Many Strikers",
+  "Dan Ponce",
+  "The Stigs",
+  "Joey Acopiado",
+  "Abe Partridge",
+  "Clark Paterson",
+  "Mykele Deville",
+  "PB",
+  "Hiroko Yamamura",
+  "New Heartaches",
+  "Bryce Alakai",
+  "Megadad",
+  "Animal Panic",
+  "Lace For Leisure",
+  "Rachel Schumacher",
+  "Shitwolf",
+  "Chicago Gay Men's Chorus",
+  "Lukas Sternath",
+  "Raviv",
+  "Club 1BD",
+  "Budget Cuts",
+  "Gaudete Brass",
+  "Whores",
+  "LAPêCHE",
+  "Endearments",
+  "Scurvy Jazzby",
+  "Marital Bed",
+  "Hidanny!!",
+  "Austin Wulliman",
+  "Matt Fuller",
+  "Fantombs",
+  "Oddysseys",
+  "Answering Machines",
+  "DC & The Love",
+  "Elaine Dame",
+  "Wayne Messmer",
+  "Camila Fernández",
+  "Xyta",
+  "Rad Payoff",
+  "Genre Is Death",
+  "Winefred RT",
+  "F5VE",
+  "Mousiki Parea",
+  "SistaStrings",
+  "LAZER DIM 700",
+  "Shoreline Frenzy",
+  "Emma Who?",
+  "Indoorsmen",
+  "Black Cat Heart Attack",
+  "Lil Nakur",
+  "Nifty",
+  "Andrew Sa",
+  "Corey Wilkes Quartet",
+  "Justice Hill",
+  "Kent Burnside",
+  "SabioCanto",
+  "Nequient",
+  "Embittered",
+  "Bitter Thoughts",
+  "Parlor Greens",
+  "Henhouse Prowlers",
+  "Anthony Bruno",
+  "Funkadesi",
+  "Ben Lewis Trio",
+  "Grandma's Cottage",
+  "Marty Mercer",
+  "Karl Kirkpatrick",
+  "Fareed Haque Trio",
+  "The Band Feel",
+  "Littlebirds",
+  "Hollyy",
+  "The Front Desk",
+  "Richard Finger",
+  "Heathen Axe",
+  "She's Alive",
+  "Rectal Hygienics",
+  "Supertaste",
+  "La Securite",
+  "Pinksqueeze",
+  "NÆ",
+  "Jimmy Burns",
+  "Imperial Sound",
+  "The Simple Remedy",
+  "Mika Heggemann",
+  "Davyboi",
+  "Emilija",
+  "Alt8",
+  "Through N Through",
+  "Barricade",
+  "Nathan Graham and Good Company",
+  "Sugarman Allstars",
+  "Marisela",
+  "Midwest Beefcake",
+  "Wounded Touch",
+  "Stay Mad",
+  "BCMC",
+  "Architects of Beauty",
+  "Molly Carberry",
+  "Greg Beyer",
+  "Emma Hospelhorn",
+  "Rat Tally",
+  "Fugu Dugu",
+  "Liyahh Maccaveli",
+  "Abigail Riccards Quintet",
+  "Johnny Iguana",
+  "Gutter Punk",
+  "Anne Heaton",
+  "me+you",
+  "Jarrod Walker",
+  "Ego Doppler",
+  "Aval Stanley Zaucha Organ Trio",
+  "Noble Bautista",
+  "Leroy From The North",
+  "Joel Paterson",
+  "John Cicora and the Nootka Sound",
+  "Emily Cavanagh",
+  "Omar Coleman",
+  "No Info",
+  "Dogs in a Pile",
+  "Nick Harris",
+  "Tim Warfield",
+  "Midwest Blender Company",
+  "Lowlayers",
+  "The Motions",
+  "Dave Specter",
+  "Mandalyn & The Hunters",
+  "Pudding",
+  "future nest",
+  "Rose Hip",
+  "Devon Kay & The Solutions",
+  "Joe Gorka",
+  "Milou Moon",
+  "The Redmonds",
+  "Jo Ann Daugherty Jazz Trio",
+  "On the Lash",
+  "The Chicago Cellar Boys",
+  "Young Reil",
+  "Background Character",
+  "Matt Wilson",
+  "Arkose",
+  "Charlotte Cornfield",
+  "Green Room Rockers",
+  "The Sidepieces",
+  "La Armada",
+  "Bootleggers",
+  "The Repent",
+  "The Dog & Everything",
+  "The Ashe Brothers",
+  "Dave Rudolf",
+  "Ratboys",
+  "Brendan Bayliss",
+  "Superkick",
+  "Mindfully Blind",
+  "Buddy Damen & The Last Call",
+  "Thought Process",
+  "Merryweather",
+  "Maximum Unlimited",
+  "Over Under",
+  "Amelia McLelland Band",
+  "Mexican Hockey",
+  "Wicked Bears",
+  "Lesser Moose",
+  "3BallMTY",
+  "Midnight T",
+  "Anna Beck",
+  "Cal Cook",
+  "Balduvian Bears",
+  "The Last Wild Buffalo",
+  "The Rodeo Boys",
+  "Neumonic",
+  "Ripe",
+  "Appleseed",
+  "The National Forest",
+  "Blossom",
+  "Baby Jane",
+  "Gorilla Glue",
+  "Che",
+  "Pretoria",
+  "Filth",
+  "Dxrkknght",
+  "Late Night Thoughts",
+  "Friendship",
+  "Girlfriends",
+  "Cutie"
+ ]
+}
