@@ -17,8 +17,8 @@
   "url": "https://open.spotify.com/playlist/0S4sJW9bRNW17CflCxxwxz",
   "start": "2026-11-29",
   "end": "2026-12-12",
-  "songs": 120,
-  "artists": 40,
+  "songs": 123,
+  "artists": 41,
   "per_artist": 3
  },
  {
@@ -72,8 +72,8 @@
   "url": "https://open.spotify.com/playlist/5J8mAWi9QTtmxvAkXE4iy5",
   "start": "2026-11-29",
   "end": "2026-12-12",
-  "songs": 42,
-  "artists": 14,
+  "songs": 45,
+  "artists": 15,
   "per_artist": 3
  },
  {
@@ -83,8 +83,8 @@
   "url": "https://open.spotify.com/playlist/00ZyMFHVxZF0rDItopHJvp",
   "start": "2026-11-29",
   "end": "2026-12-12",
-  "songs": 48,
-  "artists": 16,
+  "songs": 45,
+  "artists": 15,
   "per_artist": 3
  }
 ]
