@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /tools/
+Allow: /
+
+Sitemap: https://2weeksoundcheck.com/sitemap.xml

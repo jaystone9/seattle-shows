@@ -20,6 +20,8 @@ import re
 import sys
 from zoneinfo import ZoneInfo
 
+import seo
+
 TZ = ZoneInfo("America/Los_Angeles")
 
 VENUES = {
@@ -314,6 +316,15 @@ PAGES = (("index.html", "templates/shows.html"), ("shows.html", "templates/shows
 SEATTLE = {"name": "Seattle", "tz": "America/Los_Angeles", "data": "data/seattle.json", "area_playlists": ["Frelard", "Downtown, Seattle Center & SoDo"], "live": True}
 
 
+def seo_addr(slug):
+    """Street addresses per edition (the calendar feed's), for the event data in seo.py."""
+    if slug == "seattle":
+        from build_ics import ADDR as SEATTLE_ADDR
+        return dict(SEATTLE_ADDR)
+    from cities import CITIES
+    return CITIES[slug].get("addr", {})
+
+
 def editions():
     """Every city edition, Seattle first: (slug, settings)."""
     from cities import CITIES
@@ -366,6 +377,7 @@ def city_pages():
             if len(name) > 9:   # long names (Salt Lake City) get the smaller title size from the first paint
                 html = html.replace('<span id="r1">', '<span id="r1" class="long">')
             html = picker(html, slug)   # after the name swap, so the Seattle option keeps its label
+            html = seo.seo_page(html, page, slug, c, seo_addr(slug))   # titles, canonical, event data (seo.py)
             os.makedirs(slug, exist_ok=True)
             out = f"{slug}/{page}"
             if not glob.glob(out) or open(out).read() != html:
@@ -373,6 +385,7 @@ def city_pages():
     home_page()
     contact_root()
     not_found_page()
+    seo.write_sitemap(editions())
 
 
 def contact_root():
@@ -439,7 +452,8 @@ def home_page():
         forms[slug] = {"name": c["name"], "form_id": nl.get("form_id"), "publication_id": nl.get("publication_id"),
                        "provider": nl.get("provider"), "kit_uid": nl.get("kit_uid"), "kit_src": nl.get("kit_src")}
     tpl = open("templates/home.html").read()
-    out = (tpl.replace("<!--CITY_ROWS-->", "\n".join(r for _, r in sorted(rows)).strip())
+    out = seo.seo_home(tpl, editions())
+    out = (out.replace("<!--CITY_ROWS-->", "\n".join(r for _, r in sorted(rows)).strip())
               .replace("<!--WINDOW-->", window or "the next two weeks")
               .replace("/*CITY_FORMS*/{}", json.dumps(forms, ensure_ascii=False)))
     if not glob.glob("index.html") or open("index.html").read() != out:
