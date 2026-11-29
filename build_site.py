@@ -289,7 +289,9 @@ def main(src="shows", pl="playlists.json", out="data/seattle.json"):
         "genre_window": [g_from, g_to],
         "contact": json.load(open("contact.json")) if glob.glob("contact.json") else {},
         "donate": json.load(open("donate.json")) if glob.glob("donate.json") else {},
-        "venues": VENUES,
+        # Each venue's street address, so tapping its name opens Google Maps (Jay, Nov 29, 2026).
+        # Same table as the calendar feed: build_ics.ADDR for Seattle, cities.py "addr" for the rest.
+        "venues": {k: dict(v, map=_venue_addr().get(k, "")) for k, v in VENUES.items()},
         "events": events,
     }
     import os
@@ -314,6 +316,14 @@ PAGES = (("index.html", "templates/shows.html"), ("shows.html", "templates/shows
          ("contact.html", "templates/contact.html"), ("venues.html", "templates/venues.html"))
 
 SEATTLE = {"name": "Seattle", "tz": "America/Los_Angeles", "data": "data/seattle.json", "area_playlists": ["Frelard", "Downtown, Seattle Center & SoDo"], "live": True}
+
+
+def _venue_addr():
+    """Street addresses for the city being built."""
+    if CITY:
+        return CITY.get("addr", {})
+    from build_ics import ADDR as SEATTLE_ADDR
+    return dict(SEATTLE_ADDR)
 
 
 def seo_addr(slug):

@@ -224,6 +224,8 @@ button.btn:disabled{opacity:.45;cursor:not-allowed}
 .show .with{font-size:16px;margin-top:2px}
 .show .where{font-size:16px}
 .show .where span[style]{color:inherit!important}
+.show .where a.map{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px}
+.show .where a.map:hover{color:var(--mark);text-decoration-style:solid}
 .show .go{grid-column:3;grid-row:1 / span 2;align-self:center;display:flex;gap:4px 14px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
 .go a,.pv{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:none;border:0;border-radius:0;padding:0 4px;text-decoration:underline;text-transform:lowercase;white-space:nowrap;cursor:pointer}
 .go a:hover,.pv:hover{color:var(--mark)}

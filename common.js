@@ -29,7 +29,7 @@ window.SC = (function () {
     const d = compact ? `<div class="d">${fmt(e.date, { month: "short", day: "numeric" })}<span>${fmt(e.date, { weekday: "short" })}</span></div>` : "";
     return `<div class="show${cancelled ? " cancelled" : ""}">${d}
       <div><div class="who">${esc(title)}${flag}</div>${e.support.length ? `<div class="with">with ${esc(e.support.join(", "))}</div>` : ""}</div>
-      <div class="where">${t}${esc(v.short)}<span style="color:var(--muted)">, ${esc(v.hood || "")}</span></div>
+      <div class="where">${t}${v.map ? `<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(v.map)}" target="_blank" rel="noopener">${esc(v.short)}<span class="visually-hidden"> (map)</span></a>` : esc(v.short)}<span style="color:var(--muted)">, ${esc(v.hood || "")}</span></div>
       <div class="go">${pv}${btn}</div></div>`;
   }
 
@@ -245,6 +245,7 @@ window.SC = (function () {
       if (t.classList.contains("pv")) track("hear-them", { city });
       else if (t.matches(".go a.tickets")) track("tickets-click", { city });
       else if (t.matches(".go a.details")) track("details-click", { city });
+      else if (t.matches(".where a.map")) track("map-click", { city });
       else if (t.id === "pl-transfer") track("copy-playlist", { city });
       else if (t.hasAttribute("data-nl-direct")) track("signup-direct-link", { city });
       else if (t.hasAttribute("data-tip-jar")) track("tip-jar-click", { city });
