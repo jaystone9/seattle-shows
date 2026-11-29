@@ -8,10 +8,10 @@
 >    issues, logs) and leaves `main` on the current week. Always push that branch.
 > 2. **Sunday go-live** (scheduled task "Soundcheck Sunday go-live", early Sunday, no laptop needed) merges
 >    `prep/<this Sunday>` into `main`: keep main's `previews.json` (all cities), `genres.json`, templates, CSS and JS
->    when they are supersets (check, don't assume); take the branch's playlists, genre playlists/archives, issues,
+>    when they are supersets (check, don't assume); take the branch's playlists, genre playlists, issues,
 >    genre notes and log lines; rebuild all three cities and the three `.ics` files; push.
-> 3. **All standing playlists** (city, neighborhoods and genres; see the save-once note at the top of PLAYLIST.md)
->    are refreshed on Sunday in the builder page (needs Jay's laptop), then `python3 check_week.py --mark genres`.
+> 3. **All 32 standing playlists** (city, neighborhoods and genres; see the notes at the top of PLAYLIST.md)
+>    are refreshed in place on Sunday in the builder page (needs Jay's laptop), then `python3 check_week.py --mark genres`.
 > 4. **Sends happen only on Jay's OK in chat.** After each send: `python3 check_week.py --mark sent:<city>`
 >    (`seattle`, `chicago`, `salt-lake`) and a "(send)" line in that city's log. If Jay decides not to send:
 >    `--mark skipped:<city> "reason"`.
@@ -46,17 +46,15 @@ Seattle Sunday evening (12+ hours apart), or the second publish fails at the las
 Chicago follows the same steps as Seattle with `--city chicago` (see `chicago/REFRESH.md`).
 Chicago has a citywide playlist, two neighborhood playlists (Wicker Park & Logan Square and West Loop &
 Pilsen, headliners + openers, like Frelard), a North Suburbs playlist (Jay's dad asked for it; the
-issue says so) and 8 genre playlists named `2 Week Soundcheck · Chicago · <Genre>` (dated copies:
-`... · <Genre>: <Mon D>–<D>`), listed in `chicago/genre_playlists.json` / `chicago/genre_archive.json`.
+issue says so) and 8 genre playlists named `Chicago · <Genre> — 2 Week Soundcheck`, listed in `chicago/genre_playlists.json`.
 `genres.json` is shared by both cities.
 
 **Salt Lake City (added Nov 10, 2026) is part of the weekly prep.** Same steps with `--city salt-lake`
 (see `salt-lake/REFRESH.md`, 11 venue files in `salt-lake/shows/`): refresh, `python3 build_ics.py
-salt-lake/shows salt-lake-shows.ics --city salt-lake`, `python3 build_site.py --city salt-lake`, one citywide
-playlist `2 Week Soundcheck · Salt Lake City: <Mon D>–<Mon D>` (3 songs per headliner, top of
-`salt-lake/playlists.json`, rewrite `salt-lake/previews.json`), then the 8 genre playlists
-`2 Week Soundcheck · Salt Lake City · <Genre>` in `salt-lake/genre_playlists.json` (refresh the standing ones,
-add dated copies to `salt-lake/genre_archive.json`). **Salt Lake genre playlists take 5 songs per headliner**
+salt-lake/shows salt-lake-shows.ics --city salt-lake`, `python3 build_site.py --city salt-lake`, the standing citywide
+playlist `Salt Lake City — 2 Week Soundcheck` (3 songs per headliner, its `salt-lake/playlists.json` entry
+updated in place, rewrite `salt-lake/previews.json`), then the 8 standing genre playlists
+`Salt Lake City · <Genre> — 2 Week Soundcheck` in `salt-lake/genre_playlists.json`. **Salt Lake genre playlists take 5 songs per headliner**
 (Jay, Nov 10, 2026: the city has about 60 headliners per window, so 3 each left most genres under 20 songs);
 the citywide playlist stays at 3. No neighborhood playlists yet.
 Its newsletter is NOT in beehiiv: it is a Kit broadcast (kit.com, login hello@), sent on **Sunday** with the other cities (Jay, Nov 10, 2026; Monday was only needed for beehiiv's post limit), to the
@@ -73,19 +71,18 @@ line, "All N shows are on the site →", reply/forward/sponsor lines) and never 
    Then Chicago: follow `chicago/REFRESH.md` (43 venue files in `chicago/shows/`; parallel
    subagents work well), run `python3 build_ics.py chicago/shows chicago-shows.ics --city chicago`
    and `python3 build_site.py --city chicago`, append to `chicago/log.md`, commit and push.
-3. **Playlists.** Follow `PLAYLIST.md` steps 1–4b: build the Seattle Spotify playlist for
-   today → today + 13 days, then the Frelard one (step 4b, headliners + openers), update `playlists.json` and `previews.json`, run
-   `build_site.py`, commit and push. The site, calendar feed and Playlists archive update
-   from this.
-   Then the Chicago playlist: `python3 lineup.py --city chicago`, named
-   `2 Week Soundcheck · Chicago: <Mon D>–<Mon D>`, added to the top of `chicago/playlists.json`;
-   then the Wicker Park & Logan Square and West Loop & Pilsen ones (`lineup.py --city chicago --area "<name>"`;
-   headliners + openers, `area` field set, as Frelard);
+3. **Playlists.** Names and the no-dated-copies rule: top of `PLAYLIST.md`. Follow `PLAYLIST.md` steps 1–4b-2:
+   work out the tracks for `Seattle — 2 Week Soundcheck` (today → today + 13 days), then
+   `Seattle · Frelard — 2 Week Soundcheck` and `Seattle · Downtown, Seattle Center & SoDo — 2 Week Soundcheck`
+   (headliners + openers), refresh each standing playlist in place, update their `playlists.json` entries in place
+   and `previews.json`, run `build_site.py`, commit and push. The site and Playlists page update from this.
+   Then Chicago: `python3 lineup.py --city chicago` for `Chicago — 2 Week Soundcheck`, and
+   `lineup.py --city chicago --area "<name>"` for the Wicker Park & Logan Square, West Loop & Pilsen and
+   North Suburbs ones (headliners + openers, as Frelard); entries in `chicago/playlists.json` updated in place;
 rewrite `chicago/previews.json`; `python3 build_site.py --city chicago`.
    Then the 8 genre playlists per city (`PLAYLIST.md` step 4c; Seattle got Funk & Blues on Oct 25, 2026): look up new headliners on Last.fm,
    seed the Genre Review page, and once Jay has confirmed their genres there, refresh each
-   genre playlist and update `genres.json` and `genre_playlists.json`, then save the week's
-   dated copies to `genre_archive.json` (the Playlists page archive). Start the lookups early
+   genre playlist in place and update `genres.json` and `genre_playlists.json`. No dated copies. Start the lookups early
    so Jay can review while the venue refresh runs. Do Seattle and Chicago genres as separate
    Genre Review weeks (`meta/current` = `seattle-<start>` then `chicago-<start>`; set `meta/current.genres` to the city's genre
    list, 8 chips for both cities); only
@@ -138,11 +135,11 @@ rewrite `chicago/previews.json`; `python3 build_site.py --city chicago`.
 
 ## Plan from Oct 25, 2026: spread the work over the week (Jay)
 Sunday is send-only. Wed–Thu: inbox check, venue refresh (scripted feeds + a two-week diff; full
-sweep monthly), site rebuild, genre decisions. Fri: all playlists + dated archive copies, both
+sweep monthly), site rebuild, genre decisions. Fri: all playlist refresh plans, both
 issues built, beehiiv drafts set up (segments, tests, check emails). Sat: Jay's OK. Sunday
 ~9 AM: Chicago send; Sunday evening (12+ hours later): Seattle send. The playlist window still
 starts on the Sunday.
 
 ## Already automatic
-Playlist archive page, "updated" date on the site, iPhone calendar feed (from step 2),
+Playlists page, "updated" date on the site, iPhone calendar feed (from step 2),
 signup form, and the beehiiv welcome email for new subscribers.

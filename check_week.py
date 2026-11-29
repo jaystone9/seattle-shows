@@ -82,6 +82,13 @@ def check(week):
     gaps = venue_area_gaps()
     for city, folder in CITIES:
         pl = load(os.path.join(folder, "playlists.json"), [])
+        # Only standing playlists exist (Jay, Nov 29, 2026): no dated copies, no archive entries.
+        for p in pl:
+            if not p.get("standing") or p.get("archive"):
+                gaps.append(f"{city}: playlists.json has a non-standing/dated entry \"{p.get('name')}\" "
+                            f"({p.get('id')}); remove it, dated copies are no longer made (PLAYLIST.md)")
+        if os.path.exists(os.path.join(ROOT, folder, "genre_archive.json")):
+            gaps.append(f"{city}: {os.path.join(folder, 'genre_archive.json')} exists; delete it, no dated genre copies (PLAYLIST.md)")
         areas = {p.get("area") for p in pl}
         for area in sorted(areas, key=lambda a: a or ""):
             newest = next((p for p in pl if p.get("area") == area), None)

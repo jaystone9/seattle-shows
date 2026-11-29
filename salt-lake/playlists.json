@@ -1,6 +1,6 @@
 [
  {
-  "name": "2 Week Soundcheck · Salt Lake City",
+  "name": "Salt Lake City — 2 Week Soundcheck",
   "id": "4RWUBB0RLOD8qQ6bkCfMA3",
   "url": "https://open.spotify.com/playlist/4RWUBB0RLOD8qQ6bkCfMA3",
   "start": "2026-11-29",
@@ -14,58 +14,6 @@
    "Amelia McLelland Band",
    "Lesser Moose",
    "Midnight T"
-  ]
- },
- {
-  "name": "2 Week Soundcheck · Salt Lake City: Nov 29–Dec 12",
-  "id": "0SeZjCJN4qwDGnTxPW4bxS",
-  "url": "https://open.spotify.com/playlist/0SeZjCJN4qwDGnTxPW4bxS",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 162,
-  "artists": 54,
-  "per_artist": 3,
-  "archive": true
- },
- {
-  "name": "2 Week Soundcheck · Salt Lake City: Nov 22–Dec 5",
-  "id": "0hXvyD5CLSRkIcBpnjzC5U",
-  "url": "https://open.spotify.com/playlist/0hXvyD5CLSRkIcBpnjzC5U",
-  "start": "2026-11-22",
-  "end": "2026-12-05",
-  "songs": 153,
-  "artists": 52,
-  "per_artist": 3,
-  "archive": true
- },
- {
-  "name": "2 Week Soundcheck · Salt Lake City: Nov 15–28",
-  "id": "2jsyZcwnRPbLO8YsmARSq1",
-  "url": "https://open.spotify.com/playlist/2jsyZcwnRPbLO8YsmARSq1",
-  "start": "2026-11-15",
-  "end": "2026-11-28",
-  "songs": 166,
-  "artists": 56,
-  "per_artist": 3,
-  "skipped": [
-   "The Pranksters",
-   "SOON",
-   "Dysregulation"
-  ]
- },
- {
-  "name": "2 Week Soundcheck · Salt Lake City: Nov 8–21",
-  "id": "0u5B9t4yjPVvhxSDcKgXJ8",
-  "url": "https://open.spotify.com/playlist/0u5B9t4yjPVvhxSDcKgXJ8",
-  "start": "2026-11-08",
-  "end": "2026-11-21",
-  "songs": 180,
-  "artists": 60,
-  "per_artist": 3,
-  "skipped": [
-   "Token (same-name match looked wrong)",
-   "Trash Moon (only match has 6 listeners)",
-   "On Company Time (only match has 19 listeners)"
   ]
  }
 ]

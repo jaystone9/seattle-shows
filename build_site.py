@@ -244,7 +244,7 @@ def main(src="shows", pl="playlists.json", out="data/seattle.json"):
     except Exception:
         g_from, g_to = today.isoformat(), (today + dt.timedelta(days=13)).isoformat()
     # Standing genre playlists (one per genre, same Spotify playlist refreshed each Sunday).
-    # They live in their own file so they never become "this week's" playlist or enter the archive.
+    # They live in their own file so they never become "this week's" playlist.
     try:
         gp = {p["genre"]: p for p in json.load(open(path("genre_playlists.json"))) if p.get("id")}
     except FileNotFoundError:
@@ -265,14 +265,7 @@ def main(src="shows", pl="playlists.json", out="data/seattle.json"):
         if p.get("area") and p["area"] not in area_playlists:
             area_playlists[p["area"]] = p
     genre_playlists = [dict(gp[g], slug=GENRE_SLUGS[g]) for g in GENRES if g in gp]
-    # Dated snapshot of each genre playlist per window (Jay, Oct 18, 2026), for the Playlists archive.
-    # Kept apart from playlists.json so they never count as the citywide or an area playlist.
-    try:
-        genre_archive = json.load(open(path("genre_archive.json")))
-    except FileNotFoundError:
-        genre_archive = []
-    order = {g: i for i, g in enumerate(GENRES)}
-    genre_archive.sort(key=lambda p: (p["start"], -order.get(p["genre"], 99)), reverse=True)
+    # No dated playlists any more (Jay, Nov 29, 2026): only the standing ones, refreshed in place.
     data = {
         "brand": "2 Week Soundcheck",
         "edition": CITY["name"] if CITY else "Seattle",
@@ -283,7 +276,6 @@ def main(src="shows", pl="playlists.json", out="data/seattle.json"):
         "playlists": playlists,
         "area_playlists": area_playlists,
         "genre_playlists": genre_playlists,
-        "genre_archive": genre_archive,
         "areas": list(AREAS),
         "genres": [{"genre": g, "slug": GENRE_SLUGS[g]} for g in city_genres] + [{"genre": OTHER_GENRE, "slug": "other"}],
         "genre_window": [g_from, g_to],
