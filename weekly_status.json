@@ -17,7 +17,12 @@
    }
   },
   "2026-11-29": {
-   "genres_refreshed": "2026-11-29"
+   "genres_refreshed": "2026-11-29",
+   "sent": {
+    "seattle": "2026-11-29",
+    "chicago": "2026-11-29",
+    "salt-lake": "2026-11-29"
+   }
   }
  }
 }
