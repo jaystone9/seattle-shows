@@ -5,7 +5,7 @@ Answers one question: is this week actually finished for every city?
   python3 check_week.py                 check the week that started last Sunday (Pacific time)
   python3 check_week.py --week 2026-11-15
   python3 check_week.py --mark genres   record that the standing genre playlists were refreshed
-  python3 check_week.py --mark sent:seattle      record a newsletter send (seattle, chicago, salt-lake)
+  python3 check_week.py --mark sent:seattle      record a newsletter send (seattle, chicago, salt-lake, new-york)
   python3 check_week.py --mark skipped:seattle "reason"   record that Jay chose not to send
 
 Exit code 0 = everything done, 1 = something is missing (each gap is printed on its own line).
@@ -17,7 +17,7 @@ import datetime, json, os, sys
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CITIES = [("seattle", ""), ("chicago", "chicago"), ("salt-lake", "salt-lake")]
+CITIES = [("seattle", ""), ("chicago", "chicago"), ("salt-lake", "salt-lake"), ("new-york", "new-york")]
 STATUS = os.path.join(ROOT, "weekly_status.json")
 
 
