@@ -69,12 +69,17 @@ def events_ld(data, slug, city_name, tz, addr_book, days):
     """schema.org MusicEvent list for `days` days from the current playlist's Sunday."""
     # Anchored to the playlist's Sunday, not build day: Thursday prep builds the pages on a
     # branch that goes live Sunday without a rebuild.
-    today = dt.datetime.now(ZoneInfo(tz)).date()
+    # Runs from today (or the playlist's Sunday, if earlier) through `days` past that Sunday, so a
+    # city whose playlist starts later (New York went live Nov 30 with a Dec 6 playlist) still lists
+    # this week's shows. The extra days before a Thursday-prep Sunday are past by go-live; harmless.
+    now = dt.datetime.now(ZoneInfo(tz)).date()
+    anchor = now
     try:
-        today = dt.date.fromisoformat((data.get("playlist") or {})["start"])
+        anchor = dt.date.fromisoformat((data.get("playlist") or {})["start"])
     except Exception:
         pass
-    last = (today + dt.timedelta(days=days - 1)).isoformat()
+    today = min(now, anchor)
+    last = (anchor + dt.timedelta(days=days - 1)).isoformat()
     page = f"{SITE}/{slug}/shows.html"
     image = f"{SITE}/og-image.jpg" if slug == "seattle" else f"{SITE}/og-image-{slug}.jpg"
     out = []
