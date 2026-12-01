@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=bffec35d">
+<link rel="stylesheet" href="../site.css?v=569e2bcc">
 </head>
 <body data-city="new-york" data-tz="America/New_York" data-data="../data/new-york.json" data-nl-provider="kit" data-nl-key="sc_kit_ddf61cfd65">
 <script>(function(){try{var b=document.body,d=b.dataset,s=false;if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
@@ -122,7 +122,7 @@ SC.load().then(data=>{
     <div class="pl-list">${groups.map(g=>`
       <section class="pl-group"><h2>${esc(g)}</h2>
         ${items.map((i,n)=>i.group!==g?"":`<button type="button" class="pl-row" data-n="${n}" aria-pressed="false">
-          <span class="pl-name">${esc(i.label)}</span><span class="pl-count">${i.p.songs} songs from ${esc(i.who)}</span><span class="pl-play">▶ play</span>
+          <span class="pl-name">${esc(i.label)}</span><span class="pl-count">${i.p.songs} songs · ${i.p.artists} ${i.p.area ? "artists" : "headliners"}</span><span class="pl-play">▶ play</span>
         </button>`).join("")}
       </section>`).join("")}
     </div>`;
@@ -132,7 +132,7 @@ SC.load().then(data=>{
     rows.forEach(b=>b.setAttribute("aria-pressed", String(+b.dataset.n===n)));
     document.getElementById("pl-now").textContent = `Now playing: ${i.label}`;
     document.getElementById("pl-frame").innerHTML = `<iframe title="${esc(i.label)} playlist on Spotify" src="${spot(i.p.id)}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`;
-    document.getElementById("pl-links").innerHTML = `${esc(r)} · <a href="${esc(i.p.url)}" target="_blank" rel="noopener">Open in Spotify</a> · <a href="${esc(i.shows)}">See the shows</a>`;
+    document.getElementById("pl-links").innerHTML = `${esc(r)}${i.p.area ? " · openers included" : ""} · <a href="${esc(i.p.url)}" target="_blank" rel="noopener">Open in Spotify</a> · <a href="${esc(i.shows)}">See the shows</a>`;
     if (how) {
       const u = new URL(location.href); n ? u.searchParams.set("show", (i.slug || i.kind).toLowerCase()) : u.searchParams.delete("show"); history.replaceState(null, "", u);
       SC.track("playlist-pick", { city: document.body.dataset.city || "seattle", kind: "playlists-page", playlist: i.kind });
