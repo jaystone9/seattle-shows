@@ -436,7 +436,8 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
 
 /* All shows on wide screens: a "hear it by genre" sidebar (Jay, Nov 30, 2026). The page is a grid:
    header across the top, the hero, signup and show list in the left column (same 720px column as the
-   city home page), the player in a 400px right column that stays in view while the list scrolls. */
+   city home page), the player in a 400px right column. It scrolls with the page (Jay didn't want it to
+   stay fixed in view, Nov 30, 2026). */
 @media (min-width:1100px){
   body[data-city][data-view="shows"] .wrap{display:grid;grid-template-columns:minmax(0,1fr) 400px;column-gap:64px;align-items:start}
   body[data-city][data-view="shows"] .wrap > *{grid-column:1;min-width:0}
@@ -445,7 +446,7 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
   body[data-city][data-view="shows"] .wrap > .cols{display:contents}
   body[data-city][data-view="shows"] .col-main{grid-column:1}
   body[data-city][data-view="shows"] .col-side{grid-column:2;grid-row:2 / span 4;align-self:stretch}
-  body[data-view="shows"] .col-side .listen{display:block;margin-top:28px;position:sticky;top:20px}
+  body[data-view="shows"] .col-side .listen{display:block;margin-top:28px}
   body[data-view="shows"] .col-side .pl-how{order:3;margin:14px 0 0;font-size:15px;color:var(--muted)}
   body[data-view="shows"] .col-side .pl-pick{order:4}
   body[data-view="shows"] .col-side .pl-find{order:5}
