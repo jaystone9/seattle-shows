@@ -422,3 +422,15 @@ body[data-view="shows"] .venue-line{display:none}
    "Get the Sunday email" buttons. common.js hides the same things later if beehiiv says so. */
 body.nl-sub #newsletter, body.nl-sub .nl-band, body.nl-sub a[href="#newsletter"], body.nl-sub a[href$="/#newsletter"],
 body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
+
+/* One frame for every city page on wide screens (Jay, Nov 30, 2026): the header and nav sat in a
+   1240px frame on the city home page but a 760px one everywhere else, so they jumped between pages.
+   Now every city page uses the 1240px frame; pages without the playlist sidebar keep their content
+   in the same left column (720px) the city home page uses, so the title and calendar line up too. */
+@media (min-width:1100px){
+  body[data-city] .wrap{max-width:1240px}
+  body[data-city] .wrap > :not(.mast):not(.cols):not(footer):not(.tip-jar):not(.nl-band):not(.signup){max-width:720px;margin-left:0;margin-right:0}
+  body[data-city][data-view="shows"] .wide .cols{max-width:720px}
+  body[data-city][data-view="shows"] .wide > .signup{max-width:720px;margin-left:0;margin-right:0}
+  body[data-city] .wrap > .nl-band, body[data-city] .wrap > .tip-jar{max-width:760px;margin-left:auto;margin-right:auto}
+}
