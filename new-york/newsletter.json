@@ -1,8 +1,8 @@
 {
   "provider": "kit",
   "form_id": null,
-  "kit_uid": null,
-  "kit_src": null,
+  "kit_uid": "ddf61cfd65",
+  "kit_src": "https://2-week-soundcheck.kit.com/ddf61cfd65/index.js",
   "kit_form": "New York signup",
   "subscribe_url": null,
   "embed_url": null,

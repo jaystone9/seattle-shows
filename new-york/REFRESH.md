@@ -1,0 +1,38 @@
+# New York venue refresh
+
+Added Nov 30, 2026 (Jay: build New York as big as Chicago). One file per venue in `new-york/shows/`. Same
+content rules as the other cities: concerts by real artists only; no comedy, podcasts, talks, film nights,
+tribute or cover acts, theme/dance/DJ parties, karaoke, open mics, jams, weekly residencies, showcases,
+festivals-as-a-whole, benefits, holiday pops or family shows.
+
+## Sources (first collection, Nov 30, 2026)
+- **JamBase venue pages** (`https://www.jambase.com/venue/<slug>`) are the main source and list about five
+  months with openers, but rarely times. Watch for same-name venues in other cities: `brooklyn-bowl` is
+  Nashville, `purgatory` is Cincinnati (use `purgatory-new-york-city`), `rough-trade-nyc` is the old Brooklyn
+  store (the live room is "Rough Trade Below" at 30 Rockefeller Plaza).
+- **Venue sites that worked:** elsewhere.club (3 pages; rooms "Hall" and "Zone One"),
+  brooklyn.brooklynbowl.com/shows/all (with doors/start), petescandystore.com/calendar (one entry per set).
+- **Songkick** for The Town Hall, Carnegie Hall (Stern / Zankel pages), Brooklyn Monarch, United Palace.
+- **Did not load:** mercuryeastpresents.com (Bowery Ballroom, Mercury Lounge, Music Hall of Williamsburg,
+  Terminal 5), carnegiehall.org, thetownhall.org calendar, apollotheater.org, Market Hotel's own calendar.
+
+## Venue notes
+- Music Hall of Williamsburg: JamBase and Songkick stop early; expect gaps until the Mercury East site loads.
+- Apollo Theater: no usable calendar found on the first pass (file is empty). Check again.
+- Carnegie Hall: professional concerts only, conductor and soloists in "(with …)". Drop student orchestras,
+  galas, New York Pops holiday shows, comedy.
+- Village Vanguard / Blue Note: named weeklong bookings, one entry per night; drop house big band nights,
+  late-night jams and brunch. Exception (Jay, Nov 30, 2026): keep a special Vanguard Jazz Orchestra run such as
+  the Feb 2–7, 2027 61st-anniversary week; only its regular Monday nights count as the residency.
+- Rockwood: rooms "Stage 1" / "Stage 2"; drop recurring residencies.
+
+## Closed, removed from the venue list (Nov 30, 2026)
+Brooklyn Made (closed Mar 2025), Our Wicked Lady (closed Jul 2025), Knitting Factory Brooklyn (closed 2022).
+Rockwood Music Hall (closed Nov 2024). Bowery Electric is now Bowery Palace (same address, renamed Jan 2026).
+Union Hall removed the same day: no concerts in six months of listings (comedy, karaoke, dance parties).
+
+## Dropped on the first pass (examples)
+Brooklyn Bowl tributes (Taper's Choice, Zoso, Bruce In The USA, Dead Bowl nights, Red NOT Chili Peppers),
+Rock & Roll Playhouse family shows, Broadway Rave; Union Pool's Monday Rev. Vince Anderson residency; Elsewhere
+DJ/party nights; TV Eye karaoke and DJ nights; Sony Hall tributes (The Machine, Strangelove, Kinda Kinks);
+Town Hall comedy and podcasts; MSG's Z100 Jingle Ball; Brooklyn Steel's R.E.M. "Document" cover set.

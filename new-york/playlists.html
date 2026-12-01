@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New York Concert Playlists on Spotify | 2 Week Soundcheck</title>
+<link rel="canonical" href="https://2weeksoundcheck.com/new-york/playlists.html">
+<meta name="description" content="Spotify playlists of the artists playing New York in the next two weeks, by neighborhood and genre. Save one and it refreshes itself every Sunday.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2 Week Soundcheck">
+<meta property="og:url" content="https://2weeksoundcheck.com/new-york/playlists.html">
+<meta property="og:title" content="Playlists · 2 Week Soundcheck">
+<meta property="og:description" content="Every 2 Week Soundcheck playlist for New York, updated automatically every Sunday with the next two weeks of headliners.">
+<meta property="og:image" content="https://2weeksoundcheck.com/og-image-new-york.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The words 2 Week Soundcheck in typewriter and marker lettering beside a taped-up vintage photo of a bandleader singing into a microphone, New York.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://2weeksoundcheck.com/og-image-new-york.jpg">
+<meta name="theme-color" content="#FBFAF5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#FBFAF5" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=99322dbb">
+</head>
+<body data-city="new-york" data-tz="America/New_York" data-data="../data/new-york.json">
+<div class="wrap">
+  <header class="mast">
+    <div class="brandrow">
+    <img class="brand-mark" src="/logo.png" width="40" height="40" alt="">
+    <span class="brand">Week<br>Soundcheck</span>
+    <label class="edition"><span class="visually-hidden">City</span>
+      <select id="city" aria-label="City">
+        <option value="seattle">Seattle</option>
+        <option value="chicago">Chicago</option>
+        <option value="salt-lake">Salt Lake City</option>
+        <option value="new-york" selected>New York</option>
+      </select>
+    </label>
+    </div>
+    <a class="nl-cta" href="#newsletter">Get the Sunday email</a>
+    <nav class="nav" aria-label="Main">
+      <a href="./">Home</a>
+      <a href="shows.html">All shows</a>
+      <a href="playlists.html" aria-current="page">Playlists</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" id="tip-nav" class="tip-nav" data-tip-jar hidden><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>chip in</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <h1>The playlists</h1>
+    <p>Save the ones you want. They update automatically every Sunday with the next two weeks of shows.</p>
+    <p class="pl-transfer">Not on Spotify? <a id="pl-transfer" href="https://www.tunemymusic.com/transfer" target="_blank" rel="noopener">Copy any playlist to other streaming services here</a>.</p>
+  </section>
+
+  <div class="plist" id="plist"></div>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <h4>About</h4>
+        <p>2 Week Soundcheck tracks every concert at a short list of rooms worth knowing, refreshed every week, so you can discover new music and go to more shows.</p>
+        <a class="venues-link" href="venues.html">Venues we follow &rarr;</a>
+      </div>
+      <div>
+        <h4>Stay in the loop</h4>
+        <ul>
+          <li><a href="#newsletter">Sunday email</a></li>
+          <li><a data-cal href="#">Add to Apple or Outlook Calendar</a></li>
+          <li><a data-gcal href="#">Add to Google Calendar</a></li>
+          <li><a href="contact.html#report">Report a problem</a></li>
+          <li><a href="contact.html#contact">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine" id="fine"></p>
+  </footer>
+</div>
+<script src="../common.js?v=34f06679"></script>
+<script>
+SC.load().then(data=>{
+  SC.footer(data);
+  const tx = (data.newsletter || {}).transfer_url; if (tx) document.getElementById("pl-transfer").href = tx;
+  const {esc,range} = SC;
+  // Every playlist here is standing (Jay, Nov 17, 2026): one link per city, neighborhood and
+  // genre, refreshed in place every Sunday. No dated history any more — just what's live now.
+  const mains = (data.playlists||[]).filter(p=>p.standing).sort((a,b)=>!!a.area - !!b.area);  // citywide first
+  const order = (data.genres||[]).map(g=>g.genre);
+  const slug = Object.fromEntries((data.genres||[]).map(g=>[g.genre,g.slug]));
+  const gens = [...(data.genre_playlists||[])].sort((a,b)=>order.indexOf(a.genre)-order.indexOf(b.genre));
+  const city = data.edition || "New York";
+  const first = mains[0] || gens[0];
+  const r = first ? range(first.start, first.end) : "";
+  const spot = id => `https://open.spotify.com/embed/playlist/${esc(id)}?utm_source=generator&theme=0`;
+  const frame = (p,label) => `<iframe title="${esc(label)} playlist on Spotify" src="${spot(p.id)}" loading="lazy" style="height:352px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`;
+  const card = (p,kind,label,who,showsHref) => `<article class="pl-card" data-kind="${esc(kind)}">
+      <h3>${esc(label)}</h3>
+      <p class="meta">${esc(r)} · ${p.songs} songs from ${who} · <a href="${esc(p.url)}" target="_blank" rel="noopener">Open in Spotify</a> · <a href="${esc(showsHref)}">See the shows</a></p>
+      ${frame(p, `${r} ${kind}`)}
+    </article>`;
+
+  const mainCards = mains.map(p=>{
+    const k = p.area || city;
+    const who = p.area ? `${p.artists} artists, openers included` : `${p.artists} headliners`;
+    const shows = p.area ? `shows.html?area=${encodeURIComponent(p.area.toLowerCase())}` : "shows.html";
+    return card(p, k, p.area ? p.area : `All of ${city}`, who, shows);
+  }).join("");
+  const genCards = gens.map(p=>card(p, p.genre, p.genre, `${p.artists} headliners`, slug[p.genre] ? `shows.html?genre=${encodeURIComponent(slug[p.genre])}` : "shows.html")).join("");
+
+  const box = document.getElementById("plist");
+  box.innerHTML = (mainCards || genCards) ? `
+      <section class="wk">
+        <h2>${esc(city)}</h2>
+        <div class="pl-pair">${mainCards}</div>
+      </section>
+      ${genCards?`<section class="wk"><h2>By genre</h2><div class="pl-pair">${genCards}</div></section>`:""}` :
+    `<p class="empty">The first playlist is on its way. Check back Sunday.</p>`;
+
+  // No filter row (Jay, Nov 25, 2026): the page is short enough to scroll. Old ?show=frelard
+  // links still land on that playlist.
+  const want = (new URLSearchParams(location.search).get("show")||"").toLowerCase();
+  const hit = want && [...box.querySelectorAll(".pl-card")].find(el=>el.dataset.kind.toLowerCase()===want);
+  if (hit) hit.scrollIntoView();
+}).catch(()=>{document.getElementById("plist").innerHTML=`<p class="empty">Playlists didn't load. Refresh the page to try again.</p>`;});
+</script>
+<script type="application/ld+json" id="seo-ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://2weeksoundcheck.com/new-york/playlists.html","url":"https://2weeksoundcheck.com/new-york/playlists.html","name":"New York Concert Playlists on Spotify | 2 Week Soundcheck","description":"Spotify playlists of the artists playing New York in the next two weeks, by neighborhood and genre. Save one and it refreshes itself every Sunday.","isPartOf":{"@type":"WebSite","name":"2 Week Soundcheck","url":"https://2weeksoundcheck.com/"},"about":{"@type":"City","name":"New York"}}]}</script>
+</body>
+</html>

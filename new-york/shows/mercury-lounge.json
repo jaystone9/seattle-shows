@@ -1,0 +1,882 @@
+[
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Kathy Zimmer (with Silbin Sandovar)",
+    "date": "2026-12-01",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/kathy-zimmer-silbin-sandovar/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Oliver Jellinek (with Hannah Hoberman, Ava Bridges)",
+    "date": "2026-12-01",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/oliver-jellinek-hannah-hoberman-ava-bridges/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "The Silos (with Jon Langford)",
+    "date": "2026-12-02",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/the-silos/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Chris Garneau (with Eliot Krimsky)",
+    "date": "2026-12-02",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/chris-garneau/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Anson Jones (with Donnie T Smith)",
+    "date": "2026-12-03",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/anson-jones-donnie-t-smith/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "SUM SUN (with Greer Baxter)",
+    "date": "2026-12-03",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/sum-sun-rendezvous-album-release-show/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "People I've Met",
+    "date": "2026-12-04",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/people-ive-met/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Toona (with Kingsland)",
+    "date": "2026-12-04",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/toona-kingsland/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Triple Charm",
+    "date": "2026-12-05",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/triple-charm/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Out of Pocket",
+    "date": "2026-12-05",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/out-of-pocket/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Jam Young (with El Gant & Maticulous, Jackson Whalan, DJ Toshi)",
+    "date": "2026-12-06",
+    "doors": "17:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/jam-young-el-gant-maticulous/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Paul Babe (with John Dorney, Lucas Lusher, Besche)",
+    "date": "2026-12-06",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/the-well-paul-babe-john-dorney-lucas-lusher-and-besche/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Chriswithawhy (with Kristen Ingrid)",
+    "date": "2026-12-07",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/chriswithawhy/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "misc. (with Red Girl's Blue, Circle of Sevens)",
+    "date": "2026-12-07",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/misc-red-girls-blue-circle-of-sevens/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "ezcodylee (with ninexteen)",
+    "date": "2026-12-08",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/ezcodylee/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Jess Yaffa (with Izzy MacArthur)",
+    "date": "2026-12-08",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/jess-yaffa/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Devon Gabriella (with Kristiane)",
+    "date": "2026-12-09",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/devon-gabriella/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Devkota (with NateTaylorr, Zeke Pujols)",
+    "date": "2026-12-09",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/devkota-recovery-nights/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Antonia Mila",
+    "date": "2026-12-10",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/antonia-mila/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Joe Jordan (with Blake Tyler)",
+    "date": "2026-12-10",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/joe-jordan-the-heart-sessions-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Tall Heights",
+    "date": "2026-12-11",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/tall-heights/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Bimbo Summit (with The Remnants)",
+    "date": "2026-12-11",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/bimbo-summit-the-remnants/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Milk & Bone",
+    "date": "2026-12-12",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/milk-bone/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "The Last Bison",
+    "date": "2026-12-13",
+    "doors": "17:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/the-last-bison/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Caissons (with Visual Cliff, Alester)",
+    "date": "2026-12-13",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/caissons-visual-cliff-alester/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Rozes",
+    "date": "2026-12-14",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/rozes/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Your Old Droog (with Bruiser Wolf)",
+    "date": "2026-12-14",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/your-old-droog/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "James Bruner (with Cris Cras)",
+    "date": "2026-12-15",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/james-bruner-sons-of-silver/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Jack Armbrust (with Alaina May, Molly Frances)",
+    "date": "2026-12-15",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/jack-armbrust-alaina-may-molly-frances/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Chris Simpson",
+    "date": "2026-12-16",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/chris-simpson-of-mineral/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "hailo",
+    "date": "2026-12-16",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/hailo/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Yule Dogs (with Wormburner, Christopher John Campion, Vincent Brue)",
+    "date": "2026-12-17",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/a-very-mercury-christmas-20th-anniversary-show-featuring-yule-dogs/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Miss Teen America (with Social Station)",
+    "date": "2026-12-18",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/miss-teen-america/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Kiki Kramer (with Tyler Miller)",
+    "date": "2026-12-18",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/kiki-kramer-tyler-miller/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Morrissey Blvd (with Sound Hound)",
+    "date": "2026-12-19",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/morrissey-blvd/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Horizon Wireless",
+    "date": "2026-12-19",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/horizon-wireless/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Aaron Abramowitz (with Mae & Henry, Andie Mechanic)",
+    "date": "2026-12-20",
+    "doors": "17:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/aaron-abramowitz-mae-henry-andie-mechanic/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Day Drooler (with Why Another, KMPH)",
+    "date": "2026-12-20",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/day-drooler-why-another-kmph/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Enstrife (with Starfox and the Fleet, Witchforce)",
+    "date": "2026-12-20",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/enstrife-starfox-and-the-fleet-witchforce-calliope-wren-and-the-mus/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "The Streetlamp",
+    "date": "2026-12-22",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/kiss-me-under-the-streetlamp-the-streetlamp/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Dylan Taganas & The Suitepaler (with Firetog & Co., The Fools, Felton)",
+    "date": "2026-12-23",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/dylan-taganas-the-suitepaler-firetog-co-the-fools-felton/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Big Shrimp",
+    "date": "2026-12-26",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/big-shrimp-visions-album-release-party/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "DJR (with Circle Drive, 2/14)",
+    "date": "2026-12-30",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/djr/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Two Headed Girl (with Sky Castles, At Risk, Desk Job)",
+    "date": "2027-01-02",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/two-headed-girl-sky-castles-at-risk-desk-job/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Alan Vuong (with Makeout City, Morning Silk)",
+    "date": "2027-01-08",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/alan-vuong/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Huron Hash (with Coco Sachs & The Nuts)",
+    "date": "2027-01-08",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/huron-hash-coco-sachs-the-nuts/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Silver Cup (with Issadora Ava)",
+    "date": "2027-01-09",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/silver-cup/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Dan Bern",
+    "date": "2027-01-10",
+    "doors": "17:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/dan-bern/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Tender Misfit",
+    "date": "2027-01-12",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/tender-misfit/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Keenan TreVon",
+    "date": "2027-01-13",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/keenan-trevon/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Sink or Swim (with Childeater)",
+    "date": "2027-01-15",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/sink-or-swim/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Amani Burnham (with Bette Smith)",
+    "date": "2027-01-16",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/amani-burnham/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Bandits on the Run (with John Gallagher Jr.)",
+    "date": "2027-01-18",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/bandits-on-the-run-john-gallagher-jr-one-very-special-show/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Bleech 9:3",
+    "date": "2027-01-21",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/bleech-93/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "The Jack Wharff Band",
+    "date": "2027-01-22",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/the-jack-wharff-band-the-coming-home-world-tour-2027/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Isabel van Gelder",
+    "date": "2027-01-23",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/isabel-van-gelder/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Isabel van Gelder",
+    "date": "2027-01-24",
+    "doors": "17:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/isabel-van-gelder-2/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Danz CM",
+    "date": "2027-01-29",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/danz-cm/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "The Coux (with No Stupid Questions, Book/Spirit)",
+    "date": "2027-01-30",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/the-coux-no-stupid-questions/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Corduroy Cadets",
+    "date": "2027-02-03",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/corduroy-cadets-live-in-concert/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Emelie Trahan",
+    "date": "2027-02-06",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/emelie-trahan/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "The Band Feel",
+    "date": "2027-02-06",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/the-band-feel-what-of-now-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Caroline Claire (with Eliot Thompson Band, Yaely)",
+    "date": "2027-02-07",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/caroline-claire-eliot-thompson-band-yaely/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Starbenders",
+    "date": "2027-02-08",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/starbenders-the-beast-goes-on-u-s-tour-2027/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Jon Spencer",
+    "date": "2027-02-09",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/jon-spencer/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Nemzzz",
+    "date": "2027-02-15",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/nemzzz/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Mike Viola (with Jake Sinclair)",
+    "date": "2027-02-20",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/mike-viola/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Low Gap (with Jack Barksdale, Tori Miller)",
+    "date": "2027-02-23",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/cloverdale-records-low-gap-jack-barksdale-tori-miller/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Zach Seabaugh (with Habe)",
+    "date": "2027-02-23",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/zach-seabaugh/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Claire Brooks",
+    "date": "2027-02-24",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/claire-brooks/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Luca Fogale",
+    "date": "2027-02-26",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/luca-fogale/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "asiris",
+    "date": "2027-03-06",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/asiris-the-summerside-final-lap-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Kate Yeager",
+    "date": "2027-03-07",
+    "doors": "17:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/kate-yeager/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Anna Shoemaker",
+    "date": "2027-03-18",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/anna-shoemaker/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Night Zero",
+    "date": "2027-03-18",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/night-zero-breaking-ice-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Cassandra Coleman",
+    "date": "2027-03-19",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/cassandra-coleman-end-of-your-love-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Gyasi",
+    "date": "2027-03-20",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/gyasi/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Elias",
+    "date": "2027-03-23",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/elias/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Alex Sampson (with GUS)",
+    "date": "2027-03-23",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/alex-sampson/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Benjamin Steer",
+    "date": "2027-03-25",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/benjamin-steer-everything-is-right-where-it-needs-to-be-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Ricky Chilton",
+    "date": "2027-03-27",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/ricky-chilton/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Sleaford Mods",
+    "date": "2027-03-31",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/sleaford-mods/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Sarah Julia",
+    "date": "2027-04-10",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/sarah-julia-2027-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "VEAUX",
+    "date": "2027-04-13",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/veaux-the-hyperdeath-tour/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "The F16s",
+    "date": "2027-04-17",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/the-f16s-all-dogs-go-to-heaven-north-america-27/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Kaylee Rose",
+    "date": "2027-04-24",
+    "doors": "21:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/kaylee-rose/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Yellow House (with Habe)",
+    "date": "2027-04-26",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/yellow-house/",
+    "status": null
+  },
+  {
+    "venue": "Mercury Lounge",
+    "room": null,
+    "title": "Paloma Morphy (with aLex vs aLex)",
+    "date": "2027-05-07",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://mercuryeastpresents.com/tm-event/paloma-morphy-2/",
+    "status": null
+  }
+]

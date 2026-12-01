@@ -120,6 +120,7 @@ END:VTIMEZONE"""
 
 
 VTZ_DENVER = VTZ_CHICAGO.replace("America/Chicago", "America/Denver").replace("-0600", "-0700").replace("-0500", "-0600").replace("CDT", "MDT").replace("CST", "MST")
+VTZ_NEW_YORK = VTZ_CHICAGO.replace("America/Chicago", "America/New_York").replace("-0500", "-0400").replace("-0600", "-0500").replace("CDT", "EDT").replace("CST", "EST")
 
 
 def use_city(slug):
@@ -128,7 +129,7 @@ def use_city(slug):
     c = CITIES[slug]
     ADDR.clear()
     ADDR.update(c["addr"])
-    CAL.update(name=c["name"], tz=c["tz"], vtz={"America/Chicago": VTZ_CHICAGO, "America/Denver": VTZ_DENVER}[c["tz"]], uid=f"{slug}-shows")
+    CAL.update(name=c["name"], tz=c["tz"], vtz={"America/Chicago": VTZ_CHICAGO, "America/Denver": VTZ_DENVER, "America/New_York": VTZ_NEW_YORK}[c["tz"]], uid=f"{slug}-shows")
 
 
 def main(src, out):
