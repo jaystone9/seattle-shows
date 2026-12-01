@@ -453,10 +453,34 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
 }
 
 /* Wide screens, pages without a sidebar (Jay, Nov 30, 2026): use the whole frame instead of
-   leaving the right side empty. Playlists: players two across. Contact: forms stay stacked, wider
+   leaving the right side empty. Playlists: list + one player (below). Contact: forms stay stacked, wider
    and centered. Venues stays one column (Jay's call). */
 @media (min-width:1100px){
   body[data-city] .wrap > .plist{max-width:none!important}
-  body[data-city] .plist .pl-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
   body[data-city] .wrap > .forms,body[data-city] .wrap:has(> .forms) > .page-head{max-width:880px!important;margin-left:auto!important;margin-right:auto!important}
+}
+
+/* Playlists page, option B (Jay, Nov 30, 2026): a typed list of every playlist plus ONE Spotify
+   player that switches when a row is picked. Phones: player on top, list below. Wide: list left
+   (same 720px column as other pages), player right. */
+.pl-browse{display:flex;flex-direction:column;gap:32px;margin:28px 0 0}
+.pl-stage .pl-now{margin:0 0 10px;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.pl-stage iframe{display:block;width:100%;height:352px;border:0;border-radius:12px}
+.pl-stage .pl-links{margin:10px 0 0;font-size:15px}
+.pl-stage .pl-save{margin:4px 0 0;font-size:15px;color:var(--muted)}
+.pl-group{margin:0 0 30px}
+.pl-group h2{margin:0 0 6px;font-family:var(--marker);font-size:30px;line-height:1.1}
+.pl-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;width:100%;min-height:44px;padding:12px 0;border:0;border-bottom:1px dashed var(--line);background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.pl-row .pl-name{flex:1 1 auto;font-size:18px;text-transform:uppercase;letter-spacing:.02em}
+.pl-row .pl-count{font-size:15px;color:var(--muted)}
+.pl-row .pl-play{font-size:15px;text-decoration:underline}
+.pl-row:hover .pl-name{color:var(--mark)}
+.pl-row[aria-pressed="true"]{box-shadow:inset 4px 0 0 var(--hi);padding-left:14px}
+.pl-row[aria-pressed="true"] .pl-play{text-decoration:none}
+.pl-row[aria-pressed="true"] .pl-play::after{content:" · playing"}
+@media (min-width:1100px){
+  body[data-city] .wrap > .pl-browse{max-width:none!important;display:grid;grid-template-columns:minmax(0,1fr) 480px;column-gap:64px;align-items:start}
+  .pl-browse .pl-list{grid-column:1;grid-row:1}
+  .pl-browse .pl-stage{grid-column:2;grid-row:1}
+  .pl-stage iframe{height:560px}
 }
