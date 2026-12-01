@@ -237,7 +237,9 @@ def main(src="shows", pl="playlists.json", out="data/seattle.json"):
         cur = next((p for p in json.load(open(pl)) if not p.get("area") and not p.get("archive")), None)
         # Three weeks from the playlist's Sunday: the page shows a rolling two weeks from today, so by
         # Saturday it reaches six days past the playlist. The weekly prep covers the same three weeks.
-        g_from = cur["start"]
+        # From today when the playlist starts later (New York went live mid-week, Nov 30, 2026,
+        # with its Dec 6 playlists), so the days before the playlist's Sunday still get genres.
+        g_from = min(cur["start"], today.isoformat())
         g_to = (dt.date.fromisoformat(cur["start"]) + dt.timedelta(days=20)).isoformat()
         if g_to < today.isoformat():
             raise ValueError
