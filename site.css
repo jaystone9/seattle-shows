@@ -444,8 +444,8 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
   body[data-city][data-view="shows"] .wrap > .tip-jar,body[data-city][data-view="shows"] .wrap > .nl-band{grid-column:1 / -1}
   body[data-city][data-view="shows"] .wrap > .cols{display:contents}
   body[data-city][data-view="shows"] .col-main{grid-column:1}
-  body[data-city][data-view="shows"] .col-side{grid-column:2;grid-row:2 / span 4;align-self:start;position:sticky;top:20px}
-  body[data-view="shows"] .col-side .listen{display:block;margin-top:28px}
+  body[data-city][data-view="shows"] .col-side{grid-column:2;grid-row:2 / span 4;align-self:stretch}
+  body[data-view="shows"] .col-side .listen{display:block;margin-top:28px;position:sticky;top:20px}
   body[data-view="shows"] .col-side .pl-how{order:3;margin:14px 0 0;font-size:15px;color:var(--muted)}
   body[data-view="shows"] .col-side .pl-pick{order:4}
   body[data-view="shows"] .col-side .pl-find{order:5}
