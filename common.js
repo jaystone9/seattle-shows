@@ -91,16 +91,27 @@ window.SC = (function () {
     document.addEventListener("visibilitychange", () => { if (document.hidden) clearInterval(iv); }, { once: true });
   }
 
+  // Readers who are already subscribed don't see the signup at all (Jay, Nov 30, 2026): the
+  // whole signup section goes, along with the "Get the Sunday email" buttons that jump to it.
+  function hideSignup(slot, how) {
+    const box = slot.closest("#newsletter, .nl-band, .signup") || slot;
+    box.hidden = true;
+    box.style.display = "none";
+    document.querySelectorAll('a[href="#newsletter"], a[href$="/#newsletter"]').forEach(a => {
+      const li = a.closest("li");
+      (li && li.children.length === 1 ? li : a).hidden = true;
+      a.style.display = "none";
+    });
+    track("signup-already-subscribed", { city: B.city || "seattle", how });
+  }
+
   function fillSignup(slot, nl) {
-    if (nl.form_id && alreadySubscribed(nl)) {
-      slot.innerHTML = `<p class="nl-done">✓ You're subscribed. The next playlist lands in your inbox Sunday.</p>`;
-      return;
-    }
+    if (nl.form_id && alreadySubscribed(nl)) { hideSignup(slot, "remembered"); return; }
     // Kit (kit.com) editions: Kit's script draws the form where the script tag sits.
     if (nl.provider === "kit" && nl.kit_uid) {
       // Kit doesn't remember subscribers, so remember it here (this browser only) once the form reports success.
       const key = "sc_kit_" + nl.kit_uid;
-      try { if (localStorage.getItem(key)) { slot.innerHTML = `<p class="nl-done">✓ You're subscribed. The next playlist lands in your inbox Sunday.</p>`; return; } } catch (e) {}
+      try { if (localStorage.getItem(key)) { hideSignup(slot, "remembered"); return; } } catch (e) {}
       slot.innerHTML = "";
       const sc = document.createElement("script");
       sc.async = true;
@@ -141,8 +152,20 @@ window.SC = (function () {
         const alt = slot.nextElementSibling; if (alt && alt.classList.contains("nl-alt")) alt.remove();
         track("signup-form-blocked", { city: B.city || "seattle", reason });
       };
+      // beehiiv's loader deliberately draws no form for a visitor it knows is subscribed: it marks
+      // the script data-bhv-suppressed and fires beehiiv:form-suppressed (found Nov 30, 2026 — this
+      // was most of the "signup-form-blocked" events, which showed subscribers a "Sign up" link).
+      // Treat that as "already on the list" and hide the signup instead of falling back.
+      const suppressed = () => {
+        if (done) return;
+        done = true;
+        const alt = slot.nextElementSibling; if (alt && alt.classList.contains("nl-alt")) alt.remove();
+        hideSignup(slot, "beehiiv");
+      };
+      sc.addEventListener("beehiiv:form-suppressed", suppressed, { once: true });
+      slot.addEventListener("beehiiv:form-suppressed", suppressed, { once: true });
       sc.addEventListener("error", () => showFallback("script-error"), { once: true });
-      setTimeout(() => showFallback("timeout"), 6000);
+      setTimeout(() => sc.hasAttribute("data-bhv-suppressed") ? suppressed() : showFallback("timeout"), 6000);
     } else slot.innerHTML = signupHTML(nl);
   }
 
