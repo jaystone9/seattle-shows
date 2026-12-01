@@ -417,3 +417,8 @@ body[data-view="shows"] .venue-line{display:none}
 @media (min-width:1100px){
   body:not([data-view="shows"]) .wide > .signup{max-width:760px;margin-left:auto;margin-right:auto}
 }
+
+/* Already-subscribed readers (body.nl-sub, set before first paint in <body>): no signup, no
+   "Get the Sunday email" buttons. common.js hides the same things later if beehiiv says so. */
+body.nl-sub #newsletter, body.nl-sub .nl-band, body.nl-sub a[href="#newsletter"], body.nl-sub a[href$="/#newsletter"],
+body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}

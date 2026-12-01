@@ -102,10 +102,12 @@ window.SC = (function () {
       (li && li.children.length === 1 ? li : a).hidden = true;
       a.style.display = "none";
     });
+    document.body.classList.add("nl-sub");
     track("signup-already-subscribed", { city: B.city || "seattle", how });
   }
 
   function fillSignup(slot, nl) {
+    if (document.body.classList.contains("nl-sub")) { hideSignup(slot, "early"); return; }
     if (nl.form_id && alreadySubscribed(nl)) { hideSignup(slot, "remembered"); return; }
     // Kit (kit.com) editions: Kit's script draws the form where the script tag sits.
     if (nl.provider === "kit" && nl.kit_uid) {

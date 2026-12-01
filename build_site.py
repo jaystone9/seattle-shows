@@ -329,6 +329,31 @@ def seo_addr(slug):
     return CITIES[slug].get("addr", {})
 
 
+def nl_attrs(slug, c):
+    """data-nl-provider / data-nl-key on <body>: lets NL_EARLY know, before the page draws,
+    whether this visitor is already subscribed to this city's email."""
+    f = "newsletter.json" if slug == "seattle" else f"{c.get('dir', slug)}/newsletter.json"
+    try:
+        nl = json.load(open(f))
+    except FileNotFoundError:
+        return ""
+    if nl.get("provider") == "kit" and nl.get("kit_uid"):
+        return f' data-nl-provider="kit" data-nl-key="sc_kit_{nl["kit_uid"]}"'
+    if nl.get("form_id"):
+        return f' data-nl-provider="beehiiv" data-nl-key="sc_bhv_{nl["form_id"]}"'
+    return ""
+
+
+# Runs first thing in <body>, before the header is drawn: marks subscribers (beehiiv's own
+# first-party "subscribed" cookie, or the city flag common.js saves after a signup) so CSS
+# hides the signup and the "Get the Sunday email" buttons from the first paint. Without it
+# they flashed for a moment until beehiiv's form reported "already subscribed" (Jay, Nov 30, 2026).
+NL_EARLY = ('\n<script>(function(){try{var b=document.body,d=b.dataset,s=false;'
+            'if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;'
+            'else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;'
+            'if(s)b.classList.add("nl-sub");}catch(e){}})();</script>')
+
+
 def editions():
     """Every city edition, Seattle first: (slug, settings)."""
     from cities import CITIES
@@ -352,7 +377,7 @@ def city_pages():
         for page, tpl in PAGES:
             html = open(tpl).read()
             subs = [
-                ("<body>", f'<body data-city="{slug}" data-tz="{c["tz"]}" data-data="../{c["data"]}">'),
+                ("<body>", f'<body data-city="{slug}" data-tz="{c["tz"]}" data-data="../{c["data"]}"{nl_attrs(slug, c)}>' + NL_EARLY),
                 ('class="brand" href="./"', 'class="brand" href="/"'),
                 ('href="site.css', 'href="../site.css'),
                 ('src="common.js', 'src="../common.js'),
