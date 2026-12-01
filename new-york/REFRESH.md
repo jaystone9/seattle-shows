@@ -38,3 +38,4 @@ DJ/party nights; TV Eye karaoke and DJ nights; Sony Hall tributes (The Machine, 
 Town Hall comedy and podcasts; MSG's Z100 Jingle Ball; Brooklyn Steel's R.E.M. "Document" cover set.
 - Dropped ÖOF TATATÁ (Jason Momoa's band, currently a covers set) as a cover act, Nov 30, 2026.
 - Dropped the Martha & Rufus Wainwright annual holiday benefit show (benefits rule), Nov 30, 2026.
+- Dropped cover acts Jerry / Jeff (Garcia/Tweedy covers) and Out of Pocket (cover band), Nov 30, 2026.
