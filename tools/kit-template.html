@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<title>2 Week Soundcheck</title>
+<!--
+  2 Week Soundcheck · Kit email template (Nov 30, 2026).
+  Pasted into Kit → Templates → New → HTML template, named "2 Week Soundcheck".
+  The issue body comes from tools/build_kit_issue.py and goes into the broadcast as one HTML block.
+  Kit needs the message content tag, an unsubscribe link and the address tag; all three are below.
+  Colors match the site: ink #121212, marker blue #1F4FD8, highlighter yellow #FFE14D, paper #FBFAF5.
+  Buttons use background-color + bgcolor (Gmail drops the `background:` shorthand).
+-->
+<style>
+  body { margin:0; padding:0; background-color:#FBFAF5; -webkit-text-size-adjust:100%; }
+  table { border-collapse:collapse; }
+  img { border:0; display:block; max-width:100%; height:auto; }
+  .content { font-family:Helvetica, Arial, sans-serif; font-size:16px; line-height:1.55; color:#121212; }
+  .content p { margin:0 0 14px; }
+  .content a { color:#1F4FD8; text-decoration:underline; }
+  .content h2, .content h3 { font-family:'Courier New', Courier, monospace; color:#121212; margin:28px 0 10px; letter-spacing:.04em; }
+  .content h2 { font-size:15px; text-transform:uppercase; }
+  .content h3 { font-size:15px; text-transform:uppercase; }
+  .content h3 a { color:#121212; text-decoration:none; }
+  .hl { background-color:#FFE14D; padding:1px 4px; }
+  @media (max-width:620px) { .wrap { width:100% !important; } .pad { padding-left:20px !important; padding-right:20px !important; } }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#FBFAF5;" bgcolor="#FBFAF5">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#FBFAF5" style="background-color:#FBFAF5;">
+  <tr><td align="center" style="padding:24px 12px;">
+    <table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:600px;max-width:600px;background-color:#FFFFFF;border:1px solid #121212;">
+      <tr><td class="pad" style="padding:28px 36px 6px;">
+        <a href="https://2weeksoundcheck.com/" style="text-decoration:none;color:#121212;">
+          <span style="font-family:'Courier New', Courier, monospace;font-size:20px;font-weight:700;letter-spacing:.06em;color:#121212;border-bottom:4px solid #1F4FD8;padding-bottom:2px;">2 WEEK SOUNDCHECK</span>
+        </a>
+      </td></tr>
+      <tr><td class="pad content" style="padding:22px 36px 8px;font-family:Helvetica, Arial, sans-serif;font-size:16px;line-height:1.55;color:#121212;">
+        {{ message_content }}
+      </td></tr>
+      <tr><td class="pad" style="padding:8px 36px 28px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="border-top:1px solid #121212;padding-top:16px;font-family:'Courier New', Courier, monospace;font-size:12px;line-height:1.6;color:#5A6476;">
+          You signed up at <a href="https://2weeksoundcheck.com/" style="color:#5A6476;">2weeksoundcheck.com</a>. Want to keep it going? <a href="https://buymeacoffee.com/2weeksoundcheck" style="color:#5A6476;">Chip in a few bucks</a>.<br>
+          <a href="{{ unsubscribe_url }}" style="color:#5A6476;">Unsubscribe</a> &nbsp;·&nbsp; {{ address }}
+        </td></tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+</table>
+</body>
+</html>

@@ -20,7 +20,7 @@ SITE = "https://2weeksoundcheck.com"
 BRAND = "2 Week Soundcheck"
 
 # Short names people actually type ("salt lake city concerts", "slc concerts").
-STATE = {"seattle": "WA", "chicago": "IL", "salt-lake": "UT"}
+STATE = {"seattle": "WA", "chicago": "IL", "salt-lake": "UT", "new-york": "NY"}
 
 
 def _texts(page, name, n_venues):
