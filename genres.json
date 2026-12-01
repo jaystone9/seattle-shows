@@ -10694,5 +10694,782 @@
     ],
     "confirmed": "2026-11-28",
     "source": "lastfm"
+  },
+  "108": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Suzanne Vega": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "The Chamber Orchestra of Europe": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "TV On the Radio": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Sun Kil Moon": {
+    "genres": [
+      "Folk & Country",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Laura Itandehui": {
+    "genres": [
+      "Folk & Country",
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Yo La Tengo": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Leslie Odom, Jr.": {
+    "genres": [
+      "Jazz, World & Classical",
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Young M.A": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Keith Urban": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Sabrina Song": {
+    "genres": [
+      "Pop",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "ezcodylee": {
+    "genres": [
+      "Hip-hop & R&B",
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Bike Routes": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Luna": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Christian McBride & Inside Straight": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Bruiser and Bicycle": {
+    "genres": [
+      "Folk & Country",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Idan Raichel": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Eloise": {
+    "genres": [
+      "Pop",
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Mach-Hommy": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Puss N Boots": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Stevie Bill": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Reigning Sound": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Rhye": {
+    "genres": [
+      "Hip-hop & R&B",
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "The Mountain Goats": {
+    "genres": [
+      "Indie & Rock",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Steven Page": {
+    "genres": [
+      "Pop",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Deaf Club": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Chris Botti": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Glasser": {
+    "genres": [
+      "Electronic",
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "LCD Soundsystem": {
+    "genres": [
+      "Electronic",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Mivos Quartet": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "f5ve": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Mickey Guyton": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Jesse Malin": {
+    "genres": [
+      "Indie & Rock",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Rosie Tucker": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "DJ Lucas": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Ursula 1000": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Sertab Erener": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Tall Heights": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Daniil Trifonov": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Ryan Castro": {
+    "genres": [
+      "Hip-hop & R&B",
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Impure": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "The Bouncing Souls": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Adanna Duru": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Wild Pink": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Consider The Source": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Magic Tuber Stringband": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "ghostbells": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Sworn Enemy": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Pink Martini": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Squirrel Nut Zippers": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Bettye LaVette": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Fall of the Albatross": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Whores": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "The Last Bison": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Tamar Braxton": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Mack Keane": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "A Boogie Wit da Hoodie": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Yunchan Lim": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Massa Nera": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "EJAE": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Your Old Droog": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "The Bean Tones": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "The Fiery Furnaces": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Unkle": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Andrea Bocelli": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Model/Actriz": {
+    "genres": [
+      "Indie & Rock",
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Eyehategod": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Olivia C. Dacal": {
+    "genres": [
+      "Pop",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Lady A": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Victoryland": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Reverend Baron": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Sam Binga": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Fcukers": {
+    "genres": [
+      "Electronic",
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "LYNY": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Esperanza Spalding": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Big Ass Truck I.E.": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Texas Is the Reason": {
+    "genres": [
+      "Punk & Metal",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Wendy Eisenberg": {
+    "genres": [
+      "Jazz, World & Classical",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Xaviersobased": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Combo Chimbita": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Joé Dwèt Filé": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Sasha Dobson": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Amorphis": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "The Dare": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "L.S. Dunes": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Sour Widows": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Tab Benoit": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Freedy Johnston": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Patrice Roberts": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Eric Benét": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Kenny Barron Quartet": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Dizzy Gillespie All-Stars": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Anna Luna": {
+    "genres": [
+      "Pop",
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Selina Albright": {
+    "genres": [
+      "Hip-hop & R&B",
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Maeta": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Lenny Kaye": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Miss Teen America": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "diet lemon": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Shoshana Bean": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Wang Leehom": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Of The Trees": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Matar": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Strange Majik": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Cindy Blackman Santana": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Deathblow": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Samsara": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Christian McBride Quartet with Roy McCurdy": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
+  },
+  "Kenny Barron Sextet": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-11-30",
+    "source": "lastfm"
   }
 }
