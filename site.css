@@ -457,7 +457,7 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
 @media (min-width:1100px){
   body[data-city] .wrap > .plist{max-width:none}
   body[data-city] .plist .pl-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
-  body[data-city] .wrap > .forms{max-width:880px;margin-left:auto;margin-right:auto}
+  body[data-city] .wrap > .forms,body[data-city] .wrap:has(> .forms) > .page-head{max-width:880px;margin-left:auto;margin-right:auto}
   body[data-city] .wrap > #vpage{max-width:none;columns:2;column-gap:64px}
   body[data-city] #vpage .varea{break-inside:avoid}
 }
