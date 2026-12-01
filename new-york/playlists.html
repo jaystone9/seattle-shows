@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=b00cf7fd">
+<link rel="stylesheet" href="../site.css?v=bffec35d">
 </head>
 <body data-city="new-york" data-tz="America/New_York" data-data="../data/new-york.json" data-nl-provider="kit" data-nl-key="sc_kit_ddf61cfd65">
 <script>(function(){try{var b=document.body,d=b.dataset,s=false;if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
@@ -97,35 +97,52 @@ SC.load().then(data=>{
   const first = mains[0] || gens[0];
   const r = first ? range(first.start, first.end) : "";
   const spot = id => `https://open.spotify.com/embed/playlist/${esc(id)}?utm_source=generator&theme=0`;
-  const frame = (p,label) => `<iframe title="${esc(label)} playlist on Spotify" src="${spot(p.id)}" loading="lazy" style="height:352px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`;
-  const card = (p,kind,label,who,showsHref) => `<article class="pl-card" data-kind="${esc(kind)}">
-      <h3>${esc(label)}</h3>
-      <p class="meta">${esc(r)} · ${p.songs} songs from ${who} · <a href="${esc(p.url)}" target="_blank" rel="noopener">Open in Spotify</a> · <a href="${esc(showsHref)}">See the shows</a></p>
-      ${frame(p, `${r} ${kind}`)}
-    </article>`;
-
-  const mainCards = mains.map(p=>{
-    const k = p.area || city;
-    const who = p.area ? `${p.artists} artists, openers included` : `${p.artists} headliners`;
-    const shows = p.area ? `shows.html?area=${encodeURIComponent(p.area.toLowerCase())}` : "shows.html";
-    return card(p, k, p.area ? p.area : `All of ${city}`, who, shows);
-  }).join("");
-  const genCards = gens.map(p=>card(p, p.genre, p.genre, `${p.artists} headliners`, slug[p.genre] ? `shows.html?genre=${encodeURIComponent(slug[p.genre])}` : "shows.html")).join("");
-
+  // Option B (Jay, Nov 30, 2026): one typed list of every playlist and ONE Spotify player that
+  // switches when a row is picked, instead of a separate player per playlist. Wide screens: list
+  // left, player right. Phones: player on top, list below. Old ?show=frelard links pick that one.
+  const items = [
+    ...mains.map(p=>({p, group: city, kind: p.area || city, label: p.area ? p.area : `All of ${city}`,
+      who: p.area ? `${p.artists} artists, openers included` : `${p.artists} headliners`,
+      shows: p.area ? `shows.html?area=${encodeURIComponent(p.area.toLowerCase())}` : "shows.html"})),
+    ...gens.map(p=>({p, group: "By genre", kind: p.genre, label: p.genre, slug: slug[p.genre],
+      who: `${p.artists} headliners`,
+      shows: slug[p.genre] ? `shows.html?genre=${encodeURIComponent(slug[p.genre])}` : "shows.html"})),
+  ].filter(i=>i.p && i.p.id);
   const box = document.getElementById("plist");
-  box.innerHTML = (mainCards || genCards) ? `
-      <section class="wk">
-        <h2>${esc(city)}</h2>
-        <div class="pl-pair">${mainCards}</div>
-      </section>
-      ${genCards?`<section class="wk"><h2>By genre</h2><div class="pl-pair">${genCards}</div></section>`:""}` :
-    `<p class="empty">The first playlist is on its way. Check back Sunday.</p>`;
-
-  // No filter row (Jay, Nov 25, 2026): the page is short enough to scroll. Old ?show=frelard
-  // links still land on that playlist.
+  if (!items.length) { box.innerHTML = `<p class="empty">The first playlist is on its way. Check back Sunday.</p>`; return; }
+  const groups = [...new Set(items.map(i=>i.group))];
+  box.classList.add("pl-browse");
+  box.innerHTML = `
+    <div class="pl-stage" id="pl-stage" aria-live="polite">
+      <p class="pl-now" id="pl-now"></p>
+      <div class="pl-frame" id="pl-frame"></div>
+      <p class="pl-links" id="pl-links"></p>
+      <p class="pl-save">Save it once on Spotify and it updates itself every Sunday.</p>
+    </div>
+    <div class="pl-list">${groups.map(g=>`
+      <section class="pl-group"><h2>${esc(g)}</h2>
+        ${items.map((i,n)=>i.group!==g?"":`<button type="button" class="pl-row" data-n="${n}" aria-pressed="false">
+          <span class="pl-name">${esc(i.label)}</span><span class="pl-count">${i.p.songs} songs from ${esc(i.who)}</span><span class="pl-play">▶ play</span>
+        </button>`).join("")}
+      </section>`).join("")}
+    </div>`;
+  const rows = [...box.querySelectorAll(".pl-row")];
+  function pick(n, how){
+    const i = items[n]; if (!i) return;
+    rows.forEach(b=>b.setAttribute("aria-pressed", String(+b.dataset.n===n)));
+    document.getElementById("pl-now").textContent = `Now playing: ${i.label}`;
+    document.getElementById("pl-frame").innerHTML = `<iframe title="${esc(i.label)} playlist on Spotify" src="${spot(i.p.id)}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>`;
+    document.getElementById("pl-links").innerHTML = `${esc(r)} · <a href="${esc(i.p.url)}" target="_blank" rel="noopener">Open in Spotify</a> · <a href="${esc(i.shows)}">See the shows</a>`;
+    if (how) {
+      const u = new URL(location.href); n ? u.searchParams.set("show", (i.slug || i.kind).toLowerCase()) : u.searchParams.delete("show"); history.replaceState(null, "", u);
+      SC.track("playlist-pick", { city: document.body.dataset.city || "seattle", kind: "playlists-page", playlist: i.kind });
+      if (window.matchMedia("(max-width:1099px)").matches) document.getElementById("pl-stage").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+  rows.forEach(b=>b.addEventListener("click", ()=>pick(+b.dataset.n, "click")));
   const want = (new URLSearchParams(location.search).get("show")||"").toLowerCase();
-  const hit = want && [...box.querySelectorAll(".pl-card")].find(el=>el.dataset.kind.toLowerCase()===want);
-  if (hit) hit.scrollIntoView();
+  const hit = want ? items.findIndex(i=>i.kind.toLowerCase()===want || (i.slug||"")===want) : -1;
+  pick(hit >= 0 ? hit : 0);
 }).catch(()=>{document.getElementById("plist").innerHTML=`<p class="empty">Playlists didn't load. Refresh the page to try again.</p>`;});
 </script>
 <script type="application/ld+json" id="seo-ld">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://2weeksoundcheck.com/new-york/playlists.html","url":"https://2weeksoundcheck.com/new-york/playlists.html","name":"New York Concert Playlists on Spotify | 2 Week Soundcheck","description":"Spotify playlists of the artists playing New York in the next two weeks, by neighborhood and genre. Save one and it refreshes itself every Sunday.","isPartOf":{"@type":"WebSite","name":"2 Week Soundcheck","url":"https://2weeksoundcheck.com/"},"about":{"@type":"City","name":"New York"}}]}</script>
