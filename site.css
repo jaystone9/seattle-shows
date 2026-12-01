@@ -385,8 +385,8 @@ body[data-view="shows"] .venue-line{display:none}
 @media (min-width:1100px){
   body:not([data-view="shows"]) .wrap.wide{max-width:1240px}
   body:not([data-view="shows"]) .wide .cols{display:grid;grid-template-columns:minmax(0,1fr) 400px;column-gap:64px;align-items:start}
-  body:not([data-view="shows"]) .wide .col-side .listen{margin-top:56px}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick .pl-tabs button,body:not([data-view="shows"]) .wide .col-side .pl-pick .genre-chips button{padding:8px 11px;font-size:16px}
+  .wide .col-side .listen{margin-top:56px}
+  .wide .col-side .pl-pick .pl-tabs button,.wide .col-side .pl-pick .genre-chips button{padding:8px 11px;font-size:16px}
   body:not([data-view="shows"]) .wide #r1.long{font-size:clamp(54px,7vw,88px)}
   body:not([data-view="shows"]) .wide .tip-jar{margin-top:72px}
 }
@@ -396,20 +396,20 @@ body[data-view="shows"] .venue-line{display:none}
    playlist choices are one quiet row of text links under it, and the extra helper lines
    (Gmail tip, calendar links, "find their show") are left to the footer and the single-column view. */
 @media (min-width:1100px){
-  body:not([data-view="shows"]) .wide .col-side .listen > div{display:flex;flex-direction:column}
-  body:not([data-view="shows"]) .wide .col-side .listen h2{margin-bottom:14px}
-  body:not([data-view="shows"]) .wide .col-side .listen h2 span:not(.mk){display:none}
-  body:not([data-view="shows"]) .wide .col-side .player{order:1}
-  body:not([data-view="shows"]) .wide .col-side #pl-sub{order:2;margin:10px 0 0;font-size:15px;color:var(--muted)}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick{order:3;margin:14px 0 0;padding:12px 0 0;border-bottom:0}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick .genre-label{display:none}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick .genre-pick{margin:2px 0 0}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick .pl-tabs,body:not([data-view="shows"]) .wide .col-side .pl-pick .genre-chips{gap:0 14px}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick .pl-tabs button,body:not([data-view="shows"]) .wide .col-side .pl-pick .genre-chips button{min-height:32px;padding:2px 0;font-size:15px;border:0;background:none;color:var(--ink);text-decoration:underline}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick .pl-tabs button:hover,body:not([data-view="shows"]) .wide .col-side .pl-pick .genre-chips button:hover{background:none;color:var(--mark)}
-  body:not([data-view="shows"]) .wide .col-side .pl-pick .pl-tabs button[aria-pressed="true"],body:not([data-view="shows"]) .wide .col-side .pl-pick .genre-chips button[aria-pressed="true"]{background:none;color:var(--ink);text-decoration:none;box-shadow:inset 0 -3px 0 var(--ink)}
-  body:not([data-view="shows"]) .wide .col-side .player + .pl-find,body:not([data-view="shows"]) .wide .col-side .pl-note{display:none}
-  body:not([data-view="shows"]) .wide .col-side .pl-find{order:4;margin:8px 0 0;font-size:15px}
+  .wide .col-side .listen > div{display:flex;flex-direction:column}
+  .wide .col-side .listen h2{margin-bottom:14px}
+  .wide .col-side .listen h2 span:not(.mk){display:none}
+  .wide .col-side .player{order:1}
+  .wide .col-side #pl-sub{order:2;margin:10px 0 0;font-size:15px;color:var(--muted)}
+  .wide .col-side .pl-pick{order:3;margin:14px 0 0;padding:12px 0 0;border-bottom:0}
+  .wide .col-side .pl-pick .genre-label{display:none}
+  .wide .col-side .pl-pick .genre-pick{margin:2px 0 0}
+  .wide .col-side .pl-pick .pl-tabs,.wide .col-side .pl-pick .genre-chips{gap:0 14px}
+  .wide .col-side .pl-pick .pl-tabs button,.wide .col-side .pl-pick .genre-chips button{min-height:32px;padding:2px 0;font-size:15px;border:0;background:none;color:var(--ink);text-decoration:underline}
+  .wide .col-side .pl-pick .pl-tabs button:hover,.wide .col-side .pl-pick .genre-chips button:hover{background:none;color:var(--mark)}
+  .wide .col-side .pl-pick .pl-tabs button[aria-pressed="true"],.wide .col-side .pl-pick .genre-chips button[aria-pressed="true"]{background:none;color:var(--ink);text-decoration:none;box-shadow:inset 0 -3px 0 var(--ink)}
+  .wide .col-side .player + .pl-find,.wide .col-side .pl-note{display:none}
+  .wide .col-side .pl-find{order:4;margin:8px 0 0;font-size:15px}
 }
 
 /* The Sunday signup sits under both columns on wide screens, not in the sidebar (Jay, Nov 25, 2026):
@@ -430,7 +430,32 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
 @media (min-width:1100px){
   body[data-city] .wrap{max-width:1240px}
   body[data-city] .wrap > :not(.mast):not(.cols):not(footer):not(.tip-jar):not(.nl-band):not(.signup){max-width:720px;margin-left:0;margin-right:0}
-  body[data-city][data-view="shows"] .wide .cols{max-width:720px}
   body[data-city][data-view="shows"] .wide > .signup{max-width:720px;margin-left:0;margin-right:0}
   body[data-city] .wrap > .nl-band, body[data-city] .wrap > .tip-jar{max-width:760px;margin-left:auto;margin-right:auto}
+}
+
+/* All shows on wide screens: a "hear it by genre" sidebar (Jay, Nov 30, 2026). The page is a grid:
+   header across the top, the hero, signup and show list in the left column (same 720px column as the
+   city home page), the player in a 400px right column that stays in view while the list scrolls. */
+@media (min-width:1100px){
+  body[data-city][data-view="shows"] .wrap{display:grid;grid-template-columns:minmax(0,1fr) 400px;column-gap:64px;align-items:start}
+  body[data-city][data-view="shows"] .wrap > *{grid-column:1;min-width:0}
+  body[data-city][data-view="shows"] .wrap > .mast,body[data-city][data-view="shows"] .wrap > footer,
+  body[data-city][data-view="shows"] .wrap > .tip-jar,body[data-city][data-view="shows"] .wrap > .nl-band{grid-column:1 / -1}
+  body[data-city][data-view="shows"] .wrap > .cols{display:contents}
+  body[data-city][data-view="shows"] .col-main{grid-column:1}
+  body[data-city][data-view="shows"] .col-side{grid-column:2;grid-row:2 / span 4;align-self:stretch}
+  body[data-view="shows"] .col-side .listen{display:block;margin-top:28px;position:sticky;top:20px}
+  body[data-view="shows"] .col-side .pl-how{order:3;margin:14px 0 0;font-size:15px;color:var(--muted)}
+  body[data-view="shows"] .col-side .pl-pick{order:4}
+  body[data-view="shows"] .col-side .pl-find{order:5}
+}
+
+/* Wide screens, pages without a sidebar (Jay, Nov 30, 2026): use the whole frame instead of
+   leaving the right side empty. Playlists: players two across. Contact: forms stay stacked, wider
+   and centered. Venues stays one column (Jay's call). */
+@media (min-width:1100px){
+  body[data-city] .wrap > .plist{max-width:none!important}
+  body[data-city] .plist .pl-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+  body[data-city] .wrap > .forms,body[data-city] .wrap:has(> .forms) > .page-head{max-width:880px!important;margin-left:auto!important;margin-right:auto!important}
 }
