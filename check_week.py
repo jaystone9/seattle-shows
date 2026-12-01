@@ -18,6 +18,13 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CITIES = [("seattle", ""), ("chicago", "chicago"), ("salt-lake", "salt-lake"), ("new-york", "new-york")]
+# New York went live Mon Nov 30, 2026 with its Dec 6-19 playlists already built (Jay's call), so the
+# weekly check covers it from the week of Dec 6. Its first newsletter is Dec 13 (mark Dec 6 skipped).
+FIRST_WEEK = {"new-york": "2026-12-06"}
+
+
+def cities_for(week):
+    return [(c, f) for c, f in CITIES if week >= FIRST_WEEK.get(c, "")]
 STATUS = os.path.join(ROOT, "weekly_status.json")
 
 
@@ -80,7 +87,7 @@ def venue_area_gaps():
 
 def check(week):
     gaps = venue_area_gaps()
-    for city, folder in CITIES:
+    for city, folder in cities_for(week):
         pl = load(os.path.join(folder, "playlists.json"), [])
         # Only standing playlists exist (Jay, Nov 29, 2026): no dated copies, no archive entries.
         for p in pl:
@@ -107,7 +114,7 @@ def check(week):
     if not w.get("genres_refreshed"):
         gaps.append("standing genre playlists on Spotify: no record of this week's refresh "
                     "(PLAYLIST.md step 4c, then: python3 check_week.py --mark genres)")
-    for city, _ in CITIES:
+    for city, _ in cities_for(week):
         if not (w.get("sent") or {}).get(city):
             gaps.append(f"{city}: no record that this week's newsletter was sent "
                         f"(after sending: python3 check_week.py --mark sent:{city})")

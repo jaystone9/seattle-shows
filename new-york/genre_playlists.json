@@ -1,1 +1,90 @@
-[]
+[
+  {
+    "genre": "Electronic",
+    "name": "New York · Electronic — 2 Week Soundcheck",
+    "id": "7zkpzC8J4dP0l80mmqtyPf",
+    "url": "https://open.spotify.com/playlist/7zkpzC8J4dP0l80mmqtyPf",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 66,
+    "artists": 22,
+    "per_artist": 3
+  },
+  {
+    "genre": "Folk & Country",
+    "name": "New York · Folk & Country — 2 Week Soundcheck",
+    "id": "1OiwDjPyy0Oo3aIMIZQH9M",
+    "url": "https://open.spotify.com/playlist/1OiwDjPyy0Oo3aIMIZQH9M",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 87,
+    "artists": 29,
+    "per_artist": 3
+  },
+  {
+    "genre": "Funk & Blues",
+    "name": "New York · Funk & Blues — 2 Week Soundcheck",
+    "id": "3sYRoPplEtVOni6j2H2FDX",
+    "url": "https://open.spotify.com/playlist/3sYRoPplEtVOni6j2H2FDX",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 15,
+    "artists": 5,
+    "per_artist": 3
+  },
+  {
+    "genre": "Hip-hop & R&B",
+    "name": "New York · Hip-hop & R&B — 2 Week Soundcheck",
+    "id": "6S0tAj4hf1c3H2m1hhWsjY",
+    "url": "https://open.spotify.com/playlist/6S0tAj4hf1c3H2m1hhWsjY",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 78,
+    "artists": 26,
+    "per_artist": 3
+  },
+  {
+    "genre": "Indie & Rock",
+    "name": "New York · Indie & Rock — 2 Week Soundcheck",
+    "id": "3MfIMVY4Ta6IXdEoa4oiSS",
+    "url": "https://open.spotify.com/playlist/3MfIMVY4Ta6IXdEoa4oiSS",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 153,
+    "artists": 51,
+    "per_artist": 3
+  },
+  {
+    "genre": "Jazz, World & Classical",
+    "name": "New York · Jazz, World & Classical — 2 Week Soundcheck",
+    "id": "26jkCuazDMyV9SE2R33P5E",
+    "url": "https://open.spotify.com/playlist/26jkCuazDMyV9SE2R33P5E",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 77,
+    "artists": 27,
+    "per_artist": 3
+  },
+  {
+    "genre": "Pop",
+    "name": "New York · Pop — 2 Week Soundcheck",
+    "id": "7fPLU4Qg8g8uzjQqCywH7C",
+    "url": "https://open.spotify.com/playlist/7fPLU4Qg8g8uzjQqCywH7C",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 63,
+    "artists": 21,
+    "per_artist": 3
+  },
+  {
+    "genre": "Punk & Metal",
+    "name": "New York · Punk & Metal — 2 Week Soundcheck",
+    "id": "2AHJ9n2rSGvSWbXCfZmwfC",
+    "url": "https://open.spotify.com/playlist/2AHJ9n2rSGvSWbXCfZmwfC",
+    "start": "2026-12-06",
+    "end": "2026-12-19",
+    "songs": 80,
+    "artists": 27,
+    "per_artist": 3
+  }
+]
