@@ -48,20 +48,19 @@ def a(url, text, color=BLUE, bold=False):
 
 
 def button(url, label):
-    return (f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin:4px 0 16px;"><tr>'
-            f'<td bgcolor="{YELLOW}" style="background-color:{YELLOW};border:2px solid {INK};">'
-            f'<a href="{esc(url)}" style="display:inline-block;padding:11px 20px;font-family:Helvetica, Arial, sans-serif;'
-            f'font-size:16px;font-weight:700;color:{INK};text-decoration:none;">{label}</a></td></tr></table>')
+    return (f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin:6px 0 18px;"><tr>'
+            f'<td bgcolor="{YELLOW}" style="background-color:{YELLOW};border-radius:8px;">'
+            f'<a href="{esc(url)}" style="display:inline-block;padding:10px 16px;font-family:Helvetica, Arial, sans-serif;'
+            f'font-size:15px;font-weight:700;color:{INK};text-decoration:none;white-space:nowrap;">{label}</a></td></tr></table>')
 
 
-def heading(text, url=None, size=15):
-    inner = f'<span style="background-color:{YELLOW};padding:1px 5px;">{esc(text)}</span>'
+def heading(text, url=None, size=19):
+    inner = f'<span style="background-color:{YELLOW};border-radius:4px;padding:1px 6px;">{esc(text).upper()}</span>'
     if url:
         inner = (f'<a href="{esc(url)}" style="color:{INK};text-decoration:none;">{inner}</a>'
-                 f' &nbsp;<a href="{esc(url)}" style="font-family:Helvetica, Arial, sans-serif;font-size:13px;font-weight:700;'
-                 f'letter-spacing:0;text-transform:none;color:{BLUE};text-decoration:underline;">▶ play this genre</a>')
-    return (f'<h3 style="font-family:{MONO};font-size:{size}px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;'
-            f'color:{INK};margin:28px 0 10px;">{inner}</h3>')
+                 f' <a href="{esc(url)}" style="font-size:14px;font-weight:700;color:{BLUE};text-decoration:underline;">▶ playlist</a>')
+    return (f'<h3 style="font-family:Helvetica, Arial, sans-serif;font-size:{size}px;font-weight:800;line-height:1.3;'
+            f'color:{INK};margin:30px 0 10px;">{inner}</h3>')
 
 
 def p(body, style=""):
@@ -109,9 +108,12 @@ def main():
 
     h = []
     h.append(f'<a href="{esc(site)}"><img src="https://2weeksoundcheck.com/og-image-{slug}.jpg" width="528" alt="2 Week Soundcheck · {esc(name)}" '
-             f'style="display:block;width:100%;max-width:528px;height:auto;border:1px solid {INK};margin:0 0 20px;"></a>')
+             f'style="display:block;width:100%;max-width:536px;height:auto;margin:0 0 18px;"></a>')
+    h.append(f'<h1 style="font-family:Helvetica, Arial, sans-serif;font-size:30px;line-height:1.15;font-weight:800;color:{INK};margin:0 0 8px;">'
+             f'{esc(name)}&#8217;s next two weeks: {n_shows} shows, one playlist</h1>')
+    h.append(p(f"Hear the artists first, then pick a show. {esc(rng(start, end))}.", f"font-size:18px;font-weight:700;color:{MUTED};margin:0 0 22px;"))
     h.append(p(f"<strong>{esc(name.upper())} · {esc(rng(start, end).upper())} · {n_shows} SHOWS</strong>",
-               f"font-family:{MONO};font-size:15px;letter-spacing:.04em;"))
+               "font-size:15px;letter-spacing:.02em;"))
     h.append(p(f"The {esc(name)} playlist has new songs today: {pl.get('songs', '?')} songs from {pl.get('artists', '?')} artists "
                f"playing in the next two weeks."))
     h.append(button(pl["url"], f"▶ Play the {esc(name)} playlist"))
@@ -138,9 +140,9 @@ def main():
         h.append(p("<strong>[EDITOR'S PICK GOES HERE — Jay's pick for this week]</strong>", "background-color:#FFD6D6;padding:6px;"))
 
     # The two weeks, by genre (alphabetical)
-    h.append(f'<h2 style="font-family:{MONO};font-size:15px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;'
-             f'color:{INK};margin:32px 0 6px;border-bottom:3px solid {BLUE};display:inline-block;padding-bottom:2px;">The two weeks, by genre</h2>')
-    h.append(p("Tap ▶ next to a genre to hear just that genre's playlist.", f"color:{MUTED};font-size:14px;"))
+    h.append(f'<h2 style="font-family:Helvetica, Arial, sans-serif;font-size:21px;font-weight:800;text-transform:uppercase;'
+             f'color:{INK};margin:34px 0 4px;text-decoration:underline;text-decoration-color:{BLUE};text-decoration-thickness:3px;">The two weeks, by genre</h2>')
+    h.append(p("Every genre has its own playlist: tap ▶ playlist.", f"color:{MUTED};font-size:14px;"))
     gpl = {g["genre"]: g for g in d.get("genre_playlists") or []}
     slugs = {g["genre"]: g["slug"] for g in d.get("genres") or []}
     for genre in sorted(gpl):
