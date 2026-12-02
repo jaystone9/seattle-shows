@@ -121,7 +121,7 @@
         <select id="when" aria-label="Filter by date"><option value="">Any date</option></select>
         <input id="when-pick" type="date" aria-label="Pick a date" hidden>
         <button type="button" id="venue-btn" class="pickbtn" aria-expanded="false" aria-controls="venue-panel">All venues</button>
-        <select id="genre" aria-label="Filter by genre" hidden><option value="">All genres</option></select>
+        <button type="button" id="genre-btn" class="pickbtn" aria-expanded="false" aria-controls="genre-panel" hidden>All genres</button>
         <button class="clear" id="clear" hidden>Clear</button>
       </div>
       <div id="venue-panel" class="vpanel" hidden>
@@ -129,7 +129,13 @@
         <div id="v-list" role="group" aria-labelledby="vp-h"></div>
         <div class="vfoot"><span id="v-n"></span><button type="button" class="btn" id="v-done">Done</button></div>
       </div>
+      <div id="genre-panel" class="vpanel" hidden>
+        <div class="vhead"><h3 id="gp-h">pick genres</h3><button type="button" class="clear" id="g-none">clear genres</button></div>
+        <div id="g-list" role="group" aria-labelledby="gp-h"></div>
+        <div class="vfoot"><span id="g-n"></span><button type="button" class="btn" id="g-done">Done</button></div>
+      </div>
       <p class="note" id="picked-line" hidden></p>
+      <p class="note" id="genre-line" hidden></p>
     </div>
     <p class="legend">"Tickets" goes to the ticket seller. "Details" goes to the venue's page for that show.</p>
     <div id="lineup"></div>
@@ -275,9 +281,11 @@
     // All shows sidebar: "hear it by genre". The genre links and the list's genre filter move
     // together: pick a genre in either place and the list filters while the player plays that genre.
     function syncGenreFilter(slug){
-      const sel = $("#genre"); if(!sel) return;
-      const v = [...sel.options].some(o=>o.value===slug) ? slug : "";
-      if(sel.value !== v){ sel.value = v; sel.dispatchEvent(new Event("change")); }
+      if($("#genre-btn").hidden) return;
+      const want = gOpts.some(g=>g.slug===slug) ? slug : "";
+      if(gPicked.size===(want?1:0) && (!want || gPicked.has(want))) return;
+      gPicked.clear(); if(want) gPicked.add(want);
+      genreChanged("playlist", true);
     }
     if(VIEW==="shows"){
       $("#listen-h .mk").textContent = "hear it by genre";
@@ -323,19 +331,44 @@
     }
     if(params.get("q")) $("#q").value = params.get("q");
     // Genre filter: genres confirmed each Sunday (genres.json) for the two-week window only.
-    // Shows with no confirmed genre are "Other / Local". Shareable as ?genre=folk.
+    // Shows with no confirmed genre are "Other / Local".
+    // Tick as many genres as you like (Jay, Dec 2, 2026), same tick-box panel as venues. A show matches
+    // if any of its genres is picked. Shareable as ?genre=indie&genre=folk; old single ?genre=folk links
+    // still work. Last picks are saved in the browser (sc-genres-<city>) and offered, not applied.
     const GEN = data.genres || [], gwin = data.genre_window || [];
     const gOf = e => !e.genres ? null : e.genres.length ? e.genres : ["Other / Local"];
-    if(GEN.length && soon.some(e=>e.genres)){
-      const n = g => soon.filter(e=>(gOf(e)||[]).includes(g)).length;
-      $("#genre").innerHTML += GEN.filter(g=>n(g.genre)).map(g=>`<option value="${esc(g.slug)}">${esc(g.genre)}</option>`).join("");
-      $("#genre").hidden = false;
-      const pgs = (params.get("genre")||"").toLowerCase();
-      if([...$("#genre").options].some(o=>o.value===pgs)) $("#genre").value = pgs;
+    const gCount = g => soon.filter(e=>(gOf(e)||[]).includes(g)).length;
+    const gOpts = GEN.length && soon.some(e=>e.genres) ? GEN.filter(g=>gCount(g.genre)) : [];
+    const gPicked = new Set();
+    const gOk = sl => gOpts.some(g=>g.slug===sl);
+    if(gOpts.length){
+      $("#genre-btn").hidden = false;
+      params.getAll("genre").forEach(v=>{ v=(v||"").toLowerCase(); if(gOk(v)) gPicked.add(v); });
     }
+    const GSAVE = "sc-genres-" + (document.body.dataset.city || "seattle");
+    let gSaved = []; try { gSaved = (JSON.parse(localStorage.getItem(GSAVE)) || []).filter(gOk); } catch(e) {}
     const genreName = s => (GEN.find(g=>g.slug===s)||{}).genre || "";
+    const gSorted = l => [...l].sort((a,b)=>gOpts.findIndex(g=>g.slug===a)-gOpts.findIndex(g=>g.slug===b));
+    const gList = l => { const n = gSorted(l).map(genreName); return n.length>1 ? n.slice(0,-1).join(", ") + " or " + n.at(-1) : n[0] || ""; };
+    function drawGenres(count){
+      $("#g-list").innerHTML = gOpts.map(g=>{ const n=count(g.genre), on=gPicked.has(g.slug); return `<label class="vrow${on?" on":""}${n?"":" zero"}"><input type="checkbox" value="${esc(g.slug)}"${on?" checked":""}><span class="vn">${esc(g.genre)}</span><span class="vc">${n}</span></label>`; }).join("");
+    }
+    function setGPanel(open){ $("#genre-panel").hidden = !open; $("#genre-btn").setAttribute("aria-expanded", String(open)); if(open) setPanel(false); }
+    // The sidebar player follows the genre picks: one playlist genre picked plays it; none picked goes
+    // back to the city playlist; several keep the current one if it's still picked, else the first.
+    function genrePlayer(){
+      const withPl = gSorted(gPicked).filter(sl=>genres.some(g=>g.slug===sl));
+      if(!gPicked.size){ if(plGenre){ showPlaylist("", ""); setPlParam(""); } }
+      else if(withPl.length && !withPl.includes(plGenre)){ showPlaylist("", withPl[0]); setPlParam(withPl[0]); }
+    }
+    function genreChanged(how, fromPlayer){
+      if(gPicked.size){ gSaved = gSorted(gPicked); try { localStorage.setItem(GSAVE, JSON.stringify(gSaved)); } catch(e) {} }
+      limit=60; render();
+      if(!fromPlayer) genrePlayer();
+      if(how) SC.track("genre-filter", {how, picked: gPicked.size, genre: gPicked.size===1 ? [...gPicked][0] : gPicked.size ? "several" : "all"});
+    }
     const pg = genres.find(g=>g.slug===(params.get("playlist")||"").toLowerCase());
-    const fg = VIEW==="shows" && genres.find(g=>g.slug===$("#genre").value);  // All shows opened with ?genre=: play that genre
+    const fg = VIEW==="shows" && genres.find(g=>g.slug===gSorted(gPicked).find(sl=>genres.some(x=>x.slug===sl)));  // All shows opened with ?genre=: play that genre
     if(pg) showPlaylist("", pg.slug);
     else if(fg) showPlaylist("", fg.slug);
     else showPlaylist(pa && PL_AREAS.includes(pa) ? pa : "");
@@ -366,18 +399,34 @@
     }
     if(params.get("date")) setWhen(params.get("date"));
     // vp = the Set of picked venues (any of them), or null to ignore venues
-    const match = (e,q,vp,dr,gf) => (!gf||(gOf(e)||[]).includes(gf)) && (!dr||(e.date>=dr[0]&&e.date<=dr[1])) && (!vp||!vp.size||vp.has(e.venue)) && (!q||(e.title+" "+e.support.join(" ")).toLowerCase().includes(q));
+    // gp = the Set of picked genre names (any of them), or null to ignore genres
+    const match = (e,q,vp,dr,gp) => (!gp||!gp.size||(gOf(e)||[]).some(g=>gp.has(g))) && (!dr||(e.date>=dr[0]&&e.date<=dr[1])) && (!vp||!vp.size||vp.has(e.venue)) && (!q||(e.title+" "+e.support.join(" ")).toLowerCase().includes(q));
 
     let limit = 60, foOpen = false; const openDays = new Set();   // "Further out" starts closed so the page isn't a mile long
     const iso_ok = i => addDays(today,i) <= end;
     function render(){
-      const q=$("#q").value.trim().toLowerCase(), dr=whenRange(), gs=$("#genre").value, gf=genreName(gs), af=pickedArea(), filtered=!!(q||picked.size||dr||gf);
+      const q=$("#q").value.trim().toLowerCase(), dr=whenRange(), gs=gSorted(gPicked), gp=new Set(gs.map(genreName)), gf=gp.size>0, af=pickedArea(), filtered=!!(q||picked.size||dr||gf);
       $("#clear").hidden = !filtered;
       // venue button, list and the "Showing" line
       const vb=$("#venue-btn");
       vb.textContent = !picked.size ? "All venues" : af ? af : picked.size===1 ? venues[[...picked][0]].short : picked.size+" venues";
       vb.classList.toggle("on", picked.size>0);
-      drawVenues(k=>soon.filter(e=>e.venue===k && match(e,q,null,dr,gf)).length);
+      drawVenues(k=>soon.filter(e=>e.venue===k && match(e,q,null,dr,gp)).length);
+      // genre button, list and line (counts respect the search, date and venue filters)
+      const gb=$("#genre-btn");
+      gb.textContent = !gs.length ? "All genres" : gs.length===1 ? genreName(gs[0]) : gs.length+" genres";
+      gb.classList.toggle("on", gs.length>0);
+      drawGenres(g=>soon.filter(e=>(gOf(e)||[]).includes(g) && match(e,q,picked,dr,null)).length);
+      $("#g-n").textContent = gs.length ? gs.length+" picked" : "Showing every genre";
+      const gl=$("#genre-line");
+      gl.classList.toggle("keep", !gs.length && gSaved.length>0);
+      if(gs.length>1){
+        gl.innerHTML = `Genres: ${esc(gList(gs))}. <button type="button" class="clear" data-g="none">all genres</button>`;
+        gl.hidden=false;
+      } else if(!gs.length && gSaved.length){
+        gl.innerHTML = `Your genres: ${esc(gList(gSaved))}. <button type="button" class="clear" data-g="saved">show them</button> · <button type="button" class="clear" data-g="forget">not these</button>`;
+        gl.hidden=false;
+      } else gl.hidden=true;
       $("#v-n").textContent = picked.size ? picked.size+" picked" : "Showing every venue";
       const pl=$("#picked-line");
       pl.classList.toggle("keep", !picked.size && saved.length>0);
@@ -392,7 +441,7 @@
       // next two weeks
       let html="", count=0;
       for(let i=0;iso_ok(i);i++){
-        const iso=addDays(today,i), dayAll=(byDay[iso]||[]), list=dayAll.filter(e=>match(e,q,picked,dr,gf));
+        const iso=addDays(today,i), dayAll=(byDay[iso]||[]), list=dayAll.filter(e=>match(e,q,picked,dr,gp));
         if(filtered && !list.length) continue;
         count += list.length;
         const name = i===0?"Today":i===1?"Tomorrow":fmt(iso,{weekday:"long"});
@@ -407,7 +456,7 @@
       // Phones: the four filter rows fold behind this one line, so shows start near the top of the
       // screen (Jay, Nov 20, 2026). Arriving from a newsletter link, the line names the filter that came with it.
       const bits=[];
-      if(gf) bits.push(gf);
+      if(gs.length) bits.push(gs.length===1 ? genreName(gs[0]) : gs.length+" genres");
       if(af) bits.push(af); else if(picked.size) bits.push(picked.size===1?venues[[...picked][0]].short:picked.size+" venues");
       if(dr) bits.push($("#when").value==="pick"?fmt(dr[0],{month:"short",day:"numeric"}):$("#when").selectedOptions[0].textContent);
       if(q) bits.push('"'+$("#q").value.trim()+'"');
@@ -429,7 +478,7 @@
       $("#more").hidden = shut || rows.length<=limit;
       $("#all-count").textContent = gf ? "" : filtered ? `${rows.length} match${rows.length===1?"":"es"}` : `${later.length} more shows through ${fmt(later.at(-1)?.date||end,{month:"long"})}`;
       // keep the filter in the URL so it can be shared
-      const u = new URL(location.href); q?u.searchParams.set("q",$("#q").value.trim()):u.searchParams.delete("q"); u.searchParams.delete("venue"); u.searchParams.delete("area"); if(af) u.searchParams.set("area",slug(af)); else [...picked].forEach(k=>u.searchParams.append("venue",k)); gs?u.searchParams.set("genre",gs):u.searchParams.delete("genre"); const wv=$("#when").value==="pick"?$("#when-pick").value:$("#when").value; wv?u.searchParams.set("date",wv):u.searchParams.delete("date");
+      const u = new URL(location.href); q?u.searchParams.set("q",$("#q").value.trim()):u.searchParams.delete("q"); u.searchParams.delete("venue"); u.searchParams.delete("area"); if(af) u.searchParams.set("area",slug(af)); else [...picked].forEach(k=>u.searchParams.append("venue",k)); u.searchParams.delete("genre"); gs.forEach(g=>u.searchParams.append("genre",g)); const wv=$("#when").value==="pick"?$("#when-pick").value:$("#when").value; wv?u.searchParams.set("date",wv):u.searchParams.delete("date");
       if(VIEW==="shows") history.replaceState(null,"",u);
     }
     $("#to-shows").textContent = `See all ${soon.length} shows, by date, venue or genre →`;
@@ -471,21 +520,24 @@
     const foldBar = on => { $("#filters").classList.toggle("folded", on); const b=$("#fbar-toggle"); b.textContent = on ? "Filter" : "Hide"; b.setAttribute("aria-expanded", String(!on)); };
     $("#fbar").hidden = false; foldBar(true);
     $("#fbar-toggle").addEventListener("click",()=>{ const folded=$("#filters").classList.contains("folded"); foldBar(!folded); if(folded){ SC.track("filters-open"); $("#q").focus({preventScroll:true}); } });
-    $("#fbar-clear").addEventListener("click",()=>{ $("#q").value="";$("#genre").value="";setWhen("");picked.clear();setPanel(false);limit=60;render(); SC.track("filters-clear"); });
+    $("#fbar-clear").addEventListener("click",()=>{ $("#q").value="";gPicked.clear();setGPanel(false);setWhen("");picked.clear();setPanel(false);limit=60;render();genrePlayer(); SC.track("filters-clear"); });
     if(wantVenues){ foldBar(false); setPanel(true); document.getElementById("venue-btn").scrollIntoView(); SC.track("venues-open",{from:"city-page"}); }
     let qT; $("#q").addEventListener("input",()=>{limit=60;render(); clearTimeout(qT); qT=setTimeout(()=>{ if($("#q").value.trim()) SC.track("search"); },1500);});
-    $("#genre").addEventListener("change",()=>{limit=60;render(); SC.track("genre-filter",{genre:$("#genre").value||"all"});
-      const gs=$("#genre").value; if(gs!==plGenre){ const has=genres.some(g=>g.slug===gs); if(has||!gs||plGenre){ showPlaylist("", has?gs:""); setPlParam(has?gs:""); } } });
-    $("#venue-btn").addEventListener("click",()=>{ const open=$("#venue-panel").hidden; setPanel(open); if(open) SC.track("venues-open"); });
+    $("#genre-btn").addEventListener("click",()=>{ const open=$("#genre-panel").hidden; setGPanel(open); if(open) SC.track("genres-open"); });
+    $("#g-done").addEventListener("click",()=>{ setGPanel(false); $("#genre-btn").focus(); document.getElementById("set").scrollIntoView(); });
+    $("#g-none").addEventListener("click",()=>{ gPicked.clear(); genreChanged("clear"); });
+    $("#g-list").addEventListener("change",ev=>{ const c=ev.target.closest("input[type=checkbox]"); if(!c) return; c.checked ? gPicked.add(c.value) : gPicked.delete(c.value); genreChanged("tick"); const again=[...document.querySelectorAll("#g-list input")].find(i=>i.value===c.value); if(again) again.focus(); });
+    $("#genre-line").addEventListener("click",ev=>{ const b=ev.target.closest("[data-g]"); if(!b) return; if(b.dataset.g==="saved"){ gSaved.forEach(g=>gPicked.add(g)); genreChanged("saved"); } else if(b.dataset.g==="forget"){ gSaved=[]; try{ localStorage.removeItem(GSAVE); }catch(e){} render(); SC.track("genre-filter",{how:"forget"}); } else { gPicked.clear(); genreChanged("clear"); } });
+    $("#venue-btn").addEventListener("click",()=>{ const open=$("#venue-panel").hidden; setPanel(open); if(open){ setGPanel(false); SC.track("venues-open"); } });
     $("#v-done").addEventListener("click",()=>{ setPanel(false); $("#venue-btn").focus(); document.getElementById("set").scrollIntoView(); });
     $("#v-none").addEventListener("click",()=>{ picked.clear(); pickChanged("clear"); });
     $("#v-list").addEventListener("change",ev=>{ const c=ev.target.closest("input[type=checkbox]"); if(!c) return; c.checked ? picked.add(c.value) : picked.delete(c.value); pickChanged("tick"); const again=[...document.querySelectorAll("#v-list input")].find(i=>i.value===c.value); if(again) again.focus(); });
     $("#v-list").addEventListener("click",ev=>{ const b=ev.target.closest("[data-all]"); if(!b) return; const l=groups[+b.dataset.all][1], all=l.every(k=>picked.has(k)); l.forEach(k=>all?picked.delete(k):picked.add(k)); pickChanged("group"); const again=document.querySelector(`#v-list [data-all="${b.dataset.all}"]`); if(again) again.focus(); });
     $("#picked-line").addEventListener("click",ev=>{ const b=ev.target.closest("[data-v]"); if(!b) return; if(b.dataset.v==="saved"){ saved.forEach(k=>picked.add(k)); pickChanged("saved"); } else if(b.dataset.v==="forget"){ saved=[]; try{ localStorage.removeItem(SAVE); }catch(e){} render(); SC.track("venues",{how:"forget"}); } else { picked.clear(); pickChanged("clear"); } });
-    document.addEventListener("keydown",ev=>{ if(ev.key==="Escape" && !$("#venue-panel").hidden){ setPanel(false); $("#venue-btn").focus(); } });
+    document.addEventListener("keydown",ev=>{ if(ev.key!=="Escape") return; if(!$("#venue-panel").hidden){ setPanel(false); $("#venue-btn").focus(); } if(!$("#genre-panel").hidden){ setGPanel(false); $("#genre-btn").focus(); } });
     $("#when").addEventListener("change",()=>{limit=60; $("#when-pick").hidden=$("#when").value!=="pick"; if($("#when").value==="pick"){ $("#when-pick").focus(); try{$("#when-pick").showPicker()}catch(e){} } render(); SC.track("date-filter",{date:QUICK[$("#when").value]?$("#when").value:$("#when").value?"day":"any"});});
     $("#when-pick").addEventListener("change",()=>{limit=60;render();});
-    $("#clear").addEventListener("click",()=>{$("#q").value="";$("#genre").value="";setWhen("");picked.clear();setPanel(false);limit=60;render();$("#q").focus();});
+    $("#clear").addEventListener("click",()=>{$("#q").value="";gPicked.clear();setGPanel(false);setWhen("");picked.clear();setPanel(false);limit=60;render();genrePlayer();$("#q").focus();});
     $("#more").addEventListener("click",()=>{limit+=60;render();});
     $("#fo-open").addEventListener("click",()=>{foOpen=true;render();});
     // remember which days a visitor opened, so filtering and clearing doesn't fold them again

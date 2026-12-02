@@ -174,7 +174,8 @@ button.btn:disabled{opacity:.45;cursor:not-allowed}
 .vpanel[hidden]{display:none}
 .vhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 14px 6px;border-bottom:1px solid var(--line)}
 .vhead h3{margin:0;font-family:var(--marker);font-size:26px;line-height:1;font-weight:400}
-#v-list{overflow:auto;padding:0 14px 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));column-gap:28px;align-content:start}
+#v-list,#g-list{overflow:auto;padding:0 14px 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));column-gap:28px;align-content:start}
+#g-list{padding-top:8px}
 .vg-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:12px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .vg-h .clear{font-size:14px;letter-spacing:0;text-transform:none;padding:8px 4px}
 .vrow{display:flex;align-items:center;gap:12px;min-height:44px;margin:0 -8px;padding:0 8px;cursor:pointer}
@@ -189,7 +190,7 @@ button.btn:disabled{opacity:.45;cursor:not-allowed}
 @media (max-width:640px){
   .tools #when,.tools #when-pick{flex:1 1 100px;order:1}
   .tools .pickbtn{flex:1 1 calc(50% - 8px);order:1}
-  .tools #genre{flex:1 1 100%;order:2}
+  .tools #genre-btn{flex:1 1 100%;order:2}
   .tools .clear{order:3}
 }
 .filters .note{font-size:15px;margin:6px 0 0}
