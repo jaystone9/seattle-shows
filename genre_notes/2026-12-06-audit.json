@@ -1,0 +1,1778 @@
+{
+ "Brass Cheeks": {
+  "genres": [],
+  "source": "https://ma.to/event/brass-cheeks-tinsel-time-06-dec-2026",
+  "note": "Leave out: billed as 'Tinsel Time', a Christmas matinee; no genre info on act"
+ },
+ "Summercoat": {
+  "genres": [],
+  "source": "do206 event/artist pages",
+  "note": "Leave out: no genre/bio found; unidentified"
+ },
+ "Trask": {
+  "genres": [],
+  "source": "discotech listing only tags venue 'Rock'",
+  "note": "Leave out: could not confirm which Trask; Barboza page fetch blocked"
+ },
+ "Cherrie Adams CD Release Celebration": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://theroyalroomseattle.com/event/cherrie-adams-with-the-forman-finley-band-4/",
+  "note": "Jazz vocalist with Forman-Finley jazz sextet; standards + originals"
+ },
+ "Lau Noah & Adam Neely": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://www.jambase.com/band/lau-noah (lists this Hidden Hall date); Last.fm tags catalan/guitar/folk",
+  "note": "UNSURE: ticket bills 'Adam Neely of Sungazer x Lau Noah' (Neely = jazz-fusion bassist); used show key's first act Lau Noah"
+ },
+ "I-90 Fiasco": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://www.audacy.com/kisw/latest/i-90-fiasco-is-the-bj-and-migs-loud-and-local-band-of-the-week",
+  "note": "West Coast rock n roll w/ surf and old-school punk"
+ },
+ "Monty": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "https://ra.co/events/2392344 (Monty = Toulouse DnB producer, 1985 Music, toured NW 2026); Substation is a DnB club",
+  "note": "UNSURE: Seattle event page fetch blocked; identity inferred from same-name DnB producer + venue"
+ },
+ "Gauri B": {
+  "genres": [],
+  "source": "https://www.thetripledoor.net/ (event 6677377)",
+  "note": "Leave out: Gauri B is a COMEDIAN ('Years in the Breaking' comedy show) - should be removed from concert listings"
+ },
+ "Two Runner": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://www.thebluegrassstandard.com/post/california-harmony-and-grit-two-runner",
+  "note": "Nevada City CA duo: Americana-folk-old time-bluegrass"
+ },
+ "Ben Dunnill's \"I Loved You in November\" Tour": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://theroyalroomseattle.com/event/ben-dunnill/",
+  "note": "Canadian singer-pianist; jazz arrangements of standards and hits"
+ },
+ "Anna Eisch": {
+  "genres": [],
+  "source": "do206 event page (no genre)",
+  "note": "Leave out: unidentified"
+ },
+ "Emo Orchestra": {
+  "genres": [],
+  "source": "https://tafttheatre.org/events/2026/04/emo-orchestra-featuring-the-spill-canvas",
+  "note": "Leave out: orchestral reinterpretation production of other artists' emo songs (support The Spill Canvas)"
+ },
+ "Ripe": {
+  "genres": [
+   "Funk & Blues",
+   "Indie & Rock"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ripe_(American_band); jambase Neumos 2026-12-08",
+  "note": "Boston funk/pop-rock band, not the Last.fm metal act"
+ },
+ "The Dread Crew of Oddwood": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://www.elcorazonseattle.com/shows/the-dread-crew-of-oddwood-08-dec",
+  "note": "UNSURE-ish: acoustic pirate folk metal (San Diego); Folk & Country also defensible but not a neighbor"
+ },
+ "Hanukkah": {
+  "genres": [],
+  "source": "Royal Room event title",
+  "note": "Leave out: holiday program"
+ },
+ "The Lichen Hearts": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://events.humanitix.com/6-13-25-the-lichen-hearts",
+  "note": "Seattle (Fremont Abbey) drums+guitar duo, post-punk/riff-rock"
+ },
+ "Benzo": {
+  "genres": [
+   "Hip-hop & R&B"
+  ],
+  "source": "https://do206.com/events/2026/12/9/benzo-blast-cells-cheliceral-kiss-tickets",
+  "note": "Do206 tags dark trap / scream rap; Seattle act, NOT the Last.fm industrial Benzo"
+ },
+ "WillyPete": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://www.knkx.org/calendar/event/seattle-rock-and-grunge-showcase-at-the-rendezvous-featuring-the-brush-apes-willypete-novamotor-26-05-2026-04-34-28",
+  "note": "Billed among local Seattle rock/grunge bands"
+ },
+ "The National Forest": {
+  "genres": [],
+  "source": "",
+  "note": "Leave out: same-name risk not resolved; event page fetch blocked"
+ },
+ "Clean Fight": {
+  "genres": [],
+  "source": "jambase (Black Lodge 2025, no genre)",
+  "note": "Leave out: Seattle band, genre not found"
+ },
+ "Terra Nobody": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://soundcharts.com/en/artist/a05bf9fb-7eaa-4b3a-a14b-37d8a00bef90",
+  "note": "Seattle band: 'Experimental Pop and Alt-Rock', tagged alternative/indie rock"
+ },
+ "Christmas with CeCe Winans": {
+  "genres": [],
+  "source": "event title",
+  "note": "Leave out: holiday program"
+ },
+ "Far Reaches": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://app.opendate.io/e/cue-the-sun-pdx-far-reaches-man-of-the-mountain-march-14-2026-680197",
+  "note": "Seattle hard rock, 'space grunge'"
+ },
+ "Mark Guiliana Beat Music": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Hidden Hall/Tixr bill (with Skerik, Wayne Horvitz, D'Vonne Lewis = Seattle jazz players); Guiliana is a jazz drummer",
+  "note": "UNSURE-ish: event page fetch blocked; Beat Music leans electronic-jazz (Electronic not a Jazz neighbor)"
+ },
+ "ICE GOTH V": {
+  "genres": [],
+  "source": "event title",
+  "note": "Leave out: themed multi-act night/showcase"
+ },
+ "Leah Song & Duncan Wickel of Rising Appalachia": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "do206 listing names Rising Appalachia (Appalachian/world folk group)",
+  "note": "UNSURE: no page fetched (search budget ran out); genre from the well-known band"
+ },
+ "Merry Jazzmas": {
+  "genres": [],
+  "source": "Royal Room event title",
+  "note": "Leave out: holiday program"
+ },
+ "Spike & The Gimme Gimmes": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://app.discotech.me/events/38282288-spike-and-the-gimme-gimmes-at-the-showbox; tours w/ The Aggrolites",
+  "note": "UNSURE: no page states genre; Spike Slawson's punk cover band (Me First and the Gimme Gimmes spinoff). Last.fm 'Spike' is a different act"
+ },
+ "Anaya": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "https://www.eventbrite.com/e/2004329210624",
+  "note": "Colombian-born DJ/producer/violinist, electronic w/ Latin elements; NOT the Last.fm nu-metal Anaya"
+ },
+ "That 1 Guy": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "https://en.wikipedia.org/wiki/That_1_Guy",
+  "note": "UNSURE: Wikipedia lists experimental, funk, jazz; experimental one-man band"
+ },
+ "End of Dayz": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "Last.fm beatdown hardcore; Black Lodge bill w/ Adipocere, Cherub Chains",
+  "note": "UNSURE-ish: dice page blocked; bill consistent with hardcore"
+ },
+ "Como Qué - Lobby Session & Night Market": {
+  "genres": [],
+  "source": "event title",
+  "note": "Leave out: lobby session/market event"
+ },
+ "Silver Talon": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "Last.fm heavy/power metal; Central Saloon metal bill",
+  "note": "UNSURE-ish: songkick page blocked; tags consistent with the Portland metal band"
+ },
+ "24th Annual Holiday Hootenanny and Sing-A-Long, Night 1": {
+  "genres": [],
+  "source": "event title",
+  "note": "Leave out: holiday sing-along"
+ },
+ "Uncle Daddy & the King Tide": {
+  "genres": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "source": "Last.fm southern rock/country; co-bill 'Hiram B Freedom and his Honky Tonk Holy Ghost Revival'",
+  "note": "UNSURE: do206 page blocked; tags + bill consistent"
+ },
+ "Blü Egyptian": {
+  "genres": [],
+  "source": "",
+  "note": "Leave out: not researched (search budget exhausted)"
+ },
+ "Casi x Love So Deep": {
+  "genres": [],
+  "source": "",
+  "note": "Leave out: unverified; Last.fm 'Casi' (British pop) likely a different act; Love So Deep appears to be a dance night"
+ },
+ "The Tripwires": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "Last.fm tags rock/roots rock/seattle; Conor Byrne Seattle",
+  "note": "Seattle roots/power-pop rock band"
+ },
+ "Cofgod": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://do206.com/events/2026/12/12/cofgod-kuwaisiana-end-of-small-sanctuary-tickets",
+  "note": "Do206 genre tag: Rock"
+ },
+ "Oxygen Destroyer": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "Hail Santa XVI Night 2 metal fest (songkick) + Last.fm death/thrash metal",
+  "note": "Seattle death-thrash band"
+ },
+ "Faith in Strangers": {
+  "genres": [],
+  "source": "do206 (no genre)",
+  "note": "Leave out: unidentified"
+ },
+ "More The Merrier": {
+  "genres": [],
+  "source": "event title",
+  "note": "Leave out: holiday package show"
+ },
+ "SMooCH 2026": {
+  "genres": [],
+  "source": "event title",
+  "note": "Leave out: benefit (SMooCH)"
+ },
+ "Don Piano": {
+  "genres": [],
+  "source": "",
+  "note": "Leave out: do206 page blocked; unidentified (bill is a Ray Wolff record release)"
+ },
+ "BendreTheGiant": {
+  "genres": [],
+  "source": "",
+  "note": "Leave out: venuepilot page blocked; unidentified"
+ },
+ "Someone's Daughter": {
+  "genres": [],
+  "source": "",
+  "note": "Leave out: opendate page blocked; unidentified"
+ },
+ "Freddy Luongo & The Longshots Band": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://ma.to/event/christmas-barn-byrner-12-dec-2026",
+  "note": "Headlines a bill billed as 'live country music and dancing'"
+ },
+ "[IVY], Blossom, Oliverse": {
+  "genres": [],
+  "source": "eventbrite title 'Neo4ic takeover'",
+  "note": "Leave out: multi-act takeover/showcase"
+ },
+ "Taytonic Album Release": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "https://theroyalroomseattle.com/event/taytonic-album-release/",
+  "note": "'high-energy funk-dance album'"
+ },
+ "Kill the Keg 5": {
+  "genres": [],
+  "source": "event title",
+  "note": "Leave out: bar event/multi-act"
+ },
+ "Isabella Isherwood": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://theroyalroomseattle.com/event/isabella-isherwood/",
+  "note": "Chicago jazz singer, Great American Songbook"
+ },
+ "CRAB": {
+  "genres": [],
+  "source": "",
+  "note": "Could not identify; Last.fm match unconfirmed and opendate page blocked"
+ },
+ "The Royal Room": {
+  "genres": [],
+  "source": "https://theroyalroomseattle.com/event/the-royal-room-a-15th-anniversary-celebration/",
+  "note": "Venue anniversary celebration, not an act"
+ },
+ "EgoPump": {
+  "genres": [],
+  "source": "",
+  "note": "Could not identify; dice page blocked, no search hits"
+ },
+ "Power Strip": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://kexp.org/read/2024/6/28/throwaway-style-power-strip-feature/",
+  "note": "Olympia/Seattle DIY, improvised experimental, ambient guitar, slowcore. Support act on 'Hidden Track x Drongo: Mx'ed Nuts' bill"
+ },
+ "Last Minute Maybes": {
+  "genres": [],
+  "source": "",
+  "note": "Benefit show (Ballard Solidarity)"
+ },
+ "Dead Poet Society x Honey Revenge": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://metalinjection.net/tour-dates/dead-poet-society-announce-co-headlining-tour-with-honey-revenge",
+  "note": "Co-headline; first-billed Dead Poet Society = alt rock (Last.fm same act). DATE CHECK: tour announcement lists Seattle Showbox Nov 22; Dec 16 appears only on resale sites, possibly rescheduled"
+ },
+ "Tracey Nelson": {
+  "genres": [],
+  "source": "https://app.discotech.me/events/38297593-tracey-nelson-at-songbyrd",
+  "note": "Last.fm matched the wrong act (blues singer Tracy Nelson). Real act is NY singer-songwriter Austin Knoll (ex-Hotline TNT, MJ Lenderman co-produced, K Records/Perennial); no explicit genre found"
+ },
+ "Cascadia Big Band Christmas Show": {
+  "genres": [],
+  "source": "",
+  "note": "Holiday program"
+ },
+ "Mikey Flores": {
+  "genres": [],
+  "source": "https://do206.com/events/2026/12/16/mikey-flores-the-prince-on-kataniica-carl-christensen-tickets",
+  "note": "No genre/description on listing; could not identify"
+ },
+ "Loose Wing": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://fanaticpromotion.blogspot.com/2019/02/seattle-based-loose-wing-features-vet.html",
+  "note": "Seattle band, 'Neko Case or PJ Harvey-fronted R.E.M.'"
+ },
+ "Mitch and his Merry Melody Makers": {
+  "genres": [],
+  "source": "",
+  "note": "'A Holiday Spectacular' holiday program; Last.fm matched a different reggae act"
+ },
+ "Cascadia Winter Solstice Weekend": {
+  "genres": [],
+  "source": "",
+  "note": "Multi-act weekender/festival"
+ },
+ "Esebree": {
+  "genres": [],
+  "source": "",
+  "note": "Could not identify; Barboza page blocked, no usable search hits"
+ },
+ "Rascal Rae": {
+  "genres": [],
+  "source": "",
+  "note": "Could not identify reliably (a Seattle Bandcamp 'Rae' exists but not confirmed as same act)"
+ },
+ "Handel's Messiah": {
+  "genres": [],
+  "source": "",
+  "note": "Orchestral program named after a work"
+ },
+ "Home for the Holidays": {
+  "genres": [],
+  "source": "",
+  "note": "Holiday program (Critical Mass Big Band)"
+ },
+ "BASIC": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://first-avenue.com/performer/basic-chris-forsyth-douglas-mccombs-mikel-patrick-avery",
+  "note": "Chris Forsyth/Douglas McCombs/Mikel Patrick Avery trio: art rock, improv, trance jazz; Dec 2026 West Coast tour. Last.fm psytrance tags are a different act"
+ },
+ "Betsy Olson Band": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://nodepression.com/on-sera-cahoone-betsy-olson-kristen-ward-matt-bishop-and-more-to-love-about-seattles-americana-scene",
+  "note": "Seattle Americana"
+ },
+ "Whiting Tennis": {
+  "genres": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "source": "https://www.drumsandwiresrecordings.com/whiting-tennis",
+  "note": "Seattle; lo-fi folk rock, Neil Young comparisons"
+ },
+ "Cascadia Winter Solstice Weekender": {
+  "genres": [],
+  "source": "",
+  "note": "Multi-act weekender/festival"
+ },
+ "Colonies": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://www.bandsintown.com/fr/e/15790006-colonies-at-barboza",
+  "note": "PNW indie rock/shoegaze band, played Barboza before; matches Last.fm tags. Moderate confidence"
+ },
+ "Rain City Doom Fest 2026": {
+  "genres": [],
+  "source": "",
+  "note": "Festival"
+ },
+ "Junhee": {
+  "genres": [
+   "Hip-hop & R&B"
+  ],
+  "source": "https://first-avenue.com/performer/junhee/",
+  "note": "Korean singer, 'soulful' first US solo tour; Last.fm korean/rnb consistent"
+ },
+ "Crack Sabbath Xmas Show": {
+  "genres": [],
+  "source": "",
+  "note": "Holiday show"
+ },
+ "Mutual Shock": {
+  "genres": [
+   "Electronic",
+   "Indie & Rock"
+  ],
+  "source": "https://chopsuey.com/tm-attraction/mutual-shock/",
+  "note": "Seattle solo project (Dan Powers): post-punk, synthpop, synthwave, cold wave"
+ },
+ "King Youngblood": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://atwoodmagazine.com/?p=166392",
+  "note": "Seattle '90s-style alt-rock. Note: billed within KISW 3rd Annual Anti X-Mas Party package; drop if treating as holiday package"
+ },
+ "Garage Punk X-Mas Party": {
+  "genres": [],
+  "source": "",
+  "note": "Holiday multi-act party"
+ },
+ "Storm Boy": {
+  "genres": [],
+  "source": "https://stormboyoly.bandcamp.com/community",
+  "note": "No genre stated and origin not confirmed"
+ },
+ "24th Annual Holiday Hootenanny and Sing-A-Long, Night 2 (5pm)": {
+  "genres": [],
+  "source": "",
+  "note": "Holiday sing-along"
+ },
+ "Rain City Doom Fest 2026, Day 2": {
+  "genres": [],
+  "source": "",
+  "note": "Festival"
+ },
+ "Baby Jane": {
+  "genres": [],
+  "source": "https://seatgeek.com/baby-jane-tickets/seattle",
+  "note": "Same-name risk; could not confirm which Baby Jane"
+ },
+ "Adipocere": {
+  "genres": [],
+  "source": "",
+  "note": "Last.fm matched a Japanese noise act; Seattle act not identified"
+ },
+ "The Big Dark": {
+  "genres": [],
+  "source": "",
+  "note": "Winter solstice celebration, multi-act"
+ },
+ "24th Annual Holiday Hootenanny and Sing-A-Long, Night 2 (8pm)": {
+  "genres": [],
+  "source": "",
+  "note": "Holiday sing-along"
+ },
+ "DVD Bonus": {
+  "genres": [],
+  "source": "",
+  "note": "Could not identify"
+ },
+ "The Sons of Rainier": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "Last.fm tags country/folk/americana; Tractor Tavern",
+  "note": "Unsure: Seattle-specific name and Americana venue fit, but not independently confirmed (search budget ran out)"
+ },
+ "Two Guys (Crawdad Sniper & Chez)": {
+  "genres": [],
+  "source": "",
+  "note": "'Spy Dub tour' at Substation; Last.fm math-rock match unconfirmed; could not identify"
+ },
+ "Almost November": {
+  "genres": [],
+  "source": "https://app.discotech.me/events/38324755-almost-november-world-record-more-at-the-black-lodge",
+  "note": "Listing gives no genre; not identified"
+ },
+ "Couch Dog": {
+  "genres": [],
+  "source": "",
+  "note": "Same-name risk; not confirmed"
+ },
+ "DLR": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "Last.fm: drum and bass/neurofunk, British (19.9k)",
+  "note": "Unsure: likely the Bristol DnB producer at bass-music venue Substation, but event page blocked; verify"
+ },
+ "Magenta Wave": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://high-noon.com/event/magenta-wave/",
+  "note": "Seattle rock band (from Bellingham)"
+ },
+ "Fresh Ears": {
+  "genres": [],
+  "source": "https://theroyalroomseattle.com/event/fresh-ears-featuring-the-nate-wuethrich-quartet/",
+  "note": "Series/showcase name; featured Nate Wuethrich Quartet is jazz/neo-soul if relisted under its own name"
+ },
+ "Origami Ghosts": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "Last.fm tags folk/antifolk/seattle",
+  "note": "Seattle tag supports same act; moderate confidence"
+ },
+ "Pigpen & The Royal We": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://theroyalroomseattle.com/event/pigpen-the-royal-we-2/",
+  "note": "Wayne Horvitz's Seattle rock/jazz/improv band; Last.fm avant-garde jazz same act"
+ },
+ "Boydream": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://www.elcorazonseattle.com/shows/boydream-26-dec",
+  "note": "Seattle emo rock / dreamgaze"
+ },
+ "Nora O'Connor & Kelly Hogan": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "Last.fm tags chicago/country",
+  "note": "Chicago alt-country singers; Last.fm chicago tag confirms same act"
+ },
+ "Shitwolf": {
+  "genres": [],
+  "source": "https://www.songkick.com/concerts/43492144-shitwolf-at-burlington-bar",
+  "note": "No genre info; not identified"
+ },
+ "Chicago Gay Men's Chorus": {
+  "genres": [],
+  "source": "",
+  "note": "Chorus December concert, likely holiday program; Ticketmaster page blocked"
+ },
+ "Lukas Sternath": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://chicagosymphony.org/performances/26-27/piano-recital/lukas-sternath/",
+  "note": "CSO piano recital series, classical soloist"
+ },
+ "Raviv": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted)"
+ },
+ "Club 1BD": {
+  "genres": [],
+  "source": "event_url is for 'DJ TBD aka Bra Coley' at Concord",
+  "note": "event URL does not match billed name; DJ night; cannot identify"
+ },
+ "Budget Cuts": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted); etix page fetch blocked"
+ },
+ "Gaudete Brass": {
+  "genres": [],
+  "source": "https://www.heynonny.com/shows/gaudete-brass-holiday-show-06-dec",
+  "note": "holiday show"
+ },
+ "LAPêCHE & Endearments": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "Last.fm LAPêCHE (6,977 listeners) tags indie pop/indie rock",
+  "note": "co-bill, first act used; distinctive name so Last.fm match likely but not independently confirmed"
+ },
+ "Scurvy Jazzby": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted); Hideout page fetch blocked"
+ },
+ "Marital Bed": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://www.hideoutchicago.com/shows/marital-bed-crisis-actress-godstar-megamax-23-jan (Chicago no wave five-piece)"
+ },
+ "Hidanny!!": {
+  "genres": [],
+  "source": "https://www.livenation.com/artist/K8vZpZAdIaJk/hidanny-events lists only 'Alternative'",
+  "note": "no bio found; unsure"
+ },
+ "Austin Wulliman": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://www.dalniente.com/austin-wulliman (JACK Quartet violinist, contemporary classical); Frequency Series bill"
+ },
+ "Matt Fuller": {
+  "genres": [],
+  "source": "Buddy Guy's Legends booking only",
+  "note": "probably Funk & Blues by venue, but no artist evidence found"
+ },
+ "103.5 KISS FM's Jingle Ball": {
+  "genres": [],
+  "source": "Ticketmaster event",
+  "note": "multi-act radio holiday package"
+ },
+ "Fantombs": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted); Hideout page fetch blocked"
+ },
+ "Stems on Blondie": {
+  "genres": [],
+  "source": "https://lh-st.com/shows/12-07-2026-high-five/",
+  "note": "High Five $5 local showcase series; no genre stated"
+ },
+ "Answering Machines": {
+  "genres": [],
+  "source": "none",
+  "note": "could not confirm which act (several same-name bands); free Monday at Empty Bottle"
+ },
+ "Chris Simpson (of Mineral)": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "Billing ties him to Mineral, the emo/indie rock band he fronts",
+  "note": "solo set likely acoustic; Indie & Rock still fits"
+ },
+ "DC & The Love": {
+  "genres": [],
+  "source": "https://do312.com/events/2026/12/8/dc-the-love-tickets",
+  "note": "Dennis Carroll: 'mosaic of jazz, rock, folk, and blues'; listing tags gospel/R&B; Last.fm match is a different act. Too mixed to call"
+ },
+ "Elaine Dame": {
+  "genres": [],
+  "source": "https://www.ticketweb.com/event/elaine-dame-cool-yule-space-tickets/14369864",
+  "note": "holiday program ('Cool Yule')"
+ },
+ "Wayne Messmer": {
+  "genres": [],
+  "source": "https://www.heynonny.com/shows/wayne-messmer-christmas-show-08-dec",
+  "note": "Christmas show"
+ },
+ "Camila Fernández": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Last.fm Camila Fernández (latin pop); Mexican ranchera/regional singer",
+  "note": "North Shore Center page fetch blocked; identity from distinctive name, not page-confirmed"
+ },
+ "Xyta": {
+  "genres": [],
+  "source": "https://lh-st.com/shows/12-08-2026-high-five/",
+  "note": "High Five local showcase; no genre stated"
+ },
+ "Rad Payoff": {
+  "genres": [
+   "Indie & Rock",
+   "Punk & Metal"
+  ],
+  "source": "https://first-avenue.com/performer/rad-payoff (Chicago quartet, 'no-frills indie punk')"
+ },
+ "Genre Is Death": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://intheredrecords.com/collections/genre-is-death (NYC experimental noise rock, In the Red); matches Last.fm noise/no wave tags"
+ },
+ "Winefred RT": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted); Hideout page fetch blocked"
+ },
+ "Mousiki Parea": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://www.oldtownschool.org/concerts/2026/12-09-2026-wmw-mousiki-parea (Old Town School World Music Wednesday slug 'wmw')",
+  "note": "page fetch blocked; Greek-named ensemble in world-music series; moderately confident"
+ },
+ "SistaStrings": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://www.wmot.org/roots-radio-news/2022-08-08/sistastrings-brings-classical-vibes-to-americana-stages (Milwaukee Americana/roots string duo)"
+ },
+ "Winters Wonderland": {
+  "genres": [],
+  "source": "https://www.hideoutchicago.com/shows/winters-wonderland-09-dec",
+  "note": "holiday-themed program"
+ },
+ "Shoreline Frenzy": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted)"
+ },
+ "Emma Who?": {
+  "genres": [],
+  "source": "Last.fm Emma Who? tags indie pop/art pop",
+  "note": "same-act match not confirmed; likely Pop/Indie & Rock if verified"
+ },
+ "Indoorsmen": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://indoorsmenband.bandcamp.com (Chicago post-punk / 90s-00s indie rock)"
+ },
+ "Black Cat Heart Attack": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://blackcatheartattack.bandcamp.com/album/static-panic (Chicago; garage rock/garage punk/indie rock tags)"
+ },
+ "Gorilla Glue & Lil Nakur": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted)"
+ },
+ "Nifty": {
+  "genres": [],
+  "source": "Last.fm Nifty tags west coast hip hop",
+  "note": "same-act not confirmed (West Coast rapper at GMan Tavern doubtful); etix fetch blocked"
+ },
+ "Andrew Sa's Lonesome Holiday": {
+  "genres": [],
+  "source": "https://www.hideoutchicago.com/shows/andrew-sa-s-lonesome-holiday-10-dec",
+  "note": "holiday program"
+ },
+ "Corey Wilkes Quartet": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Jazz Showcase booking; Corey Wilkes is a Chicago jazz trumpeter (AACM)"
+ },
+ "Justice Hill": {
+  "genres": [],
+  "source": "https://lh-st.com/shows/12-10-2026-justice-hill/",
+  "note": "local act, page gives no genre or bio"
+ },
+ "Kent Burnside": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "Buddy Guy's Legends booking; Kent Burnside is a hill-country blues guitarist (R.L. Burnside's grandson)",
+  "note": "etix page blocked; identity from known artist + venue"
+ },
+ "Che": {
+  "genres": [],
+  "source": "event_url points to a CSO 'Postcard from Vienna' page",
+  "note": "URL mismatch and same-name risk; cannot identify"
+ },
+ "SabioCanto": {
+  "genres": [],
+  "source": "Pachanka Music & Culture presents (ticket title)",
+  "note": "likely Latin, but no artist evidence found"
+ },
+ "Nequient and Embittered": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://www.invisibleoranges.com/?p=52114 (Chicago hardcore/metalcore)"
+ },
+ "Pretoria": {
+  "genres": [],
+  "source": "none",
+  "note": "same-name risk; Last.fm match unconfirmed"
+ },
+ "Honey Revenge & Dead Poet Society": {
+  "genres": [
+   "Indie & Rock",
+   "Pop"
+  ],
+  "source": "Last.fm Honey Revenge (160k listeners; pop punk/pop rock); 'Honey Revenge x Dead Poet' tour title matches",
+  "note": "first-billed act used; could arguably be Punk & Metal (pop punk)"
+ },
+ "Bitter Thoughts": {
+  "genres": [],
+  "source": "https://do312.com/events/2026/12/11/casa-cafe-benefit-show-bitter-thoughts-sin-surfir-owe-you-pain-peace-of-mind-invasive-sentenced-2-life-tickets",
+  "note": "benefit show"
+ },
+ "Parlor Greens": {
+  "genres": [
+   "Funk & Blues",
+   "Jazz, World & Classical"
+  ],
+  "source": "Last.fm Parlor Greens (14.8k; soul-jazz/funk organ trio)",
+  "note": "distinctive name; touring act at Garcia's"
+ },
+ "Henhouse Prowlers": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "Last.fm Henhouse Prowlers (bluegrass); Chicago bluegrass band at Lincoln Hall"
+ },
+ "Anthony Bruno": {
+  "genres": [],
+  "source": "https://www.heynonny.com/shows/anthony-bruno-christmas-spectacular-11-dec",
+  "note": "Christmas show"
+ },
+ "Funkadesi": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Last.fm Funkadesi (world, chicago, fusion); 30th anniversary concert of Chicago world-fusion band"
+ },
+ "Ben Lewis Trio": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://www.tickettailor.com/events/studio5performingartscenter/2483522 (improvised jazz piano trio)"
+ },
+ "Grandma's Cottage": {
+  "genres": [],
+  "source": "https://wl.seetickets.us/event/mythmas-an-evening-of-yuletide-fantasy-synth/705205",
+  "note": "'Mythmas' themed multi-act holiday evening"
+ },
+ "Marty Mercer": {
+  "genres": [],
+  "source": "Buddy Guy's Legends booking only",
+  "note": "probably Funk & Blues by venue, no artist evidence found"
+ },
+ "Karl Kirkpatrick": {
+  "genres": [],
+  "source": "none",
+  "note": "could not identify reliably (web search returned no usable evidence; search budget exhausted); etix page blocked"
+ },
+ "Fareed Haque Trio": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Green Mill jazz club calendar (greenmilljazz.com/calendar); Fareed Haque is a jazz guitarist",
+  "note": ""
+ },
+ "The Band Feel": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://first-avenue.com/performer/the-band-feel/ (rock band, Red Light Management); Last.fm rock tags match",
+  "note": ""
+ },
+ "Littlebirds": {
+  "genres": [],
+  "source": "Event is 'A Honky Tonk Christmas: Bent Birds 6th Annual Xmas Jamboree'",
+  "note": "holiday jamboree/showcase; Littlebirds is a Chicago Americana band (bandsintown) but the bill is a holiday program"
+ },
+ "Hollyy": {
+  "genres": [
+   "Indie & Rock",
+   "Funk & Blues"
+  ],
+  "source": "https://www.dailyherald.com/20210219/entertainment/elgin-born-hollyy-takes-a-modern-approach-to-a-classic-genre/ (retro soul, blues, rock'n'roll); themusicboxmedia 'retro-rock'",
+  "note": "their own annual Hollyy-Days headline show"
+ },
+ "The Front Desk": {
+  "genres": [
+   "Funk & Blues",
+   "Indie & Rock"
+  ],
+  "source": "https://martyrslive.com/front-desk (funk, soul, rock, jazz fusion; Dec 11 at Martyrs')",
+  "note": "plays originals plus tributes"
+ },
+ "Filth": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "Last.fm deathcore/grindcore tags; https://www.jambase.com/band/filth shows a Dec 2026 Midwest run (Cudahy WI Dec 14) with deathcore similar acts",
+  "note": "same-name risk not fully cleared; event page blocked"
+ },
+ "Richard Finger": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "Last.fm dubstep/bass/edm tags; Concord Music Hall EDM booking",
+  "note": ""
+ },
+ "Bolo the DJ": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "Last.fm house/tech house tags; Ramova DJ booking",
+  "note": ""
+ },
+ "Mellow Honey": {
+  "genres": [],
+  "source": "Only found a Penn State student alt-rock band (onwardstate.com); could not confirm it is the act at The Burlington",
+  "note": "unidentified"
+ },
+ "She's Alive": {
+  "genres": [],
+  "source": "Event is the 'Second Shot Toy Drive Show' at Bottom Lounge",
+  "note": "benefit"
+ },
+ "Dxrkknght": {
+  "genres": [
+   "Indie & Rock",
+   "Electronic"
+  ],
+  "source": "https://mesmerized.io/?p=2305 (retrowave/post-punk, Florida); bill is goth night 'Black Christmas II' at Cobra Lounge, consistent",
+  "note": ""
+ },
+ "Songs You Remember": {
+  "genres": [],
+  "source": "https://www.livenation.com/event/vvG1jZ_2BO0dYE/songs-you-remember-eve-6-fastball-blessid-union-of-souls-click-5",
+  "note": "multi-act package tour name (Eve 6, Fastball, Blessid Union of Souls, Click 5)"
+ },
+ "Rectal Hygienics": {
+  "genres": [
+   "Punk & Metal",
+   "Indie & Rock"
+  ],
+  "source": "Last.fm noise rock/sludge/punk tags; Chicago noise rock band, Cobra Lounge punk bill",
+  "note": ""
+ },
+ "Supertaste": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "https://do312.com/events/2026/12/12/supertaste-tickets (listed as Nu Disco, dance pit at Garcia's); Last.fm disco tag",
+  "note": ""
+ },
+ "La Securite": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://earth-agency.com/artist/la-securite/ (Montreal art punk / new wave)",
+  "note": "touring act, matches Hideout booking"
+ },
+ "Pinksqueeze": {
+  "genres": [
+   "Indie & Rock",
+   "Punk & Metal"
+  ],
+  "source": "Last.fm punk/chicago/indie tags; Chicago crowdsurfer coverage (chicagocrowdsurfer.com)",
+  "note": ""
+ },
+ "NÆ": {
+  "genres": [],
+  "source": "Only found a synthpop SoundCloud of unknown origin; could not tie it to the Reggies bill with French Inhaler",
+  "note": "unidentified"
+ },
+ "Late Night Thoughts": {
+  "genres": [],
+  "source": "Last.fm match looks like a different (line-dance/acoustic) act; Chicago act at Subterranean/Schubas not confirmed",
+  "note": "same-name risk, unidentified"
+ },
+ "Jimmy Burns & Soul Message Band": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "Last.fm blues tags; Delmark artist at Buddy Guy's Legends (etix event)",
+  "note": "event is Delmark holiday party but headliner is a real blues artist"
+ },
+ "Imperial Sound": {
+  "genres": [],
+  "source": "https://the-imperial-sound.bandcamp.com/music (Chicago, Pravda Records, 'driving and melodic', no genre named)",
+  "note": "likely rock but not confirmed"
+ },
+ "Immersion": {
+  "genres": [],
+  "source": "Last.fm match is the techno duo; no evidence it is the act at Hungry Brain (jazz room)",
+  "note": "same-name risk, unidentified"
+ },
+ "The Simple Remedy": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://profiles.sonicbids.com/simpleremedy/ (Country Americana, Orland Park IL); plays Bub City",
+  "note": "may be largely a covers band"
+ },
+ "Mika Heggemann, Davyboi, Emilija & Alt8": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "Last.fm trance/electronic tags for first-billed Mika Heggemann; Radius dance club",
+  "note": ""
+ },
+ "Through N Through": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://noecho.net/features/through-n-through-chicago-band (Chicago metallic hardcore)",
+  "note": ""
+ },
+ "Barricade": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "Last.fm hardcore punk tags; Beat Kitchen hardcore booking",
+  "note": "identity not fully confirmed; any candidate is hardcore/metal"
+ },
+ "Nathan Graham and Good Company": {
+  "genres": [
+   "Funk & Blues",
+   "Folk & Country"
+  ],
+  "source": "https://luckybirdmedia.com/nathan-graham (Chicago-based, South Side blues + Southern Americana)",
+  "note": ""
+ },
+ "Sugarman Allstars": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified"
+ },
+ "Marisela": {
+  "genres": [
+   "Pop"
+  ],
+  "source": "https://app.discotech.me/events/38287206-marisela-eterna-tour-usa-2026-at-rosemont-theatre (Eterna Tour); Mexican-American Latin pop/balada singer",
+  "note": "proposed World changed to Pop"
+ },
+ "Midwest Beefcake": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified"
+ },
+ "Wounded Touch": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://idioteq.com/wounded-touch-process-new-fears-and-pressure-in-a-vivid-depiction-of-collapse/ ; woundedtouch.bandcamp.com; Last.fm metalcore tags",
+  "note": ""
+ },
+ "Stay Mad": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified"
+ },
+ "Architects of Beauty": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified"
+ },
+ "Molly Carberry": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified; search budget ran out"
+ },
+ "Greg Beyer & Emma Hospelhorn": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Constellation 'Frequency Series presents' new-music event (seetickets event URL); percussion and flute duo",
+  "note": ""
+ },
+ "Rat Tally": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "Last.fm indie rock tags; Chicago indie rock act at Empty Bottle",
+  "note": ""
+ },
+ "Joshua Abrams/Chris Corsano/Jon Irabagon Trio": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Last.fm free jazz tags for Joshua Abrams; Hungry Brain jazz room",
+  "note": ""
+ },
+ "Fugu Dugu": {
+  "genres": [
+   "Jazz, World & Classical",
+   "Folk & Country"
+  ],
+  "source": "https://events.musicofourdesire.com/artist/fugu-dugu (Chicago gypsy punk, Eastern European folk, klezmer)",
+  "note": "event is 'Slavic Winter Holiday Party' but band headlines"
+ },
+ "Liyahh Maccaveli": {
+  "genres": [],
+  "source": "Event is 'Chicago's Rising Star' at Bookclub",
+  "note": "showcase"
+ },
+ "Abigail Riccards Quintet": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "Jazz Showcase event page (jazzshowcase.com/nowplaying)",
+  "note": "venue-based; search budget ran out before artist bio check"
+ },
+ "Johnny Iguana": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "Event 'Blue Monday: Remembering Barrelhouse Chuck' at SPACE (ticketweb); Johnny Iguana is a Chicago blues pianist (Delmark)",
+  "note": "tribute-night framing; from prior knowledge, not re-verified"
+ },
+ "Gutter Punk": {
+  "genres": [],
+  "source": "https://readdork.com/artists/gutter-punk (Ben Macklin, no genre given)",
+  "note": "unidentified genre"
+ },
+ "Classical Blast": {
+  "genres": [],
+  "source": "Event 'Classical Blast: Dark Side of the Yule' at Hey Nonny",
+  "note": "holiday program"
+ },
+ "Anne Heaton": {
+  "genres": [],
+  "source": "https://en.wikipedia.org/wiki/Anne_Heaton_(folk_singer) ; event is 'Songs to Light a Winter's Night', a seasonal multi-songwriter program",
+  "note": "borderline: if kept, Folk & Country"
+ },
+ "me+you": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified"
+ },
+ "Chicago Symphony Orchestra Brass": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://chicagosymphony.org/performances/26-27/featured/chicago-symphony-orchestra-brass/",
+  "note": "named classical ensemble; may be a holiday brass program, not verified"
+ },
+ "Jarrod Walker": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://liveforlivemusic.com/news/billy-strings-mandolinist-jarrod-walker-sits-in-at-japans-most-famous-bluegrass-bar/ (Billy Strings' mandolinist); Last.fm bluegrass tags",
+  "note": ""
+ },
+ "Ego Doppler": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified"
+ },
+ "Niles Metropolitan Chorus & Musica Lumina Orchestra": {
+  "genres": [],
+  "source": "Event presents Handel's Messiah (etix)",
+  "note": "orchestral/holiday program named after a work"
+ },
+ "Aval Stanley Zaucha Organ Trio": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "FitzGerald's 'Jazz in the Sidebar' event (ticketweb)",
+  "note": ""
+ },
+ "Noble Bautista": {
+  "genres": [],
+  "source": "No source found",
+  "note": "unidentified"
+ },
+ "Leroy From The North": {
+  "genres": [
+   "Indie & Rock",
+   "Funk & Blues"
+  ],
+  "source": "https://glidemagazine.com/289574/song-premiere-leroy-from-the-north-carries-70s-blues-rock-swagger-on-youngblood/",
+  "note": "70s blues-rock; tour match to SPACE not directly confirmed"
+ },
+ "Joel Paterson": {
+  "genres": [
+   "Funk & Blues",
+   "Folk & Country"
+  ],
+  "source": "https://www.joelpaterson.com/bio-and-photos",
+  "note": "bio: jazz, blues, rockabilly, country, western swing; this date is his solo Christmas show"
+ },
+ "John Cicora and the Nootka Sound": {
+  "genres": [],
+  "source": "searches found nothing",
+  "note": "unidentified"
+ },
+ "Oyeme": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://wcrx.colum.edu/sessions/2023/9/17/oyeme",
+  "note": "Chicago folk/folktronica act (WCRX session); Last.fm 'uk' tag is likely a different act"
+ },
+ "Emily Cavanagh": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://lh-st.com/shows/12-17-2026-emily-cavanagh/",
+  "note": "venue page: throwback 1930s-50s sound with folk and pop"
+ },
+ "Funky Mojo Daddy Blues Band": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "https://iowastatedaily.com/20414/limelight/chicagoland-blue-rock-group-funky-mojo-daddy-coming-to-m-shop",
+  "note": "Chicagoland blues-rock; Kingston Mines"
+ },
+ "No Info": {
+  "genres": [],
+  "source": "placeholder listing",
+  "note": "not an identifiable act"
+ },
+ "Dogs in a Pile": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://njmonthly.com/articles/arts-entertainment/jersey-shore-jam-band-dogs-in-a-pile-is-making-waves-nationwide-but-theyll-never-forget-their-roots/",
+  "note": "jam band"
+ },
+ "Nick Harris": {
+  "genres": [],
+  "source": "Last.fm 'house' tag unconfirmed; GMan Tavern page not reachable",
+  "note": "same-name ambiguity"
+ },
+ "Tim Warfield's Jazzy Christmas": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://en.wikipedia.com/wiki/Tim_Warfield",
+  "note": "jazz saxophonist's annual holiday show at Jazz Showcase; drop if artist-led holiday shows count as holiday programs"
+ },
+ "Midwest Blender Company": {
+  "genres": [],
+  "source": "searches found nothing",
+  "note": "unidentified"
+ },
+ "Lowlayers": {
+  "genres": [],
+  "source": "searches found nothing",
+  "note": "unidentified"
+ },
+ "The Motions": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://martyrslive.com/motions",
+  "note": "Chicago stripped-down rock band; Last.fm 60s mod tags are a different act"
+ },
+ "Dave Specter's Cool Azul Organ Trio": {
+  "genres": [
+   "Funk & Blues",
+   "Jazz, World & Classical"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Dave_Specter",
+  "note": "Chicago blues guitarist; organ-trio jazz/blues project"
+ },
+ "Zoe Markle, Nolan Ehlers & Friends": {
+  "genres": [],
+  "source": "event title 'present Bearings'",
+  "note": "'& Friends' showcase-style bill; leave out"
+ },
+ "Mandalyn & The Hunters": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "https://shepherdexpress.com/granville-blues-fest/mandalyn-and-the-hunters/",
+  "note": "blues fest act; Buddy Guy's"
+ },
+ "Pudding, future nest, and Rose Hip": {
+  "genres": [],
+  "source": "https://www.koobit.com/pudding-future-nest-celebrity-dui-rose-hip-e271530",
+  "note": "bill billed as 'a night of house'; Pudding itself unidentified, Last.fm tags mixed"
+ },
+ "Devon Kay & The Solutions": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Devon_Kay_%26_The_Solutions",
+  "note": "Chicago ska-punk"
+ },
+ "Joe Gorka": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://www.passim.org/artists/joe-gorka/",
+  "note": "Chicago singer-songwriter, Falcon Ridge Folk emerging artist"
+ },
+ "Milou Moon": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://miloumoon-epk.carrd.co/",
+  "note": "dream psych; EPK lists Color Club Chicago Dec 18"
+ },
+ "The Redmonds": {
+  "genres": [],
+  "source": "only a party-band listing found",
+  "note": "unidentified; holiday show"
+ },
+ "Jo Ann Daugherty Jazz Trio": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://www.allaboutjazz.com/musicians/jo-ann-daugherty",
+  "note": "Chicago jazz pianist"
+ },
+ "On the Lash": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://www.concertmonkey.be/news/lash-independent-celtic-band-out-michigan",
+  "note": "Michigan Celtic band; event is 'A Celtic Christmas featuring On the Lash' - drop if treated as holiday program"
+ },
+ "DJ Meredith Marks": {
+  "genres": [],
+  "source": "no info found",
+  "note": "DJ set, unidentified"
+ },
+ "The Chicago Cellar Boys": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://syncopatedtimes.com/the-chicago-cellar-boys-busy-til-eleven/",
+  "note": "1920s hot jazz band"
+ },
+ "Young Reil": {
+  "genres": [],
+  "source": "searches found nothing",
+  "note": "unidentified (Buddy Guy's venue alone not enough)"
+ },
+ "Background Character": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://www.musicmetricsvault.com/artists/background-character/0WLlizkRCN1xKBvb3OkFuS",
+  "note": "Chicago math-indie rock band"
+ },
+ "Matt Wilson's Christmas Tree-O": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://www.wbgo.org/post/matt-wilson-talks-about-making-spirits-bright-eve-tour-his-christmas-tree-o",
+  "note": "jazz drummer's holiday trio at Green Mill; drop if treated as holiday program"
+ },
+ "Arkose": {
+  "genres": [
+   "Hip-hop & R&B"
+  ],
+  "source": "https://themostradicalist.com/article-page/arkose",
+  "note": "UNSURE: Atlanta duo blending hip-hop, jazz, R&B, rock; Schubas date not matched to this act"
+ },
+ "Green Room Rockers": {
+  "genres": [
+   "Jazz, World & Classical",
+   "Hip-hop & R&B"
+  ],
+  "source": "https://musicalfamilytree.com/bands/green_room_rockers",
+  "note": "reggae, rocksteady, ska and soul; Logan Square/Lafayette IN"
+ },
+ "The Renaissance Orchestra": {
+  "genres": [
+   "Hip-hop & R&B",
+   "Jazz, World & Classical"
+  ],
+  "source": "https://app.discotech.me/events/38135380-the-renaissance-orchestra-at-ramova-theater",
+  "note": "Chicago orchestra blending R&B, hip-hop, soul and jazz"
+ },
+ "The Sidepieces": {
+  "genres": [],
+  "source": "only a ticket-site category found",
+  "note": "unidentified"
+ },
+ "Dare": {
+  "genres": [],
+  "source": "input note",
+  "note": "Radius party, not an artist; Last.fm match is the UK AOR band"
+ },
+ "La Armada": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://en.wikipedia.org/wiki/La_Armada",
+  "note": "Dominican-born hardcore band based in Chicago"
+ },
+ "Bootleggers": {
+  "genres": [],
+  "source": "https://newsidequest.com/chicago/events/bootleggers",
+  "note": "country cover band; leave out (no original songs)"
+ },
+ "The Repent": {
+  "genres": [],
+  "source": "https://trurockrevival.com/the-band-repent",
+  "note": "only match is a Casper WY thrash band; Empty Bottle bill not confirmed"
+ },
+ "The Dog & Everything": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Dog_and_Everything",
+  "note": "Chicago rock band; event is 'A Very 2003 Holiday Show'"
+ },
+ "The Ashe Brothers": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://napervillemagazine.com/ashe-brothers/",
+  "note": "Naperville-born classic/psychedelic rock duo"
+ },
+ "Dave Rudolf": {
+  "genres": [],
+  "source": "https://www.theatreinchicago.com/dave-rudolfs-completely-cracked-christmas/9563/",
+  "note": "comedy Christmas show - holiday program"
+ },
+ "Ratboys": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "event title: 93XRT Winter Jam presents Ratboys; Chicago indie rock band (Last.fm indie rock tags match)",
+  "note": ""
+ },
+ "The Handsome Devilz": {
+  "genres": [],
+  "source": "not researched (search budget exhausted)",
+  "note": "unidentified"
+ },
+ "Brendan Bayliss and a Few of His Friends": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "Umphrey's McGee frontman (Chicago jam/prog rock); not re-verified by search",
+  "note": "UNSURE: search budget ran out before checking this bill"
+ },
+ "Superkick": {
+  "genres": [],
+  "source": "not researched (search budget exhausted)",
+  "note": "event slug 'super-show' suggests multi-act; unidentified"
+ },
+ "Mindfully Blind": {
+  "genres": [],
+  "source": "not researched (search budget exhausted)",
+  "note": "unidentified"
+ },
+ "Chicago Blues Allstars": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "act name plus Buddy Guy's Legends (blues club) etix listing",
+  "note": "house blues band; not separately verified"
+ },
+ "Buddy Damen & The Last Call": {
+  "genres": [],
+  "source": "not researched (search budget exhausted)",
+  "note": "unidentified"
+ },
+ "Thought Process": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "Last.fm 'electronic' tags + Outset (Chicago dance club) hive.co listing",
+  "note": "UNSURE: same-act match not confirmed"
+ },
+ "Action/Adventure": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "Chicago pop-punk band (Pure Noise Records); not re-verified by search",
+  "note": "UNSURE on source; Last.fm lookup was for 'Action', a different act"
+ },
+ "Joel Paterson Hi-Fi Christmas": {
+  "genres": [
+   "Funk & Blues",
+   "Folk & Country"
+  ],
+  "source": "https://www.joelpaterson.com/bio-and-photos",
+  "note": "Joel Paterson's holiday show at SPACE; drop if treated as holiday program"
+ },
+ "The Hissy Kits": {
+  "genres": [],
+  "source": "not researched (search budget exhausted)",
+  "note": "unidentified"
+ },
+ "Mariachi Herencia De México": {
+  "genres": [],
+  "source": "event_url slug 'a-mariachi-christmas'",
+  "note": "holiday program"
+ },
+ "Midnight Blue": {
+  "genres": [],
+  "source": "https://app.discotech.me/events/38307523-midnight-blue-at-subterranean (no genre given)",
+  "note": "could not identify act; Last.fm match unverified"
+ },
+ "Mike Dangeroux": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "Venue: Buddy Guy's Legends (all-blues club); no artist page found",
+  "note": "LOW confidence - venue-only evidence"
+ },
+ "Kacie Brown & The Vision": {
+  "genres": [
+   "Hip-hop & R&B",
+   "Pop"
+  ],
+  "source": "https://wcrx.colum.edu/sessions/2024/11/10/kacie-brown-and-the-vision (Chicago 'neo-soul/pop collaborative')",
+  "note": "Last.fm matched Kaci Brown (wrong act); ignored"
+ },
+ "Drake & Zerang": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://downbeat.com/news/detail/drum-duo-launches-first-of-3-predawn-concerts (Hamid Drake & Michael Zerang solstice percussion concerts)",
+  "note": "Last.fm Drake match wrong"
+ },
+ "Ouray": {
+  "genres": [],
+  "source": "no reliable info found",
+  "note": "unidentified"
+ },
+ "Pat McCurdy": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "Wikipedia/Last.fm: Wisconsin comedic singer-songwriter (folk, singer-songwriter tags)",
+  "note": "medium confidence; comedy songs, solo acoustic"
+ },
+ "MIRIAH": {
+  "genres": [
+   "Hip-hop & R&B",
+   "Funk & Blues"
+  ],
+  "source": "https://thesedaysmag.com/articles/2025/6/29/miriah-timing-meets-talent (South Side Chicago singer; 'blues-centered', R&B/gospel/rap influences)",
+  "note": "medium confidence"
+ },
+ "Bursting": {
+  "genres": [
+   "Punk & Metal",
+   "Indie & Rock"
+  ],
+  "source": "https://www.strangeworldrecords.com.au/products/bursting-s-t-lp (Chicago post-hardcore, members of Stress Positions/Thou/Coliseum)"
+ },
+ "Cabeza De Chivo": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://southsideweekly.com/cabeza-de-chivos-emblematic-sound-pulls-from-chicagos-diversity/ (Chicago tropical-psych/cumbia)"
+ },
+ "Drake & Zerang & Guests": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://downbeat.com/news/detail/drum-duo-launches-first-of-3-predawn-concerts",
+  "note": "Hamid Drake & Michael Zerang"
+ },
+ "Sean": {
+  "genres": [],
+  "source": "no reliable info found",
+  "note": "Last.fm tags are a mix of unrelated acts"
+ },
+ "Gerald McClendon": {
+  "genres": [],
+  "source": "event_url: 'Motown Holiday Dance Party'",
+  "note": "holiday program"
+ },
+ "Joe Policastro & Friends": {
+  "genres": [
+   "Jazz, World & Classical"
+  ],
+  "source": "https://joepolicastrotrio.bandcamp.com (Chicago jazz bassist)"
+ },
+ "Dee Alexander Christmas Celebration": {
+  "genres": [],
+  "source": "Jazz Showcase listing",
+  "note": "holiday program (Dee Alexander is jazz if ever included)"
+ },
+ "Rolled Oats": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://happeningnext.com/event/rolled-oats-eid1ef0ku5tjmqr (Chicago band, 'acoustic at its core', Jack Johnson/Hiss Golden Messenger influences)",
+  "note": "medium confidence"
+ },
+ "Avantist": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://killthemusic.net/blog/unsigned-spotlight-avantist (Chicago post-rock)"
+ },
+ "Peter Cunningham and the Bread and Butter Band": {
+  "genres": [
+   "Indie & Rock",
+   "Funk & Blues"
+  ],
+  "source": "https://petercunningham.bandcamp.com/album/flood (Chicago songwriter; tags blues, songwriter rock, jazz rock)",
+  "note": "Bandcamp doesn't name the band; same Chicago artist"
+ },
+ "Armored Assault": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://metalmusicarchives.com/artist/armored-assault (Niles IL thrash/metalcore)"
+ },
+ "Hello Dave": {
+  "genres": [
+   "Indie & Rock",
+   "Folk & Country"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Hello_Dave (Chicago roots rock / 'Chicago Twang')"
+ },
+ "Dadderall": {
+  "genres": [],
+  "source": "no reliable info found",
+  "note": "unidentified"
+ },
+ "Ike Reilly": {
+  "genres": [
+   "Indie & Rock"
+  ],
+  "source": "https://www.npr.org/2010/08/06/129009938/the-ike-reilly-assassination-in-concert (Libertyville IL rock songwriter)"
+ },
+ "Demetria Taylor": {
+  "genres": [
+   "Funk & Blues"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Demetria_Taylor (Chicago blues singer, Delmark)"
+ },
+ "The Matt Martin Duo (Acoustic)": {
+  "genres": [],
+  "source": "no artist info found",
+  "note": "Carol's Pub is a country bar but venue alone not enough"
+ },
+ "Conrad Taylor": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "https://www.bandsintown.com/e/109086924 (touring hard techno DJ) + Last.fm techno tags",
+  "note": "same-name risk judged low (Concord EDM booking)"
+ },
+ "Joey Ca$h": {
+  "genres": [],
+  "source": "no reliable info found",
+  "note": "unidentified DJ at Outset 'Transitions'"
+ },
+ "The Dread Crew Of Oddwood": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://en.wikipedia.org/wiki/The_Dread_Crew_of_Oddwood (acoustic pirate metal; Decibel/MetalSucks coverage)",
+  "note": "Last.fm says folk; Folk & Country is the alternative"
+ },
+ "Mexican Hockey": {
+  "genres": [],
+  "source": "no reliable info found",
+  "note": "unidentified"
+ },
+ "Wicked Bears": {
+  "genres": [
+   "Punk & Metal"
+  ],
+  "source": "https://www.slugmag.com/music/interviews/localized/wicked-bears/ (SLC pop punk)"
+ },
+ "Lesser Moose": {
+  "genres": [],
+  "source": "no reliable info found",
+  "note": "unidentified"
+ },
+ "Midnight T": {
+  "genres": [
+   "Electronic"
+  ],
+  "source": "https://app.discotech.me/events/38252069-midnight-t-at-the-portal-at-salt-lake-city-concerts-and-events (Midnight Tyrannosaurus, EDM, SLC)"
+ },
+ "Honey Revenge X Dead Poet Society": {
+  "genres": [
+   "Pop",
+   "Indie & Rock"
+  ],
+  "source": "https://metalinjection.net/tour-dates/dead-poet-society-announce-co-headlining-tour-with-honey-revenge + Last.fm pop rock/pop punk",
+  "note": "first-billed Honey Revenge; pop rock/pop-punk"
+ },
+ "Anna Beck": {
+  "genres": [],
+  "source": "https://provomusicmagazine.com/2024/02/14/les-femmes-spotlight-anna-beck/ (Utah artist, no genre named)",
+  "note": "identified but genre unclear"
+ },
+ "Cal Cook": {
+  "genres": [],
+  "source": "no reliable info found",
+  "note": "search budget ran out"
+ },
+ "Balduvian Bears": {
+  "genres": [
+   "Indie & Rock",
+   "Electronic"
+  ],
+  "source": "https://www.terrarelicta.com/publications/news/balduvian-bears-releases-modern-post-punk-anthem-erosion (post-punk/darkwave, darkTunes)",
+  "note": "unique name; tour match not directly confirmed"
+ },
+ "The Last Wild Buffalo": {
+  "genres": [
+   "Folk & Country"
+  ],
+  "source": "https://www.standard.net/lifestyle/2026/jun/06/ramblin-utah-pickers-the-last-wild-buffalo-ignite-new-album-opening-set-at-the-ogden-music-festival/ (Utah bluegrass pickers)"
+ },
+ "Girlfriends": {
+  "genres": [],
+  "source": "not verified",
+  "note": "same-name risk; search budget ran out"
+ },
+ "The Rodeo Boys": {
+  "genres": [],
+  "source": "not verified",
+  "note": "search budget ran out"
+ },
+ "Neumonic": {
+  "genres": [],
+  "source": "not verified",
+  "note": "Last.fm dubstep act likely but unconfirmed; search budget ran out"
+ },
+ "Cutie": {
+  "genres": [],
+  "source": "not verified",
+  "note": "same-name risk; search budget ran out"
+ },
+ "Misdemeanor": {
+  "genres": [],
+  "source": "not verified",
+  "note": "Last.fm match is a Swedish band, unlikely same act"
+ },
+ "Graveyard Violet": {
+  "genres": [],
+  "source": "not verified",
+  "note": "search budget ran out"
+ },
+ "Ganymede": {
+  "genres": [],
+  "source": "not verified",
+  "note": "same-name risk; search budget ran out"
+ },
+ "Head Portals": {
+  "genres": [],
+  "source": "not verified",
+  "note": "Last.fm garage/shoegaze plausible but unconfirmed; search budget ran out"
+ },
+ "The Narcs": {
+  "genres": [],
+  "source": "not verified",
+  "note": "Last.fm match is an 80s NZ band, unlikely same act"
+ },
+ "Mannheim Steamroller Christmas": {
+  "genres": [],
+  "source": "show title",
+  "note": "holiday program"
+ }
+}
