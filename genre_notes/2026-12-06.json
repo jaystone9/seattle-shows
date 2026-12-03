@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-03",
+ "window": "2026-12-06/2026-12-26",
+ "by": "Thursday prep (scheduled task)",
+ "note": "Last.fm's API now returns 'Pro Required' for this key, so tags and listener counts were read from the public last.fm artist and +tags pages (tag order used as weight: 100, 80, 65 ...). genre_tags.py proposals; auto-confirmed only when status ok, the Last.fm act is plainly the billed act, and the bill isn't a same-name risk. The rest wait on the Genre Review page (week 2026-12-06).",
+ "auto_confirmed": {
+  "Miss May I / Born of Osiris": [
+   "Punk & Metal"
+  ],
+  "Born Of Osiris X Miss May I": [
+   "Punk & Metal"
+  ],
+  "Sunday Cruise & Appleseed": [
+   "Indie & Rock"
+  ],
+  "Sunday Cruise X Appleseed": [
+   "Indie & Rock"
+  ],
+  "Dean Johnson & Cat Clyde": [
+   "Folk & Country"
+  ],
+  "MISSIO": [
+   "Indie & Rock",
+   "Electronic"
+  ],
+  "Jkyl & Hyde": [
+   "Electronic"
+  ],
+  "True Loves": [
+   "Funk & Blues",
+   "Hip-hop & R&B"
+  ],
+  "Ayron Jones": [
+   "Indie & Rock"
+  ],
+  "Sister Hazel (Brunch Show)": [
+   "Indie & Rock"
+  ],
+  "King Tuff & Sheer Mag": [
+   "Indie & Rock"
+  ],
+  "Interpol & Modest Mouse": [
+   "Indie & Rock"
+  ],
+  "F5VE": [
+   "Pop"
+  ],
+  "LAZER DIM 700": [
+   "Hip-hop & R&B"
+  ],
+  "moe. (An Intimate Evening)": [
+   "Indie & Rock"
+  ],
+  "The Ides of March": [
+   "Indie & Rock"
+  ],
+  "Liam Kazar & Sima Cunningham": [
+   "Indie & Rock",
+   "Pop"
+  ],
+  "Macabre": [
+   "Punk & Metal"
+  ],
+  "Marquis Hill": [
+   "Jazz, World & Classical"
+  ],
+  "Green Velvet": [
+   "Electronic"
+  ],
+  "HiTech": [
+   "Hip-hop & R&B"
+  ],
+  "Victor Wooten and The Wooten Brothers": [
+   "Jazz, World & Classical"
+  ],
+  "3BallMTY": [
+   "Electronic"
+  ]
+ },
+ "held_for_review": {
+  "Monty": "same-name risk",
+  "Ripe": "Last.fm is a metal act; the touring Ripe is a funk-pop band",
+  "Baby Jane": "same-name risk (left alone before)",
+  "Mitch and his Merry Melody Makers": "Last.fm matched a reggae act 'Mitch'",
+  "Handel's Messiah": "a program, not an act",
+  "DC & The Love": "Last.fm matched AC/DC-tagged 'DC'",
+  "Drake & Zerang": "Last.fm matched Drake (wrong act; Hamid Drake & Michael Zerang)",
+  "Drake & Zerang & Guests": "Last.fm matched Drake (wrong act)",
+  "Kacie Brown & The Vision": "Last.fm matched Kaci Brown",
+  "Dare": "Radius party, not an artist",
+  "Che": "same-name risk",
+  "Pretoria": "same-name risk",
+  "Late Night Thoughts": "same-name risk",
+  "Spike & The Gimme Gimmes": "Last.fm matched 'Spike'",
+  "Filth": "same-name risk",
+  "Dxrkknght": "same-name risk",
+  "Cutie": "same-name risk",
+  "Girlfriends": "same-name risk",
+  "Misdemeanor": "same-name risk",
+  "Couch Dog": "same-name risk",
+  "Marisela": "same-name risk",
+  "Conrad Taylor": "same-name risk",
+  "The National Forest": "same-name risk",
+  "That 1 Guy": "tags don't fit the act (experimental one-man band)",
+  "[IVY], Blossom, Oliverse": "multi-act bill",
+  "Mannheim Steamroller Christmas": "holiday program; tags christmas/new age",
+  "Dead Poet Society x Honey Revenge": "co-bill; Last.fm splits it Pop vs Indie & Rock",
+  "Honey Revenge & Dead Poet Society": "co-bill; Pop vs Indie & Rock",
+  "Honey Revenge X Dead Poet Society": "co-bill; Pop vs Indie & Rock"
+ }
+}
