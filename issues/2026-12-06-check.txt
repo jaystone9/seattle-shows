@@ -1,0 +1,49 @@
+Subject: CHECK before sending: Dec 6–19: Seattle 2 Week Playlist
+
+This is the pre-send check. The beehiiv test of the real issue arrives separately.
+Nothing goes to subscribers until you say OK.
+
+SEND TO
+  beehiiv segment "Seattle readers" only (refresh the segment first). Never All subscribers.
+
+LINKS
+  [  ] Seattle playlist: https://open.spotify.com/playlist/2IiCl3vn63vD5OmMYMpTP8
+  [  ] Frelard playlist: https://open.spotify.com/playlist/3AnhcPXMdLkrdLq6H8dljn
+  [  ] Downtown, Seattle Center & SoDo playlist: https://open.spotify.com/playlist/0xbsjpmynDKDqlGZVfraDr
+  [  ] Pop playlist: https://open.spotify.com/playlist/0LEwAFe9B7AFgH3rWZT609
+  [  ] Indie & Rock playlist: https://open.spotify.com/playlist/3HcRSO057WS9UqZ88zgyWJ
+  [  ] Folk & Country playlist: https://open.spotify.com/playlist/3xp63ElmPkWM1ORiA8Hga9
+  [  ] Electronic playlist: https://open.spotify.com/playlist/2UeMpvFCNOIEtaHC6m5asF
+  [  ] Hip-hop & R&B playlist: https://open.spotify.com/playlist/0cTNVqAXYPGgCzJG1UCbit
+  [  ] Punk & Metal playlist: https://open.spotify.com/playlist/24ApPpkPeQQwxjbBZgTmIo
+  [  ] Funk & Blues playlist: https://open.spotify.com/playlist/35GDqKEz34wFNoVK52R1Zv
+  [  ] Jazz, World & Classical playlist: https://open.spotify.com/playlist/5HNgVRlRYbrDkwZAKIV7vC
+  [  ] Copy-to-other-apps tool: https://www.tunemymusic.com/transfer
+  [  ] Site: https://2weeksoundcheck.com/seattle/
+
+NUMBERS
+  Dates: Dec 6–19
+  Shows on the site in this window: 163
+  Seattle: 358 songs, 123 headliners, 3 per artist
+  Frelard: 291 songs, 99 artists, 3 per artist
+  Downtown, Seattle Center & SoDo: 139 songs, 49 artists, 3 per artist
+  Pop: 3 songs, 1 artists
+  Indie & Rock: 66 songs, 22 artists
+  Folk & Country: 36 songs, 12 artists
+  Electronic: 36 songs, 12 artists
+  Hip-hop & R&B: 12 songs, 4 artists
+  Punk & Metal: 36 songs, 12 artists
+  Funk & Blues: 3 songs, 1 artists
+  Jazz, World & Classical: 3 songs, 1 artists
+  Seattle skipped (not on Spotify or ambiguous): Brass Cheeks, Gauri B, ONEUS, Emo Orchestra, Hanukkah, ICE GOTH V, Merry Jazzmas, Como Qué - Lobby Session & Night Market, 24th Annual Holiday Hootenanny and Sing-A-Long, Night 1, Uncle Daddy & the King Tide, Cofgod, SMooCH 2026, Kill the Keg 5, The Royal Room, Cascadia Big Band Christmas Show, Mitch and his Merry Melody Makers, Cascadia Winter Solstice Weekend, Handel's Messiah, Home for the Holidays, Betsy Olson Band, Cascadia Winter Solstice Weekender, Rain City Doom Fest 2026, Garage Punk X-Mas Party, 24th Annual Holiday Hootenanny and Sing-A-Long, Night 2 (5pm), Rain City Doom Fest 2026, Day 2, 24th Annual Holiday Hootenanny and Sing-A-Long, Night 2 (8pm), Two Guys (Crawdad Sniper & Chez)
+  Frelard skipped (not on Spotify or ambiguous): Brass Cheeks, Cupcake, Smytti, Miya Maya, Three Fingers, Silversmith, D'Vonne Lewis, Andy Coe, Geoff Harper, Wayne Horvitz, ICE GOTH V, Torch, Uncle Daddy & the King Tide, The Mabys, The Divorce, Vic Bondi and His Issues, Geneva, JAMN, Owen Evans Band, Tent8cle T, Yuxie, Larsen Gardens, King Lincoln, Panoramics, Hollow Bodies, Good Grief, Church of Brunch, 4ust Collective, The Hugs, Mitch and his Merry Melody Makers, Buddy Jolly, Melissa Carper, Cascadia Winter Solstice Weekend, David Starfire, Kinski, Betsy Olson Band, Particular Ferns, Cascadia Winter Solstice Weekender, Willdabeast, Vizix, splash, Loveli, Frequenzie, Garage Punk X-Mas Party, Hutchie, Jamie Schwabl B2B Onyx, Atyya, Rob Noble, False Hemlock & Friends, Sam Gelband, Two Guys (Crawdad Sniper & Chez)
+  Downtown, Seattle Center & SoDo skipped (not on Spotify or ambiguous): Gauri B, ONEUS, Devon Again, Emmure, AngelMaker, Frozen Soul, Debbie Winans, The Riverboat Gamblers, Fan Club, LUMINATOR, Sleepy Cat, Nosretep, Demansia, NGHTMRE, Keeb, ATALI B2B HOTSHOTT, SMooCH 2026, Strange Bedfellows, Sugarpea, Maestro, Handel's Messiah, Klo
+
+FLAGS
+  None from the build. Add anything found in the run (failed venues, reports).
+
+SUBJECT AND PREVIEW
+  Dec 6–19: Seattle 2 Week Playlist
+  Three new playlists for the next two weeks: all of Seattle, plus Frelard and Downtown, Seattle Center & SoDo.
+
+Reply OK (or tell Claude in the chat) and it goes to subscribers.
