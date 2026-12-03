@@ -43,10 +43,15 @@ NUMBERS
   North Suburbs skipped (not on Spotify or ambiguous): 103.5 KISS FM's Jingle Ball, Ludacris, Dominic Fike, JVKE, Ben Lewis Trio, Songs You Remember, Gerry Hundt, Billy Flynn, Niles Metropolitan Chorus & Musica Lumina Orchestra, The Flat Cats, Jo Ann Daugherty Jazz Trio, The Chicago Cellar Boys, Fred Thomas, Fran Cosmo
 
 FLAGS
-  None from the build. Add anything found in the run (failed venues, reports).
+  - Beehiiv draft: "Chicago's next two weeks: 276 shows, one playlist" (post 7a9711a6, duplicate of Nov 29, audience Include Chicago readers = 161, All subscribers unchecked). Test sent to hello@ (webmail signed out, not forwarded).
+  - Editor's pick is my placeholder: Wilco, "Jesus, Etc.", Thalia Hall Mon Dec 7 and Tue Dec 8. Swap in your own.
+  - Genre Review (all three cities): https://claude.ai/artifact/A8aMCZEEGqB6HPV7TvjNP9 (week of Dec 6).
+  - Venue refresh: Garcia's, GMan, Ramova, Green Mill, Bookclub, Fitzgerald's, Hideout, Jazz Showcase, Beat Kitchen, Constellation and Carol's were carried over (sites blocked or permission prompts timed out).
+  - Collectors kept, for you to confirm: Martyrs' "Manwolves Presents NYE" Dec 31 (party?); Hungry Brain "Dave Rempis Residency" Thursdays (weekly residency?); Bottom Lounge "Emo Girls vs Rave Girls" Dec 4; Park West Jason Cheny Mar 5 (comedian?).
+  - North Suburbs skipped the Jingle Ball openers Ludacris, Dominic Fike and JVKE (Spotify search returned several same-name artists).
 
-SUBJECT AND PREVIEW
-  Dec 6–19: Chicago 2 Week Playlist
-  Four new playlists for the next two weeks: all of Chicago, plus Wicker Park & Logan Square and West Loop & Pilsen and North Suburbs.
+SUBJECT AND PREVIEW (beehiiv draft)
+  Chicago's next two weeks: 276 shows, one playlist
+  Hear the artists first, then pick a show. Dec 6–19.
 
-Reply OK (or tell Claude in the chat) and it goes to subscribers.
+Nothing goes out until you say "OK, send Chicago" in the Sunday chat. The standing playlists are refreshed first ("finish my Sunday Soundcheck").

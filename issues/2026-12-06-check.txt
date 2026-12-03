@@ -40,10 +40,16 @@ NUMBERS
   Downtown, Seattle Center & SoDo skipped (not on Spotify or ambiguous): Gauri B, ONEUS, Devon Again, Emmure, AngelMaker, Frozen Soul, Debbie Winans, The Riverboat Gamblers, Fan Club, LUMINATOR, Sleepy Cat, Nosretep, Demansia, NGHTMRE, Keeb, ATALI B2B HOTSHOTT, SMooCH 2026, Strange Bedfellows, Sugarpea, Maestro, Handel's Messiah, Klo
 
 FLAGS
-  None from the build. Add anything found in the run (failed venues, reports).
+  - Beehiiv draft: "Seattle's next two weeks: 163 shows, one playlist" (post 570f6b17, a duplicate of Nov 29, audience Include Seattle readers = 260, All subscribers unchecked). Test sent to hello@ (webmail is signed out, so I couldn't forward it).
+  - Editor's pick is my placeholder: Robert Glasper, "Overtown Lights", Nectar Lounge Tue Dec 15. Swap in your own.
+  - Genre playlists are thin (Pop 1 artist, Funk & Blues 1, Jazz 1) because last week's and this week's Genre Review are undecided: https://claude.ai/artifact/A8aMCZEEGqB6HPV7TvjNP9 (week of Dec 6, 296 rows). After you review, the genre plans need recomputing before Sunday's refresh.
+  - Venue refresh: many sites couldn't be re-checked (permission prompts timed out while you were away); Crocodile, Showbox, STG, Substation, WaMu and the Triple Door after Jan 2 were carried over from last week.
+  - Collectors kept, for you to confirm: Tractor Dec 15 Last Minute Maybes and Dec 26 Ayron Jones (listed as benefits); Sunset Throwaway Style Showcase Dec 8; Conor Byrne Gigs4U Showcase Dec 20.
+  - Previews: "Mozart's Requiem with Xian" (Benaroya) plays the producer Xian, the wrong act.
+  - Reports inbox not checked: hello@ webmail signed out. No reader reports reached Gmail.
 
-SUBJECT AND PREVIEW
-  Dec 6–19: Seattle 2 Week Playlist
-  Three new playlists for the next two weeks: all of Seattle, plus Frelard and Downtown, Seattle Center & SoDo.
+SUBJECT AND PREVIEW (beehiiv draft)
+  Seattle's next two weeks: 163 shows, one playlist
+  Hear the artists first, then pick a show. Dec 6–19.
 
-Reply OK (or tell Claude in the chat) and it goes to subscribers.
+Nothing goes out until you say "OK, send Seattle" in the Sunday chat. The standing playlists are refreshed first ("finish my Sunday Soundcheck").
