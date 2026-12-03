@@ -2,36 +2,6 @@
   {
     "venue": "Avondale Music Hall",
     "room": null,
-    "title": "2Dead Boyz & The Underachievers",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/2dead-boyz-x-the-underachievers/705106?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": "Backline",
-    "title": "REXV2",
-    "date": "2026-11-29",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/rexv2/709169?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": "Backline",
-    "title": "Midwxst",
-    "date": "2026-11-30",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/midwxst/707784?afflky=SPKRBX",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
     "title": "Ezcodylee",
     "date": "2026-12-03",
     "doors": "19:00",
@@ -111,6 +81,16 @@
   },
   {
     "venue": "Avondale Music Hall",
+    "room": "Backline",
+    "title": "Vax",
+    "date": "2027-01-17",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43551001-vax-at-backline-at-avondale-music-hall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
     "room": null,
     "title": "Babytron",
     "date": "2027-01-28",
@@ -147,6 +127,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.eventim.us/event/deathbyromy/706982?afflky=AvondaleMusicHall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": "Backline",
+    "title": "Andrea Bejar",
+    "date": "2027-03-10",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43548202-andrea-bejar-at-backline-at-avondale-music-hall",
     "status": null
   },
   {

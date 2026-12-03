@@ -2,36 +2,6 @@
   {
     "venue": "Thalia Hall",
     "room": null,
-    "title": "Pigface (with En Esch, I Speak Machine)",
-    "date": "2026-11-27",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/27/pigface-with-en-esch-and-i-speak-machine-tickets",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "Evrod Cassimy",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://do312.com/events/2026/11/28/standing-on-christmas-live-2026-with-evrod-cassimy-tickets",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "Shintaro Sakamoto (with Rudy De Anda)",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/12/2/shintaro-sakamoto-tickets",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
     "title": "King Buffalo (with Doom Gong)",
     "date": "2026-12-04",
     "doors": null,
@@ -64,7 +34,7 @@
     "room": null,
     "title": "Wilco",
     "date": "2026-12-07",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://do312.com/events/2026/12/7/wilco-tickets",
     "status": null
@@ -74,7 +44,7 @@
     "room": null,
     "title": "Wilco",
     "date": "2026-12-08",
-    "doors": null,
+    "doors": "18:30",
     "start": "19:30",
     "url": "https://do312.com/events/2026/12/8/wilco-tickets",
     "status": null
@@ -197,16 +167,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://do312.com/events/2027/1/22/state-radio-performing-us-against-the-crown-tickets",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Thalia Hall",
     "room": null,
-    "title": "The War And Treaty",
+    "title": "The War And Treaty (with Blank Page)",
     "date": "2027-01-27",
     "doors": null,
     "start": "19:30",
-    "url": "https://do312.com/events/2027/1/27/the-war-and-treaty-tickets",
+    "url": "https://www.ticketweb.com/event/the-war-and-treaty-with-thalia-hall-tickets/14192364",
     "status": null
   },
   {
@@ -272,11 +242,11 @@
   {
     "venue": "Thalia Hall",
     "room": null,
-    "title": "Dogpark",
+    "title": "Dogpark (with Never Ending Fall)",
     "date": "2027-02-19",
     "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43485053-dogpark-at-thalia-hall",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/dogpark-with-never-ending-fall-thalia-hall-tickets/15050773",
     "status": null
   },
   {
@@ -287,7 +257,7 @@
     "doors": null,
     "start": "19:30",
     "url": "https://do312.com/events/2027/2/20/ikkimel-gib-mir-die-bratwurst-tour-tickets",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Thalia Hall",
@@ -332,6 +302,16 @@
   {
     "venue": "Thalia Hall",
     "room": null,
+    "title": "Yoke Lore",
+    "date": "2027-03-10",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/yoke-lore-kisses-thalia-hall-tickets/15067303",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
     "title": "Caroline Rose",
     "date": "2027-03-16",
     "doors": null,
@@ -352,6 +332,16 @@
   {
     "venue": "Thalia Hall",
     "room": null,
+    "title": "SZN4",
+    "date": "2027-03-23",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/szn4-i-fear-tour-thalia-hall-tickets/15067483",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
     "title": "Teenage Fanclub",
     "date": "2027-03-27",
     "doors": null,
@@ -362,11 +352,11 @@
   {
     "venue": "Thalia Hall",
     "room": null,
-    "title": "Ruby Waters",
+    "title": "Ruby Waters (with Mato Wayuhi)",
     "date": "2027-03-29",
     "doors": null,
     "start": "19:30",
-    "url": "https://do312.com/events/2027/3/29/ruby-waters-suppre-ions-north-america-tour-tickets",
+    "url": "https://www.ticketweb.com/event/ruby-waters-suppreions-thalia-hall-tickets/14372614",
     "status": null
   },
   {

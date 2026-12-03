@@ -2,46 +2,6 @@
   {
     "venue": "The Royal Room",
     "room": null,
-    "title": "Django Jazz Christmas (with Ranger and the Re-Arrangers)",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/django-jazz-christmas/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Queer the Jazz (with Rainbow City Jazz Band)",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://theroyalroomseattle.com/event/queer-the-jazz-with-rainbow-city-jazz-band/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Reinhold Richards",
-    "date": "2026-12-01",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/rhienhold-richards/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "ViperMad (with Lost & Found)",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/vipermad-with-lost-found/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
     "title": "Cherrie Adams CD Release Celebration (with The Forman-Finley Band)",
     "date": "2026-12-06",
     "doors": null,
@@ -172,26 +132,6 @@
   {
     "venue": "The Royal Room",
     "room": null,
-    "title": "South Hudson Music Project Presents: A Charlie Brown Xmas",
-    "date": "2026-12-20",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://theroyalroomseattle.com/event/south-hudson-music-project-presents-a-charlie-brown-xmas/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "South Hudson Music Project Presents: A Charlie Brown Xmas",
-    "date": "2026-12-21",
-    "doors": null,
-    "start": "13:00",
-    "url": "https://theroyalroomseattle.com/event/south-hudson-music-project-presents-a-charlie-brown-xmas-2/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
     "title": "Fresh Ears Featuring the Nate Wuethrich Quartet",
     "date": "2026-12-22",
     "doors": null,
@@ -232,7 +172,7 @@
   {
     "venue": "The Royal Room",
     "room": null,
-    "title": "Fre'Songs of Dreams (Fredy Andrés & The Essence)",
+    "title": "Songs of Dreams (Fredy Andrés & The Essence)",
     "date": "2026-12-30",
     "doors": null,
     "start": "19:30",
@@ -342,11 +282,61 @@
   {
     "venue": "The Royal Room",
     "room": null,
+    "title": "Nordus & Sam Cobra",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/nordus-sam-cobra/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
     "title": "Klezmer Starts Here! The Kostakowsky Project",
     "date": "2027-02-23",
     "doors": null,
     "start": "19:30",
     "url": "https://theroyalroomseattle.com/event/klezmer-starts-here-the-kostakowsky-project-2/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Ken Okada Group (with YOYOKA)",
+    "date": "2027-02-25",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/ken-okada-group-ft-yoyoka/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "John Lensing & Townsend's Solitaire",
+    "date": "2027-02-28",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/john-lensing-townsends-solitaire/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Whelan and Ventura",
+    "date": "2027-03-02",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/whelan-and-ventura/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Scott Andrew: Different Currencies",
+    "date": "2027-03-10",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/different-currencies-scott-andrew/",
     "status": null
   }
 ]

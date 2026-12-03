@@ -12,6 +12,16 @@
   {
     "venue": "Delta Center",
     "room": null,
+    "title": "Post Malone (with Alesso)",
+    "date": "2026-12-31",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43490766-post-malone-at-delta-center",
+    "status": null
+  },
+  {
+    "venue": "Delta Center",
+    "room": null,
     "title": "Hans Zimmer",
     "date": "2027-03-27",
     "doors": null,
@@ -22,7 +32,7 @@
   {
     "venue": "Delta Center",
     "room": null,
-    "title": "Greta Van Fleet",
+    "title": "Greta Van Fleet (with The Kooks, Sana Sana)",
     "date": "2027-03-29",
     "doors": null,
     "start": "19:00",
@@ -72,7 +82,7 @@
   {
     "venue": "Delta Center",
     "room": null,
-    "title": "Queens of the Stone Age",
+    "title": "Queens of the Stone Age (with Pixies, Wheelchair Sports Camp)",
     "date": "2027-05-11",
     "doors": null,
     "start": "18:30",

@@ -2,16 +2,6 @@
   {
     "venue": "Park West",
     "room": null,
-    "title": "bleood",
-    "date": "2026-11-29",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1575405/bleood-kill-your-idols-tour-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
     "title": "Home by 3",
     "date": "2026-12-03",
     "doors": "18:30",
@@ -177,6 +167,16 @@
     "doors": "19:30",
     "start": "20:30",
     "url": "https://www.axs.com/events/1705128/an-evening-with-lotus-tickets?skin=parkwest",
+    "status": null
+  },
+  {
+    "venue": "Park West",
+    "room": null,
+    "title": "Gustavo Mioto",
+    "date": "2027-04-20",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43548492-gustavo-mioto-at-park-west",
     "status": null
   }
 ]

@@ -2,26 +2,6 @@
   {
     "venue": "The Complex",
     "room": "The Grand",
-    "title": "Boston Manor (with Ben Quad, Super Sometimes)",
-    "date": "2026-11-27",
-    "doors": null,
-    "start": "18:30",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1463669",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Alter Bridge (with Big Wreck, Tim Montana)",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1457692",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
     "title": "AJ McLean (with DJ Gab Wright, Matt Bloyd)",
     "date": "2026-12-04",
     "doors": null,
@@ -607,6 +587,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.jambase.com/show/hazlett-the-complex-20270521",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": "The Grand",
+    "title": "Snot & Nonpoint (with Magdalene Rose)",
+    "date": "2027-05-28",
+    "doors": null,
+    "start": null,
+    "url": "https://detour.songkick.com/concerts/43551476-snot-at-grand-the-complex",
     "status": null
   }
 ]

@@ -2,36 +2,6 @@
   {
     "venue": "The State Room",
     "room": null,
-    "title": "Cat Clyde & Dean Johnson",
-    "date": "2026-11-27",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thestateroompresents.com/state-room-presents/cat-clyde-dean-johnson-night-1",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
-    "title": "Cat Clyde & Dean Johnson",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thestateroompresents.com/state-room-presents/cat-clyde-dean-johnson-night-2",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
-    "title": "The Fretliners",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thestateroompresents.com/state-room-presents/the-fretliners",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
     "title": "Oliver Hazard",
     "date": "2026-12-05",
     "doors": null,
@@ -47,7 +17,7 @@
     "doors": null,
     "start": "19:00",
     "url": "https://thestateroompresents.com/state-room-presents/the-olllam",
-    "status": null
+    "status": "cancelled"
   },
   {
     "venue": "The State Room",
@@ -122,7 +92,17 @@
   {
     "venue": "The State Room",
     "room": null,
-    "title": "Vincen García",
+    "title": "Charlie Starr",
+    "date": "2027-02-07",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43530269-charlie-starr-at-state-room",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Vincen Garc\u00eda",
     "date": "2027-02-07",
     "doors": null,
     "start": "20:00",

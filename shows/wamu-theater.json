@@ -2,16 +2,6 @@
   {
     "venue": "WaMu Theater",
     "room": null,
-    "title": "Steve Lacy - Oh yeah? Tour",
-    "date": "2026-11-28",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.wamutheater.com/events/steve-lacy-2026",
-    "status": null
-  },
-  {
-    "venue": "WaMu Theater",
-    "room": null,
     "title": "Tape B (with TRUTH, Smoakland b2b HAIRITAGE, Claybrook)",
     "date": "2026-12-04",
     "doors": "19:00",
@@ -157,6 +147,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.wamutheater.com/events/remi-wolf-2027",
+    "status": null
+  },
+  {
+    "venue": "WaMu Theater",
+    "room": null,
+    "title": "Bunt",
+    "date": "2027-05-27",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.songkick.com/concerts/43485396-bunt-at-wamu-theater",
     "status": null
   }
 ]

@@ -2,36 +2,6 @@
   {
     "venue": "The Burlington",
     "room": null,
-    "title": "Wide Orbit and Marble Teeth",
-    "date": "2026-11-27",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43492281-wide-orbit-at-burlington-bar",
-    "status": null
-  },
-  {
-    "venue": "The Burlington",
-    "room": null,
-    "title": "Cherry Decay and Unfinished",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43498908-cherry-decay-at-burlington-bar",
-    "status": null
-  },
-  {
-    "venue": "The Burlington",
-    "room": null,
-    "title": "Atheena, Bum Rush, and Dyslexicon",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43490592-atheena-at-burlington-bar",
-    "status": null
-  },
-  {
-    "venue": "The Burlington",
-    "room": null,
     "title": "Shitwolf",
     "date": "2026-12-06",
     "doors": null,
@@ -62,6 +32,16 @@
   {
     "venue": "The Burlington",
     "room": null,
+    "title": "Mellow Honey (with Cause & Control)",
+    "date": "2026-12-12",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43447911-mellow-honey-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
     "title": "Gutter Punk",
     "date": "2026-12-15",
     "doors": null,
@@ -77,6 +57,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43519048-pudding-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Kacie Brown & The Vision",
+    "date": "2026-12-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43482793-kacie-brown-and-the-vision-at-burlington",
     "status": null
   },
   {
@@ -112,11 +102,61 @@
   {
     "venue": "The Burlington",
     "room": null,
+    "title": "Brass Calf (with Blue Stoplights)",
+    "date": "2027-01-07",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43460508-brass-calf-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Torch The Hive (with Claw Toe, Heavy Sleeper, Panther Style)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43460509-torch-the-hive-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "All the Wine (with Caitlin Edwards, Acceptor)",
+    "date": "2027-01-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43460510-all-the-wine-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Kangaroo (with Shredded Sun)",
+    "date": "2027-01-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43460511-kangaroo-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
     "title": "Pouch",
     "date": "2027-01-12",
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43531499-pouch-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "The Grackles (with Repeat Player)",
+    "date": "2027-01-14",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43500039-grackles-at-burlington",
     "status": null
   },
   {

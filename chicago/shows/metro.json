@@ -2,46 +2,6 @@
   {
     "venue": "Metro",
     "room": null,
-    "title": "Pegboy (with Mary Jam, Rumblehawk)",
-    "date": "2026-11-28",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/64942118/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
-    "title": "Tiny Habits (with Marie Dresselhuis)",
-    "date": "2026-11-29",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.etix.com/ticket/p/41483411/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
-    "title": "Lucy Bedroque (with pinponpanpon)",
-    "date": "2026-12-01",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.etix.com/ticket/p/59304454/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
-    "title": "Lucy Bedroque (with pinponpanpon)",
-    "date": "2026-12-02",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.etix.com/ticket/p/61122941/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
     "title": "Mareux (with blood club, Future Nobodies)",
     "date": "2026-12-03",
     "doors": "19:00",
@@ -227,6 +187,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.etix.com/ticket/p/62542843/?partner_id=100",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "Tally Hall",
+    "date": "2027-04-18",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43486963-tally-hall-at-metro",
     "status": null
   },
   {

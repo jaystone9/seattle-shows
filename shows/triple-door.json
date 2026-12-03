@@ -2,56 +2,6 @@
   {
     "venue": "The Triple Door",
     "room": null,
-    "title": "The Paperboys",
-    "date": "2026-11-27",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6530907?feature_id=923529&occurrence_id=759097650",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "The Paperboys",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6530907?feature_id=923529&occurrence_id=759097651",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "The Paperboys",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thetripledoor.net/go/events/6530908?feature_id=923529&occurrence_id=759097655",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "Elijah Fox (with Tomo Nakayama)",
-    "date": "2026-12-01",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6740963?feature_id=923529&occurrence_id=780607811",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "Savannah Pope",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6729131?feature_id=923529&occurrence_id=779181996",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
     "title": "WHY? (with Kitty Ray)",
     "date": "2026-12-04",
     "doors": null,
@@ -77,6 +27,16 @@
     "doors": null,
     "start": "20:30",
     "url": "https://thetripledoor.net/go/events/6653023?feature_id=923529&occurrence_id=770907343",
+    "status": null
+  },
+  {
+    "venue": "The Triple Door",
+    "room": null,
+    "title": "Gauri B",
+    "date": "2026-12-06",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.thetripledoor.net/",
     "status": null
   },
   {

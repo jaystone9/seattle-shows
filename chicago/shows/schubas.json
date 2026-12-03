@@ -2,66 +2,6 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Catie Turner (with Kiss Bang)",
-    "date": "2026-11-27",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-27-2026-catie-turner/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Flwers (with Better Love, Callback)",
-    "date": "2026-11-28",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-28-2026-flwers/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Autofill (with Life In Public, Two Shoes)",
-    "date": "2026-11-29",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-29-2026-high-five/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "The Generic Version (with Dia Jane, Rad-ish)",
-    "date": "2026-11-30",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-30-2026-high-five/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Devon Gabriella (with Sierra Sikora)",
-    "date": "2026-12-01",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-01-2026-devon-gabriella/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Kayo (with CASINO, TRELL, SONNY, Bandhunta, KT)",
-    "date": "2026-12-02",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-02-2026-kayo/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
     "title": "Toadvine (with Trash Kickers, Poolish)",
     "date": "2026-12-03",
     "doors": "19:30",
@@ -142,7 +82,7 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Tommy Fleece (with Reserv, Rosacea Boy)",
+    "title": "Tommy Fleece (with Reserv, Rosacea Boy, Rosacade)",
     "date": "2026-12-11",
     "doors": "19:30",
     "start": "20:00",
@@ -687,6 +627,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/03-28-2027-dj-suzy/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "The Backfires",
+    "date": "2027-04-02",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-02-2027-the-backfires/",
     "status": null
   },
   {

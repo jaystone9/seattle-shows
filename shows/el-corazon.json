@@ -2,17 +2,7 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Bodysnatcher (with Gideon, Psycho-Frame, Volatile Ways)",
-    "date": "2026-11-28",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.elcorazonseattle.com/shows/bodysnatcher-28-nov",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Gibby Haynes",
+    "title": "Gibby Haynes (with Zookraught)",
     "date": "2026-12-04",
     "doors": "19:00",
     "start": "20:00",
@@ -132,7 +122,7 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Beyond Creation (with Decrepit Birth, Vulvodynia)",
+    "title": "Beyond Creation (with Decrepit Birth, Vulvodynia, The Devils of Loudun)",
     "date": "2027-02-16",
     "doors": "18:30",
     "start": "19:00",
@@ -142,7 +132,7 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Codefendants (with Jakob Nowell and The Castle)",
+    "title": "Codefendants (with Jakob Nowell and The Castle, Visitor Coach)",
     "date": "2027-02-24",
     "doors": "19:00",
     "start": "20:00",
@@ -222,11 +212,21 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Nile (with Coroner, Syn Absence)",
+    "title": "Nile (with Coroner, Slackjaw, Syn Absence)",
     "date": "2027-03-14",
     "doors": "18:00",
     "start": "18:30",
     "url": "https://www.elcorazonseattle.com/shows/nile-coroner-14-mar",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Escape the Fate (with The Word Alive, Eyes Set to Kill, The Haunt, Renesans)",
+    "date": "2027-03-15",
+    "doors": "18:00",
+    "start": "18:30",
+    "url": "https://www.elcorazonseattle.com/shows/escape-the-fate-the-last-goodbye-tour-15-mar",
     "status": null
   },
   {
@@ -277,6 +277,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/haiden-henderson-the-dumblond-tour-11-may",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Seven Spires & Æther Realm (with Lords of the Trident)",
+    "date": "2027-05-13",
+    "doors": "18:00",
+    "start": "18:30",
+    "url": "https://www.elcorazonseattle.com/shows/seven-spires-aether-realm-the-pale-bones-and-bloodshed-tour-2027-13-may",
     "status": null
   },
   {

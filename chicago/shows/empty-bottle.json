@@ -2,61 +2,21 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Petey USA (with Linus Hablot)",
-    "date": "2026-11-27",
-    "doors": "21:00",
-    "start": "22:00",
-    "url": "https://www.ticketweb.com/event/sold-out-petey-usa-empty-bottle-tickets/14325244",
-    "status": "sold out"
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Petey USA (with Linus Hablot)",
-    "date": "2026-11-28",
-    "doors": "21:00",
-    "start": "22:00",
-    "url": "https://www.ticketweb.com/event/sold-out-petey-usa-empty-bottle-tickets/14329564",
-    "status": "sold out"
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Uniflora (with Instrument, Laliberté)",
-    "date": "2026-11-29",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/uniflora-instrument-lalibert-empty-bottle-tickets/14437404",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Ronnie Acoustic (with The Maxwell Blast, Chris Coleslaw Band)",
-    "date": "2026-11-30",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/free-monday-w-ronnie-acoustic-empty-bottle-tickets/14446754",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Citric Dummies (with Lost Legion, Lavender, The Alices)",
-    "date": "2026-12-02",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/citric-dummies-lost-legion-empty-bottle-tickets/14348914",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
     "title": "Wild Earp & the Free for Alls (with Iris Marlowe)",
     "date": "2026-12-03",
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/krampusnacht-feat-wild-earp-empty-bottle-tickets/14376194",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Shiksa",
+    "date": "2026-12-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43523058-shiksa-at-empty-bottle",
     "status": null
   },
   {
@@ -167,16 +127,6 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/john-cicora-and-the-nootka-empty-bottle-tickets/14426194",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Packaging (with Meat Wave, Tight Phantomz, Bruce Lamont)",
-    "date": "2026-12-17",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/live-juice-live-a-benefit-empty-bottle-tickets/14447594",
     "status": null
   },
   {
@@ -457,6 +407,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/radio-free-alice-empty-bottle-tickets/14429444",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Karen y Los Remedios",
+    "date": "2027-04-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43549753-karen-y-los-remedios-at-empty-bottle",
     "status": null
   },
   {

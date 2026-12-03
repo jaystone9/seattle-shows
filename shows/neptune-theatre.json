@@ -2,26 +2,6 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Haley Heynderickx (with Abbey Blackwell)",
-    "date": "2026-11-27",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/haley-heynderickx/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "Dweezil Zappa",
-    "date": "2026-12-01",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/dweezil-zappa/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
     "title": "The Jayhawks (with Mary Gauthier)",
     "date": "2026-12-04",
     "doors": "19:00",
@@ -107,16 +87,6 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.stgpresents.org/events/dogs-in-a-pile/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "Rock Out, Feed Seattle! (with Daughters of Venus, Aurora Ave, Missmanaged)",
-    "date": "2027-01-15",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/rock-out-feed-seattle/",
     "status": null
   },
   {
@@ -242,6 +212,16 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
+    "title": "Yoke Lore",
+    "date": "2027-03-22",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
     "title": "VNV Nation",
     "date": "2027-03-24",
     "doors": "19:00",
@@ -262,7 +242,7 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Bruce Cockburn",
+    "title": "Bruce Cockburn (with Jeff Pevar)",
     "date": "2027-04-07",
     "doors": "19:00",
     "start": "20:00",
@@ -272,7 +252,7 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Bruce Cockburn",
+    "title": "Bruce Cockburn (with Jeff Pevar)",
     "date": "2027-04-08",
     "doors": "19:00",
     "start": "20:00",
@@ -352,6 +332,16 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
+    "title": "Jacob Banks",
+    "date": "2027-05-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
     "title": "Conor Oberst",
     "date": "2027-05-09",
     "doors": "19:00",
@@ -412,7 +402,17 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Hazlett",
+    "title": "The Aces (with Gatlin)",
+    "date": "2027-05-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "Hazlett (with Hunter Metts)",
     "date": "2027-05-25",
     "doors": "19:00",
     "start": "20:00",

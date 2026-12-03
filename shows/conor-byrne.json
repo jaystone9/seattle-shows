@@ -2,46 +2,6 @@
   {
     "venue": "Conor Byrne Pub",
     "room": null,
-    "title": "The Rainieros (matinee)",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "16:00",
-    "url": "https://do206.com/events/2026/11/28/honky-tonk-matinee-with-the-rainieros-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Liv Victorino (with Sarah Not Sarah, Sara Carbone)",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://do206.com/events/2026/11/28/liv-victorino-with-sarah-not-sarah-sara-carbone-can-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Brass Cheeks (holiday matinee)",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": "16:00",
-    "url": "https://do206.com/events/2026/11/29/brass-cheeks-holiday-matinee-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Sheldon's Showcase: Feral Anthem (with Rain Against Your Window, Rose Winter & Heloise)",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do206.com/events/2026/12/2/sheldon-s-showcase-feral-anthem-rain-against-your-window-rose-winter-heloise-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
     "title": "Sara Camille - EP Release (with Inland Seaway, Alex Rasmussen & Matt Alfano)",
     "date": "2026-12-04",
     "doors": null,
@@ -62,6 +22,16 @@
   {
     "venue": "Conor Byrne Pub",
     "room": null,
+    "title": "Brass Cheeks: Tinsel Time (matinee)",
+    "date": "2026-12-06",
+    "doors": null,
+    "start": "16:00",
+    "url": "https://ma.to/event/brass-cheeks-tinsel-time-06-dec-2026",
+    "status": null
+  },
+  {
+    "venue": "Conor Byrne Pub",
+    "room": null,
     "title": "WillyPete (with Silversmith, Manila Folder)",
     "date": "2026-12-09",
     "doors": null,
@@ -77,6 +47,16 @@
     "doors": null,
     "start": "16:30",
     "url": "https://do206.com/events/2026/12/12/the-tripwires-the-mabys-matinee-tickets",
+    "status": null
+  },
+  {
+    "venue": "Conor Byrne Pub",
+    "room": null,
+    "title": "Freddy Luongo & The Longshots Band (with Owen Evans Band)",
+    "date": "2026-12-12",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://ma.to/event/christmas-barn-byrner-12-dec-2026",
     "status": null
   },
   {

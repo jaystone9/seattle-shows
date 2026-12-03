@@ -2,41 +2,21 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
-    "title": "The Pineapple Thief",
-    "date": "2026-11-27",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.ticketmaster.com/the-pineapple-thief-chicago-illinois-11-27-2026/event/04006486E389D6C9",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Yaelokre (with Ben Caplan)",
-    "date": "2026-11-29",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.ticketmaster.com/yaelokre-chicago-illinois-11-29-2026/event/040064CFA0645C6F",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Suicide Silence (with Emmure, AngelMaker, Synestia)",
-    "date": "2026-12-01",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.ticketmaster.com/suicide-silence-reminders-of-hell-tour-chicago-illinois-12-01-2026/event/040064E7C1E4B0F4",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
     "title": "Sister Hazel (with Pernikoff Brothers)",
     "date": "2026-12-05",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketmaster.com/sister-hazel-chicago-illinois-12-05-2026/event/04006507D40A65E3",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
+    "title": "Sister Hazel (Brunch Show)",
+    "date": "2026-12-06",
+    "doors": null,
+    "start": "09:00",
+    "url": "https://www.choosechicago.com/event/sister-hazel-chicago-il-brunch-show",
     "status": null
   },
   {

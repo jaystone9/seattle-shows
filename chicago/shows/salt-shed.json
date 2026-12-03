@@ -2,46 +2,6 @@
   {
     "venue": "The Salt Shed",
     "room": null,
-    "title": "Daily Bread (with Vincent Antone, zoska)",
-    "date": "2026-11-27",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/27/daily-bread-vanishing-point-tour-tickets",
-    "status": null
-  },
-  {
-    "venue": "The Salt Shed",
-    "room": null,
-    "title": "Daily Bread (with ProbCause, Noetika)",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/28/daily-bread-vanishing-point-tour-tickets",
-    "status": null
-  },
-  {
-    "venue": "The Salt Shed",
-    "room": null,
-    "title": "Angine de Poitrine (with zouz)",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/29/angine-de-poitrine-tickets",
-    "status": "sold out"
-  },
-  {
-    "venue": "The Salt Shed",
-    "room": null,
-    "title": "Angine de Poitrine (with zouz)",
-    "date": "2026-11-30",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/11/30/angine-de-poitrine-tickets",
-    "status": "sold out"
-  },
-  {
-    "venue": "The Salt Shed",
-    "room": null,
     "title": "Svdden Death (with Prosecute)",
     "date": "2026-12-18",
     "doors": null,
@@ -187,6 +147,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://do312.com/events/2027/3/12/dashboard-confessional-tickets",
+    "status": null
+  },
+  {
+    "venue": "The Salt Shed",
+    "room": null,
+    "title": "Dayseeker (with Fit For a King, Rain City Drive, Colorblind)",
+    "date": "2027-03-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-salt-shed-indoors-shed",
     "status": null
   },
   {
@@ -347,6 +317,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://do312.com/events/2027/5/12/circa-survive-tickets",
+    "status": null
+  },
+  {
+    "venue": "The Salt Shed",
+    "room": null,
+    "title": "Dr. Dog (with Pat Finnerty)",
+    "date": "2027-06-03",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/venues/4434390-salt-shed",
     "status": null
   }
 ]

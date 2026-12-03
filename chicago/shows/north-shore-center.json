@@ -1,16 +1,6 @@
 [
   {
     "venue": "North Shore Center for the Performing Arts",
-    "room": "North Theatre",
-    "title": "Stella Cole",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.ticketmaster.com/event/0700650C90CBDB17",
-    "status": null
-  },
-  {
-    "venue": "North Shore Center for the Performing Arts",
     "room": null,
     "title": "Chicago Gay Men's Chorus: Silver & Gold",
     "date": "2026-12-06",
@@ -167,6 +157,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://www.ticketmaster.com/event/07006521D56A62E8",
+    "status": null
+  },
+  {
+    "venue": "North Shore Center for the Performing Arts",
+    "room": "George Van Dusen Theatre",
+    "title": "The Allman Betts Band",
+    "date": "2027-05-28",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.ticketmaster.com/the-allman-betts-band-skokie-illinois-05-28-2027/event/0700654ABAA55B72",
     "status": null
   }
 ]

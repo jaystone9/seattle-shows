@@ -2,26 +2,6 @@
   {
     "venue": "Neumos",
     "room": "Barboza",
-    "title": "Boydream (with divusar, divaria)",
-    "date": "2026-11-28",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/boydream-tickets-1689552",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
-    "title": "The Kilans (with Margot Sinclair)",
-    "date": "2026-11-29",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/the-kilans-tickets-1541878",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
     "title": "Tommy Fleece (with Reserv)",
     "date": "2026-12-03",
     "doors": "19:00",
@@ -172,7 +152,7 @@
   {
     "venue": "Neumos",
     "room": null,
-    "title": "Swervedriver (with Love Battery)",
+    "title": "Swervedriver (with Waves Crashing)",
     "date": "2026-12-16",
     "doors": "19:00",
     "start": null,
@@ -341,6 +321,16 @@
   },
   {
     "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Nat & Alex Wolff",
+    "date": "2027-01-31",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43551317-nat-and-alex-wolff-at-barboza-at-neumos",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": null,
     "title": "Galdive x rum.gold",
     "date": "2027-02-02",
@@ -477,6 +467,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/bella-poarch-tickets-1642475",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Deerhoof",
+    "date": "2027-02-18",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43549352-deerhoof-at-neumos",
     "status": null
   },
   {
@@ -722,6 +722,16 @@
   {
     "venue": "Neumos",
     "room": null,
+    "title": "mumiytroll_",
+    "date": "2027-03-30",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43495125-mumiytroll-at-neumos",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
     "title": "Butcher Brown",
     "date": "2027-03-31",
     "doors": "19:00",
@@ -781,6 +791,16 @@
   },
   {
     "venue": "Neumos",
+    "room": null,
+    "title": "Eartheater",
+    "date": "2027-04-05",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43551428-eartheater-at-neumos",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": "Barboza",
     "title": "Sadurn",
     "date": "2027-04-06",
@@ -827,6 +847,16 @@
     "doors": "18:30",
     "start": null,
     "url": "https://www.neumos.com/events/detail/stomach-book-tickets-1714499",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "SZN4",
+    "date": "2027-04-12",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43551437-szn4-at-neumos",
     "status": null
   },
   {
@@ -897,6 +927,16 @@
     "doors": "18:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/the-f16s-tickets-1660166",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "DJ_DAVE",
+    "date": "2027-04-24",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43551443-djdave-at-neumos",
     "status": null
   },
   {

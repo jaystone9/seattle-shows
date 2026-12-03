@@ -2,26 +2,6 @@
   {
     "venue": "Hey Nonny",
     "room": null,
-    "title": "Abram Collier Nonet: Christmas with the Abram Collier Nonet",
-    "date": "2026-12-01",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/christmas-with-the-abram-collier-nonet-01-dec",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
-    "title": "Corky Siegel: A Corky Christmas",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/corky-siegel-a-corky-christmas-02-dec",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
     "title": "Dan Rodriguez: All I Want for Christmas is Whiskey (5:30pm show)",
     "date": "2026-12-03",
     "doors": null,
@@ -162,11 +142,31 @@
   {
     "venue": "Hey Nonny",
     "room": null,
+    "title": "The Bad Examples",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.heynonny.com/shows/the-bad-examples-08-jan",
+    "status": null
+  },
+  {
+    "venue": "Hey Nonny",
+    "room": null,
     "title": "Paul Marinaro: Mood Ellington",
     "date": "2027-01-09",
     "doors": null,
     "start": "19:30",
     "url": "https://www.heynonny.com/shows/paul-marinaro-10-nov",
+    "status": null
+  },
+  {
+    "venue": "Hey Nonny",
+    "room": null,
+    "title": "Stefan Hillesheim Band",
+    "date": "2027-01-13",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.heynonny.com/shows/stefan-hillesheim-band-13-jan",
     "status": null
   },
   {

@@ -2,36 +2,6 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "Feed Me (with Jawns, Dash30)",
-    "date": "2026-11-27",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.eventbrite.com/e/feed-me-tickets-1990146551910",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "Dorian Electra (DJ Set) (with Wax Witch, DJ Nicotine)",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.eventbrite.com/e/dorian-electra-dj-set-tickets-2004669017997",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "Ladrones (with Empty Shell Casing)",
-    "date": "2026-11-29",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.eventbrite.com/e/ladrones-tickets-2000486833972",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
     "title": "1788-L",
     "date": "2026-12-03",
     "doors": null,
@@ -257,6 +227,16 @@
     "doors": null,
     "start": "21:00",
     "url": "https://www.eventbrite.com/e/dillinja-tickets-2003678179372",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "The Frim",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://ra.co/events/2598621",
     "status": null
   },
   {

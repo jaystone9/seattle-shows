@@ -2,26 +2,6 @@
   {
     "venue": "Climate Pledge Arena",
     "room": null,
-    "title": "Trans-Siberian Orchestra (matinee)",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": "15:00",
-    "url": "https://songkick.com/concerts/43407513-transsiberian-orchestra-at-climate-pledge-arena",
-    "status": null
-  },
-  {
-    "venue": "Climate Pledge Arena",
-    "room": null,
-    "title": "Trans-Siberian Orchestra (evening)",
-    "date": "2026-11-29",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://songkick.com/concerts/43407517-transsiberian-orchestra-at-climate-pledge-arena",
-    "status": null
-  },
-  {
-    "venue": "Climate Pledge Arena",
-    "room": null,
     "title": "Jonas Brothers (with Magnus Ferrell, Deleasa)",
     "date": "2026-12-05",
     "doors": null,
@@ -162,6 +142,16 @@
   {
     "venue": "Climate Pledge Arena",
     "room": null,
+    "title": "Def Leppard (with Goo Goo Dolls, The Struts)",
+    "date": "2027-05-09",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.jambase.com/show/def-leppard-climate-pledge-arena-20270509",
+    "status": null
+  },
+  {
+    "venue": "Climate Pledge Arena",
+    "room": null,
     "title": "Jhené Aiko (with Karri, Swae Lee)",
     "date": "2027-05-13",
     "doors": "19:30",
@@ -187,6 +177,26 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://climatepledgearena.com/event/calvin-harris-27/",
+    "status": null
+  },
+  {
+    "venue": "Climate Pledge Arena",
+    "room": null,
+    "title": "Niall Horan (with Cameron Whitcomb)",
+    "date": "2027-05-27",
+    "doors": "19:30",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43208206-niall-horan-at-climate-pledge-arena",
+    "status": null
+  },
+  {
+    "venue": "Climate Pledge Arena",
+    "room": null,
+    "title": "A Perfect Circle (with The Cult)",
+    "date": "2027-05-30",
+    "doors": "19:30",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43440487-a-perfect-circle-at-climate-pledge-arena",
     "status": null
   }
 ]

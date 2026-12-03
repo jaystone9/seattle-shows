@@ -12,6 +12,16 @@
   {
     "venue": "Auditorium Theatre",
     "room": null,
+    "title": "Yo-Yo Ma",
+    "date": "2027-02-24",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.auditoriumtheatre.org/events/detail/yo-yo-ma",
+    "status": null
+  },
+  {
+    "venue": "Auditorium Theatre",
+    "room": null,
     "title": "The Wailin' Jennys",
     "date": "2027-04-09",
     "doors": "19:00",

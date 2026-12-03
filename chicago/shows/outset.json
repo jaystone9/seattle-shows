@@ -2,16 +2,6 @@
   {
     "venue": "Outset",
     "room": null,
-    "title": "Black House Radio",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.ticketmaster.com/event/0400653A3ED617F0",
-    "status": null
-  },
-  {
-    "venue": "Outset",
-    "room": null,
     "title": "GorillaT",
     "date": "2026-12-04",
     "doors": null,
@@ -97,6 +87,16 @@
     "doors": null,
     "start": "22:00",
     "url": "https://hive.co/l/transitionsoutset",
+    "status": null
+  },
+  {
+    "venue": "Outset",
+    "room": null,
+    "title": "russelbuck (with passengerprincess, sixwing, Kittenhouse, Demifiend, sulffffffur, care_online)",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43513134-russelbuck-at-outset",
     "status": null
   },
   {

@@ -72,11 +72,41 @@
   {
     "venue": "Baba Yaga",
     "room": null,
+    "title": "Dying Fetus (with Cryptopsy, Gorgasm)",
+    "date": "2027-03-01",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43524698-dying-fetus-at-baba-yaga",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
     "title": "Nine Perfect Lives",
     "date": "2027-03-30",
     "doors": null,
     "start": "19:00",
     "url": "https://www.jambase.com/show/nine-perfect-lives-baba-yaga-20270330",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
+    "title": "Ron Gallo",
+    "date": "2027-04-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43531996-ron-gallo-at-baba-yaga",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
+    "title": "Dylan Chambers",
+    "date": "2027-05-01",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43525036-dylan-chambers-at-baba-yaga",
     "status": null
   }
 ]

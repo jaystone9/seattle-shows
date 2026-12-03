@@ -2,16 +2,6 @@
   {
     "venue": "Sleeping Village",
     "room": null,
-    "title": "Tommy Bravos (with Uma Bloo, Liska!)",
-    "date": "2026-11-28",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.songkick.com/concerts/43491216-tommy-bravos-at-sleeping-village",
-    "status": null
-  },
-  {
-    "venue": "Sleeping Village",
-    "room": null,
     "title": "Mykele Deville (with Daryn Alexus, Malci)",
     "date": "2026-12-04",
     "doors": null,
@@ -152,6 +142,16 @@
   {
     "venue": "Sleeping Village",
     "room": null,
+    "title": "Navaja",
+    "date": "2027-02-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43547255-navaja-at-sleeping-village",
+    "status": null
+  },
+  {
+    "venue": "Sleeping Village",
+    "room": null,
     "title": "Romare (Live) (with Frechette)",
     "date": "2027-02-13",
     "doors": null,
@@ -177,6 +177,16 @@
     "doors": null,
     "start": "21:00",
     "url": "https://link.dice.fm/K5fee4e63ba7",
+    "status": null
+  },
+  {
+    "venue": "Sleeping Village",
+    "room": null,
+    "title": "Crippling Alcoholism (with Intercourse, death pose)",
+    "date": "2027-04-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43553879-crippling-alcoholism-at-sleeping-village",
     "status": null
   },
   {

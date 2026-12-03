@@ -2,26 +2,6 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Father of Peace (with Roe Kapara)",
-    "date": "2026-11-28",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/11-28-2026-father-of-peace/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Pokey LaFarge (with Cicada Rhythm)",
-    "date": "2026-12-02",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-02-2026-pokey-lafarge/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
     "title": "Animal Panic (with Charity Work, Kangaroo Court, Iris Blue)",
     "date": "2026-12-05",
     "doors": "19:00",
@@ -232,11 +212,21 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Cloud Nothings",
+    "title": "Cloud Nothings (with Weird Nightmare)",
     "date": "2027-02-03",
     "doors": "19:30",
     "start": "20:30",
     "url": "https://lh-st.com/shows/02-03-2027-cloud-nothings/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Nat & Alex Wolff",
+    "date": "2027-02-07",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/02-07-2027-nat-and-alex-wolff/",
     "status": null
   },
   {
@@ -292,6 +282,16 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
+    "title": "Empress Of",
+    "date": "2027-02-23",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/02-23-2027-empress-of/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
     "title": "strongboi (with Salami Rose, Joe Louis)",
     "date": "2027-02-26",
     "doors": "19:00",
@@ -342,7 +342,7 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "THAO",
+    "title": "THAO (with V.V. Lightbody)",
     "date": "2027-03-07",
     "doors": "19:00",
     "start": "20:00",
@@ -357,6 +357,26 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/03-09-2027-roar/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Forrest Nolan",
+    "date": "2027-03-11",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-11-2027-forrest-nolan/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "The Braymores (with Moravian)",
+    "date": "2027-03-12",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-12-2027-the-braymores/",
     "status": null
   },
   {
@@ -567,6 +587,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/05-08-2027-carsie-blanton/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Lancey Foux",
+    "date": "2027-05-10",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://lh-st.com/shows/05-10-2027-lancey-foux/",
     "status": null
   },
   {

@@ -2,16 +2,6 @@
   {
     "venue": "The Union Event Center",
     "room": null,
-    "title": "Imminence (with Dying Wish, GAEREA)",
-    "date": "2026-12-01",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43278940-imminence-at-union-event-center",
-    "status": null
-  },
-  {
-    "venue": "The Union Event Center",
-    "room": null,
     "title": "Whitechapel (with Chelsea Grin, The Acacia Strain)",
     "date": "2026-12-03",
     "doors": "18:00",
@@ -37,6 +27,16 @@
     "doors": "20:00",
     "start": null,
     "url": "https://www.ticketmaster.com/event/1E00654FD104A17C",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
+    "title": "Prof (with Willie Wonka)",
+    "date": "2027-04-07",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43525196-prof-at-union-event-center",
     "status": null
   },
   {
@@ -87,6 +87,16 @@
     "doors": "20:00",
     "start": null,
     "url": "https://www.ticketmaster.com/event/1E00654190EC5F11",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
+    "title": "Bigxthaplug",
+    "date": "2027-05-03",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43519745-bigxthaplug-at-union-event-center",
     "status": null
   },
   {

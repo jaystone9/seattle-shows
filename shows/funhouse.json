@@ -2,47 +2,7 @@
   {
     "venue": "The Funhouse",
     "room": null,
-    "title": "Haight St (with 3rd on Pike, Built to Break)",
-    "date": "2026-11-27",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/haight-st-3rdonpike-built-to-break-27-nov",
-    "status": null
-  },
-  {
-    "venue": "The Funhouse",
-    "room": null,
-    "title": "Ancient Entities (with Vulcan Death Grip, Almighty Conman the Third, Demansia)",
-    "date": "2026-11-29",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/ancient-entities-echoes-over-america-tour-29-nov",
-    "status": null
-  },
-  {
-    "venue": "The Funhouse",
-    "room": null,
-    "title": "Afterbirth Pulp (with Running Savage, No Signs of Serenity, Jettizon)",
-    "date": "2026-12-01",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/afterbirth-pulp-running-savage-no-sign-of-serenity-jettizon-01-dec",
-    "status": null
-  },
-  {
-    "venue": "The Funhouse",
-    "room": null,
-    "title": "The Meteors (with MuerteMen, Yotes)",
-    "date": "2026-12-02",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/the-meteors-02-dec",
-    "status": null
-  },
-  {
-    "venue": "The Funhouse",
-    "room": null,
-    "title": "The Dread Crew of Oddwood",
+    "title": "The Dread Crew of Oddwood (with Kings and Queens of King County, Crooked Notes)",
     "date": "2026-12-08",
     "doors": "19:00",
     "start": "20:00",
@@ -94,8 +54,8 @@
     "room": null,
     "title": "Brake Down (with Rockmomenough, The Basement)",
     "date": "2027-01-10",
-    "doors": "19:00",
-    "start": "20:00",
+    "doors": "15:00",
+    "start": "15:30",
     "url": "https://www.elcorazonseattle.com/shows/the-basement-rockmomenough-brake-down-10-jan",
     "status": null
   },
@@ -132,16 +92,6 @@
   {
     "venue": "The Funhouse",
     "room": null,
-    "title": "EBK Young Joc",
-    "date": "2027-01-28",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/ebk-young-joc-straight-out-of-nightingale-tour-28-jan",
-    "status": null
-  },
-  {
-    "venue": "The Funhouse",
-    "room": null,
     "title": "Escape from the Zoo (with Nil Desperandum, The Moray)",
     "date": "2027-01-30",
     "doors": "19:00",
@@ -152,11 +102,21 @@
   {
     "venue": "The Funhouse",
     "room": null,
-    "title": "Saidan (with Trhä, Barbelith)",
+    "title": "Saidan (with Trhä, Barbelith, Hellslaught)",
     "date": "2027-01-31",
     "doors": "19:00",
     "start": "19:30",
     "url": "https://www.elcorazonseattle.com/shows/saidan-three-stars-glimmering-between-astral-spacing-tour-31-jan",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "Jeffrey Nothing (with Sister Kill Cycle)",
+    "date": "2027-02-17",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://www.elcorazonseattle.com/shows/jeffrey-nothing-the-purifuckation-tour-17-feb",
     "status": null
   },
   {
@@ -167,6 +127,16 @@
     "doors": "19:00",
     "start": "19:30",
     "url": "https://www.elcorazonseattle.com/shows/duunes-the-airwaves-world-tour-05-mar",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "Forever Grey",
+    "date": "2027-03-26",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/forever-grey-26-mar",
     "status": null
   },
   {

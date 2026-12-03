@@ -2,11 +2,21 @@
   {
     "venue": "Central Saloon",
     "room": null,
-    "title": "RIIO (with Nathan Nzanga)",
-    "date": "2026-11-27",
-    "doors": "20:30",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43498588-riio-at-central-saloon",
+    "title": "Silver Talon (with LUMINATOR, Headless Pez, Inmortui, Mild Annoyance)",
+    "date": "2026-12-11",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.songkick.com/concerts/43536242-silver-talon-at-central-saloon",
+    "status": null
+  },
+  {
+    "venue": "Central Saloon",
+    "room": null,
+    "title": "Oxygen Destroyer (with Xoth, Weald and Woe, Hellslaught, Nosretep)",
+    "date": "2026-12-12",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.songkick.com/festivals/3816829-hail-santa-xvi-night-2/id/43553010-hail-santa-xvi-night-2-2026",
     "status": null
   },
   {
