@@ -6,8 +6,8 @@
   "url": "https://open.spotify.com/playlist/5fhgaqGLzgLom3UWbO7Omv",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 24,
-  "artists": 8,
+  "songs": 30,
+  "artists": 10,
   "per_artist": 3
  },
  {
@@ -17,8 +17,8 @@
   "url": "https://open.spotify.com/playlist/0S4sJW9bRNW17CflCxxwxz",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 87,
-  "artists": 29,
+  "songs": 159,
+  "artists": 53,
   "per_artist": 3
  },
  {
@@ -28,8 +28,8 @@
   "url": "https://open.spotify.com/playlist/35nQUQI0XJyLOLPRqYbMCl",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 36,
-  "artists": 12,
+  "songs": 75,
+  "artists": 25,
   "per_artist": 3
  },
  {
@@ -39,8 +39,8 @@
   "url": "https://open.spotify.com/playlist/6EoQk3Zh7ktbTBgYMtorU0",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 21,
-  "artists": 7,
+  "songs": 38,
+  "artists": 13,
   "per_artist": 3
  },
  {
@@ -50,8 +50,8 @@
   "url": "https://open.spotify.com/playlist/4JgkU2lu5ytPAP2apnZxgb",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 45,
-  "artists": 15,
+  "songs": 51,
+  "artists": 17,
   "per_artist": 3
  },
  {
@@ -61,8 +61,8 @@
   "url": "https://open.spotify.com/playlist/6h4uvj2Wq83EuKD4zq3FLl",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 39,
-  "artists": 13,
+  "songs": 69,
+  "artists": 23,
   "per_artist": 3
  },
  {
@@ -72,8 +72,8 @@
   "url": "https://open.spotify.com/playlist/5J8mAWi9QTtmxvAkXE4iy5",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 18,
-  "artists": 6,
+  "songs": 49,
+  "artists": 17,
   "per_artist": 3
  },
  {
@@ -83,8 +83,8 @@
   "url": "https://open.spotify.com/playlist/00ZyMFHVxZF0rDItopHJvp",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 33,
-  "artists": 11,
+  "songs": 63,
+  "artists": 21,
   "per_artist": 3
  }
 ]

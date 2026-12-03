@@ -17,8 +17,8 @@
   "url": "https://open.spotify.com/playlist/3HcRSO057WS9UqZ88zgyWJ",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 66,
-  "artists": 22,
+  "songs": 111,
+  "artists": 37,
   "per_artist": 3
  },
  {
@@ -28,8 +28,8 @@
   "url": "https://open.spotify.com/playlist/3xp63ElmPkWM1ORiA8Hga9",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 36,
-  "artists": 12,
+  "songs": 54,
+  "artists": 18,
   "per_artist": 3
  },
  {
@@ -39,8 +39,8 @@
   "url": "https://open.spotify.com/playlist/2UeMpvFCNOIEtaHC6m5asF",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 36,
-  "artists": 12,
+  "songs": 45,
+  "artists": 15,
   "per_artist": 3
  },
  {
@@ -50,8 +50,8 @@
   "url": "https://open.spotify.com/playlist/0cTNVqAXYPGgCzJG1UCbit",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 12,
-  "artists": 4,
+  "songs": 18,
+  "artists": 6,
   "per_artist": 3
  },
  {
@@ -61,8 +61,8 @@
   "url": "https://open.spotify.com/playlist/24ApPpkPeQQwxjbBZgTmIo",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 36,
-  "artists": 12,
+  "songs": 51,
+  "artists": 17,
   "per_artist": 3
  },
  {
@@ -72,8 +72,8 @@
   "url": "https://open.spotify.com/playlist/35GDqKEz34wFNoVK52R1Zv",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 3,
-  "artists": 1,
+  "songs": 12,
+  "artists": 4,
   "per_artist": 3,
   "skipped": [
    "Mike Stone"
@@ -86,8 +86,8 @@
   "url": "https://open.spotify.com/playlist/5HNgVRlRYbrDkwZAKIV7vC",
   "start": "2026-12-06",
   "end": "2026-12-19",
-  "songs": 3,
-  "artists": 1,
+  "songs": 18,
+  "artists": 6,
   "per_artist": 3
  }
 ]
