@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=56eda389">
+<link rel="stylesheet" href="../site.css?v=3ec338de">
 </head>
 <body data-view="shows" data-city="new-york" data-tz="America/New_York" data-data="../data/new-york.json" data-nl-provider="kit" data-nl-key="sc_kit_ddf61cfd65">
 <script>(function(){try{var b=document.body,d=b.dataset,s=false;if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
@@ -565,6 +565,9 @@
     }
     const foldBar = on => { $("#filters").classList.toggle("folded", on); const b=$("#fbar-toggle"); b.textContent = on ? "Filter" : "Hide"; b.setAttribute("aria-expanded", String(!on)); };
     $("#fbar").hidden = false; foldBar(true);
+    // keep --fh equal to the sticky filter bar's height so each day's heading pins right under it
+    { const f=$("#filters"), setFh=()=>document.documentElement.style.setProperty("--fh", f.offsetHeight+"px");
+      setFh(); if(window.ResizeObserver) new ResizeObserver(setFh).observe(f); else addEventListener("resize",setFh); }
     $("#fbar-toggle").addEventListener("click",()=>{ const folded=$("#filters").classList.contains("folded"); foldBar(!folded); if(folded){ SC.track("filters-open"); $("#q").focus({preventScroll:true}); } });
     $("#fbar-clear").addEventListener("click",()=>{ $("#q").value="";gPicked.clear();setGPanel(false);setWhen("");picked.clear();setPanel(false);limit=60;render();genrePlayer(); SC.track("filters-clear"); });
     if(wantVenues){ foldBar(false); setPanel(true); document.getElementById("venue-btn").scrollIntoView(); SC.track("venues-open",{from:"city-page"}); }
