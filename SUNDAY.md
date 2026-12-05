@@ -60,7 +60,7 @@ the citywide playlist stays at 3. No neighborhood playlists yet.
 Its newsletter is NOT in beehiiv: it is a Kit broadcast (kit.com, login hello@), sent on **Sunday** with the other cities (Jay, Nov 10, 2026; Monday was only needed for beehiiv's post limit), to the
 filter "Subscribed to → forms → Salt Lake signup" only. Prep leaves it as a Kit draft (subject
 `<dates>: Salt Lake City 2 Week Playlist`; body: intro, playlist link, genre line linking the site, TuneMyMusic
-line, "All N shows are on the site →", reply/forward/sponsor lines) and never sends it; Jay OKs the send.
+line, "All N shows are on the site →", reply/forward/sponsor lines, then the tip note last) and never sends it; Jay OKs the send.
 `build_issue.py` does not cover Salt Lake. Details: project doc `kit-salt-lake-pilot.md`.
 
 ## Steps, in order
@@ -114,6 +114,9 @@ rewrite `chicago/previews.json`; `python3 build_site.py --city chicago`.
      6. A divider, then: "All <N> shows are on the site →" (filter by date, neighborhood, venue
         or artist), the neighborhood ask ("Reply and tell us where"), the share ask ("Please share
         this with friends: forward it to them..."), and the sponsor line ("Sponsor an issue. Just reply to this email").
+     7. Last, at the very bottom: the "Keep the lights on" tip note and "Chip in a few bucks →"
+        button (wording in `tip_note.py`, link from `donate.json`, the site's Buy Me a Coffee).
+        Every city, beehiiv and Kit (Jay, Dec 4, 2026). Never say Jay does it all by hand.
    - Post style (Style > Post > Link): links bold, not italic, not underlined, color #D6336C.
    - Author: the "2 Week Soundcheck" guest author only; byline hidden. No lyrics. Never Jay's name.
      Replacing the editor content can reset the title and authors, so re-check the header after edits.

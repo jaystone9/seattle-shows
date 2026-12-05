@@ -25,6 +25,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from cities import CITIES  # noqa: E402
+from tip_note import BODY as TIP_BODY, HEADING as TIP_HEADING, NOTE as TIP_NOTE, donate, label as tip_label  # noqa: E402
 
 INK, BLUE, YELLOW, MUTED = "#121212", "#1F4FD8", "#FFE14D", "#5A6476"
 MONO = "'Courier New', Courier, monospace"
@@ -161,6 +162,12 @@ def main():
     h.append(p(f"2 Week Soundcheck is run by one person, so every share really helps. Forward this to a friend, or send them {a(site, site)}"))
     h.append(p("Run a venue or local business? Sponsor an issue. Just reply to this email."))
     h.append(p(f"See you at the show,<br>2 Week Soundcheck"))
+    tip = donate()
+    if tip:  # tip jar goes last, at the very bottom of every issue
+        h.append(heading(TIP_HEADING))
+        h.append(p(TIP_BODY))
+        h.append(button(tip["url"], tip_label(tip)))
+        h.append(p(TIP_NOTE, f"color:{MUTED};font-size:14px;"))
 
     os.makedirs(os.path.join(c["dir"], "issues"), exist_ok=True)
     base = os.path.join(c["dir"], "issues", f"{start}-kit")

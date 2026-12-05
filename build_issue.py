@@ -34,6 +34,8 @@ import os
 import sys
 import urllib.request
 
+from tip_note import BODY as TIP_BODY, HEADING as TIP_HEADING, NOTE as TIP_NOTE, donate, label as tip_label
+
 SITE = "https://2weeksoundcheck.com/seattle/"
 PINK = "#FFE14D"   # button color: highlighter yellow since the Nov 2026 redesign (name kept for the code below)
 MUTED = "#5A6476"
@@ -174,6 +176,16 @@ def main(*args):
     t.append("Want a playlist for your neighborhood next? Reply and tell us where.\n")
     t.append(f"Please share this with friends: forward it to them. They can sign up at {SITE}\n")
     t.append("Run a venue or local business? Sponsor an issue. Just reply to this email.")
+    tip = donate()
+    if tip:  # tip jar goes last, at the very bottom of every issue
+        h.append("<hr>")
+        h.append(f"<h3>{TIP_HEADING}</h3>")
+        h.append(f"<p>{TIP_BODY}</p>")
+        h.append(f'<table role="presentation" cellpadding="0" cellspacing="0"><tr><td bgcolor="{PINK}" style="background-color:{PINK}">'
+                 f'<a href="{html.escape(tip["url"])}" style="display:inline-block;background-color:{PINK};color:#121212;font-weight:700;'
+                 f'padding:10px 18px;text-decoration:none">{tip_label(tip)}</a></td></tr></table>')
+        h.append(f'<p style="color:{MUTED}">{TIP_NOTE}</p>')
+        t.append(f"\n{TIP_HEADING.upper()}\n{TIP_BODY}\n{tip_label(tip)} {tip['url']}\n{TIP_NOTE}")
 
     os.makedirs(outdir, exist_ok=True)
     open(f"{outdir}/{start}.html", "w").write("\n".join(h) + "\n")
