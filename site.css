@@ -204,6 +204,12 @@ button.btn:disabled{opacity:.45;cursor:not-allowed}
   .filters.folded .tools,.filters.folded .vpanel,.filters.folded .note:not(.keep){display:none}
 }
 .clear{font:inherit;font-size:16px;background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;padding:10px 4px}
+/* "Last visit you picked 8 venues" offer: muted text + an outlined button, so it never reads like the "Showing…" filter line */
+.filters .note.offer{color:var(--muted)}
+.note.offer .use{font:inherit;font-size:14px;color:var(--ink);background:none;border:1px solid var(--ink);border-radius:999px;padding:4px 12px;margin:0 4px 0 6px;cursor:pointer}
+.note.offer .use:hover{background:var(--ink);color:var(--bg)}
+.note.offer .clear{color:var(--muted);font-size:14px}
+.note.offer span[title]{text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
 .area-note{margin:12px 0 0;font-size:16px}
 #lineup{counter-reset:show}
 .day{scroll-margin-top:96px;counter-reset:show;border-top:2px solid var(--line)}

@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=8b40e58a">
+<link rel="stylesheet" href="../site.css?v=56eda389">
 </head>
 <body data-view="shows" data-city="new-york" data-tz="America/New_York" data-data="../data/new-york.json" data-nl-provider="kit" data-nl-key="sc_kit_ddf61cfd65">
 <script>(function(){try{var b=document.body,d=b.dataset,s=false;if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
@@ -427,22 +427,25 @@
       drawGenres(g=>soon.filter(e=>(gOf(e)||[]).includes(g) && match(e,q,picked,dr,null)).length);
       $("#g-n").textContent = gs.length ? gs.length+" picked" : "Showing every genre";
       const gl=$("#genre-line");
-      gl.classList.toggle("keep", !gs.length && gSaved.length>0);
+      gl.classList.toggle("keep", !gs.length && gSaved.length>0); gl.classList.toggle("offer", !gs.length && gSaved.length>0);
       if(gs.length>1){
         gl.innerHTML = `Genres: ${esc(gList(gs))}. <button type="button" class="clear" data-g="none">all genres</button>`;
         gl.hidden=false;
       } else if(!gs.length && gSaved.length){
-        gl.innerHTML = `Your genres: ${esc(gList(gSaved))}. <button type="button" class="clear" data-g="saved">show them</button> · <button type="button" class="clear" data-g="forget">not these</button>`;
+        // An offer, not a filter: worded so it can't be read as "Showing…" (Jay, Dec 4, 2026)
+        const gWhat = gSaved.length===1 ? esc(genreName(gSaved[0])) : `<span title="${esc(gSaved.map(genreName).join(", "))}">${gSaved.length} genres</span>`;
+        gl.innerHTML = `Last visit you picked ${gWhat}. <button type="button" class="use" data-g="saved">Show just ${gSaved.length===1?"that":"those"}</button> <button type="button" class="clear" data-g="forget">forget</button>`;
         gl.hidden=false;
       } else gl.hidden=true;
       $("#v-n").textContent = picked.size ? picked.size+" picked" : "Showing every venue";
       const pl=$("#picked-line");
-      pl.classList.toggle("keep", !picked.size && saved.length>0);
+      pl.classList.toggle("keep", !picked.size && saved.length>0); pl.classList.toggle("offer", !picked.size && saved.length>0);
       if(picked.size){
         pl.innerHTML = (af ? `${esc(af)}: ${af==="Frelard"?"the small rooms in Ballard and Fremont":esc(hoods(af))}.` : `Showing ${esc(names([...picked].sort((a,b)=>vs.indexOf(a)-vs.indexOf(b))))}.`) + ` <button type="button" class="clear" data-v="none">all venues</button>`;
         pl.hidden=false;
       } else if(saved.length){
-        pl.innerHTML = `Your venues: ${esc(names(saved))}. <button type="button" class="clear" data-v="saved">show them</button> · <button type="button" class="clear" data-v="forget">not these</button>`;
+        const vWhat = saved.length===1 ? esc(venues[saved[0]].short) : `<span title="${esc(saved.map(k=>venues[k].short).join(", "))}">${saved.length} venues</span>`;
+        pl.innerHTML = `Last visit you picked ${vWhat}. <button type="button" class="use" data-v="saved">Show just ${saved.length===1?"that one":"those"}</button> <button type="button" class="clear" data-v="forget">forget</button>`;
         pl.hidden=false;
       } else pl.hidden=true;
       document.querySelectorAll("#meter .ch").forEach(b=>b.setAttribute("aria-pressed", String(!!dr && dr[0]===dr[1] && dr[0]===b.dataset.day)));
