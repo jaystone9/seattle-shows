@@ -233,6 +233,18 @@ button.btn:disabled{opacity:.45;cursor:not-allowed}
 .go a.tickets,.pv[aria-expanded="true"]{background:var(--hi);color:var(--hi-ink);text-decoration:none;padding:0 8px}
 .pv svg{width:11px;height:11px;fill:currentColor}
 .pv .i-stop{display:none}.pv[aria-expanded="true"] .i-stop{display:inline}.pv[aria-expanded="true"] .i-play{display:none}
+/* saved shows (on trial, Dec 4, 2026): a quiet outline star; filled marker blue once saved */
+.sv{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0;margin:0 -8px 0 -6px;background:none;border:0;cursor:pointer;color:var(--muted)}
+.sv svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+.sv:hover{color:var(--mark)}
+.sv[aria-pressed="true"]{color:var(--mark)}
+.sv[aria-pressed="true"] svg{fill:currentColor}
+.go .cal{display:inline-flex;align-items:center;min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:none;border:0;padding:0 4px;text-decoration:underline;text-transform:lowercase;white-space:nowrap;cursor:pointer}
+.go .cal:hover{color:var(--mark)}
+.day.mine{margin-bottom:6px}
+.day.mine h3{color:var(--mark)}
+.mine .month:first-of-type{margin-top:10px}
+.mine-note{margin:0 0 4px;color:var(--muted);font-size:15px}
 .pv-player{padding:0 0 14px}
 .pv-player iframe{display:block;width:100%;height:80px;border:0;border-radius:12px}
 .flag{display:inline-block;font-size:14px;letter-spacing:.06em;padding:0 6px;border:1px solid currentColor;margin-left:8px;vertical-align:3px}

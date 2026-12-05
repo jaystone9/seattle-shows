@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=cdaafd05">
+<link rel="stylesheet" href="../site.css?v=8b40e58a">
 </head>
 <body data-city="chicago" data-tz="America/Chicago" data-data="../data/chicago.json" data-nl-provider="beehiiv" data-nl-key="sc_bhv_6f1e11ac-c4f2-4bf8-8769-bdf4b88650d1">
 <script>(function(){try{var b=document.body,d=b.dataset,s=false;if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
@@ -142,6 +142,10 @@
       <p class="note" id="genre-line" hidden></p>
     </div>
     <p class="legend">"Tickets" goes to the ticket seller. "Details" goes to the venue's page for that show.</p>
+    <details class="day mine" id="mine" hidden><summary><h3 id="mine-h">your saved shows<span class="cnt" id="mine-n"></span><span class="tog" aria-hidden="true"></span></h3></summary>
+      <p class="note mine-note">Saved in this browser only. Tap the star again to take one off.</p>
+      <div id="mine-list" class="compact"></div>
+    </details>
     <div id="lineup"></div>
   </section>
 
@@ -178,7 +182,7 @@
   </footer>
 </div>
 
-<script src="../common.js?v=6bbeefb1"></script>
+<script src="../common.js?v=f7c98cdd"></script>
 <script>
 (function(){
   const {esc,todayISO,addDays,D,fmt,range,showRow,load,footer} = SC;
@@ -452,7 +456,7 @@
         // Days fold: today and tomorrow start open, the rest are one line each ("Saturday / November 14 · 17 shows").
         // Any filter opens every day that still has a match.
         const isOpen = filtered || i<2 || openDays.has("d-"+iso);
-        html += `<details class="day${i===0?" today":""}" id="d-${iso}"${isOpen?" open":""}><summary><h3>${name}<small>${fmt(iso,{month:"long",day:"numeric"})}</small><span class="cnt">${filtered?`${list.length} of ${dayAll.length} shows`:`${list.length} show${list.length===1?"":"s"}`}</span><span class="tog" aria-hidden="true"></span></h3></summary>${list.length?list.map(e=>showRow(e,venues,false)).join(""):`<p class="empty">No concerts at our venues. A good night for the playlist.</p>`}</details>`;
+        html += `<details class="day${i===0?" today":""}" id="d-${iso}"${isOpen?" open":""}><summary><h3>${name}<small>${fmt(iso,{month:"long",day:"numeric"})}</small><span class="cnt">${filtered?`${list.length} of ${dayAll.length} shows`:`${list.length} show${list.length===1?"":"s"}`}</span><span class="tog" aria-hidden="true"></span></h3></summary>${list.length?list.map(e=>showRow(e,venues,false,{save:true})).join(""):`<p class="empty">No concerts at our venues. A good night for the playlist.</p>`}</details>`;
       }
       $("#lineup").innerHTML = html ? html : (dr && dr[0] > end ? "" : `<p class="empty">${dr?"No shows match on those dates.":`Nothing matches through ${fmt(end,{month:"long",day:"numeric"})}. Check Further out below, or clear the filters.`}</p>`);
       $("#lineup-h").textContent = `Now through ${fmt(end,{month:"long",day:"numeric"})}`;
@@ -474,7 +478,7 @@
       // a date past the two weeks: hide the two-week list (but keep its filters) and show results below
       $("#lineup").hidden = !!(dr && dr[0] > end);
       let out="", mo="";
-      rows.slice(0,limit).forEach(e=>{const mm=fmt(e.date,{month:"long",year:"numeric"}); if(mm!==mo){out+=`<div class="month">${mm}</div>`;mo=mm;} out+=showRow(e,venues,true);});
+      rows.slice(0,limit).forEach(e=>{const mm=fmt(e.date,{month:"long",year:"numeric"}); if(mm!==mo){out+=`<div class="month">${mm}</div>`;mo=mm;} out+=showRow(e,venues,true,{save:true});});
       $("#all").innerHTML = out || `<p class="empty">${gf?"Genres cover the next two weeks. Shows further out aren't sorted by genre yet.":filtered?"No later shows match.":"Nothing further out yet."}</p>`;
       const shut = !foOpen && !filtered && rows.length>0;
       $("#all").hidden = shut; $("#fo-open").hidden = !shut;
@@ -486,6 +490,41 @@
       if(VIEW==="shows") history.replaceState(null,"",u);
     }
     $("#to-shows").textContent = `See all ${soon.length} shows, by date, venue or genre →`;
+
+    // Saved shows (on trial from Dec 4, 2026, a reader's idea): a star on every row of the Shows page,
+    // and a folded "your saved shows" list that only appears once something is saved. This browser only.
+    const findShow = k => upcoming.find(e=>SC.saved.key(e)===k);
+    function drawMine(){
+      if(VIEW!=="shows") return;
+      const all = SC.saved.all(), box=$("#mine");
+      box.hidden = !all.length;
+      if(!all.length){ box.open=false; return; }
+      $("#mine-n").textContent = `${all.length} show${all.length===1?"":"s"}`;
+      let out="", mo="";
+      all.forEach(s=>{
+        const e = findShow(SC.saved.key(s)) || Object.assign({}, s, {status:"no longer listed", preview:null});
+        const mm=fmt(e.date,{month:"long",year:"numeric"}); if(mm!==mo){out+=`<div class="month">${mm}</div>`;mo=mm;}
+        out+=showRow(e,venues,true,{save:true,cal:true});
+      });
+      $("#mine-list").innerHTML = out;
+    }
+    if(VIEW==="shows"){
+      document.addEventListener("click", ev=>{
+        const b = ev.target.closest(".sv");
+        if(b){
+          const k=b.dataset.key, e=findShow(k) || SC.saved.all().find(s=>SC.saved.key(s)===k); if(!e) return;
+          const on = SC.saved.toggle(e);
+          document.querySelectorAll(".sv").forEach(x=>{ if(x.dataset.key!==k) return; x.setAttribute("aria-pressed", String(on)); x.title = on ? "Saved. Tap to remove" : "Save this show"; const t=x.querySelector(".visually-hidden"); if(t) t.textContent=(on?"Saved: ":"Save ")+e.title; });
+          const wasOpen = $("#mine").open; drawMine(); $("#mine").open = wasOpen;
+          SC.track("save-show", {on, saved: SC.saved.count()});
+          return;
+        }
+        const c = ev.target.closest(".cal");
+        if(c){ const k=c.dataset.key, e=findShow(k) || SC.saved.all().find(s=>SC.saved.key(s)===k); if(e){ SC.addToCalendar(e,venues); SC.track("add-to-calendar"); } }
+      });
+      $("#mine").addEventListener("toggle", ()=>{ if($("#mine").open) SC.track("saved-open", {saved: SC.saved.count()}); });
+      drawMine();
+    }
 
     // City page: tonight (or the next night with shows) and the weekend ahead, a few shows each,
     // every row with a "hear them" button. Time order; only shows that have a song to play.

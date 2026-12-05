@@ -15,7 +15,64 @@ window.SC = (function () {
   const time = t => { if (!t) return ""; let [h, m] = t.split(":").map(Number); const ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12; return m ? `${h}:${String(m).padStart(2, "0")}${ap}` : `${h}${ap}`; };
   const load = () => fetch(DATA, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 
-  function showRow(e, venues, compact) {
+  // Saved shows (Brian's idea, Dec 4, 2026; on trial). Kept in this browser only, per city, no accounts.
+  // A show has no id, so the key is date + venue + artist. Each entry keeps a small copy of the show so
+  // it can still be listed if it later drops off the listings. Past dates are dropped on load.
+  const CITY = B.city || "seattle";
+  const saved = (function () {
+    const KEY = "sc-saved-" + CITY;
+    const key = e => [e.date, e.venue, e.title].join("|");
+    let m = {};
+    try { m = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (x) {}
+    const t0 = todayISO();
+    Object.keys(m).forEach(k => { if (!m[k] || !m[k].date || m[k].date < t0) delete m[k]; });
+    const put = () => { try { localStorage.setItem(KEY, JSON.stringify(m)); } catch (x) {} };
+    put();
+    return {
+      key,
+      has: e => !!m[key(e)],
+      count: () => Object.keys(m).length,
+      all: () => Object.keys(m).map(k => m[k]).sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || ""))),
+      toggle(e) {
+        const k = key(e);
+        if (m[k]) delete m[k];
+        else m[k] = { date: e.date, time: e.time || null, title: e.title, support: e.support || [], venue: e.venue, url: e.url || null, link: e.link || "details" };
+        put();
+        return !!m[k];
+      }
+    };
+  })();
+
+  // One show as a calendar file (.ics), so the phone's own calendar does the reminding.
+  function utcStamp(date, time) {
+    const [y, mo, d] = date.split("-").map(Number), [h, mi] = time.split(":").map(Number);
+    const guess = Date.UTC(y, mo - 1, d, h, mi);
+    const p = {}; new Intl.DateTimeFormat("en-US", { timeZone: TZ, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).formatToParts(new Date(guess)).forEach(x => p[x.type] = x.value);
+    const off = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute) - guess;
+    return new Date(guess - off);
+  }
+  const icsDate = dt => dt.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const icsText = s => String(s || "").replace(/\\/g, "\\\\").replace(/([,;])/g, "\\$1").replace(/\n/g, "\\n");
+  function addToCalendar(e, venues) {
+    const v = venues[e.venue] || { short: e.venue };
+    let when;
+    if (e.time) { const a = utcStamp(e.date, e.time); when = `DTSTART:${icsDate(a)}\r\nDTEND:${icsDate(new Date(a.getTime() + 3 * 3600e3))}`; }
+    else when = `DTSTART;VALUE=DATE:${e.date.replace(/-/g, "")}\r\nDTEND;VALUE=DATE:${addDays(e.date, 1).replace(/-/g, "")}`;
+    const desc = [(e.support || []).length ? "with " + e.support.join(", ") : "", e.url ? (e.link === "tickets" ? "Tickets: " : "Details: ") + e.url : "", "Found on 2 Week Soundcheck"].filter(Boolean).join("\n");
+    const uid = (e.date + "-" + e.venue + "-" + e.title).replace(/[^a-z0-9]+/gi, "-").toLowerCase() + "@2weeksoundcheck.com";
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//2 Week Soundcheck//Saved show//EN", "BEGIN:VEVENT", "UID:" + uid,
+      "DTSTAMP:" + icsDate(new Date()), when, "SUMMARY:" + icsText(e.title + " at " + v.short), "LOCATION:" + icsText(v.map || v.short),
+      e.url ? "URL:" + e.url : "", "DESCRIPTION:" + icsText(desc), "END:VEVENT", "END:VCALENDAR"].filter(Boolean).join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
+    a.download = (e.title.replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "").toLowerCase() || "show") + "-" + e.date + ".ics";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
+
+  // opts.save: show the save star; opts.cal: show "add to calendar" (saved list only).
+  function showRow(e, venues, compact, opts) {
+    opts = opts || {};
     const v = venues[e.venue] || { short: e.venue };
     const cancelled = e.status === "cancelled";
     const flag = e.status ? `<span class="flag">${esc(e.status[0].toUpperCase() + e.status.slice(1))}</span>` : "";
@@ -27,10 +84,13 @@ window.SC = (function () {
     const btn = e.url && !cancelled ? `<a class="${e.link}" href="${esc(e.url)}" target="_blank" rel="noopener">${e.link === "tickets" ? "Tickets" : "Details"}<span class="visually-hidden"> for ${esc(title)}</span></a>` : "";
     const pv = !compact && e.preview && !cancelled ? `<button class="pv" type="button" data-track="${esc(e.preview.track)}" aria-expanded="false" aria-label="Preview ${esc(title)}: ${esc(e.preview.song || "top song")}"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4 2.5v11l9-5.5z"/><rect class="i-stop" x="3.5" y="3.5" width="9" height="9" rx="1.5"/></svg><span>Hear them</span></button>` : "";
     const d = compact ? `<div class="d">${fmt(e.date, { month: "short", day: "numeric" })}<span>${fmt(e.date, { weekday: "short" })}</span></div>` : "";
+    const on = opts.save && saved.has(e);
+    const sv = opts.save ? `<button class="sv" type="button" data-key="${esc(saved.key(e))}" aria-pressed="${on}" title="${on ? "Saved. Tap to remove" : "Save this show"}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><span class="visually-hidden">${on ? "Saved: " : "Save "}${esc(title)}</span></button>` : "";
+    const cal = opts.cal && !cancelled ? `<button class="cal" type="button" data-key="${esc(saved.key(e))}">+ calendar<span class="visually-hidden"> (add to your calendar) for ${esc(title)}</span></button>` : "";
     return `<div class="show${cancelled ? " cancelled" : ""}">${d}
       <div><div class="who">${esc(title)}${flag}</div>${e.support.length ? `<div class="with">with ${esc(e.support.join(", "))}</div>` : ""}</div>
       <div class="where">${t}${v.map ? `<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(v.map)}" target="_blank" rel="noopener">${esc(v.short)}<span class="visually-hidden"> (map)</span></a>` : esc(v.short)}<span style="color:var(--muted)">, ${esc(v.hood || "")}</span></div>
-      <div class="go">${pv}${btn}</div></div>`;
+      <div class="go">${pv}${btn}${cal}${sv}</div></div>`;
   }
 
   // One inline Spotify player at a time, opened under the show that asked for it.
@@ -281,5 +341,5 @@ window.SC = (function () {
     });
   })();
 
-  return { esc, todayISO, addDays, D, fmt, range, time, load, showRow, footer, previews, slide, track };
+  return { esc, todayISO, addDays, D, fmt, range, time, load, showRow, saved, addToCalendar, footer, previews, slide, track };
 })();
