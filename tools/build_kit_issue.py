@@ -55,7 +55,7 @@ def button(url, label):
 
 
 def heading(text, url=None, size=19):
-    inner = f'<span style="background-color:{YELLOW};border-radius:4px;padding:1px 6px;">{esc(text).upper()}</span>'
+    inner = f'<span style="background-color:{YELLOW};border-radius:4px;padding:1px 6px;">{esc(str(text).upper())}</span>'
     if url:
         inner = (f'<a href="{esc(url)}" style="color:{INK};text-decoration:none;">{inner}</a>'
                  f' <a href="{esc(url)}" style="font-size:14px;font-weight:700;color:{BLUE};text-decoration:underline;">▶ playlist</a>')
