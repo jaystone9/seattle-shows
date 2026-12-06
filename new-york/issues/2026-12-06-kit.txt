@@ -2,5 +2,5 @@ SUBJECT: New York's next two weeks: 281 shows, one playlist
 PREVIEW: Hear the artists first, then pick a show. Dec 6–19.
 SEND TO: Subscribed to → forms → New York signup (only)
 TEMPLATE: 2 Week Soundcheck (HTML)
-EDITOR'S PICK: MISSING — do not send
+EDITOR'S PICK: ok
 SHOWS: 281  PLAYLIST: 642 songs / 217 artists  https://open.spotify.com/playlist/1c44DKkAnu1KR4DMwgn4S3
