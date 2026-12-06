@@ -159,7 +159,7 @@ def main():
 
     h.append(p(a(shows_url, f"All {n_shows} shows", bold=True), "margin-top:28px;font-size:17px;"))
     h.append(p("Which venue or neighborhood are we missing? Reply and tell us."))
-    h.append(p(f"2 Week Soundcheck is run by one person, so every share really helps. Forward this to a friend, or send them {a(site, site)}"))
+    h.append(p(f"Every share really helps. Forward this to a friend, or send them {a(site, site)}"))
     h.append(p("Run a venue or local business? Sponsor an issue. Just reply to this email."))
     h.append(p(f"See you at the show,<br>2 Week Soundcheck"))
     tip = donate()
