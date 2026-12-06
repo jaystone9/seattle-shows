@@ -160,8 +160,8 @@ def main():
     h.append(p("Which venue or neighborhood are we missing? Reply and tell us."))
     h.append(p(f"2 Week Soundcheck is run by one person, so every share really helps. Forward this to a friend, or send them {a(site, site)}"))
     h.append(p("Run a venue or local business? Sponsor an issue. Just reply to this email."))
-    h.append(p(f"2 Week Soundcheck is a one-person show, and the dream is to make it a full-time job one day. "
-               f"If it helped you find a show, you can {a('https://buymeacoffee.com/2weeksoundcheck', 'chip in for a coffee')}."))
+    h.append(p(f"Help keep the lights on. If 2 Week Soundcheck helps you find shows, you can "
+               f"{a('https://buymeacoffee.com/2weeksoundcheck', 'chip in to support it')}."))
     h.append(p(f"See you at the show,<br>2 Week Soundcheck"))
 
     os.makedirs(os.path.join(c["dir"], "issues"), exist_ok=True)
