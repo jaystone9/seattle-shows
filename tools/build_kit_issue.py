@@ -56,7 +56,7 @@ def button(url, label):
 
 
 def heading(text, url=None, size=19):
-    inner = f'<span style="background-color:{YELLOW};border-radius:4px;padding:1px 6px;">{esc(text).upper()}</span>'
+    inner = f'<span style="background-color:{YELLOW};border-radius:4px;padding:1px 6px;">{esc(str(text).upper())}</span>'
     if url:
         inner = (f'<a href="{esc(url)}" style="color:{INK};text-decoration:none;">{inner}</a>'
                  f' <a href="{esc(url)}" style="font-size:14px;font-weight:700;color:{BLUE};text-decoration:underline;">▶ playlist</a>')
@@ -111,7 +111,7 @@ def main():
     h.append(f'<a href="{esc(site)}"><img src="https://2weeksoundcheck.com/og-image-{slug}.jpg" width="528" alt="2 Week Soundcheck · {esc(name)}" '
              f'style="display:block;width:100%;max-width:536px;height:auto;margin:0 0 18px;"></a>')
     h.append(f'<h1 style="font-family:Helvetica, Arial, sans-serif;font-size:30px;line-height:1.15;font-weight:800;color:{INK};margin:0 0 8px;">'
-             f'{esc(name)}&#8217;s next two weeks: {n_shows} shows, one playlist</h1>')
+             f'{esc(name)}&#8217;s next two weeks: {n_shows} shows, a playlist for every taste</h1>')
     h.append(p(f"Hear the artists first, then pick a show. {esc(rng(start, end))}.", f"font-size:18px;font-weight:700;color:{MUTED};margin:0 0 22px;"))
     h.append(p(f"<strong>{esc(name.upper())} · {esc(rng(start, end).upper())} · {n_shows} SHOWS</strong>",
                "font-size:15px;letter-spacing:.02em;"))
@@ -172,7 +172,7 @@ def main():
     os.makedirs(os.path.join(c["dir"], "issues"), exist_ok=True)
     base = os.path.join(c["dir"], "issues", f"{start}-kit")
     open(base + ".html", "w").write("\n".join(h) + "\n")
-    subject = f"{name}'s next two weeks: {n_shows} shows, one playlist"
+    subject = f"{name}'s next two weeks: {n_shows} shows, a playlist for every taste"
     preview = f"Hear the artists first, then pick a show. {rng(start, end)}."
     form = (d.get("newsletter") or {}).get("kit_form") or f"{name} signup"
     open(base + ".txt", "w").write(
