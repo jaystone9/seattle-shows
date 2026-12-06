@@ -4,10 +4,10 @@
   "name": "Seattle · Pop — 2 Week Soundcheck",
   "id": "0LEwAFe9B7AFgH3rWZT609",
   "url": "https://open.spotify.com/playlist/0LEwAFe9B7AFgH3rWZT609",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 15,
-  "artists": 5,
+  "start": "2026-12-06",
+  "end": "2026-12-19",
+  "songs": 3,
+  "artists": 1,
   "per_artist": 3
  },
  {
@@ -15,10 +15,10 @@
   "name": "Seattle · Indie & Rock — 2 Week Soundcheck",
   "id": "3HcRSO057WS9UqZ88zgyWJ",
   "url": "https://open.spotify.com/playlist/3HcRSO057WS9UqZ88zgyWJ",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 108,
-  "artists": 36,
+  "start": "2026-12-06",
+  "end": "2026-12-19",
+  "songs": 111,
+  "artists": 37,
   "per_artist": 3
  },
  {
@@ -26,10 +26,10 @@
   "name": "Seattle · Folk & Country — 2 Week Soundcheck",
   "id": "3xp63ElmPkWM1ORiA8Hga9",
   "url": "https://open.spotify.com/playlist/3xp63ElmPkWM1ORiA8Hga9",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 51,
-  "artists": 17,
+  "start": "2026-12-06",
+  "end": "2026-12-19",
+  "songs": 54,
+  "artists": 18,
   "per_artist": 3
  },
  {
@@ -37,10 +37,10 @@
   "name": "Seattle · Electronic — 2 Week Soundcheck",
   "id": "2UeMpvFCNOIEtaHC6m5asF",
   "url": "https://open.spotify.com/playlist/2UeMpvFCNOIEtaHC6m5asF",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 51,
-  "artists": 17,
+  "start": "2026-12-06",
+  "end": "2026-12-19",
+  "songs": 45,
+  "artists": 15,
   "per_artist": 3
  },
  {
@@ -48,10 +48,10 @@
   "name": "Seattle · Hip-hop & R&B — 2 Week Soundcheck",
   "id": "0cTNVqAXYPGgCzJG1UCbit",
   "url": "https://open.spotify.com/playlist/0cTNVqAXYPGgCzJG1UCbit",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 11,
-  "artists": 4,
+  "start": "2026-12-06",
+  "end": "2026-12-19",
+  "songs": 18,
+  "artists": 6,
   "per_artist": 3
  },
  {
@@ -59,10 +59,10 @@
   "name": "Seattle · Punk & Metal — 2 Week Soundcheck",
   "id": "24ApPpkPeQQwxjbBZgTmIo",
   "url": "https://open.spotify.com/playlist/24ApPpkPeQQwxjbBZgTmIo",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 63,
-  "artists": 21,
+  "start": "2026-12-06",
+  "end": "2026-12-19",
+  "songs": 51,
+  "artists": 17,
   "per_artist": 3
  },
  {
@@ -70,10 +70,10 @@
   "name": "Seattle · Funk & Blues — 2 Week Soundcheck",
   "id": "35GDqKEz34wFNoVK52R1Zv",
   "url": "https://open.spotify.com/playlist/35GDqKEz34wFNoVK52R1Zv",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
-  "songs": 6,
-  "artists": 2,
+  "start": "2026-12-06",
+  "end": "2026-12-19",
+  "songs": 12,
+  "artists": 4,
   "per_artist": 3,
   "skipped": [
    "Mike Stone"
@@ -84,8 +84,8 @@
   "name": "Seattle · Jazz, World & Classical — 2 Week Soundcheck",
   "id": "5HNgVRlRYbrDkwZAKIV7vC",
   "url": "https://open.spotify.com/playlist/5HNgVRlRYbrDkwZAKIV7vC",
-  "start": "2026-11-29",
-  "end": "2026-12-12",
+  "start": "2026-12-06",
+  "end": "2026-12-19",
   "songs": 18,
   "artists": 6,
   "per_artist": 3
