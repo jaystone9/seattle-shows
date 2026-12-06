@@ -19,3 +19,5 @@
 - 2026-12-03 (prep for the week of 2026-12-06, branch prep/2026-12-06) — Dec 6–19 refresh plan saved for Sunday: Salt Lake City 105/35. No dated copy. Genre plans (5 per headliner): Pop 5/1, Indie & Rock 38/8, Folk & Country 19/4, Electronic 15/3, Hip-hop & R&B 15/3, Punk & Metal 20/4, Funk & Blues 5/1, Jazz, World & Classical 5/1. Skipped: Lesser Moose, Midnight T. Previews Dec 6–26: 41.
 
 - 2026-12-06: prep/2026-12-06 merged into main by the Sunday go-live task; site rebuilt for this week.
+
+- 2026-12-06 (send): Dec 6–19 Kit broadcast "Salt Lake City's next two weeks: 38 shows, a playlist for every taste" (27449072) sent to Subscribed to → forms → Salt Lake signup (2 subscribers) at about 6:43am PT, on Jay's OK.
