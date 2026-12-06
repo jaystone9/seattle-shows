@@ -116,7 +116,7 @@
   </footer>
 </div>
 
-<script src="common.js?v=f7c98cdd"></script>
+<script src="common.js?v=a0ac26db"></script>
 <script>
 (function () {
   // Each city's signup form (from its newsletter.json), filled in by build_site.py: beehiiv for
@@ -165,11 +165,12 @@
         sc.src = FORMS[s].kit_src;
         sc.setAttribute("data-uid", FORMS[s].kit_uid);
         const key = "sc_kit_" + FORMS[s].kit_uid; let done = false;
-        try { done = !!localStorage.getItem(key); } catch (e) {}
+        // Only a confirmed reader ("c") is shown as subscribed; a pending signup ("p") gets the form again (see common.js).
+        try { done = localStorage.getItem(key) === "c"; } catch (e) {}
         if (done) slot.innerHTML = `<p class="nl-done">✓ You're subscribed. The next playlist lands in your inbox Sunday.</p>`;
         else {
           slot.appendChild(sc);
-          try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { localStorage.setItem(key, "1"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
+          try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
         }
       } else if (FORMS[s].form_id) {
         const sc = document.createElement("script");

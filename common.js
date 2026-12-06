@@ -171,16 +171,28 @@ window.SC = (function () {
     if (nl.form_id && alreadySubscribed(nl)) { hideSignup(slot, "remembered"); return; }
     // Kit (kit.com) editions: Kit's script draws the form where the script tag sits.
     if (nl.provider === "kit" && nl.kit_uid) {
-      // Kit doesn't remember subscribers, so remember it here (this browser only) once the form reports success.
+      // Kit uses double opt-in: the form's "success" only means "check your email", not "subscribed".
+      // So a signup is remembered as "p" (pending) and the form keeps showing, with a resend hint, until
+      // the reader clicks the confirm link — Kit's after-confirm redirect lands on ?nl=confirmed, which
+      // NL_EARLY turns into "c". Only "c" hides the signup. (A New York reader missed the confirm email
+      // and the hidden form left her no way to sign up again, Dec 6, 2026.)
       const key = "sc_kit_" + nl.kit_uid;
-      try { if (localStorage.getItem(key)) { hideSignup(slot, "remembered"); return; } } catch (e) {}
+      let state = null;
+      try { state = localStorage.getItem(key); } catch (e) {}
+      if (state === "c") { hideSignup(slot, "remembered"); return; }
       slot.innerHTML = "";
       const sc = document.createElement("script");
       sc.async = true;
       sc.src = nl.kit_src;
       sc.setAttribute("data-uid", nl.kit_uid);
       slot.appendChild(sc);
-      try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { localStorage.setItem(key, "1"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
+      if (state && !(slot.nextElementSibling && slot.nextElementSibling.classList.contains("nl-alt"))) {
+        const alt = document.createElement("p");
+        alt.className = "nl-alt";
+        alt.textContent = "Signed up but no confirmation email? Check your spam folder, or enter your email again and we'll resend it.";
+        slot.after(alt);
+      }
+      try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
       return;
     }
     if (nl.form_id) {
@@ -250,6 +262,18 @@ window.SC = (function () {
     const target = document.getElementById("newsletter");
     if (target && location.hash === "#newsletter") setTimeout(() => target.scrollIntoView(), 0);
     document.querySelectorAll("[data-signup]").forEach(s => fillSignup(s, nl));
+    // Always-on, low-key way back in (Jay, Dec 6, 2026): a footer link to this city's signup form on
+    // its own page, shown to everyone, subscribed or not. Entering an email there again makes Kit
+    // resend a missed confirmation email, and it's how anyone stuck or unsure can sign up again.
+    const again = nl.provider === "kit" && nl.kit_uid ? "https://2-week-soundcheck.kit.com/" + encodeURIComponent(nl.kit_uid)
+      : nl.form_id ? "https://subscribe-forms.beehiiv.com/v3/forms/" + encodeURIComponent(nl.form_id) + "?referrer=" + encodeURIComponent(location.origin + location.pathname)
+      : nl.subscribe_url || "";
+    document.querySelectorAll("[data-nl-again]").forEach(a => {
+      if (!again) return;
+      a.href = again;
+      a.hidden = false;
+      a.addEventListener("click", () => track("signup-again", { city: B.city || "seattle" }));
+    });
   }
 
   // Tip jar (Jay, Nov 24, 2026): a small, humble donate ask, kept off the dark newsletter

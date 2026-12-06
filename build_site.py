@@ -348,8 +348,11 @@ def nl_attrs(slug, c):
 # first-party "subscribed" cookie, or the city flag common.js saves after a signup) so CSS
 # hides the signup and the "Get the Sunday email" buttons from the first paint. Without it
 # they flashed for a moment until beehiiv's form reported "already subscribed" (Jay, Nov 30, 2026).
-NL_EARLY = ('\n<script>(function(){try{var b=document.body,d=b.dataset,s=false;'
-            'if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;'
+# Kit cities use double opt-in, so only a confirmed reader ("c", set when Kit's after-confirm
+# redirect lands here with ?nl=confirmed) is hidden; a pending signup ("p") still sees the form.
+NL_EARLY = ('\n<script>(function(){try{var b=document.body,d=b.dataset,s=false,v=d.nlKey&&localStorage.getItem(d.nlKey);'
+            'if(d.nlProvider==="kit"){if(d.nlKey&&/[?&]nl=confirmed\\b/.test(location.search)){localStorage.setItem(d.nlKey,"c");v="c";}if(v==="c")s=true;}'
+            'else if(v)s=true;'
             'else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;'
             'if(s)b.classList.add("nl-sub");}catch(e){}})();</script>')
 

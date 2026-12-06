@@ -37,7 +37,7 @@
 <link rel="stylesheet" href="../site.css?v=3ec338de">
 </head>
 <body data-city="chicago" data-tz="America/Chicago" data-data="../data/chicago.json" data-nl-provider="beehiiv" data-nl-key="sc_bhv_6f1e11ac-c4f2-4bf8-8769-bdf4b88650d1">
-<script>(function(){try{var b=document.body,d=b.dataset,s=false;if(d.nlKey&&localStorage.getItem(d.nlKey))s=true;else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
+<script>(function(){try{var b=document.body,d=b.dataset,s=false,v=d.nlKey&&localStorage.getItem(d.nlKey);if(d.nlProvider==="kit"){if(d.nlKey&&/[?&]nl=confirmed\b/.test(location.search)){localStorage.setItem(d.nlKey,"c");v="c";}if(v==="c")s=true;}else if(v)s=true;else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
 <div class="wrap wide">
   <header class="mast">
     <div class="brandrow">
@@ -170,6 +170,7 @@
         <h4>Stay in the loop</h4>
         <ul>
           <li><a href="#newsletter">Sunday email</a></li>
+          <li><a data-nl-again href="#" target="_blank" rel="noopener" hidden>Email not arriving? Sign up again</a></li>
           <li><a data-cal href="#">Add to Apple or Outlook Calendar</a></li>
           <li><a data-gcal href="#">Add to Google Calendar</a></li>
           <li><a href="playlists.html">Playlists</a></li>
@@ -182,7 +183,7 @@
   </footer>
 </div>
 
-<script src="../common.js?v=f7c98cdd"></script>
+<script src="../common.js?v=a0ac26db"></script>
 <script>
 (function(){
   const {esc,todayISO,addDays,D,fmt,range,showRow,load,footer} = SC;
