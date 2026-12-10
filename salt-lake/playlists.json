@@ -5,12 +5,10 @@
   "url": "https://open.spotify.com/playlist/4RWUBB0RLOD8qQ6bkCfMA3",
   "start": "2026-12-13",
   "end": "2026-12-26",
-  "songs": 63,
-  "artists": 21,
+  "songs": 66,
+  "artists": 22,
   "per_artist": 3,
   "standing": true,
-  "skipped": [
-   "Beartooth"
-  ]
+  "skipped": []
  }
 ]
