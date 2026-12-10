@@ -2,16 +2,6 @@
   {
     "venue": "Ramova Theatre",
     "room": null,
-    "title": "Bryce Alakai",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/ramovatheatre/events/bryce-alakai-207636",
-    "status": null
-  },
-  {
-    "venue": "Ramova Theatre",
-    "room": null,
     "title": "Syd",
     "date": "2026-12-10",
     "doors": null,
@@ -37,6 +27,16 @@
     "doors": null,
     "start": "22:00",
     "url": "https://www.tixr.com/groups/ramovatheatre/events/jkyl-hyde-190271",
+    "status": null
+  },
+  {
+    "venue": "Ramova Theatre",
+    "room": null,
+    "title": "Night Lovell",
+    "date": "2026-12-13",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/night-lovell-ramova-theatre-20261213",
     "status": null
   },
   {
@@ -132,7 +132,7 @@
   {
     "venue": "Ramova Theatre",
     "room": null,
-    "title": "Clutch",
+    "title": "Clutch (with Corrosion of Conformity)",
     "date": "2027-03-06",
     "doors": null,
     "start": "19:00",
@@ -151,12 +151,32 @@
   },
   {
     "venue": "Ramova Theatre",
+    "room": null,
+    "title": "Lil Texas",
+    "date": "2027-03-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/lil-texas-ramova-theatre-20270319",
+    "status": null
+  },
+  {
+    "venue": "Ramova Theatre",
     "room": "Loft",
     "title": "Yellow House",
     "date": "2027-04-24",
     "doors": null,
     "start": "19:00",
     "url": "https://www.tixr.com/groups/ramovatheatre/events/yellow-house-206468",
+    "status": null
+  },
+  {
+    "venue": "Ramova Theatre",
+    "room": null,
+    "title": "Altégo",
+    "date": "2027-05-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/altego-ramova-theatre-20270501",
     "status": null
   }
 ]

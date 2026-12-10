@@ -2,86 +2,6 @@
   {
     "venue": "Reggies",
     "room": null,
-    "title": "Lady Radiator (with Helen 55, Upon Your Dead Body)",
-    "date": "2026-12-03",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.ticketweb.com/event/lady-radiator-helen-55-upon-reggies-rock-club-tickets/14368074",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "La Croix Mystique (with Geddy Trezak Band, Boomwagon)",
-    "date": "2026-12-03",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/la-croix-mystique-geddy-trezak-reggies-music-joint-tickets/14383864",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Darkest Hour (with Judiciary, Luca, Death Pose)",
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/darkest-hour-judiciary-tba-reggies-rock-club-tickets/14338344",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "The Stigs (with Potionseller, Sabina, Ryan Rumchaks)",
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/the-stigs-potionseller-sabina-ryan-reggies-music-joint-tickets/14426554",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Lace For Leisure (with Smallie, Jonas Weir)",
-    "date": "2026-12-05",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/lace-for-leisure-smallie-ulna-reggies-music-joint-tickets/14445254",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Raviv",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "15:30",
-    "url": "https://www.reggieslive.com/",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Haggus (with Bifid Corpse, Ampolla, Corruture, Cold Scope)",
-    "date": "2026-12-06",
-    "doors": "17:00",
-    "start": "18:00",
-    "url": "https://www.ticketweb.com/event/haggus-bifid-corpse-ampolla-corrupture-reggies-rock-club-tickets/14441574",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Shoreline Frenzy (with Late Model, The Simsons)",
-    "date": "2026-12-09",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/shoreline-frenzy-late-model-the-reggies-music-joint-tickets/14406814",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
     "title": "Black Cat Heart Attack (with You Died, Wizzo)",
     "date": "2026-12-10",
     "doors": "18:30",
@@ -282,6 +202,16 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "The Paul Abella Trio",
+    "date": "2027-01-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43566873-paul-abella-trio-at-reggies",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Om In Gold (with Waco, Brass Calf)",
     "date": "2027-01-15",
     "doors": "19:30",
@@ -372,6 +302,16 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Still Moves (with Danny)",
+    "date": "2027-02-12",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43555225-still-moves-at-reggies",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "That 1 Guy (with Jaik Willis)",
     "date": "2027-02-13",
     "doors": "20:00",
@@ -402,11 +342,31 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Offside (with Offtide)",
+    "date": "2027-02-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43563240-offside-at-reggies",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Firewind & Powerglove",
     "date": "2027-02-27",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.reggieslive.com/show/firewind-powerglove/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "MINKA",
+    "date": "2027-03-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43555219-minka-at-reggies",
     "status": null
   },
   {
@@ -457,6 +417,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/the-dollyrots-leggy-special-guests-reggies-music-joint-tickets/14392834",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Kevin Bull Jr.",
+    "date": "2027-03-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43566825-kevin-bull-jr-at-reggies",
     "status": null
   },
   {

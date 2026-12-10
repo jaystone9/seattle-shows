@@ -2,56 +2,6 @@
   {
     "venue": "Symphony Center",
     "room": null,
-    "title": "Chicago Symphony Orchestra: Muti, Welter & Dvořák 8",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/cso/muti-welter-dvorak-8/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Chicago Symphony Orchestra: Muti, Welter & Dvořák 8",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/cso/muti-welter-dvorak-8/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Chicago Symphony Orchestra: Muti, Welter & Dvořák 8",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/cso/muti-welter-dvorak-8/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Lukas Sternath",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "15:00",
-    "url": "https://chicagosymphony.org/performances/26-27/piano-recital/lukas-sternath/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
-    "title": "Chanticleer",
-    "date": "2026-12-08",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://chicagosymphony.org/performances/26-27/featured/a-chanticleer-christmas/",
-    "status": null
-  },
-  {
-    "venue": "Symphony Center",
-    "room": null,
     "title": "Chicago Symphony Orchestra: Postcard from Vienna: Muti & Bronfman",
     "date": "2026-12-10",
     "doors": null,
@@ -837,6 +787,66 @@
     "doors": null,
     "start": "19:30",
     "url": "https://chicagosymphony.org/performances/26-27/featured/two-pianos-who-could-ask-for-anything-more/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Esa-Pekka Salonen & Yunchan Lim",
+    "date": "2027-05-27",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/esa-pekka-salonen-yunchan-lim/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Esa-Pekka Salonen & Yunchan Lim",
+    "date": "2027-05-28",
+    "doors": null,
+    "start": "13:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/esa-pekka-salonen-yunchan-lim/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Concerto for Two Pianos with Lucas & Arthur Jussen",
+    "date": "2027-06-03",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/concerto-for-two-pianos-with-lucas-arthur-jussen/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Concerto for Two Pianos with Lucas & Arthur Jussen",
+    "date": "2027-06-04",
+    "doors": null,
+    "start": "13:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/concerto-for-two-pianos-with-lucas-arthur-jussen/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Concerto for Two Pianos with Lucas & Arthur Jussen",
+    "date": "2027-06-05",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/concerto-for-two-pianos-with-lucas-arthur-jussen/",
+    "status": null
+  },
+  {
+    "venue": "Symphony Center",
+    "room": null,
+    "title": "Chicago Symphony Orchestra: Concerto for Two Pianos with Lucas & Arthur Jussen",
+    "date": "2027-06-06",
+    "doors": null,
+    "start": "15:00",
+    "url": "https://chicagosymphony.org/performances/26-27/cso/concerto-for-two-pianos-with-lucas-arthur-jussen/",
     "status": null
   }
 ]

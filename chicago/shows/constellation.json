@@ -2,26 +2,6 @@
   {
     "venue": "Constellation",
     "room": null,
-    "title": "Lee Ketch: Wonders Album Release (with Steve Slagg)",
-    "date": "2026-12-03",
-    "doors": "20:00",
-    "start": "20:30",
-    "url": "https://wl.seetickets.us/event/lee-ketch-wonders-album-release-w-steve-slagg/709400?afflky=ConstellationChicago",
-    "status": null
-  },
-  {
-    "venue": "Constellation",
-    "room": null,
-    "title": "Frequency Series Presents: Austin Wulliman (with Theo Ramsey)",
-    "date": "2026-12-06",
-    "doors": "20:00",
-    "start": "20:30",
-    "url": "https://wl.seetickets.us/event/frequency-series-presents-austin-wulliman-w-theo-ramsey/707004?afflky=ConstellationChicago",
-    "status": null
-  },
-  {
-    "venue": "Constellation",
-    "room": null,
     "title": "Frequency Series Presents: Greg Beyer & Emma Hospelhorn",
     "date": "2026-12-13",
     "doors": "20:00",
@@ -37,6 +17,16 @@
     "doors": "20:00",
     "start": "20:30",
     "url": "https://wl.seetickets.us/event/zoe-markle-nolan-ehlers-and-friends-present-bearings/710799?afflky=ConstellationChicago",
+    "status": null
+  },
+  {
+    "venue": "Constellation",
+    "room": null,
+    "title": "Roscoe Mitchell with Hardedge",
+    "date": "2026-12-19",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/roscoe-mitchell-with-hardedge/713750?afflky=ConstellationChicago",
     "status": null
   },
   {
@@ -97,6 +87,16 @@
     "doors": "20:00",
     "start": "20:30",
     "url": "https://wl.seetickets.us/event/sparklmami-dani-offline/708045?afflky=ConstellationChicago",
+    "status": null
+  },
+  {
+    "venue": "Constellation",
+    "room": null,
+    "title": "Frequency Series Presents: Erez Dessel, An Encounter at Nippur",
+    "date": "2027-01-10",
+    "doors": "20:00",
+    "start": "20:30",
+    "url": "https://wl.seetickets.us/event/frequency-serieserez-dessel-presents-an-encounter-at-nippur/713638?afflky=ConstellationChicago",
     "status": null
   },
   {

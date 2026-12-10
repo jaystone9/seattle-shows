@@ -2,46 +2,6 @@
   {
     "venue": "Avondale Music Hall",
     "room": null,
-    "title": "Ezcodylee",
-    "date": "2026-12-03",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/ezcodylee/705934?afflky=SPKRBX",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
-    "title": "Too Many Strikers",
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/too-many-strikers/708876?afflky=SPKRBX",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
-    "title": "Bodysnatcher (with Psycho-Frame, Volatile Ways, Gideon)",
-    "date": "2026-12-05",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://wl.eventim.us/event/bodysnatcher/701128?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
-    "title": "LAZER DIM 700",
-    "date": "2026-12-09",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/lazer-dim-700/709668?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
     "title": "Gorilla Glue & Lil Nakur",
     "date": "2026-12-10",
     "doors": "19:00",
@@ -122,11 +82,31 @@
   {
     "venue": "Avondale Music Hall",
     "room": null,
+    "title": "PROTECT",
+    "date": "2027-02-20",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43567199-protect-at-avondale-music-hall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
     "title": "DeathbyRomy",
     "date": "2027-03-06",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.eventim.us/event/deathbyromy/706982?afflky=AvondaleMusicHall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
+    "title": "bodyimage",
+    "date": "2027-03-06",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43453228-bodyimage-at-avondale-music-hall",
     "status": null
   },
   {

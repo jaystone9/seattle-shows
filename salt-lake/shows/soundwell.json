@@ -2,26 +2,6 @@
   {
     "venue": "Soundwell",
     "room": null,
-    "title": "YAELOKRE (with Ben Caplan)",
-    "date": "2026-12-04",
-    "doors": "17:00",
-    "start": null,
-    "url": "https://tixr.com/e/194974",
-    "status": "sold out"
-  },
-  {
-    "venue": "Soundwell",
-    "room": null,
-    "title": "DENNETT",
-    "date": "2026-12-05",
-    "doors": "21:00",
-    "start": null,
-    "url": "https://www.eventliveus.com/event/10508/dennett",
-    "status": null
-  },
-  {
-    "venue": "Soundwell",
-    "room": null,
     "title": "Ripe (with 19 Miles Per Hour)",
     "date": "2026-12-11",
     "doors": "19:00",
@@ -167,6 +147,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.eventliveus.com/event/10602/southall",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
+    "title": "Shadow of Intent",
+    "date": "2027-04-24",
+    "doors": null,
+    "start": null,
+    "url": "https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniversary-tour-2027",
     "status": null
   },
   {

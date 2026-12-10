@@ -2,36 +2,6 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Animal Panic (with Charity Work, Kangaroo Court, Iris Blue)",
-    "date": "2026-12-05",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-05-2026-animal-panic/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "daine (with Eilish Constance)",
-    "date": "2026-12-08",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-08-2026-daine/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Miniature Tigers (with After Dawn)",
-    "date": "2026-12-09",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-09-2026-miniature-tigers/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
     "title": "Henhouse Prowlers (with The Steel Wheels, Aaron Kelly)",
     "date": "2026-12-11",
     "doors": "18:00",
@@ -492,6 +462,16 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
+    "title": "Bayaan",
+    "date": "2027-04-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43568249-bayaan-at-lincoln-hall",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
     "title": "Ron Gallo",
     "date": "2027-04-10",
     "doors": "19:00",
@@ -527,6 +507,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/04-17-2027-gus-dapperton/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Beach Weather",
+    "date": "2027-04-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43558284-beach-weather-at-lincoln-hall",
     "status": null
   },
   {

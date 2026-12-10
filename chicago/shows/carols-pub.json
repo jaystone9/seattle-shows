@@ -2,36 +2,6 @@
   {
     "venue": "Carol's Pub",
     "room": null,
-    "title": "Abe Partridge and Clark Paterson",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/abe-partridge-clark-paterson-carols-pub-tickets/15023863",
-    "status": null
-  },
-  {
-    "venue": "Carol's Pub",
-    "room": null,
-    "title": "Ginger Road",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "21:30",
-    "url": "https://songkick.com/concerts/43480113-ginger-road-at-carols-pub",
-    "status": "cancelled"
-  },
-  {
-    "venue": "Carol's Pub",
-    "room": null,
-    "title": "Rachel Schumacher",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "21:30",
-    "url": "https://songkick.com/concerts/43524448-rachel-schumacher-at-carols-pub",
-    "status": null
-  },
-  {
-    "venue": "Carol's Pub",
-    "room": null,
     "title": "The Simple Remedy",
     "date": "2026-12-12",
     "doors": null,
@@ -102,6 +72,36 @@
   {
     "venue": "Carol's Pub",
     "room": null,
+    "title": "The Long Goodbyes",
+    "date": "2027-01-09",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://www.songkick.com/concerts/43563541-long-goodbyes-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "Sunfallen",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://www.songkick.com/concerts/43566944-sunfallen-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "Patrick Bale & the Pale Ales",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://www.songkick.com/concerts/43553056-patrick-bale-and-the-pale-ales-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
     "title": "John Hollier & the Rêverie",
     "date": "2027-02-05",
     "doors": null,
@@ -112,11 +112,31 @@
   {
     "venue": "Carol's Pub",
     "room": null,
+    "title": "Cloē Hubbard",
+    "date": "2027-02-11",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.songkick.com/concerts/43563588-cloe-hubbard-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
     "title": "Matt Schuster (with Brody Clementi)",
     "date": "2027-02-12",
     "doors": null,
     "start": "20:00",
     "url": "https://www.songkick.com/concerts/43461212-matt-schuster-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "Cole Phillips",
+    "date": "2027-02-18",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.songkick.com/concerts/43549773-cole-phillips-at-carols-pub",
     "status": null
   },
   {
@@ -168,6 +188,26 @@
     "start": "20:00",
     "url": "https://www.songkick.com/concerts/43527400-kaitlin-butts-at-carols-pub",
     "status": "sold out"
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "Mitchell Ferguson",
+    "date": "2027-03-18",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.songkick.com/concerts/43553112-mitchell-ferguson-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "Trenton Fletcher",
+    "date": "2027-04-01",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.songkick.com/concerts/43560716-trenton-fletcher-at-carols-pub",
+    "status": null
   },
   {
     "venue": "Carol's Pub",

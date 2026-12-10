@@ -2,76 +2,6 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Wild Earp & the Free for Alls (with Iris Marlowe)",
-    "date": "2026-12-03",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/krampusnacht-feat-wild-earp-empty-bottle-tickets/14376194",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Shiksa",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43523058-shiksa-at-empty-bottle",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Dos Santos (with Fachoso, DJ Wero)",
-    "date": "2026-12-05",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/dos-santos-empty-bottle-tickets/14340044",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Whitmer Thomas (with Clay Tatum)",
-    "date": "2026-12-06",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/whitmer-thomas-with-comedy-from-empty-bottle-tickets/15032133",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Answering Machines (with Oildrum, Pebbles Inc)",
-    "date": "2026-12-07",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/free-monday-w-answering-machines-empty-bottle-tickets/14363824",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "Genre Is Death (with The Art Gray Noizz Quintet)",
-    "date": "2026-12-08",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/genre-is-death-the-empty-bottle-tickets/14368184",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "JEFF The Brotherhood",
-    "date": "2026-12-09",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/jeff-the-brotherhood-empty-bottle-tickets/14344304",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
     "title": "Che",
     "date": "2026-12-10",
     "doors": null,
@@ -172,6 +102,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Jaye Jayle (with Just a Fire, Documa)",
+    "date": "2026-12-28",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/free-monday-w-jaye-jayle-empty-bottle-tickets/15080703",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "The Spits (with Uranium Club)",
     "date": "2026-12-31",
     "doors": "20:00",
@@ -192,11 +132,21 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Arm Candy",
+    "title": "Arm Candy (with overfields, Good Eve)",
     "date": "2027-01-05",
     "doors": null,
     "start": "21:00",
-    "url": "https://www.songkick.com/concerts/43525864-arm-candy-at-empty-bottle",
+    "url": "https://www.ticketweb.com/event/arm-candy-album-release-empty-bottle-tickets/14451004",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "The Spine Stealers (with Doc Mino, Nora Kenny)",
+    "date": "2027-01-07",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/the-spine-stealers-doc-empty-bottle-tickets/15095883",
     "status": null
   },
   {
@@ -262,11 +212,21 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Stalled",
+    "title": "Toadvine (with Pebbles Inc, G'Nite)",
+    "date": "2027-01-18",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/free-monday-w-toadvine-empty-bottle-tickets/15095753",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Stalled (with Instrument, When the Wall Breaks Down)",
     "date": "2027-01-21",
     "doors": "21:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43540302-stalled-at-empty-bottle",
+    "url": "https://www.ticketweb.com/event/stalled-instrument-when-empty-bottle-tickets/15072273",
     "status": null
   },
   {
@@ -277,6 +237,26 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/willi-carlisle-empty-bottle-tickets/14340204",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Tommy Goodroad (with Glass-Beagle, Sleeper's Bell)",
+    "date": "2027-01-24",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/tommy-goodroad-glass-beagle-empty-bottle-tickets/15075313",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Ve'ondre",
+    "date": "2027-01-29",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.ticketweb.com/event/veondre-empty-bottle-tickets/15088693",
     "status": null
   },
   {
@@ -352,7 +332,7 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Rose City Band",
+    "title": "Rose City Band (with Glyders)",
     "date": "2027-03-10",
     "doors": "21:00",
     "start": null,
@@ -392,7 +372,7 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "The Body & Cel Genesis",
+    "title": "The Body & Cel Genesis (with Anatomy of Habit)",
     "date": "2027-03-21",
     "doors": "20:00",
     "start": "21:00",
@@ -407,6 +387,26 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/radio-free-alice-empty-bottle-tickets/14429444",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Cowboy Hunters",
+    "date": "2027-03-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/cowboy-hunters-empty-bottle-20270326",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Kumo 99",
+    "date": "2027-04-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/kumo-99-empty-bottle-20270401",
     "status": null
   },
   {
@@ -462,11 +462,21 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Dummy (with Touch Girl Apple Blossom)",
+    "title": "Dummy (with Touch Girl Apple Blossom, Sects, Donkey Basketball)",
     "date": "2027-04-23",
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43522558-dummy-at-empty-bottle",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Gatta Morta",
+    "date": "2027-04-28",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/gatta-morta-empty-bottle-20270428",
     "status": null
   },
   {
@@ -477,6 +487,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/the-limianas-native-sun-empty-bottle-tickets/14836733",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "zouz",
+    "date": "2027-05-12",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/zouz-empty-bottle-20270512",
     "status": null
   }
 ]

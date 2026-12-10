@@ -1,66 +1,6 @@
 [
   {
     "venue": "The Complex",
-    "room": "The Grand",
-    "title": "AJ McLean (with DJ Gab Wright, Matt Bloyd)",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "18:30",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1497619",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Virtual Riot & Blanke",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1497631",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
-    "title": "Suicide Silence (with Emmure, AngelMaker, Synestia)",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1525658",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "JSTJR (with Ionic, 54die)",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1602547",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Night Lovell (with 1nonly)",
-    "date": "2026-12-08",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1622826",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Trippie Redd (with TopOppGen, K Suave, BalloutDaDon, Gigi Holland, Goldie)",
-    "date": "2026-12-09",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1619467",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
     "room": "Rockwell",
     "title": "3BallMTY",
     "date": "2026-12-10",

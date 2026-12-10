@@ -2,26 +2,6 @@
   {
     "venue": "The Depot",
     "room": null,
-    "title": "Matt Hansen (with Ashley Singh)",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.ticketmaster.com/matt-hansen-the-orchid-tour-salt-lake-city-utah-12-05-2026/event/1E0064B2A222713E",
-    "status": null
-  },
-  {
-    "venue": "The Depot",
-    "room": null,
-    "title": "DragonForce (with Ensiferum, Rhapsody of Fire)",
-    "date": "2026-12-09",
-    "doors": null,
-    "start": "18:30",
-    "url": "https://www.ticketmaster.com/dragonforce-inhuman-rampage-20th-anniversary-salt-lake-city-utah-12-09-2026/event/1E0064B3AE86A627",
-    "status": null
-  },
-  {
-    "venue": "The Depot",
-    "room": null,
     "title": "TesseracT",
     "date": "2027-01-29",
     "doors": null,
@@ -207,6 +187,16 @@
     "doors": "18:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43513343-john-michael-howell-at-depot",
+    "status": null
+  },
+  {
+    "venue": "The Depot",
+    "room": null,
+    "title": "The Airborne Toxic Event",
+    "date": "2027-06-09",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.ticketmaster.com/the-airborne-toxic-event-salt-lake-city-utah-06-09-2027/event/1E0064A7A5C59E52",
     "status": null
   }
 ]

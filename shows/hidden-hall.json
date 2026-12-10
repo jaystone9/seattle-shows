@@ -2,36 +2,6 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "Hi Crime (with Sister Swimmer, Clam & Owie)",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/hi-crime-with-sister-swimmer-clam-owie-210264",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
-    "title": "The Jaws of Brooklyn (with Heavy Bloom, McKenna Esteb)",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/the-jaws-of-brooklyn-with-heavy-bloom-mckenna-esteb-208904",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
-    "title": "Lau Noah & Adam Neely (with Robert Leslie)",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/adam-neely-of-sungazer-x-lau-noah-with-robert-leslie-193753",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
     "title": "Mark Guiliana Beat Music (with The Royal We feat. Skerik, D'Vonne Lewis, Andy Coe, Geoff Harper, Wayne Horvitz)",
     "date": "2026-12-10",
     "doors": null,
@@ -132,11 +102,21 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "Aryana León x Nathan Nzanga (with Charles Zaid, HNY)",
+    "title": "Palatine Ave (with The Wayside)",
+    "date": "2027-01-14",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/palatine-ave-with-the-wayside-217423",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Aryana León (with Lamarr Family Values, Charles Zaid, HNY)",
     "date": "2027-01-15",
     "doors": null,
     "start": "19:30",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/aryana-le-n-x-nathan-nzanga-with-charles-zaid-hny-215208",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/aryana-le-n-with-lamarr-family-values-charles-zaid-hny-215208",
     "status": null
   },
   {
@@ -182,6 +162,16 @@
   {
     "venue": "Hidden Hall",
     "room": null,
+    "title": "The Lichen Hearts (with Guest Directors, Ladyfingers)",
+    "date": "2027-01-24",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/the-lichen-hearts-with-guest-directors-and-ladyfingers-216838",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
     "title": "Absolutist (with Foxcult, Ocean Ghost, Ives Gold)",
     "date": "2027-01-31",
     "doors": null,
@@ -212,6 +202,26 @@
   {
     "venue": "Hidden Hall",
     "room": null,
+    "title": "American Postcards (with Girlgoyle, M.A. Sampson)",
+    "date": "2027-02-07",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/american-postcards-with-girlgoyle-m-a-sampson-217817",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Tubaluba (with Birch Pereira & The Gin Joints)",
+    "date": "2027-02-09",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/tubaluba-plus-birch-pereira-the-gin-joints-209422",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
     "title": "Romare (Live) (with Kid Hops)",
     "date": "2027-02-11",
     "doors": null,
@@ -232,11 +242,41 @@
   {
     "venue": "Hidden Hall",
     "room": null,
+    "title": "MarchFourth (with Boot Juice)",
+    "date": "2027-03-05",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/marchfourth-with-boot-juice-210928",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
     "title": "Minnesota (with Pressha, Lotus Drops)",
     "date": "2027-03-06",
     "doors": null,
     "start": "20:00",
     "url": "https://www.tixr.com/groups/hiddenhall/events/minnesota-with-pressha-and-lotus-drops-214253",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Sam Gendel & Sam Wilkes",
+    "date": "2027-03-07",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/sam-gendel-sam-wilkes-215763",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Trish Toledo (with The Charities)",
+    "date": "2027-03-09",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/trish-toledo-with-the-charities-214715",
     "status": null
   },
   {
@@ -272,11 +312,21 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "Caiola (of Mo Lowda & the Humble) (with Special Guests)",
+    "title": "Okonski (with Special Guests)",
+    "date": "2027-03-30",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/okonski-with-special-guests-208948",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Caiola (of Mo Lowda & the Humble) (with Próxima Parada (Nico Solo))",
     "date": "2027-03-31",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/caiola-of-mo-lowda-the-humble-with-special-guests-206620",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/caiola-of-mo-lowda-the-humble-with-pr-xima-parada-nico-solo--206620",
     "status": null
   },
   {

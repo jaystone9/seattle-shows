@@ -2,16 +2,6 @@
   {
     "venue": "Allstate Arena",
     "room": null,
-    "title": "103.5 KISS FM's Jingle Ball (with Raye, OneRepublic, Ludacris, Dominic Fike, Tove Lo, Freya Skye, The Beaches, JVKE)",
-    "date": "2026-12-07",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.ticketmaster.com/1035-kiss-fms-jingle-ball-presented-rosemont-illinois-12-07-2026/event/04006516DAC064AF",
-    "status": null
-  },
-  {
-    "venue": "Allstate Arena",
-    "room": null,
     "title": "Trans-Siberian Orchestra",
     "date": "2026-12-23",
     "doors": null,
@@ -87,6 +77,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketmaster.com/event/04006546C23AB42E",
+    "status": null
+  },
+  {
+    "venue": "Allstate Arena",
+    "room": null,
+    "title": "Ricardo Arjona",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/ricardo-arjona-allstate-arena-20270402",
     "status": null
   },
   {

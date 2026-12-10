@@ -2,41 +2,11 @@
   {
     "venue": "Bottom Lounge",
     "room": null,
-    "title": "FEM&M (with astrid, milkypossum, Charloux)",
-    "date": "2026-12-04",
-    "doors": "17:30",
-    "start": "18:30",
-    "url": "https://bottomlounge.com/shows/fem-m-x-astrid-emo-girls-vs-rave-girls-december-04-2026-795119/",
-    "status": null
-  },
-  {
-    "venue": "Bottom Lounge",
-    "room": null,
-    "title": "Mondo Cozmo (with Flake Michigan)",
-    "date": "2026-12-05",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/mondo-cozmo-bottom-lounge-tickets/14302424",
-    "status": null
-  },
-  {
-    "venue": "Bottom Lounge",
-    "room": null,
     "title": "Honey Revenge & Dead Poet Society (with HUNNY, Broadside)",
     "date": "2026-12-11",
     "doors": "17:30",
     "start": "18:30",
     "url": "https://www.ticketweb.com/event/honey-revenge-x-dead-poet-bottom-lounge-tickets/14335174",
-    "status": null
-  },
-  {
-    "venue": "Bottom Lounge",
-    "room": null,
-    "title": "She's Alive (with The Requirements, Violet Waves, One Armed Boxer)",
-    "date": "2026-12-12",
-    "doors": "18:30",
-    "start": "19:00",
-    "url": "https://bottomlounge.com/shows/second-shot-toy-drive-show-december-12-2026-805857/",
     "status": null
   },
   {
@@ -62,7 +32,7 @@
   {
     "venue": "Bottom Lounge",
     "room": null,
-    "title": "Local H",
+    "title": "Local H (with Masonic Wave)",
     "date": "2026-12-31",
     "doors": "21:00",
     "start": "22:00",
@@ -147,6 +117,16 @@
     "doors": "17:30",
     "start": "18:30",
     "url": "https://bottomlounge.com/shows/tate-butts-february-26-2027-790855/",
+    "status": null
+  },
+  {
+    "venue": "Bottom Lounge",
+    "room": null,
+    "title": "Slothrust",
+    "date": "2027-02-27",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43547314-slothrust-at-bottom-lounge",
     "status": null
   },
   {
@@ -247,6 +227,16 @@
     "doors": "18:00",
     "start": "19:00",
     "url": "https://bottomlounge.com/shows/the-palms-april-20-2027-792712/",
+    "status": null
+  },
+  {
+    "venue": "Bottom Lounge",
+    "room": null,
+    "title": "Fat Dog",
+    "date": "2027-04-23",
+    "doors": "19:30",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43554604-fat-dog-at-bottom-lounge",
     "status": null
   },
   {

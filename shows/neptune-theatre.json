@@ -2,56 +2,6 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "The Jayhawks (with Mary Gauthier)",
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/the-jayhawks/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "John Craigie (with Marley Hale)",
-    "date": "2026-12-06",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/john-craigie/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "Strawberry Guy (with Jean-Luc Eldenwood)",
-    "date": "2026-12-07",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/strawberry-guy/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "UNKLE",
-    "date": "2026-12-08",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/unkle/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "Tiny Habits",
-    "date": "2026-12-09",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/tiny-habits/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
     "title": "Dean Johnson & Cat Clyde",
     "date": "2026-12-10",
     "doors": "19:00",
@@ -87,6 +37,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.stgpresents.org/events/dogs-in-a-pile/",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "Meldrop (with Daughters of Venus, Missmanaged, Aurora Ave)",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jambase.com/venue/neptune-theatre",
     "status": null
   },
   {
@@ -427,6 +387,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.stgpresents.org/events/john-splithoff/",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "They Might Be Giants",
+    "date": "2027-06-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
     "status": null
   }
 ]

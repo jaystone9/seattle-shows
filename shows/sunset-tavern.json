@@ -2,66 +2,6 @@
   {
     "venue": "The Sunset Tavern",
     "room": null,
-    "title": "Ghoul Talk (with Steel Cartwheel, Kitty O'Hara)",
-    "date": "2026-12-03",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://do206.com/events/2026/12/3/ghoul-talk-steel-cartwheel-kitty-o-hara-tickets",
-    "status": null
-  },
-  {
-    "venue": "The Sunset Tavern",
-    "room": null,
-    "title": "The Kings and Queens of King County (with Kamama, Paper Trails)",
-    "date": "2026-12-04",
-    "doors": "21:00",
-    "start": null,
-    "url": "https://dice.fm/event/the-kings-and-queens-of-king-county-kamama-paper-trails-4th-dec-the-sunset-tavern-seattle-tickets",
-    "status": null
-  },
-  {
-    "venue": "The Sunset Tavern",
-    "room": null,
-    "title": "Harbour (with The Silkies, guests)",
-    "date": "2026-12-05",
-    "doors": "20:30",
-    "start": null,
-    "url": "https://do206.com/events/2026/12/5/harbour-guests-tickets",
-    "status": "sold out"
-  },
-  {
-    "venue": "The Sunset Tavern",
-    "room": null,
-    "title": "Two Runner (with Bad Posture Club)",
-    "date": "2026-12-06",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/tractor-presents-two-runner-w-tractor-tickets/14201114?pl=tractor&REFID=clientsitewp",
-    "status": null
-  },
-  {
-    "venue": "The Sunset Tavern",
-    "room": null,
-    "title": "Throwaway Style Showcase: Debt Rag (with Miscomings, DJ Martin Douglas)",
-    "date": "2026-12-08",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://do206.com/events/2026/12/8/throwaway-style-showcase-ft-debt-rag-miscomings-dj-martin-douglas-tickets",
-    "status": null
-  },
-  {
-    "venue": "The Sunset Tavern",
-    "room": null,
-    "title": "Clean Fight (with Forest Service, Quiet Husband)",
-    "date": "2026-12-09",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://dice.fm/event/clean-fight-forest-service-quiet-husband-9th-dec-the-sunset-tavern-seattle-tickets",
-    "status": null
-  },
-  {
-    "venue": "The Sunset Tavern",
-    "room": null,
     "title": "ICE GOTH V: Vanilla Abstract (with Zookraught, Torch)",
     "date": "2026-12-10",
     "doors": "19:30",
@@ -172,6 +112,16 @@
   {
     "venue": "The Sunset Tavern",
     "room": null,
+    "title": "Old Coast (with Mike Frazier, Brenna Bruce)",
+    "date": "2026-12-30",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43553713-old-coast-at-sunset-tavern",
+    "status": null
+  },
+  {
+    "venue": "The Sunset Tavern",
+    "room": null,
     "title": "Constant Lovers - NYE Bash (with Anthers, Stetson Heat Seeker)",
     "date": "2026-12-31",
     "doors": "21:30",
@@ -197,6 +147,26 @@
     "doors": "20:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43532963-shame-banger-at-sunset-tavern",
+    "status": null
+  },
+  {
+    "venue": "The Sunset Tavern",
+    "room": null,
+    "title": "Sweat (with Neighborhood Brats)",
+    "date": "2027-01-07",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43553736-sweat-at-sunset-tavern",
+    "status": null
+  },
+  {
+    "venue": "The Sunset Tavern",
+    "room": null,
+    "title": "Fine Arts (with Jessie Thoreson, Pampa)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43553741-fine-arts-at-sunset-tavern",
     "status": null
   },
   {
@@ -262,11 +232,31 @@
   {
     "venue": "The Sunset Tavern",
     "room": null,
+    "title": "Melancholia (with Leeni)",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43560299-melancholia-at-sunset-tavern",
+    "status": null
+  },
+  {
+    "venue": "The Sunset Tavern",
+    "room": null,
     "title": "Radio School (with Mini Blinds (release show), Le Nood)",
     "date": "2027-01-24",
     "doors": "19:00",
     "start": null,
     "url": "https://dice.fm/event/radio-school-mini-blinds-release-show-le-nood-24th-jan-the-sunset-tavern-seattle-tickets",
+    "status": null
+  },
+  {
+    "venue": "The Sunset Tavern",
+    "room": null,
+    "title": "Adira Sharkey (with Ray Wolff)",
+    "date": "2027-01-29",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43544950-adira-sharkey-at-sunset-tavern",
     "status": null
   },
   {
@@ -302,7 +292,7 @@
   {
     "venue": "The Sunset Tavern",
     "room": null,
-    "title": "Mariee Siou (with guests)",
+    "title": "Mariee Sioux (with guests)",
     "date": "2027-02-14",
     "doors": "20:00",
     "start": null,
@@ -352,7 +342,7 @@
   {
     "venue": "The Sunset Tavern",
     "room": null,
-    "title": "SUZZALLO",
+    "title": "SUZZALLO (with Black Whales)",
     "date": "2027-02-27",
     "doors": null,
     "start": null,

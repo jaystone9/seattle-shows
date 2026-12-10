@@ -21,3 +21,5 @@
 - 2026-12-06: prep/2026-12-06 merged into main by the Sunday go-live task; site rebuilt for this week.
 
 - 2026-12-06 (send): Dec 6–19 Kit broadcast "Salt Lake City's next two weeks: 38 shows, a playlist for every taste" (27449072) sent to Subscribed to → forms → Salt Lake signup (2 subscribers) at about 6:43am PT, on Jay's OK.
+
+- 2026-12-10 — weekly refresh (Thursday prep, scheduled task; Jay away): 300 upcoming events, 2026-12-10 → 2027-06-10 (315 last week). snspresents.com and the State Room iCal feeds refused this run, so Kilby Court, Urban Lounge, Metro Music Hall and The Complex were only spot-checked on Songkick (existing entries kept). Added Beartooth (Union, Dec 13) and 16 later shows.

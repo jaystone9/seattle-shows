@@ -2,46 +2,6 @@
   {
     "venue": "Buddy Guy's Legends",
     "room": null,
-    "title": "Paolo Apuli",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.etix.com/ticket/p/64811064/paolo-apuli-chicago-buddy-guys-legends",
-    "status": null
-  },
-  {
-    "venue": "Buddy Guy's Legends",
-    "room": null,
-    "title": "Shawn Holt",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/80210634/shawn-holt-chicago-buddy-guys-legends",
-    "status": null
-  },
-  {
-    "venue": "Buddy Guy's Legends",
-    "room": null,
-    "title": "Oscar Wilson",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.etix.com/ticket/p/41100083/oscar-wilson-chicago-buddy-guys-legends",
-    "status": null
-  },
-  {
-    "venue": "Buddy Guy's Legends",
-    "room": null,
-    "title": "Matt Fuller",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.etix.com/ticket/p/32729302/matt-fuller-chicago-buddy-guys-legends",
-    "status": null
-  },
-  {
-    "venue": "Buddy Guy's Legends",
-    "room": null,
     "title": "Kent Burnside",
     "date": "2026-12-10",
     "doors": null,
@@ -82,11 +42,11 @@
   {
     "venue": "Buddy Guy's Legends",
     "room": null,
-    "title": "Young Reil",
+    "title": "Young Rell",
     "date": "2026-12-18",
     "doors": null,
     "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/53682698/young-reil-chicago-buddy-guys-legends",
+    "url": "https://www.etix.com/ticket/p/53682698/harrell-young-relldavenport-chicago-buddy-guys-legends",
     "status": null
   },
   {
@@ -127,6 +87,176 @@
     "doors": null,
     "start": "21:00",
     "url": "https://www.etix.com/ticket/p/92273287/dave-specter-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Mike Wheeler",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.etix.com/ticket/p/69809862/new-years-eve-party-with-mike-wheeler-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Bobby Rush)",
+    "date": "2027-01-07",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/55906733/buddy-guy-wbobby-rush-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Bobby Rush)",
+    "date": "2027-01-08",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.etix.com/ticket/p/85802594/buddy-guy-wbobby-rush-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Billy Branch and The Sons of Blues)",
+    "date": "2027-01-09",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.etix.com/ticket/p/61870129/buddy-guy-wbilly-branch-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Lil Ed and The Blues Imperials)",
+    "date": "2027-01-10",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/90217178/buddy-guy-wlil-ed-the-blues-imperials-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Haven Star)",
+    "date": "2027-01-14",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/40788311/buddy-guy-whaven-star-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Meaza Joy)",
+    "date": "2027-01-15",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.etix.com/ticket/p/76788198/buddy-guy-wmeaza-joy-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with The Shealyn Band)",
+    "date": "2027-01-16",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.etix.com/ticket/p/99181373/buddy-guy-wshaeyln-band-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Ivy Ford)",
+    "date": "2027-01-17",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/82067441/buddy-guy-wivy-ford-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Albert Cummings)",
+    "date": "2027-01-21",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/68142126/buddy-guy-walbert-cummings-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy",
+    "date": "2027-01-22",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://buddyguy.com/?p=780",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Isaiah Sharkey)",
+    "date": "2027-01-23",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://buddyguy.com/?p=780",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy",
+    "date": "2027-01-24",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/70471857/buddy-guy-wspecial-guest-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Ivan Singh, Adam Hernacki)",
+    "date": "2027-01-28",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/30742423/buddy-guy-wivan-singh-with-special-guest-adam-hernacki-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Jimmie Vaughan)",
+    "date": "2027-01-29",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.etix.com/ticket/p/92947503/buddy-guy-wjimmie-vaughan-chicago-buddy-guys-legends",
+    "status": "sold out"
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Carlise Guy & The NuBlu Band)",
+    "date": "2027-01-30",
+    "doors": "17:00",
+    "start": "20:30",
+    "url": "https://www.etix.com/ticket/p/33312237/buddy-guy-wcarlise-guy-the-nublu-band-chicago-buddy-guys-legends",
+    "status": null
+  },
+  {
+    "venue": "Buddy Guy's Legends",
+    "room": null,
+    "title": "Buddy Guy (with Mary Lane)",
+    "date": "2027-01-31",
+    "doors": "17:00",
+    "start": "19:30",
+    "url": "https://www.etix.com/ticket/p/34823864/buddy-guy-wmary-lane-chicago-buddy-guys-legends",
     "status": null
   }
 ]

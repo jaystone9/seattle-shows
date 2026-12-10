@@ -2,26 +2,6 @@
   {
     "venue": "Concord Music Hall",
     "room": null,
-    "title": "MC4D (with Hangxiety, Adeous, Ston Don)",
-    "date": "2026-12-04",
-    "doors": "21:00",
-    "start": null,
-    "url": "https://concordmusichall.com/calendar/mc4d/",
-    "status": null
-  },
-  {
-    "venue": "Concord Music Hall",
-    "room": null,
-    "title": "Club 1BD ft. Durand Bernarr",
-    "date": "2026-12-06",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://concordmusichall.com/calendar/durand-bernarrperforming-as-dj-tbd-aka-bra-coley/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Concord Music Hall",
-    "room": null,
     "title": "Richard Finger (with Xaebor B2B Claybrook, Saigga, Path)",
     "date": "2026-12-11",
     "doors": "22:00",
@@ -127,6 +107,16 @@
     "doors": "18:00",
     "start": null,
     "url": "https://concordmusichall.com/calendar/thrown/",
+    "status": null
+  },
+  {
+    "venue": "Concord Music Hall",
+    "room": null,
+    "title": "Power Trip (with Nails, 200 Stab Wounds, Crossspitter)",
+    "date": "2027-03-23",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
     "status": null
   },
   {

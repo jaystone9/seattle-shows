@@ -2,46 +2,6 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
-    "title": "Drop the Star - Album Release Show (with Novachrome, The Vases, Hellbot)",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/drop-the-star-album-release-show-with-novachrome-the-vases-hellbot-210265",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
-    "title": "Acapulco Lips (with Tiny Monsters, Linda From Work, Zailee Haze)",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/acapulco-lips-with-tiny-monsters-linda-from-work-zailee-haze-210916",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
-    "title": "Dr. Gabba (with wev, Jason Code)",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/dr-gabba-with-wev-jason-code-205215",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
-    "title": "I-90 Fiasco (with Denny Way, Cupcake)",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/i-90-fiasco-with-denny-way-cupcake-209418",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
     "title": "That 1 Guy",
     "date": "2026-12-11",
     "doors": null,
@@ -126,7 +86,7 @@
     "date": "2026-12-20",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/making-movies-album-release-rizo-208905",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/rizo-making-movies-208905",
     "status": null
   },
   {
@@ -162,11 +122,11 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
-    "title": "Big Brass Extravaganza #15 (with Chaotic Noise Marching Corps, AGAB, 8-Bit Brass Band, Vamola)",
+    "title": "Big Brass Extravaganza #15 (with Chaotic Noise Marching Corps, TMB Brass, AGAB, 8-Bit Brass Band, Vamola)",
     "date": "2027-01-14",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/big-brass-extravaganza-15-feat-chaotic-noise-marching-corps-agab-8-bit-brass-band-vamola-215199",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/big-brass-extravaganza-15-feat-chaotic-noise-marching-corps-tmb-brass-agab-8-bit-brass-band-vamola-215199",
     "status": null
   },
   {
@@ -187,6 +147,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.tixr.com/groups/nectarlounge/events/gifted-youngstaz-with-aj-suede-la-king-khazm-mostafa-mugs-and-pockets-hekl-the-mad-scientist-215211",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "Gripin",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": "17:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/gripin-216840",
     "status": null
   },
   {
@@ -252,11 +222,21 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
-    "title": "Luh Kel (with Special Guests)",
+    "title": "Supertask (with Goopsteppa, Seeded Vision)",
+    "date": "2027-02-19",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/supertask-with-goopsteppa-and-seeded-vision-217070",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "Luh Kel (with Josiah Mekhi)",
     "date": "2027-02-21",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/luh-kel-with-special-guests-213731",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/luh-kel-with-josiah-mekhi-213731",
     "status": null
   },
   {
@@ -312,6 +292,16 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
+    "title": "Colemine Revue: Parlor Greens (with Kendra Morris, Taylor Williams)",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/-colemine-revue-feat-parlor-greens-kendra-morris-taylor-williams-212201",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
     "title": "Dame Atlas (with Special Guests)",
     "date": "2027-03-10",
     "doors": null,
@@ -332,6 +322,16 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
+    "title": "Bayaan (with Special Guests)",
+    "date": "2027-03-21",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/bayaan-with-special-guests-208946",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
     "title": "Kash'd Out (with Cydeways, A-Mac)",
     "date": "2027-03-24",
     "doors": null,
@@ -347,6 +347,16 @@
     "doors": null,
     "start": "18:00",
     "url": "https://www.tixr.com/groups/nectarlounge/events/larry-and-his-flask-with-kids-on-fire-aage-birch-215714",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "GZA (with Phunky Nomads, Landon Wordswell, DJ Indica Jones)",
+    "date": "2027-03-31",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/gza-featuring-phunky-nomads-plus-landon-wordswell-and-dj-indica-jones-216035",
     "status": null
   },
   {

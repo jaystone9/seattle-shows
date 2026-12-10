@@ -2,16 +2,6 @@
   {
     "venue": "The Funhouse",
     "room": null,
-    "title": "The Dread Crew of Oddwood (with Kings and Queens of King County, Crooked Notes)",
-    "date": "2026-12-08",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/the-dread-crew-of-oddwood-08-dec",
-    "status": null
-  },
-  {
-    "venue": "The Funhouse",
-    "room": null,
     "title": "Far Reaches (with Collin Salcido, Killbilly, Primal Beast)",
     "date": "2026-12-10",
     "doors": "19:00",
@@ -27,6 +17,16 @@
     "doors": "18:00",
     "start": "19:00",
     "url": "https://www.elcorazonseattle.com/shows/eyes-set-to-kill-guilty-pleasures-tour-11-dec",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "Ignite (with Year of the Cobra, Filth Is Eternal)",
+    "date": "2026-12-13",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/ignite-w-year-of-the-cobra-13-dec",
     "status": null
   },
   {
@@ -72,7 +72,7 @@
   {
     "venue": "The Funhouse",
     "room": null,
-    "title": "Red Sky Riot (with Drop Sea, No More Enemies)",
+    "title": "Red Sky Riot (with Machete Picnic, No More Enemies)",
     "date": "2027-01-17",
     "doors": "18:30",
     "start": "19:00",
@@ -87,6 +87,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/stevie-stone-goat-talk-tour-24-nov",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "Girl of Glass (with Azshara, Surfaced)",
+    "date": "2027-01-27",
+    "doors": "18:00",
+    "start": "18:30",
+    "url": "https://www.elcorazonseattle.com/shows/girl-of-glass-some-tours-were-never-enough-act-two-27-jan",
     "status": null
   },
   {
@@ -112,7 +122,7 @@
   {
     "venue": "The Funhouse",
     "room": null,
-    "title": "Jeffrey Nothing (with Sister Kill Cycle)",
+    "title": "Jeffrey Nothing (with Sister Kill Cycle, Arsenic Grin)",
     "date": "2027-02-17",
     "doors": "19:00",
     "start": "19:30",
@@ -127,6 +137,16 @@
     "doors": "19:00",
     "start": "19:30",
     "url": "https://www.elcorazonseattle.com/shows/duunes-the-airwaves-world-tour-05-mar",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "Chamber (with Concealer, Dream Fatigue, Forced To Watch)",
+    "date": "2027-03-14",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.elcorazonseattle.com/shows/chamber-14-mar",
     "status": null
   },
   {
@@ -167,6 +187,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/drakulas-midnight-city-dispatch-tour-2027-14-apr",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "The Meteors",
+    "date": "2027-05-21",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/the-meteors-02-dec",
     "status": null
   }
 ]

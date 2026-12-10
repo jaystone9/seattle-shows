@@ -2,46 +2,6 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
-    "title": "Iron Chic (with Time Thieves, Royal Dog)",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://do312.com/events/2026/12/3/iron-chic-time-thieves-royal-dog-war-on-x-mas-pre-show-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Lady Radiator (with Helen 55, Upon Your Dead Body)",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://do312.com/events/2026/12/4/lady-radiator-tickets",
-    "status": "sold out"
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "I Am The Avalanche (with Matt Embree, Bad Luck.)",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "18:30",
-    "url": "https://do312.com/events/2026/12/5/i-am-the-avalanche-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Whores (with Salvation, Daundry)",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://do312.com/events/2026/12/6/whores-salvation-daundry-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
     "title": "Laura Jane Grace (with Direct Hit!)",
     "date": "2026-12-10",
     "doors": null,
@@ -57,16 +17,6 @@
     "doors": null,
     "start": "18:00",
     "url": "https://do312.com/events/2026/12/11/pretoria-street-dove-tickets",
-    "status": null
-  },
-  {
-    "venue": "Cobra Lounge",
-    "room": null,
-    "title": "Bitter Thoughts (with Sin Surfir, Owe You Pain, Peace of Mind, Invasive, Sentenced 2 Life)",
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://do312.com/events/2026/12/11/casa-cafe-benefit-show-bitter-thoughts-sin-surfir-owe-you-pain-peace-of-mind-invasive-sentenced-2-life-tickets",
     "status": null
   },
   {
@@ -107,6 +57,16 @@
     "doors": null,
     "start": "18:00",
     "url": "https://do312.com/events/2026/12/16/dino-gala-ava-brennan-friendly-faces-tickets",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
+    "title": "Rose of Demise (with Through n' Through, Suncrusher)",
+    "date": "2026-12-17",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43551462-rose-of-demise-at-cobra-lounge",
     "status": null
   },
   {
@@ -162,6 +122,16 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
+    "title": "House of Heavy",
+    "date": "2027-01-08",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43549495-house-of-heavy-at-cobra-lounge",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
     "title": "Black Cross Hotel (with Vivid Vessel, Slugscape, Sledgehammer)",
     "date": "2027-01-16",
     "doors": null,
@@ -177,6 +147,16 @@
     "doors": null,
     "start": "18:00",
     "url": "https://do312.com/events/2027/1/23/vs-self-stella-tickets",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
+    "title": "Slow Joy (with idkconundrum)",
+    "date": "2027-01-26",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43554654-slow-joy-at-cobra-lounge",
     "status": null
   },
   {
@@ -222,11 +202,51 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
+    "title": "Rebounder",
+    "date": "2027-03-03",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43566068-rebounder-at-cobra-lounge",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
+    "title": "Be Your Own Pet (with Body Shop)",
+    "date": "2027-03-05",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43566069-be-your-own-pet-at-cobra-lounge",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
     "title": "Brye",
     "date": "2027-03-11",
     "doors": null,
     "start": "18:00",
     "url": "https://do312.com/events/2027/3/11/brye-tickets",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
+    "title": "Mauled (with Destroy All Humans, Rev3rent)",
+    "date": "2027-03-16",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43549275-mauled-at-cobra-lounge",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
+    "title": "Sundressed",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43553873-sundressed-at-cobra-lounge",
     "status": null
   },
   {
@@ -242,6 +262,16 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
+    "title": "Shayfer James (with Candi Carpenter)",
+    "date": "2027-04-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43553882-shayfer-james-at-cobra-lounge",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
     "title": "VEAUX",
     "date": "2027-04-16",
     "doors": null,
@@ -252,11 +282,31 @@
   {
     "venue": "Cobra Lounge",
     "room": null,
+    "title": "Roger Harvey (with Simon Flory, Tim Barry)",
+    "date": "2027-04-18",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43549558-roger-harvey-at-cobra-lounge",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
     "title": "Snotty Nose Rez Kids (with Chloe Star, BLXCK PUNKS)",
     "date": "2027-05-08",
     "doors": null,
     "start": "18:00",
     "url": "https://do312.com/events/2027/5/8/snotty-nose-rez-kids-chloe-star-blxck-punks-tickets",
+    "status": null
+  },
+  {
+    "venue": "Cobra Lounge",
+    "room": null,
+    "title": "Aether Realm (with AfterTime, Seven Spires)",
+    "date": "2027-05-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43551643-aether-realm-at-cobra-lounge",
     "status": null
   },
   {

@@ -2,46 +2,6 @@
   {
     "venue": "Park West",
     "room": null,
-    "title": "Home by 3",
-    "date": "2026-12-03",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1541336/home-by-3-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
-    "title": "Dan Ponce (Chicago Christmas)",
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1587779/dan-ponce-chicago-christmas-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
-    "title": "Spafford",
-    "date": "2026-12-05",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.axs.com/events/1544030/spafford-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
-    "title": "Babyfxce E",
-    "date": "2026-12-09",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1655383/babyfxce-e-the-xperience-tour-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
     "title": "DJ Meredith Marks (with FINN)",
     "date": "2026-12-18",
     "doors": "18:30",
@@ -152,11 +112,31 @@
   {
     "venue": "Park West",
     "room": null,
+    "title": "Luke Chiang",
+    "date": "2027-03-25",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1734560/luke-chiang-tickets?skin=parkwest",
+    "status": null
+  },
+  {
+    "venue": "Park West",
+    "room": null,
     "title": "Ayra Starr",
     "date": "2027-04-01",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.axs.com/events/1651924/ayra-starr-starrgirl-world-tour-tickets?skin=parkwest",
+    "status": null
+  },
+  {
+    "venue": "Park West",
+    "room": null,
+    "title": "Melvin Seals & JGB",
+    "date": "2027-04-09",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1735688/melvin-seals-jgb-tickets?skin=parkwest",
     "status": null
   },
   {
@@ -175,8 +155,8 @@
     "title": "Gustavo Mioto",
     "date": "2027-04-20",
     "doors": "18:30",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43548492-gustavo-mioto-at-park-west",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1723563/gustavo-mioto-tickets?skin=parkwest",
     "status": null
   }
 ]

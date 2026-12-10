@@ -2,16 +2,6 @@
   {
     "venue": "The Burlington",
     "room": null,
-    "title": "Shitwolf",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43492144-shitwolf-at-burlington-bar",
-    "status": null
-  },
-  {
-    "venue": "The Burlington",
-    "room": null,
     "title": "Indoorsmen",
     "date": "2026-12-10",
     "doors": null,
@@ -172,6 +162,26 @@
   {
     "venue": "The Burlington",
     "room": null,
+    "title": "Karass and Fecto Glen",
+    "date": "2027-01-17",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43551222-karass-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "The Flail",
+    "date": "2027-01-21",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43540197-flail-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
     "title": "American Motors, Temps, and Stander",
     "date": "2027-01-22",
     "doors": null,
@@ -212,6 +222,16 @@
   {
     "venue": "The Burlington",
     "room": null,
+    "title": "Days Away",
+    "date": "2027-02-06",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43551224-days-away-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
     "title": "Black Season Witch and [melter]",
     "date": "2027-02-13",
     "doors": null,
@@ -227,6 +247,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43506382-john-davis-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Ian Leith and Sneezy",
+    "date": "2027-02-21",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43539708-ian-leith-at-burlington-bar",
     "status": null
   },
   {

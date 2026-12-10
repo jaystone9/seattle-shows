@@ -2,36 +2,6 @@
   {
     "venue": "Outset",
     "room": null,
-    "title": "GorillaT",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://hive.co/l/261204gorillat",
-    "status": null
-  },
-  {
-    "venue": "Outset",
-    "room": null,
-    "title": "Baby Jane",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/event/04006528AD088C66",
-    "status": null
-  },
-  {
-    "venue": "Outset",
-    "room": null,
-    "title": "F5VE",
-    "date": "2026-12-09",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43481151-f5ve-at-outset",
-    "status": null
-  },
-  {
-    "venue": "Outset",
-    "room": null,
     "title": "UNKLE",
     "date": "2026-12-10",
     "doors": null,
@@ -157,6 +127,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43523530-nto-at-outset",
+    "status": null
+  },
+  {
+    "venue": "Outset",
+    "room": null,
+    "title": "Eartheater",
+    "date": "2027-03-31",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1733551",
     "status": null
   }
 ]

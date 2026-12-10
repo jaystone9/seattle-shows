@@ -2,46 +2,6 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
-    "title": "Sister Hazel (with Pernikoff Brothers)",
-    "date": "2026-12-05",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/sister-hazel-chicago-illinois-12-05-2026/event/04006507D40A65E3",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Sister Hazel (Brunch Show)",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "09:00",
-    "url": "https://www.choosechicago.com/event/sister-hazel-chicago-il-brunch-show",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Smith & Myers (with Brian Dunne)",
-    "date": "2026-12-06",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.ticketmaster.com/smith-myers-chicago-illinois-12-06-2026/event/0400652A9AC17E18",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "Senses Fail (with Koyö, Initiate)",
-    "date": "2026-12-08",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.ticketmaster.com/senses-fail-presents-still-searching-chicago-illinois-12-08-2026/event/040064CAE32020BB",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
     "title": "Into It. Over It. (with Silent Majority, NNAMDÏ)",
     "date": "2026-12-18",
     "doors": "17:30",
@@ -112,6 +72,16 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
+    "title": "Twista & Bizzy Bone",
+    "date": "2027-03-04",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/twista-bizzy-bone-the-truth-tour-chicago-illinois-03-04-2027/event/0400657009CEDA64",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
     "title": "Northlane (with Reliqa, ALLT, Aviana)",
     "date": "2027-03-06",
     "doors": "18:00",
@@ -122,11 +92,41 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
+    "title": "Tamar Braxton",
+    "date": "2027-03-07",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-chicago-illinois-03-07-2027/event/04006573FDC9DA7A",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
     "title": "Käärijä",
     "date": "2027-03-08",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketmaster.com/kaarija-eurodisko-world-tour-chicago-illinois-03-08-2027/event/040065470FCD3B56",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
+    "title": "Chuyin",
+    "date": "2027-03-10",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/chuyin-rehabilitado-tour-chicago-illinois-03-10-2027/event/0400658730F10A97",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
+    "title": "From First to Last (with I Set My Friends On Fire, Shyeye, Mella)",
+    "date": "2027-03-11",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/from-first-to-last-chicago-illinois-03-11-2027/event/04006587C4A5535D",
     "status": null
   },
   {
@@ -232,11 +232,11 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
-    "title": "Saint Levant",
-    "date": "2027-04-03",
-    "doors": null,
+    "title": "David Kushner",
+    "date": "2027-04-02",
+    "doors": "19:00",
     "start": null,
-    "url": "https://songkick.com/concerts/43328267-saint-levant-at-house-of-blues-chicago",
+    "url": "https://www.ticketmaster.com/david-kushner-world-tour-chicago-illinois-04-02-2027/event/0400657702C4F98E",
     "status": null
   },
   {
@@ -292,6 +292,16 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
+    "title": "Frank Turner & the Sleeping Souls (with Skinny Lister, Beans on Toast)",
+    "date": "2027-04-19",
+    "doors": "17:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/frank-turner-the-sleeping-souls-last-chicago-illinois-04-19-2027/event/0400656DC56C82DD",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
     "title": "The Growlers",
     "date": "2027-04-24",
     "doors": "19:00",
@@ -307,6 +317,16 @@
     "doors": null,
     "start": null,
     "url": "https://songkick.com/concerts/43501910-ricky-montgomery-at-house-of-blues-chicago",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
+    "title": "Jacob Banks",
+    "date": "2027-04-26",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.ticketmaster.com/jacob-banks-chicago-illinois-04-26-2027/event/04006578F901D801",
     "status": null
   },
   {
@@ -417,6 +437,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://songkick.com/concerts/43275302-hazlett-at-house-of-blues-chicago",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
+    "title": "Snot & Nonpoint",
+    "date": "2027-05-19",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/snot-nonpoint-chicago-illinois-05-19-2027/event/0400657744EFF1D0",
     "status": null
   }
 ]

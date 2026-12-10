@@ -2,76 +2,6 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Toadvine (with Trash Kickers, Poolish)",
-    "date": "2026-12-03",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-03-2026-toadvine/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Westhead (with Samuel Aaron, Widemouth)",
-    "date": "2026-12-04",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-04-2026-westhead/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Josie Edwards (with Hudson Ingram)",
-    "date": "2026-12-05",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-05-2026-josie-edwards/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Marital Bed (with Instrument, Joe Glass)",
-    "date": "2026-12-06",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-06-2026-marital-bed/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Stems on Blondie (with Goodnight Darling, Style 2000)",
-    "date": "2026-12-07",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-07-2026-high-five/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Xyta (with voidtheory, Make Like Marigold)",
-    "date": "2026-12-08",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-08-2026-high-five/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "The Transference (with Danimal Farm)",
-    "date": "2026-12-09",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-09-2026-the-transference/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
     "title": "Justice Hill (with White Lucy, Bigkid)",
     "date": "2026-12-10",
     "doors": "19:30",
@@ -152,7 +82,7 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Bike Routes (with Good Sleepy)",
+    "title": "Bike Routes (with Good Sleepy, House & Home)",
     "date": "2026-12-20",
     "doors": "19:00",
     "start": "19:30",
@@ -192,6 +122,16 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Camp Edwards (with Background Character, What's Vital, Furlough)",
+    "date": "2026-12-30",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://lh-st.com/shows/12-30-2026-camp-edwards/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "Runner and Bobby (with Billy Joel Jr., Pleaser)",
     "date": "2026-12-31",
     "doors": "20:00",
@@ -212,7 +152,7 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "J Bambii",
+    "title": "J Bambii (with Akenya, Denzell Lavell)",
     "date": "2027-01-07",
     "doors": "19:00",
     "start": "20:00",
@@ -267,6 +207,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/01-17-2027-presley-regier/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "ktwheels (with Safekeeping, Midnighter)",
+    "date": "2027-01-18",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://lh-st.com/shows/01-18-2027-ktwheels/",
     "status": null
   },
   {
@@ -372,11 +322,31 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Ruby Plume (with Edie Mckenna)",
+    "date": "2027-02-10",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/02-10-2027-ruby-plume/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "Dan Campbell",
     "date": "2027-02-11",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/02-11-2027-dan-campbell/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "The Vulgar Boatmen",
+    "date": "2027-02-12",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/02-12-2027-the-vulgar-boatmen/",
     "status": null
   },
   {
@@ -472,7 +442,7 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Carissa's Wierd",
+    "title": "Carissa's Wierd (with Goodmorning Valentine)",
     "date": "2027-03-04",
     "doors": "19:30",
     "start": "20:00",
@@ -482,7 +452,7 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Carissa's Wierd",
+    "title": "Carissa's Wierd (with Goodmorning Valentine)",
     "date": "2027-03-05",
     "doors": "19:30",
     "start": "20:00",
@@ -497,6 +467,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/03-06-2027-devvy-dub/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Ridgeclub",
+    "date": "2027-03-07",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-07-2027-ridgeclub/",
     "status": null
   },
   {
@@ -567,6 +547,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/03-19-2027-benjamin-steer/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "FORAGER",
+    "date": "2027-03-20",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-20-2027-forager/",
     "status": null
   },
   {
@@ -662,6 +652,26 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "mercury (with Softly)",
+    "date": "2027-04-09",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-09-2027-mercury/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "The Man The Myth The Meatslab",
+    "date": "2027-04-12",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-12-2027-the-man-the-myth-the-meatslab/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "Rikas",
     "date": "2027-04-14",
     "doors": "19:00",
@@ -672,9 +682,29 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Felix Ames (with Did The Rain Stop?, GIOVANNA)",
+    "date": "2027-04-15",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-15-2027-felix-ames/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Knifeplay (with Vyva Melinkolya)",
+    "date": "2027-04-21",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-21-2027-knifeplay/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "The F16s",
     "date": "2027-04-22",
-    "doors": "19:00",
+    "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/04-22-2027-the-f16s/",
     "status": null
@@ -687,6 +717,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/04-23-2027-hotel-fiction/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Marielle Kraft",
+    "date": "2027-04-24",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-24-2027-marielle-kraft/",
     "status": null
   },
   {

@@ -2,41 +2,11 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Gibby Haynes (with Zookraught)",
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/gibby-haynes-butthole-surfers-mania-04-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Guilt Trip (with Gates to Hell, Mauled, Wicked Game)",
-    "date": "2026-12-05",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/mammoth-nw-presents-guilt-trip-05-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
     "title": "MISSIO (with Ryan Oakes, Wrung)",
     "date": "2026-12-11",
     "doors": "19:30",
     "start": "20:30",
     "url": "https://www.elcorazonseattle.com/shows/missio-love-heartbreak-tour-11-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Ignite (with Year of the Cobra, Filth Is Eternal)",
-    "date": "2026-12-13",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/ignite-w-year-of-the-cobra-13-dec",
     "status": null
   },
   {
@@ -137,6 +107,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/codefendants-jakob-nowell-and-the-castle-24-feb",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Madball (with Cutthroat, Brick by Brick)",
+    "date": "2027-02-25",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.elcorazonseattle.com/shows/madball-25-feb",
     "status": null
   },
   {
@@ -267,6 +247,36 @@
     "doors": "20:00",
     "start": "20:30",
     "url": "https://www.elcorazonseattle.com/shows/aesthetic-perfection-13-apr",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Aurelio Voltaire",
+    "date": "2027-04-23",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/aurelio-voltaire-the-music-for-monsters-tour-23-apr",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Macseal (with Kerosene Heights, Flycatcher, Park National)",
+    "date": "2027-04-25",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.elcorazonseattle.com/shows/macseal-25-apr",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Point North (with Not Enough Space, Royale Lynn)",
+    "date": "2027-04-28",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.elcorazonseattle.com/shows/point-north-the-monument-world-tour-28-apr",
     "status": null
   },
   {

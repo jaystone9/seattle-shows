@@ -2,56 +2,6 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
-    "title": "KEXP Presents: Sera Cahoone - Night One (with Serafima & The Shakedowns)",
-    "date": "2026-12-05",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/kexp-presents-sera-cahoone-w-tractor-tickets/15033383?pl=tractor&REFID=clientsitewp",
-    "status": "sold out"
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "KEXP Presents: Sera Cahoone - Night Two (with Chris Pureka)",
-    "date": "2026-12-06",
-    "doors": "17:00",
-    "start": "18:00",
-    "url": "https://www.ticketweb.com/event/kexp-presents-sera-cahoone-w-tractor-tickets/15033393?pl=tractor&REFID=clientsitewp",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "Jessica Lea Mayfield (with Horsepower)",
-    "date": "2026-12-07",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://app.opendate.io/e/jessica-lea-mayfield-w-horsepower-december-07-2026-779201",
-    "status": "cancelled"
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "The Bobby Lees (with Forty Feet Tall)",
-    "date": "2026-12-08",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/the-bobby-lees-w-forty-tractor-tickets/14903983?pl=tractor&REFID=clientsitewp",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "The Lichen Hearts (with Grrrizzly, Three Fingers)",
-    "date": "2026-12-09",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://app.opendate.io/e/the-lichen-hearts-x-grrrizzly-x-three-fingers-december-09-2026-794952",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
     "title": "Willi Carlisle - The Universal Bubba Tour (with Amelia Day)",
     "date": "2026-12-10",
     "doors": "19:00",
@@ -102,16 +52,6 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
-    "title": "Last Minute Maybes (with Church of Brunch, Meredith Smith)",
-    "date": "2026-12-15",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://app.opendate.io/e/last-minute-maybes-x-church-of-brunch-x-meredith-smith-a-benefit-show-for-ballard-solidarity-partially-seated-december-15-2026-794012",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
     "title": "JD McPherson - SOCKS: A Rock N' Roll Christmas Tour (with Melissa Carper)",
     "date": "2026-12-16",
     "doors": "19:00",
@@ -132,11 +72,31 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "Star Anna (with Widower)",
+    "date": "2026-12-18",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/star-anna-tractor-tavern-20261218",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "The Sons of Rainier (with Sam Gelband, Anna Preston)",
     "date": "2026-12-19",
     "doors": "19:30",
     "start": "20:00",
     "url": "https://app.opendate.io/e/sons-of-rainier-w-sam-gelband-anna-preston-december-19-2026-788525",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Gabe Morehouse",
+    "date": "2026-12-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/gabe-morehouse-tractor-tavern-20261221",
     "status": null
   },
   {
@@ -167,6 +127,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://app.opendate.io/e/artist-home-s-13th-annual-nye-bash-december-31-2026-797017",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Creatura (with Greenriver Thrillers, Punktuals)",
+    "date": "2027-01-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/creatura-tractor-tavern-20270102",
     "status": null
   },
   {
@@ -332,6 +302,16 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "The Po' Ramblin' Boys",
+    "date": "2027-02-25",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/the-po-ramblin-boys-tractor-tavern-20270225",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "Cytrus (with Swavy)",
     "date": "2027-02-27",
     "doors": "20:00",
@@ -452,11 +432,41 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "Kenny Feidler (with Kellen Smith)",
+    "date": "2027-04-16",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/kenny-feidler-tractor-tavern-20270416",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "Kaitlin Butts (with Fancy Hagood)",
     "date": "2027-05-01",
     "doors": "19:30",
     "start": "20:30",
     "url": "https://app.opendate.io/e/kaitlin-butts-the-hello-honky-tonk-tour-w-fancy-hagood-may-01-2027-800358",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Kaitlin Butts",
+    "date": "2027-05-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43554965-kaitlin-butts-at-tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Clem Snide",
+    "date": "2027-05-15",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/clem-snide-tractor-tavern-20270515",
     "status": null
   }
 ]

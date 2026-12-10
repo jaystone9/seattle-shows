@@ -2,66 +2,6 @@
   {
     "venue": "Aragon Ballroom",
     "room": null,
-    "title": "6LACK (with eem triplin)",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/10-years-of-6lack-tour-chicago-illinois-12-03-2026/event/040064B54A087CA9",
-    "status": "cancelled"
-  },
-  {
-    "venue": "Aragon Ballroom",
-    "room": null,
-    "title": "Zeds Dead",
-    "date": "2026-12-03",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-03-2026/event/04006548C772E3E0",
-    "status": null
-  },
-  {
-    "venue": "Aragon Ballroom",
-    "room": null,
-    "title": "Zeds Dead (with Sippy, 4B, crawdad sniper)",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": null,
-    "url": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-04-2026/event/04006519EDFF715B",
-    "status": null
-  },
-  {
-    "venue": "Aragon Ballroom",
-    "room": null,
-    "title": "Zeds Dead (with Saka, Fly, ero808, STVSH, Marah)",
-    "date": "2026-12-05",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-05-2026/event/04006519F0557B37",
-    "status": null
-  },
-  {
-    "venue": "Aragon Ballroom",
-    "room": null,
-    "title": "Slightly Stoopid (with Dirty Heads, One for the Ditch)",
-    "date": "2026-12-08",
-    "doors": null,
-    "start": null,
-    "url": "https://www.ticketmaster.com/q101-twisted-with-slightly-stoopid-dirty-chicago-illinois-12-08-2026/event/04006549B33D8478",
-    "status": null
-  },
-  {
-    "venue": "Aragon Ballroom",
-    "room": null,
-    "title": "Interpol & Modest Mouse (with Brigitte Calls Me Baby)",
-    "date": "2026-12-09",
-    "doors": null,
-    "start": null,
-    "url": "https://www.ticketmaster.com/q101-twisted-with-interpol-modest-mouse-chicago-illinois-12-09-2026/event/04006549B43785A2",
-    "status": null
-  },
-  {
-    "venue": "Aragon Ballroom",
-    "room": null,
     "title": "Weezer (with The Linda Lindas, Out in Front)",
     "date": "2026-12-10",
     "doors": null,
@@ -87,7 +27,7 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketmaster.com/meek-mill-dream-chasers-nights-chicago-illinois-12-18-2026/event/0400654F0E9BE139",
-    "status": null
+    "status": "cancelled"
   },
   {
     "venue": "Aragon Ballroom",

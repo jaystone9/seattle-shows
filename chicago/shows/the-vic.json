@@ -2,16 +2,6 @@
   {
     "venue": "The Vic",
     "room": null,
-    "title": "Rhye",
-    "date": "2026-12-05",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1475775/rhye-tickets?skin=thevic",
-    "status": null
-  },
-  {
-    "venue": "The Vic",
-    "room": null,
     "title": "Kip Moore (with Alyssa Flaherty)",
     "date": "2026-12-10",
     "doors": "18:30",
@@ -157,6 +147,26 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.axs.com/events/1665351/faun-usa-canada-tour-2027-tickets?skin=thevic",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
+    "title": "Hippie Sabotage",
+    "date": "2027-04-24",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/hippie-sabotage-the-vic-theatre-20270424",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
+    "title": "Elbow",
+    "date": "2027-05-07",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/elbow-the-vic-theatre-20270507",
     "status": null
   },
   {

@@ -2,41 +2,11 @@
   {
     "venue": "Riviera Theatre",
     "room": null,
-    "title": "DragonForce (with Ensiferum, Rhapsody of Fire)",
-    "date": "2026-12-04",
-    "doors": "18:00",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1457704/dragonforce-inhuman-rampage-20th-anniversary-tickets?skin=riviera",
-    "status": null
-  },
-  {
-    "venue": "Riviera Theatre",
-    "room": null,
-    "title": "Story of the Year & Silverstein (with Stand Atlantic, Footballhead)",
-    "date": "2026-12-06",
-    "doors": "17:00",
-    "start": "18:00",
-    "url": "https://www.axs.com/events/1542701/story-of-the-year-silverstein-camp-screamo-tour-tickets?skin=riviera",
-    "status": null
-  },
-  {
-    "venue": "Riviera Theatre",
-    "room": null,
     "title": "Imminence (with Dying Wish, Gaerea)",
     "date": "2026-12-10",
     "doors": "17:00",
     "start": "18:30",
     "url": "https://www.axs.com/events/1490170/imminence-axis-mundi-tour-north-america-2026-tickets?skin=riviera",
-    "status": null
-  },
-  {
-    "venue": "Riviera Theatre",
-    "room": null,
-    "title": "The Renaissance Orchestra",
-    "date": "2026-12-18",
-    "doors": "19:00",
-    "start": "20:30",
-    "url": "https://www.axs.com/events/1693122/the-renaissance-orchestra-tickets?skin=riviera",
     "status": null
   },
   {
@@ -92,6 +62,16 @@
   {
     "venue": "Riviera Theatre",
     "room": null,
+    "title": "Skillet (with Pop Evil, Heal The Hurt)",
+    "date": "2027-03-12",
+    "doors": "17:30",
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1724286/skillet-after-the-storm-tour-with-pop-evil-and-heal-the-hurt-tickets?skin=riviera",
+    "status": null
+  },
+  {
+    "venue": "Riviera Theatre",
+    "room": null,
     "title": "The Mary Wallopers",
     "date": "2027-03-13",
     "doors": "18:00",
@@ -117,6 +97,16 @@
     "doors": "19:00",
     "start": "20:30",
     "url": "https://www.axs.com/events/1689095/akira-yamaoka-tickets?skin=riviera",
+    "status": null
+  },
+  {
+    "venue": "Riviera Theatre",
+    "room": null,
+    "title": "Starset (with Set It Off, Anberlin, Zero 9:36)",
+    "date": "2027-04-01",
+    "doors": "17:00",
+    "start": "18:30",
+    "url": "https://www.axs.com/events/1733954/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-s-t-0-u-r-tickets?skin=riviera",
     "status": null
   },
   {

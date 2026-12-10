@@ -2,36 +2,6 @@
   {
     "venue": "Garcia's",
     "room": null,
-    "title": "BTTRFLY Quintet",
-    "date": "2026-12-03",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/bttrfly-quintet-chicago-illinois-12-03-2026/event/0400651AEF11690F",
-    "status": null
-  },
-  {
-    "venue": "Garcia's",
-    "room": null,
-    "title": "Rachael & Vilray",
-    "date": "2026-12-04",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/rachael-vilray-chicago-illinois-12-04-2026/event/040064E1EEC8D35B",
-    "status": null
-  },
-  {
-    "venue": "Garcia's",
-    "room": null,
-    "title": "Rachael & Vilray",
-    "date": "2026-12-05",
-    "doors": "18:30",
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/rachael-vilray-chicago-illinois-12-05-2026/event/040064E1EECAD362",
-    "status": null
-  },
-  {
-    "venue": "Garcia's",
-    "room": null,
     "title": "Parlor Greens",
     "date": "2026-12-11",
     "doors": "17:30",
@@ -172,6 +142,16 @@
   {
     "venue": "Garcia's",
     "room": null,
+    "title": "Taylor Bennett",
+    "date": "2027-01-14",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/venues/4597525-garcias-chicago/calendar",
+    "status": null
+  },
+  {
+    "venue": "Garcia's",
+    "room": null,
     "title": "Mr. Blotto",
     "date": "2027-01-15",
     "doors": "19:00",
@@ -257,6 +237,16 @@
     "doors": "21:00",
     "start": "21:30",
     "url": "https://www.ticketmaster.com/atomic-habitz-ft-marcus-king-chris-chicago-illinois-01-30-2027/event/0400654F22B7C795",
+    "status": null
+  },
+  {
+    "venue": "Garcia's",
+    "room": null,
+    "title": "Mark Lettieri Group",
+    "date": "2027-02-04",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/venues/4597525-garcias-chicago/calendar",
     "status": null
   },
   {

@@ -2,16 +2,6 @@
   {
     "venue": "The Paramount Theatre",
     "room": null,
-    "title": "Trivium (with In Flames, Orbit Culture, Frozen Soul)",
-    "date": "2026-12-09",
-    "doors": "17:30",
-    "start": "18:35",
-    "url": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/",
-    "status": null
-  },
-  {
-    "venue": "The Paramount Theatre",
-    "room": null,
     "title": "Angine de Poitrine (with zouz)",
     "date": "2026-12-13",
     "doors": "19:00",
@@ -197,6 +187,16 @@
     "doors": "18:00",
     "start": "19:00",
     "url": "https://www.stgpresents.org/events/meshuggah/",
+    "status": null
+  },
+  {
+    "venue": "The Paramount Theatre",
+    "room": null,
+    "title": "PRESIDENT (with Holding Absence, sace6, ando san)",
+    "date": "2027-04-18",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/venues/529-paramount-theatre/calendar",
     "status": null
   },
   {

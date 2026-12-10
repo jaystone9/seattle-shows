@@ -43,3 +43,5 @@
 - 2026-12-06: prep/2026-12-06 merged into main by the Sunday go-live task; site rebuilt for this week.
 
 - 2026-12-06 (send): Dec 6–19 issue "Seattle's next two weeks: 162 shows, a playlist for every taste" published on beehiiv to the Seattle readers segment (263, recalculated first) at 6:40am PT, on Jay's OK.
+
+- 2026-12-10 — weekly refresh (Thursday prep, scheduled task; Jay away): 34 files re-collected with 3 collector agents: 771 upcoming events, 2026-12-10 → 2027-06-10 (802 last week; mostly past dates). Not reached (kept last week's entries minus past dates): Neumos/Barboza, Central Saloon, Baba Yaga, Belltown Yacht Club, KEXP; partly: Substation after Jan 29, Sunset (Songkick only), Vera/Black Lodge (Songkick/Discotech, no DICE). WebFetch refused many official calendars and the shared search budget ran out, so new entries from JamBase/Songkick have null times. Ignite (Dec 13) moved to the Funhouse; Showbox +16, Crocodile +7. Dropped: Last Minute Maybes (benefit), Gigs4U Showcase, Trans Music Showcase, Studio One Singers Showcase.

@@ -2,26 +2,6 @@
   {
     "venue": "WaMu Theater",
     "room": null,
-    "title": "Tape B (with TRUTH, Smoakland b2b HAIRITAGE, Claybrook)",
-    "date": "2026-12-04",
-    "doors": "19:00",
-    "start": "19:00",
-    "url": "https://www.wamutheater.com/events/tape-b-2026-night-1",
-    "status": null
-  },
-  {
-    "venue": "WaMu Theater",
-    "room": null,
-    "title": "Tape B (with Mersiv, Space Wizard, Dr. Ushuu)",
-    "date": "2026-12-05",
-    "doors": "19:00",
-    "start": "19:00",
-    "url": "https://www.wamutheater.com/events/tape-b-2026-night-2",
-    "status": null
-  },
-  {
-    "venue": "WaMu Theater",
-    "room": null,
     "title": "Christmas with CeCe Winans (with Angie Winans, Debbie Winans)",
     "date": "2026-12-10",
     "doors": "18:00",
@@ -107,6 +87,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.wamutheater.com/events/lola-young-2027",
+    "status": null
+  },
+  {
+    "venue": "WaMu Theater",
+    "room": null,
+    "title": "Jack White",
+    "date": "2027-04-29",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/article/jack-white-tour-dates-spring-2027",
     "status": null
   },
   {

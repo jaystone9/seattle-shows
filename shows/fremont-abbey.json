@@ -2,26 +2,6 @@
   {
     "venue": "Fremont Abbey Arts Center",
     "room": null,
-    "title": "Oliver Hazard (with Abbie McAllister)",
-    "date": "2026-12-07",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://do206.com/events/2026/12/7/oliver-hazard-tickets",
-    "status": "sold out"
-  },
-  {
-    "venue": "Fremont Abbey Arts Center",
-    "room": null,
-    "title": "The National Forest (with Samantha Hart)",
-    "date": "2026-12-09",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://do206.com/events/2026/12/9/the-national-forest-samantha-hart-tickets",
-    "status": null
-  },
-  {
-    "venue": "Fremont Abbey Arts Center",
-    "room": null,
     "title": "Leah Song & Duncan Wickel of Rising Appalachia: Cascadia Tour 2026",
     "date": "2026-12-10",
     "doors": null,
@@ -77,6 +57,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://events.humanitix.com/27-1-23-jon-bryant",
+    "status": null
+  },
+  {
+    "venue": "Fremont Abbey Arts Center",
+    "room": null,
+    "title": "Wesley Stace ft. Kurt & Al Bloch",
+    "date": "2027-02-24",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://events.humanitix.com/27-2-24-wesleystace",
     "status": null
   }
 ]

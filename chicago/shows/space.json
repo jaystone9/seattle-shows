@@ -2,76 +2,6 @@
   {
     "venue": "SPACE",
     "room": null,
-    "title": "Heartless Bastards",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.ticketweb.com/event/heartless-bastards-all-this-time-space-tickets/14319014",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "Mike Cooley",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/mike-cooley-of-drive-by-space-tickets/14328214",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "Nora O'Connor & Kelly Hogan",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": null,
-    "url": "https://labs.songkick.com/venues/34741-space/calendar",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "Nora O'Connor & Kelly Hogan",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": null,
-    "url": "https://labs.songkick.com/venues/34741-space/calendar",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "Young Dro",
-    "date": "2026-12-07",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/young-dro-space-tickets/14362964",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "Elaine Dame: Cool Yule",
-    "date": "2026-12-08",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.ticketweb.com/event/elaine-dame-cool-yule-space-tickets/14369864",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
-    "title": "SistaStrings",
-    "date": "2026-12-09",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.ticketweb.com/event/sistastrings-space-tickets/14339124",
-    "status": null
-  },
-  {
-    "venue": "SPACE",
-    "room": null,
     "title": "Jon McLaughlin",
     "date": "2026-12-10",
     "doors": null,
@@ -302,6 +232,16 @@
   {
     "venue": "SPACE",
     "room": null,
+    "title": "Amelia Day",
+    "date": "2027-01-21",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://do312.com/events/2027/1/21/amelia-day-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
     "title": "The Western Elstons",
     "date": "2027-01-22",
     "doors": null,
@@ -317,6 +257,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/sg-goodman-presents-visiting-hours-space-tickets/14369874",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Cash Box Kings",
+    "date": "2027-01-24",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://do312.com/events/2027/1/24/cash-box-kings-album-release-show-tickets",
     "status": null
   },
   {
@@ -432,6 +382,36 @@
   {
     "venue": "SPACE",
     "room": null,
+    "title": "The Sullivan Sisters (early show)",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": "17:00",
+    "url": "https://do312.com/events/2027/2/13/the-sullivan-sisters-album-release-show-early-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "The Sullivan Sisters (late show)",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/2/13/the-sullivan-sisters-album-release-show-late-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Over The Rhine",
+    "date": "2027-02-14",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://do312.com/events/2027/2/14/infamous-love-songs-an-over-the-rhine-valentine-s-concert-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
     "title": "Brian Dunne",
     "date": "2027-02-17",
     "doors": null,
@@ -442,11 +422,41 @@
   {
     "venue": "SPACE",
     "room": null,
+    "title": "Snail Mail (solo)",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/2/20/snail-mail-solo-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Snail Mail (solo)",
+    "date": "2027-02-21",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/2/21/snail-mail-solo-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
     "title": "Kenny \"Beedy Eyes\" Smith",
     "date": "2027-02-22",
     "doors": null,
-    "start": null,
-    "url": "https://labs.songkick.com/venues/34741-space/calendar",
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/2/22/blue-monday-kenny-beedy-eyes-smith-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Zoofunkyou and Lunar Ticks",
+    "date": "2027-02-23",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://do312.com/events/2027/2/23/zoofunkyou-and-lunar-ticks-tickets",
     "status": null
   },
   {
@@ -475,8 +485,8 @@
     "title": "Jonas Friddle",
     "date": "2027-02-28",
     "doors": null,
-    "start": null,
-    "url": "https://labs.songkick.com/venues/34741-space/calendar",
+    "start": "19:00",
+    "url": "https://do312.com/events/2027/2/28/jonas-friddle-tickets",
     "status": null
   },
   {
@@ -497,6 +507,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/marc-ted-broussard-space-tickets/14428244",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Josh Rouse",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://do312.com/events/2027/3/6/josh-rouse-tickets",
     "status": null
   },
   {
@@ -527,6 +547,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://www.ticketweb.com/event/dan-and-peggy-reeder-space-tickets/14239914",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Emmet Cohen (early show)",
+    "date": "2027-03-11",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://do312.com/events/2027/3/11/emmet-cohen-early-tickets",
     "status": null
   },
   {
@@ -602,6 +632,26 @@
   {
     "venue": "SPACE",
     "room": null,
+    "title": "The Wildwoods",
+    "date": "2027-04-14",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://do312.com/events/2027/4/14/the-wildwoods-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Alex Cuba",
+    "date": "2027-04-21",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://do312.com/events/2027/4/21/alex-cuba-tickets",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
     "title": "We Three",
     "date": "2027-04-22",
     "doors": null,
@@ -627,6 +677,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.ticketweb.com/event/hot-8-brass-band-space-tickets/14410334",
+    "status": null
+  },
+  {
+    "venue": "SPACE",
+    "room": null,
+    "title": "Southern Culture on the Skids",
+    "date": "2027-05-12",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://do312.com/events/2027/5/12/southern-culture-on-the-skids-tickets",
     "status": null
   }
 ]

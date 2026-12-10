@@ -322,6 +322,26 @@
   {
     "venue": "The Salt Shed",
     "room": null,
+    "title": "The Mighty Mighty Bosstones",
+    "date": "2027-05-16",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43563036-mighty-mighty-bosstones-at-fairgrounds-the-salt-shed",
+    "status": null
+  },
+  {
+    "venue": "The Salt Shed",
+    "room": null,
+    "title": "FKJ",
+    "date": "2027-05-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43247010-fkj-at-fairgrounds-the-salt-shed",
+    "status": null
+  },
+  {
+    "venue": "The Salt Shed",
+    "room": null,
     "title": "Dr. Dog (with Pat Finnerty)",
     "date": "2027-06-03",
     "doors": null,

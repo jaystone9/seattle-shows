@@ -2,36 +2,6 @@
   {
     "venue": "The State Room",
     "room": null,
-    "title": "Oliver Hazard",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://thestateroompresents.com/state-room-presents/oliver-hazard",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
-    "title": "the olllam",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://thestateroompresents.com/state-room-presents/the-olllam",
-    "status": "cancelled"
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
-    "title": "Victor Wooten and The Wooten Brothers",
-    "date": "2026-12-08",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://thestateroompresents.com/state-room-presents/the-wooten-brothers",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
     "title": "The Last Wild Buffalo",
     "date": "2026-12-17",
     "doors": null,
@@ -52,11 +22,31 @@
   {
     "venue": "The State Room",
     "room": null,
+    "title": "Melissa Chilinski (with Lake Mary)",
+    "date": "2027-01-09",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://thestateroompresents.com/state-room-presents/melissa-chilinski-2",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
     "title": "Patty Griffin",
     "date": "2027-01-10",
     "doors": null,
     "start": "19:00",
     "url": "https://thestateroompresents.com/state-room-presents/patty-griffin",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Patty Griffin",
+    "date": "2027-01-11",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://thestateroompresents.com/state-room-presents/patty-griffin-2",
     "status": null
   },
   {
@@ -82,6 +72,16 @@
   {
     "venue": "The State Room",
     "room": null,
+    "title": "Ty Herndon",
+    "date": "2027-02-05",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/ty-herndon-the-state-room-20270205",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
     "title": "Greylan James",
     "date": "2027-02-06",
     "doors": null,
@@ -102,7 +102,7 @@
   {
     "venue": "The State Room",
     "room": null,
-    "title": "Vincen Garc\u00eda",
+    "title": "Vincen García",
     "date": "2027-02-07",
     "doors": null,
     "start": "20:00",
@@ -117,6 +117,26 @@
     "doors": null,
     "start": "19:00",
     "url": "https://thestateroompresents.com/state-room-presents/the-sways",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Robert Earl Keen",
+    "date": "2027-02-15",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/robert-earl-keen-the-state-room-20270215",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Robert Earl Keen",
+    "date": "2027-02-16",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/robert-earl-keen-the-state-room-20270216",
     "status": null
   },
   {
@@ -247,6 +267,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://thestateroompresents.com/state-room-presents/moe-night-2",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Okonski",
+    "date": "2027-04-05",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/okonski-the-state-room-20270405",
     "status": null
   },
   {

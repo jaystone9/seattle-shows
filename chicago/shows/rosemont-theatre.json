@@ -42,6 +42,16 @@
   {
     "venue": "Rosemont Theatre",
     "room": null,
+    "title": "Keyshia Cole",
+    "date": "2027-02-16",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/event/040065828CE42737",
+    "status": null
+  },
+  {
+    "venue": "Rosemont Theatre",
+    "room": null,
     "title": "Los Tucanes de Tijuana",
     "date": "2027-02-20",
     "doors": null,
@@ -87,6 +97,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketmaster.com/event/04006524AAE6CC21",
+    "status": null
+  },
+  {
+    "venue": "Rosemont Theatre",
+    "room": null,
+    "title": "Showtime Chicago: Exterminador, Montez, Machos",
+    "date": "2027-03-27",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/showtime-chicago-exterminador-montez-machos-rosemont-illinois-03-27-2027/event/0400657E9A1034F9",
     "status": null
   },
   {

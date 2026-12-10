@@ -2,36 +2,6 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "Sullivan King (with Avello, CHYL)",
-    "date": "2026-12-04",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1611525/sullivan-king-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
-    "title": "Seth Troxler & Hiroko Yamamura (with TB-203)",
-    "date": "2026-12-04",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1686666/seth-troxler-hiroko-yamamura-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
-    "title": "Eric Prydz (with Cristoph, Alex Kislov, Tash Solara)",
-    "date": "2026-12-05",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1567524/eric-prydz-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
     "title": "Mika Heggemann, Davyboi, Emilija & Alt8 (with Dirtymoney, Nevaeh)",
     "date": "2026-12-12",
     "doors": "22:00",
@@ -327,6 +297,16 @@
     "doors": "22:00",
     "start": null,
     "url": "https://www.axs.com/events/1666242/kream-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "KLOUD",
+    "date": "2027-02-27",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1723603",
     "status": null
   },
   {

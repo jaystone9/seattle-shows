@@ -2,11 +2,11 @@
   {
     "venue": "The Union Event Center",
     "room": null,
-    "title": "Whitechapel (with Chelsea Grin, The Acacia Strain)",
-    "date": "2026-12-03",
+    "title": "Beartooth (with Don Broco, Magnolia Park, Windwaker)",
+    "date": "2026-12-13",
     "doors": "18:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43271377-whitechapel-at-union-event-center",
+    "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-salt-lake-city-utah-12-13-2026/event/1E0064AC8748616E",
     "status": null
   },
   {
@@ -27,6 +27,26 @@
     "doors": "20:00",
     "start": null,
     "url": "https://www.ticketmaster.com/event/1E00654FD104A17C",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
+    "title": "David Kushner",
+    "date": "2027-03-26",
+    "doors": "19:30",
+    "start": null,
+    "url": "https://www.ticketmaster.com/david-kushner-salt-lake-city-utah-03-26-2027/event/1E006582870E30AA",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
+    "title": "Alexisonfire & Poison the Well",
+    "date": "2027-04-06",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.ticketmaster.com/alexisonfire-poison-the-well-salt-lake-city-utah-04-06-2027/event/1E00655D8CAE2AC2",
     "status": null
   },
   {
@@ -102,11 +122,31 @@
   {
     "venue": "The Union Event Center",
     "room": null,
+    "title": "Jack White",
+    "date": "2027-05-04",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/jack-white-live-2027-salt-lake-city-utah-05-04-2027/event/1E006582B49173BB",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
     "title": "Tinashe",
     "date": "2027-05-06",
     "doors": "19:30",
     "start": null,
     "url": "https://www.songkick.com/concerts/43472466-tinashe-at-union-event-center",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
+    "title": "Carpenter Brut (with Drab Majesty, Sacred Skin)",
+    "date": "2027-05-22",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-salt-lake-city-utah-05-22-2027/event/1E006581C9AB736C",
     "status": null
   }
 ]

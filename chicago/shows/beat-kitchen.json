@@ -2,36 +2,6 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "Flip Phone (with Jack Moony and the Sun Drops, Kacie Brown and the Vision, Justin Cavazos & Los Mundanos)",
-    "date": "2026-12-03",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/flip-phone-mixtape-ep-release-show/709284",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
-    "title": "LAPêCHE & Endearments (with flowersatherfeet)",
-    "date": "2026-12-06",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/lapeche-and-endearments/706704",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
-    "title": "Chris Simpson (of Mineral) (with Sunset Contender)",
-    "date": "2026-12-08",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://wl.seetickets.us/event/chris-simpson-of-mineral/706216",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
     "title": "Chris Farren (with Gay Meat)",
     "date": "2026-12-10",
     "doors": "18:00",
@@ -92,7 +62,7 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "The Dog & Everything (with Andrew Volpe from Ludo, Champions)",
+    "title": "The Dog & Everything (with Andrew Volpe from Ludo, Champions, Saraphine)",
     "date": "2026-12-19",
     "doors": "18:00",
     "start": "19:00",
@@ -112,11 +82,11 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "Dadderall",
-    "date": "2026-12-26",
+    "title": "Charity Work (with Chutes, The Orchids, Mourning Star)",
+    "date": "2027-01-02",
     "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/an-evening-with-dadderall/712135",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/charity-work/713992",
     "status": null
   },
   {
@@ -137,6 +107,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/missio/701943",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Rufus Sims & Kastaway (with A1, Dai, International MC, Omar Rapp$ & Damo Do The Most, Armani Dai, Ewokk, Phantem)",
+    "date": "2027-01-14",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/rufus-sims-and-kastaway/712641",
     "status": null
   },
   {
@@ -182,6 +162,26 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
+    "title": "Sun Queen (with Doc Mino, DMB the Etymology)",
+    "date": "2027-02-05",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/sun-queen/712600",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Winter TV (with Janet Blackwell, Kent Avenue Carpool)",
+    "date": "2027-02-07",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/winter-tv/713583",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
     "title": "Good Boy Daisy (with Lake Drive)",
     "date": "2027-02-12",
     "doors": "19:00",
@@ -192,11 +192,31 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
+    "title": "Quail P",
+    "date": "2027-02-16",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/quail-p-the-macclenny-tour/713373",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
     "title": "Adult DVD",
     "date": "2027-02-17",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/adult-dvd/710892",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Sorcha Richardson",
+    "date": "2027-02-21",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/sorcha-richardson/711623",
     "status": null
   },
   {
@@ -222,7 +242,7 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "Coey Redd",
+    "title": "Coey Redd (with Isaak Presley)",
     "date": "2027-03-03",
     "doors": "19:00",
     "start": "20:00",
@@ -272,7 +292,7 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "Trophy Wife",
+    "title": "Trophy Wife (with The Sewing Club)",
     "date": "2027-03-20",
     "doors": "19:00",
     "start": "20:00",
@@ -302,11 +322,31 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
+    "title": "Meldrop",
+    "date": "2027-05-04",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/meldrop/712875",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
     "title": "Keo",
     "date": "2027-05-07",
     "doors": "18:00",
     "start": "19:30",
     "url": "https://wl.seetickets.us/event/keo/707047",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Alfie Jukes",
+    "date": "2027-06-08",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/alfie-jukes-funny-little-feeling-tour/709428",
     "status": null
   }
 ]

@@ -2,66 +2,6 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Brandon Good (with Trophy Wife, Local 'Shine)",
-    "date": "2026-12-03",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/the-singer-the-song-03-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Angela Autumn (with The Spine Stealers)",
-    "date": "2026-12-04",
-    "doors": "20:30",
-    "start": "21:00",
-    "url": "https://www.hideoutchicago.com/shows/angela-autumn-04-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Scurvy Jazzby (with Forest Field)",
-    "date": "2026-12-06",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/scurvy-jazzby-forest-field-06-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Fantombs (with Plastic Crimewave Syndicate, When the Wall Breaks Down)",
-    "date": "2026-12-07",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/fantombs-plastic-crimewave-syndicate-when-the-wall-breaks-down-07-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Winefred RT (with Gerfety)",
-    "date": "2026-12-08",
-    "doors": "20:30",
-    "start": "21:00",
-    "url": "https://www.hideoutchicago.com/shows/winefred-rt-gerfety-jake-1628-08-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Winters Wonderland (with Maggie Winters, Bart Winters, Liam Winters)",
-    "date": "2026-12-09",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/winters-wonderland-09-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
     "title": "Andrew Sa's Lonesome Holiday",
     "date": "2026-12-10",
     "doors": "19:30",
@@ -142,7 +82,7 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Waco Brothers [Night 1]",
+    "title": "Waco Brothers [Night 1] (with The Handcuffs)",
     "date": "2026-12-29",
     "doors": "19:00",
     "start": "20:00",
@@ -152,7 +92,7 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Waco Brothers [Night 2]",
+    "title": "Waco Brothers [Night 2] (with Trash Kickers)",
     "date": "2026-12-30",
     "doors": "19:30",
     "start": "20:00",
@@ -182,7 +122,7 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Bill MacKay & Michael Zerang",
+    "title": "Bill MacKay & Michael Zerang (with Microplastique)",
     "date": "2027-01-29",
     "doors": "19:30",
     "start": "20:00",
@@ -267,6 +207,46 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://www.hideoutchicago.com/shows/javier-reyes-of-post-animal-05-mar",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Javier Reyes (of Post Animal)",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://app.opendate.io/e/javier-reyes-night-3-march-06-2027-806078",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "The Besnard Lakes",
+    "date": "2027-03-21",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://app.opendate.io/e/the-besnard-lakes-march-21-2027-794140",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Mo Lowda & the Humble",
+    "date": "2027-04-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/mo-lowda-the-humble-the-hideout-20270410",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Mo Lowda & the Humble",
+    "date": "2027-04-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/mo-lowda-the-humble-the-hideout-20270411",
     "status": null
   }
 ]

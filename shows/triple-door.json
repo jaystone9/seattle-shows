@@ -2,36 +2,6 @@
   {
     "venue": "The Triple Door",
     "room": null,
-    "title": "WHY? (with Kitty Ray)",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://thetripledoor.net/go/events/6686836?feature_id=923529&occurrence_id=774786714",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "The Bad Plus",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://thetripledoor.net/go/events/6653022?feature_id=923529&occurrence_id=770907341",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
-    "title": "The Bad Plus",
-    "date": "2026-12-05",
-    "doors": null,
-    "start": "20:30",
-    "url": "https://thetripledoor.net/go/events/6653023?feature_id=923529&occurrence_id=770907343",
-    "status": null
-  },
-  {
-    "venue": "The Triple Door",
-    "room": null,
     "title": "Kat Edmonson",
     "date": "2026-12-30",
     "doors": null,
@@ -247,6 +217,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://thetripledoor.net/go/events/6684081?feature_id=923529&occurrence_id=774527489",
+    "status": null
+  },
+  {
+    "venue": "The Triple Door",
+    "room": null,
+    "title": "Particle Kid & Daniel Lanois",
+    "date": "2027-03-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-triple-door",
     "status": null
   },
   {

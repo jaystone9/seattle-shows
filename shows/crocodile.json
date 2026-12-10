@@ -1,46 +1,6 @@
 [
   {
     "venue": "The Crocodile",
-    "room": null,
-    "title": "How The Grouch Stole Christmas Tour 2026 - The Grouch & Eligh ft. AmpLive (with Brother Ali, Lyrics Born)",
-    "date": "2026-12-06",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://calendar.thecrocodile.com/shows/how-the-grouch-stole-christmas-tour-2026-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali-06-dec",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
-    "title": "Emo Orchestra (with The Spill Canvas, Greywind)",
-    "date": "2026-12-07",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://calendar.thecrocodile.com/shows/emo-orchestra-w-spill-canvas-07-dec",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
-    "title": "Bryan Andrews (with Lou Ridley)",
-    "date": "2026-12-08",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://calendar.thecrocodile.com/shows/bryan-andrews-08-dec",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
-    "title": "Miss May I / Born of Osiris (with Convictions, Downswing)",
-    "date": "2026-12-09",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://calendar.thecrocodile.com/shows/born-of-osiris-miss-may-i-09-dec",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
     "room": "Hotel Crocodile",
     "title": "Como Qué - Lobby Session & Night Market",
     "date": "2026-12-11",
@@ -82,21 +42,11 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Ray Lau (early show)",
-    "date": "2027-01-29",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://calendar.thecrocodile.com/shows/ray-lau-29-jan",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
-    "title": "Ray Lau (late show)",
-    "date": "2027-01-29",
-    "doors": "21:00",
-    "start": "21:30",
-    "url": "https://calendar.thecrocodile.com/shows/ray-lau-29-jan-dfb65",
+    "title": "Dark Chisme (with MYXA)",
+    "date": "2027-01-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/dark-chisme-the-crocodile-20270121",
     "status": null
   },
   {
@@ -162,6 +112,16 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Beach Weather (with Kid Sistr)",
+    "date": "2027-03-07",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/beach-weather-the-crocodile-20270307",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Rayland Baxter: The True Violet Tour (with Esther Rose)",
     "date": "2027-03-08",
     "doors": "19:00",
@@ -192,6 +152,16 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Danielle Ponder",
+    "date": "2027-03-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/danielle-ponder-the-crocodile-20270310",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Haken - In A Fever Dream Tour (with Thank You Scientist, Einar Solberg)",
     "date": "2027-03-13",
     "doors": "17:00",
@@ -207,6 +177,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://calendar.thecrocodile.com/shows/noah-rinker-14-mar",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Winyah",
+    "date": "2027-03-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/winyah-the-crocodile-20270323",
     "status": null
   },
   {
@@ -282,6 +262,16 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Molly Santana",
+    "date": "2027-04-12",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/molly-santana-the-crocodile-20270412",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Clap Your Hands Say Yeah",
     "date": "2027-04-17",
     "doors": "17:00",
@@ -322,11 +312,31 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Marc Scibilia",
+    "date": "2027-05-14",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/marc-scibilia-the-crocodile-20270514",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Midnight Generation - Rooted Tour 2027",
     "date": "2027-05-16",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://calendar.thecrocodile.com/shows/midnight-generation-rooted-tour-2027-16-may",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Madra Salach",
+    "date": "2027-05-17",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43531439-madra-salach-at-crocodile",
     "status": null
   },
   {
