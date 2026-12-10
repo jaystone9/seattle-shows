@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-10",
+ "window": "2026-12-13/2027-01-02",
+ "by": "Thursday prep (scheduled task)",
+ "note": "Last.fm API answers 'Pro Required', so tags, listeners and bios were read from the public last.fm artist pages in the browser pane. Confirmed only where the page is plainly the billed act; everything else is recorded as [] (Other / Local) with the reason.",
+ "confirmed": {
+  "Star Anna": [
+   "Folk & Country"
+  ],
+  "Couch Dog": [
+   "Indie & Rock"
+  ],
+  "bloococoon": [
+   "Indie & Rock"
+  ],
+  "Knowmads": [
+   "Hip-hop & R&B"
+  ],
+  "Glitterfox": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "Dillon Francis": [
+   "Electronic"
+  ],
+  "The Long Winters": [
+   "Indie & Rock"
+  ],
+  "Zookraught (NYE)": [
+   "Indie & Rock",
+   "Punk & Metal"
+  ],
+  "The Glitch Mob": [
+   "Electronic"
+  ],
+  "Slander": [
+   "Electronic"
+  ],
+  "Constant Lovers - NYE Bash": [
+   "Punk & Metal",
+   "Indie & Rock"
+  ],
+  "High On Fire": [
+   "Punk & Metal"
+  ],
+  "Fisher": [
+   "Electronic"
+  ],
+  "Nora Brown": [
+   "Folk & Country"
+  ],
+  "Roscoe Mitchell with Hardedge": [
+   "Jazz, World & Classical"
+  ],
+  "Dave Specter": [
+   "Funk & Blues"
+  ],
+  "I Hate Models": [
+   "Electronic"
+  ],
+  "Joe Kay": [
+   "Electronic"
+  ],
+  "Jaye Jayle": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "Disco Dom": [
+   "Electronic"
+  ],
+  "SG Lewis": [
+   "Electronic",
+   "Pop"
+  ],
+  "Waco Brothers [Night 1]": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "Steve Gunn": [
+   "Folk & Country"
+  ],
+  "Gorgon City": [
+   "Electronic"
+  ],
+  "Maceo Plex + Ben UFO": [
+   "Electronic"
+  ],
+  "Phillip-Michael Scales": [
+   "Folk & Country",
+   "Funk & Blues"
+  ],
+  "Camp Edwards": [
+   "Indie & Rock"
+  ],
+  "Ben Kweller": [
+   "Indie & Rock"
+  ],
+  "Waco Brothers [Night 2]": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "Greensky Bluegrass": [
+   "Folk & Country"
+  ],
+  "Mindchatter": [
+   "Electronic"
+  ],
+  "Beltran": [
+   "Electronic"
+  ],
+  "Roy Davis Jr.": [
+   "Electronic"
+  ],
+  "The Spits": [
+   "Punk & Metal"
+  ],
+  "Eric Lindell & The West Side Summer League": [
+   "Funk & Blues"
+  ],
+  "Local H": [
+   "Indie & Rock"
+  ],
+  "Dylan Brady": [
+   "Electronic"
+  ],
+  "D.O.D": [
+   "Electronic"
+  ],
+  "LP Giobbi": [
+   "Electronic"
+  ],
+  "Nico Moreno": [
+   "Electronic"
+  ],
+  "Mark Lavengood": [
+   "Folk & Country"
+  ],
+  "Odd Mob": [
+   "Electronic"
+  ],
+  "Neumonic": [
+   "Electronic"
+  ],
+  "ISOxo": [
+   "Electronic"
+  ],
+  "Karl Denson's AfroSonic New Year's Eve": [
+   "Jazz, World & Classical",
+   "Funk & Blues"
+  ],
+  "Moontricks NYE": [
+   "Folk & Country"
+  ],
+  "Post Malone": [
+   "Hip-hop & R&B",
+   "Pop"
+  ],
+  "Klangkuenstler": [
+   "Electronic"
+  ],
+  "Eagle Twin": [
+   "Punk & Metal"
+  ],
+  "KETTAMA": [
+   "Electronic"
+  ]
+ },
+ "left_out": {
+  "Kill the Keg 5": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "EgoPump": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Tracey Nelson": "no reliable source found (last.fm page is Tracy Nelson (1960s blues singer), not plainly the Black Lodge act)",
+  "Mikey Flores": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Esebree": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Rascal Rae": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Shining Wire": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Storm Boy": "no reliable source found (last.fm page is a London producer, not plainly the Add-a-Ball act)",
+  "Baby Jane": "no reliable source found (several artists share the name on last.fm)",
+  "Adipocere": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "DVD Bonus": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Two Guys (Crawdad Sniper & Chez)": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Almost November": "no reliable source found (last.fm page is a Las Vegas screamo band; not confirmed as the billed act)",
+  "Si Tu Savais": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Gabe Morehouse": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Patrick Porter & Shane Leinster (Surf the Pines)": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Smallest Bear With The Biggest Paws": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Looking for Jazz, I Found Samba": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Andy Coe Band - Night One": "no reliable source found (last.fm tags covers/jam/Grateful Dead, 1 listener: possibly a covers act, check)",
+  "Songs of Dreams (Fredy Andrés & The Essence)": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Eric Blu & the Soul Revue": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "New Years Eve with Justified": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Andy Coe Band - Night Two (NYE)": "no reliable source found (last.fm tags covers/jam/Grateful Dead, 1 listener: possibly a covers act, check)",
+  "New Year's Eve with Storm Large and Jimmie Herrod": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Lindstrom and the Limit - New Years Eve": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Artist Home's 13th Annual NYE Bash": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Lady Faith & LNY TNZ": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Creatura": "no reliable source found (last.fm page is a Finnish black metal band, not plainly the Tractor act)",
+  "Pilot Seat": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Conjurer": "no reliable source found (same-name risk (last.fm page is a UK post-metal band))",
+  "Goose Vargis": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Silvertooth": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Sugarman Allstars": "no reliable source found (no last.fm page (Sugarman 3 is a different act))",
+  "Midwest Beefcake": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Stay Mad": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Architects of Beauty": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Molly Carberry": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Gutter Punk": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "me+you": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Ego Doppler": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Noble Bautista": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "John Cicora and the Nootka Sound": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Rose of Demise": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "No Info": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Nick Harris": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Midwest Blender Company": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Lowlayers": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Pudding, future nest, and Rose Hip": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "DJ Meredith Marks": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Young Rell": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Sidepieces": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Repent": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Handsome Devilz": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Superkick": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Mindfully Blind": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Buddy Damen & The Last Call": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Hissy Kits": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Midnight Blue": "no reliable source found (last.fm page is a 1980s British rock band, not plainly the billed act)",
+  "Ouray": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Sean": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Matt Martin Duo (Acoustic)": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Joey Ca$h": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Lance Lipinsky & The Lovers": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Torch The Hive": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Rempis/Abrams/Ra + Baker": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Imperial Sound": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Neptune's Core": "no reliable source found (last.fm goregrind act, not plainly the billed act)",
+  "Gorilla Tuesday": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Kabir Dalawari": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Omar+": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "russelbuck": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Breathing Light": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Environmental Encroachment": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Manwolves Presents NYE": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Runner and Bobby": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Knockaround the Clock": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Dia Jane": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Charity Work": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Broken Demeanor": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Flake Michigan": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The 1-800s": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Stomatopod": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Anna Beck": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Cal Cook": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Girlfriends": "no reliable source found (several artists share the name on last.fm)",
+  "The Rodeo Boys": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Cutie": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Misdemeanor": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Graveyard Violet": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Ganymede": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Head Portals": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "The Narcs": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Mabel Elmore": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Snav!": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Mall Security": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "Hurtado": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
+  "HATCHBACK": "no reliable source found (several artists share the name on last.fm)",
+  "Sweet Tangerine": "no reliable source found (last.fm public page: no page or no usable tags/bio)"
+ }
+}
