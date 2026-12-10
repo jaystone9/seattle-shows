@@ -2,71 +2,21 @@
  {
   "venue": "Le Poisson Rouge",
   "room": null,
-  "title": "Nate Smith (with Kiefer, CARRTOONS, Fonville x Fribush)",
-  "date": "2026-12-02",
-  "doors": "18:30",
-  "start": "19:30",
-  "url": "https://lpr.com/lpr_events/nates26nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "Friendship & Charlotte Cornfield",
-  "date": "2026-12-06",
-  "doors": "18:30",
-  "start": null,
-  "url": "https://lpr.com/lpr_events/fcc26nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "Young M.A (with Tsu Surf, Kocky Ka)",
-  "date": "2026-12-07",
-  "doors": "18:30",
-  "start": null,
-  "url": "https://lpr.com/lpr_events/yma26nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "Jackie Evans",
-  "date": "2026-12-08",
-  "doors": "18:00",
-  "start": null,
-  "url": "https://lpr.com/lpr_events/jackie0126nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "Jackie Evans",
-  "date": "2026-12-09",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/jackie-evans-le-poisson-rouge-20261209",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
   "title": "Steven Page",
   "date": "2026-12-10",
-  "doors": null,
+  "doors": "19:00",
   "start": null,
-  "url": "https://www.songkick.com/concerts/43208988-steven-page-at-le-poisson-rouge",
+  "url": "https://lpr.com/lpr_events/spt26nyc/",
   "status": null
  },
  {
   "venue": "Le Poisson Rouge",
   "room": null,
-  "title": "King Buffalo",
+  "title": "King Buffalo (with Handsome Jack)",
   "date": "2026-12-11",
-  "doors": null,
+  "doors": "18:30",
   "start": null,
-  "url": "https://www.jambase.com/show/king-buffalo-le-poisson-rouge-20261211",
+  "url": "https://lpr.com/lpr_events/kb26nyc/",
   "status": null
  },
  {
@@ -74,9 +24,9 @@
   "room": null,
   "title": "Bettye LaVette",
   "date": "2026-12-13",
-  "doors": null,
+  "doors": "18:30",
   "start": null,
-  "url": "https://www.songkick.com/concerts/43409355-bettye-lavette-at-le-poisson-rouge",
+  "url": "https://lpr.com/lpr_events/bl26nyc/",
   "status": null
  },
  {
@@ -84,19 +34,9 @@
   "room": null,
   "title": "The Bean Tones",
   "date": "2026-12-15",
-  "doors": null,
+  "doors": "18:30",
   "start": null,
-  "url": "https://www.songkick.com/concerts/43446497-bean-tones-at-le-poisson-rouge",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "Unkle",
-  "date": "2026-12-16",
-  "doors": null,
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43422826-unkle-at-le-poisson-rouge",
+  "url": "https://lpr.com/lpr_events/tbt26nyc/",
   "status": null
  },
  {
@@ -104,9 +44,9 @@
   "room": null,
   "title": "Jon McLaughlin (with Chris Trapper)",
   "date": "2026-12-17",
-  "doors": null,
+  "doors": "18:30",
   "start": null,
-  "url": "https://www.songkick.com/concerts/43354977-jon-mclaughlin-at-le-poisson-rouge",
+  "url": "https://lpr.com/lpr_events/jm26nyc/",
   "status": null
  },
  {
@@ -114,7 +54,7 @@
   "room": null,
   "title": "The Slackers (with The Bandulus, Ratas En Zelo)",
   "date": "2026-12-18",
-  "doors": null,
+  "doors": "18:00",
   "start": null,
   "url": "https://www.songkick.com/concerts/43374698-slackers-at-le-poisson-rouge",
   "status": null
@@ -124,7 +64,7 @@
   "room": null,
   "title": "The Weight Band",
   "date": "2026-12-20",
-  "doors": null,
+  "doors": "18:30",
   "start": null,
   "url": "https://www.songkick.com/concerts/43371285-weight-band-at-le-poisson-rouge",
   "status": null

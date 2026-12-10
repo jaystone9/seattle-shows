@@ -2,12 +2,52 @@
  {
   "venue": "United Palace",
   "room": null,
-  "title": "Wisin",
-  "date": "2026-12-03",
+  "title": "Ishay Ribo (with Zusha)",
+  "date": "2026-12-12",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/wisin-united-palace-theatre-20261203",
+  "url": "https://www.jambase.com/show/ishay-ribo-united-palace-theatre-20261212",
   "status": null
+ },
+ {
+  "venue": "United Palace",
+  "room": null,
+  "title": "Ishay Ribo (with Zusha)",
+  "date": "2026-12-13",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/ishay-ribo-united-palace-theatre-20261213",
+  "status": null
+ },
+ {
+  "venue": "United Palace",
+  "room": null,
+  "title": "Lil Naay",
+  "date": "2026-12-18",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://songkick.com/concerts/43545734-lil-naay-at-united-palace",
+  "status": null
+ },
+ {
+  "venue": "United Palace",
+  "room": null,
+  "title": "Lil Naay",
+  "date": "2026-12-19",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://songkick.com/concerts/43545037-lil-naay-at-united-palace",
+  "status": null
+ },
+ {
+  "venue": "United Palace",
+  "room": null,
+  "title": "Bulin 47",
+  "date": "2026-12-26",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://songkick.com/concerts/43508202-bulin-47-at-united-palace",
+  "status": "cancelled"
  },
  {
   "venue": "United Palace",

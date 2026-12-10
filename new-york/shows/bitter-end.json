@@ -2,76 +2,6 @@
  {
   "venue": "The Bitter End",
   "room": null,
-  "title": "The Oz Noy-Joe Bonamassa Band",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://www.jambase.com/show/oz-noy-the-bitter-end-20261201",
-  "status": null
- },
- {
-  "venue": "The Bitter End",
-  "room": null,
-  "title": "The Oz Noy-Joe Bonamassa Band",
-  "date": "2026-12-02",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://www.jambase.com/show/oz-noy-the-bitter-end-20261202",
-  "status": null
- },
- {
-  "venue": "The Bitter End",
-  "room": null,
-  "title": "The Oz Noy-Joe Bonamassa Band",
-  "date": "2026-12-03",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://www.jambase.com/show/oz-noy-the-bitter-end-20261203",
-  "status": null
- },
- {
-  "venue": "The Bitter End",
-  "room": null,
-  "title": "The Oz Noy-Joe Bonamassa Band",
-  "date": "2026-12-04",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://www.jambase.com/show/oz-noy-the-bitter-end-20261204",
-  "status": null
- },
- {
-  "venue": "The Bitter End",
-  "room": null,
-  "title": "Suzanne Vega (with Richard Barone)",
-  "date": "2026-12-06",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/suzanne-vega-the-bitter-end-20261206",
-  "status": null
- },
- {
-  "venue": "The Bitter End",
-  "room": null,
-  "title": "Jackie Evans",
-  "date": "2026-12-07",
-  "doors": null,
-  "start": null,
-  "url": "https://www.ticketweb.com/event/jackie-evans-sold-out-the-bitter-end-tickets/14316414",
-  "status": "sold out"
- },
- {
-  "venue": "The Bitter End",
-  "room": null,
-  "title": "The Ripple Allstars",
-  "date": "2026-12-09",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/the-ripple-allstars-the-bitter-end-20261209",
-  "status": null
- },
- {
-  "venue": "The Bitter End",
-  "room": null,
   "title": "Selina Albright",
   "date": "2026-12-13",
   "doors": null,
@@ -85,7 +15,7 @@
   "title": "Sasha Dobson",
   "date": "2026-12-19",
   "doors": null,
-  "start": null,
+  "start": "21:30",
   "url": "https://www.jambase.com/show/sasha-dobson-the-bitter-end-20261219",
   "status": null
  },
@@ -95,7 +25,7 @@
   "title": "Freedy Johnston",
   "date": "2026-12-20",
   "doors": null,
-  "start": null,
+  "start": "20:30",
   "url": "https://www.jambase.com/show/freedy-johnston-the-bitter-end-20261220",
   "status": null
  },
@@ -104,8 +34,8 @@
   "room": null,
   "title": "Autumn Jones",
   "date": "2026-12-27",
-  "doors": null,
-  "start": null,
+  "doors": "21:00",
+  "start": "21:30",
   "url": "https://www.jambase.com/show/autumn-jones-the-bitter-end-20261227",
   "status": null
  },

@@ -2,60 +2,10 @@
  {
   "venue": "Irving Plaza",
   "room": null,
-  "title": "Turnover (with Nothing, Trauma Ray)",
-  "date": "2026-12-02",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/turnover-irving-plaza-20261202",
-  "status": null
- },
- {
-  "venue": "Irving Plaza",
-  "room": null,
-  "title": "Venna",
-  "date": "2026-12-03",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/venna-irving-plaza-20261203",
-  "status": null
- },
- {
-  "venue": "Irving Plaza",
-  "room": null,
-  "title": "Dogs In A Pile (with The Band Memo)",
-  "date": "2026-12-04",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/dogs-in-a-pile-irving-plaza-20261204",
-  "status": null
- },
- {
-  "venue": "Irving Plaza",
-  "room": null,
-  "title": "Dogs In A Pile (with Thesaurus Rex)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/dogs-in-a-pile-irving-plaza-20261205",
-  "status": null
- },
- {
-  "venue": "Irving Plaza",
-  "room": null,
-  "title": "MEEK",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/meek-irving-plaza-20261208",
-  "status": null
- },
- {
-  "venue": "Irving Plaza",
-  "room": null,
   "title": "Jesse Malin",
   "date": "2026-12-11",
   "doors": null,
-  "start": null,
+  "start": "19:00",
   "url": "https://www.jambase.com/show/jesse-malin-irving-plaza-20261211",
   "status": null
  },
@@ -65,7 +15,7 @@
   "title": "bleood",
   "date": "2026-12-13",
   "doors": null,
-  "start": null,
+  "start": "19:00",
   "url": "https://www.jambase.com/show/bleood-irving-plaza-20261213",
   "status": null
  },
@@ -75,8 +25,18 @@
   "title": "Amorphis (with Insomnium, Hinayana)",
   "date": "2026-12-19",
   "doors": null,
-  "start": null,
+  "start": "18:30",
   "url": "https://www.jambase.com/show/amorphis-irving-plaza-20261219",
+  "status": null
+ },
+ {
+  "venue": "Irving Plaza",
+  "room": null,
+  "title": "Edna's Goldfish (with Family Dinner)",
+  "date": "2026-12-20",
+  "doors": null,
+  "start": "18:30",
+  "url": "https://www.songkick.com/concerts/43416995-ednas-goldfish-at-irving-plaza",
   "status": null
  },
  {

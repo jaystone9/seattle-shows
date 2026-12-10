@@ -2,121 +2,21 @@
  {
   "venue": "TV Eye",
   "room": null,
-  "title": "Chris Farren (with Pretty Rude)",
-  "date": "2026-12-01",
+  "title": "Deaf Club (with Thin, PILLOWBITER)",
+  "date": "2026-12-10",
   "doors": "19:00",
   "start": "19:30",
-  "url": "https://wl.seetickets.us/event/chris-farren-pretty-rude/706088?afflky=TVEye",
+  "url": "https://wl.seetickets.us/event/deaf-club/707005",
   "status": null
  },
  {
   "venue": "TV Eye",
   "room": null,
-  "title": "Blood Rave (with BEHOR, Hostility Index)",
-  "date": "2026-12-02",
+  "title": "Matar (with Ulcer, Destruct, No Fucker, Psycho Terrorist Despair System)",
+  "date": "2026-12-11",
   "doors": "19:00",
-  "start": "20:00",
-  "url": "https://wl.seetickets.us/event/blood-rave-behor-hostility-index/710979?afflky=TVEye",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Eliza McLamb (with Lily Konigsberg)",
-  "date": "2026-12-03",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/eliza-mclamb-tv-eye-20261203",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Heathen Axe",
-  "date": "2026-12-04",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/heathen-axe-tv-eye-20261204",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "CUBE",
-  "date": "2026-12-04",
-  "doors": null,
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43280324-cube-at-tv-eye",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Brainiac (with PAL, Blank Account)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/brainiac-tv-eye-20261205",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "95 Bulls (with PAL, Brainiac)",
-  "date": "2026-12-06",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/95-bulls-tv-eye-20261206",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Porcelain (with My Wife's An Angel)",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/porcelain-tv-eye-20261208",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Aim For The Bushes (with Pair of Sloths, Skeeter De Milo, Mo Yung)",
-  "date": "2026-12-09",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/aim-for-the-bushes-tv-eye-20261209",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Deaf Club (with Thin)",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/deaf-club-tv-eye-20261210",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Matar (with Ulcer, Destruct, Psycho Terrorist Despair System)",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/matar-tv-eye-20261211",
-  "status": null
- },
- {
-  "venue": "TV Eye",
-  "room": null,
-  "title": "Ursula 1000",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43500247-ursula-1000-at-tv-eye",
+  "start": "19:30",
+  "url": "https://wl.seetickets.us/event/ulcer-destruct-no-fucker-psycho-terrorist-despair-system/705228",
   "status": null
  },
  {
@@ -124,9 +24,19 @@
   "room": null,
   "title": "Impure (with Spirit Possession, Fire Magic)",
   "date": "2026-12-12",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/impure-tv-eye-20261212",
+  "doors": "19:00",
+  "start": "19:30",
+  "url": "https://wl.seetickets.us/event/impure-spirit-possession-fire-magic/695802",
+  "status": null
+ },
+ {
+  "venue": "TV Eye",
+  "room": null,
+  "title": "Providers (with Jolana Star)",
+  "date": "2026-12-16",
+  "doors": "19:00",
+  "start": "19:30",
+  "url": "https://www.jambase.com/show/providers-tv-eye-20261216",
   "status": null
  },
  {
@@ -137,6 +47,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/the-slackers-tv-eye-20261219",
+  "status": null
+ },
+ {
+  "venue": "TV Eye",
+  "room": null,
+  "title": "Militia (with Genitalia)",
+  "date": "2026-12-30",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43557649-militia-at-tv-eye",
   "status": null
  },
  {

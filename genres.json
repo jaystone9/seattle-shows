@@ -14082,5 +14082,574 @@
     "genres": [],
     "confirmed": "2026-12-03",
     "source": "claude-web: left out: show title holiday program"
+  },
+  "Goo Lagoon": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search + event page (no bio))"
+  },
+  "Scotty": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search; name too generic)"
+  },
+  "War on Women": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/War_on_Women_(band) (Baltimore feminist hardcore punk)"
+  },
+  "Sam Z and the Sackler Family": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search, nothing on the act)"
+  },
+  "Stelladrive": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search; event page fetch blocked)"
+  },
+  "Azealia Banks": {
+    "genres": [
+      "Hip-hop & R&B",
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/Azealia_Banks (rapper; house-influenced hip hop)"
+  },
+  "No License": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search; event page fetch blocked)"
+  },
+  "Little Slugger": {
+    "genres": [
+      "Indie & Rock",
+      "Pop"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://littleslugger.bandcamp.com (Brooklyn indie pop band)"
+  },
+  "AG Fleet": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search, no matching act)"
+  },
+  "Star Moles": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.concertarchives.org/bands/star-moles (Philly indie/dream pop; lists Dec 17 Baby's All Right)"
+  },
+  "Lil Naay": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.vividseats.com/lil-naay-tickets/performer/573724 (rap/hip hop; lists Dec 18 United Palace)"
+  },
+  "The Scrabs": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search, no matching act)"
+  },
+  "Mevius": {
+    "genres": [
+      "Indie & Rock",
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://fulltimeaesthetic.com/?p=20594 (electro-shoegaze, Mercury Lounge review)"
+  },
+  "Catherine Berdie": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search, no matching act)"
+  },
+  "Popcaan": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.com/wiki/Popcaan (Jamaican dancehall deejay; closest of the eight)"
+  },
+  "Alex Jean": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://concerts.hypebot.com/artist/a/15570394-alex-jean (Christian hip-hop/R&B; lists Dec 28 Sony Hall)"
+  },
+  "Dar Williams": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.timeout.com/newyork/music/dar-williams-2 (folk singer-songwriter)"
+  },
+  "Medeski, Martin, Metzger + Cline": {
+    "genres": [
+      "Jazz/World & Classical"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.allaboutjazz.com/medeski-martin-cline-and-metzger-in-free-flight-in-pictures (jazz/improv quartet, LPR runs)"
+  },
+  "DJR": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search; event page fetch blocked)"
+  },
+  "Ian Asher": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://ra.co/dj/ianasher (house DJ/producer)"
+  },
+  "Polo & Pan": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/Polo_%26_Pan (French electronic duo)"
+  },
+  "John Dorney": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search; only a TickPick breadcrumb and an unconfirmed Orlando namesake)"
+  },
+  "Bella Cloud": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (found a Melbourne indie-folk artist (Atwood Magazine) but couldn't tie her to this Pete's Candy Store date)"
+  },
+  "Tom Henry": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search, no matching act)"
+  },
+  "Scrapper": {
+    "genres": [
+      "Punk & Metal",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://tickets.venuepilot.com/e/scrapper-gus-the-tv-catie-lausten-2026-12-10-freda-basement-ridgewood-86538b (venue page: Brooklyn post-punk band)"
+  },
+  "Multicolored Meat Club": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Afton ticket page lists no description; web search found nothing)"
+  },
+  "Hex Cougar": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://events.musicofourdesire.com/artist/hex-cougar (hardwave, EDM trap, future bass producer)"
+  },
+  "Jak Lizard": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Bandcamp says NY songwriter with 'genre-hopping sound', no genre given; Pete's calendar has no description)"
+  },
+  "Full Body 2": {
+    "genres": [
+      "Indie & Rock",
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://audiotree.tv/session/full-body-2 (Philadelphia shoegaze with electronic chaos)"
+  },
+  "Natalie Kiliç": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://canvasrebel.com/meet-natalie-kilic/ (Brooklyn-based alternative pop artist)"
+  },
+  "Mary-Elaine Jenkins": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://thedelimag.com/?p=179255 (NY-based folk songstress)"
+  },
+  "Anthony Ramos": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Shotgun 'Noches de Familia' event page blocked; could not confirm whether this is the singer/actor or a DJ)"
+  },
+  "Roisin McKeown": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's calendar has no link; web search returned only other artists)"
+  },
+  "Dante": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's links Instagram danteturkow; web search found nothing about this act)"
+  },
+  "Bock & Apuzzo's Blazin' Grams": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's links robertbockmusic.com but the fetch was blocked; web search found nothing)"
+  },
+  "Edna's Goldfish": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/Edna%27s_Goldfish (Long Island ska punk band)"
+  },
+  "DINHO DINHO": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Ckord page had no content; web search found nothing descriptive)"
+  },
+  "Harlem Gospel Choir": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/Harlem_Gospel_Choir (gospel choir; none of the eight categories fits gospel, left untagged for review)"
+  },
+  "Gursday": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (JamBase show page blocked; web search found nothing)"
+  },
+  "Matt Pinto": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's links Instagram only; web search found nothing about this act)"
+  },
+  "René Hélène": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's links Eventbrite only; web search found nothing about this act)"
+  },
+  "Phish": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://grammy.com/news/beginngers-guide-to-phish-how-to-get-into-the-jam-band (Vermont rock jam band)"
+  },
+  "The Sloppy Boys": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/The_Sloppy_Boys (American comedy rock band)"
+  },
+  "ideasforconversations": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (JamBase page gives no genre; web search found nothing)"
+  },
+  "Parlour Magic": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Elsewhere event page blocked; web search found only a Discotech listing)"
+  },
+  "Josh Carus": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (only a 2021 Syracuse student rock album article; could not confirm same act as the Freddy's show)"
+  },
+  "Only Son": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Knitting Factory page confirms NYC songwriter Jack Dishel but names no genre)"
+  },
+  "Frances De Vargas": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's links Instagram soulmanure_ only; web search found nothing)"
+  },
+  "Liv Canova": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.musicmetricsvault.com/artists/liv-canova/5AShCgM2Dm5898aNh8y1R2 (NJ/NYC songwriter; bio: folk/jazz/soul/pop blend, pop-leaning)"
+  },
+  "Mark William Lewis": {
+    "genres": [
+      "Indie & Rock",
+      "Pop"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.thefader.com/2025/09/11/mark-william-lewis-a-24-music-interview (London A24 Music singer-songwriter, 'sophisti-pop')"
+  },
+  "Ishay Ribo": {
+    "genres": [
+      "Folk & Country",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/Ishay_Ribo (Israeli singer; self-described rock/folk)"
+  },
+  "Leadpetal": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://wmuh.org/?p=1053 (alt metal trio, debut LP Glass Teeth)"
+  },
+  "Ritz Derwitz": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search for name; Pete's Candy Store listing has only a linktr.ee, fetch blocked)"
+  },
+  "Sanvi Belwal": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Berklee bio says composer/producer, classically trained singer, no genre; Pete's listing has no description)"
+  },
+  "Bandits on the Run": {
+    "genres": [
+      "Indie & Rock",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://americansongwriter.com/bandits-on-the-run-now-is-the-time-feature/?nb=1 (NYC busker trio, 'indie-pop to folk-soul')"
+  },
+  "Providers": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (JamBase show page has no bio; only found 'Provider', a Chicago-suburb band, can't confirm same act)"
+  },
+  "The Hips": {
+    "genres": [
+      "Punk & Metal",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://events.musicofourdesire.com/artist/the-hips (Maryland noise rock/garage punk/post-punk, has played NYC)"
+  },
+  "Supermarket Parking Lot": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://humpday.news/music/interview-supermarket-parking-lot-autumn-nelson (Boston alternative rock band)"
+  },
+  "Son Lux": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://glassnotemusic.com/son-lux (label bio: experimental act, meticulous electronic production)"
+  },
+  "The Del Fuegos": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.allmusic.com/artist/the-del-fuegos-p4064/biography (Boston roots rock band)"
+  },
+  "Rabbit Ambush": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search for name; Pete's listing has only an Instagram)"
+  },
+  "David Broza": {
+    "genres": [
+      "Folk & Country",
+      "Jazz/World & Classical"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://teev.com/talent-profile/david-broza (Israeli singer-songwriter; folk, flamenco; annual City Winery Not Exactly Xmas show)"
+  },
+  "Autumn Jones": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.jazznearyou.com/nyc/events/autumn-jones-at-the-bitter-end-on-december-27 (Maplewood NJ R&B/neo-soul singer, this Bitter End date)"
+  },
+  "Chris Potter Quartet": {
+    "genres": [
+      "Jazz/World & Classical"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.npr.org/2013/02/06/170717638/chris-potter-quartet-live-at-the-village-vanguard (jazz saxophonist's quartet at the Vanguard)"
+  },
+  "Nikki Sorrentino": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search for name; Pete's listing has only Instagram/Eventbrite)"
+  },
+  "lespecial": {
+    "genres": [
+      "Electronic",
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://lespecial.net/about ('prog-tronic power trio', metal riffs + bass-heavy electronics)"
+  },
+  "William Black": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.insomniac.com/music/artists/william-black/ (Electronic / future bass producer)"
+  },
+  "The Buzz": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (several same-name bands (Colorado jam band, UK punk/mod); none tied to this Baby's All Right bill)"
+  },
+  "Danny Hanrahan": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search; only a Chicago Dan Hanrahan found, can't tie to Pete's listing @dhanmusic)"
+  },
+  "Dan Black": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (English wonky-pop Dan Black exists but no source ties him to a Bell House Jan 2 2027 date; no event URL)"
+  },
+  "Adam Amram": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://aquariumdrunkard.com/2025/07/22/adam-amram-to-the-end (Brooklyn songwriter, folk/Americana with pedal steel band)"
+  },
+  "Michael Byrde": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's calendar/Eventbrite (no description), web search (no matching artist))"
+  },
+  "Brower Sisters": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://thebrowersistersband.bandcamp.com (Bandcamp bio: Atlanta twins, 'whimsical alt-rock'; WABE calls them indie rock)"
+  },
+  "frank": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Afton event page (no info), web search (many same-name acts, none tied to this NYC bill))"
+  },
+  "LOBO": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's calendar/Eventbrite (no description), web search (only Los Lobos etc.))"
+  },
+  "Soul Soap": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Afton event page (no info), web search)"
+  },
+  "Dani Deas": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Afton event page (no info), web search (no matching artist))"
+  },
+  "Jay Rosie": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Purgatory/Dice listings (no genre), bandcamp and Deli Mag hits found but descriptions unverifiable)"
+  },
+  "454": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.rollingstone.com/music/music-features/454-rapper-interview-1176411/ (rapper, Florida, NY-based)"
+  },
+  "Fantcha": {
+    "genres": [
+      "Jazz/World & Classical"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://afropop.org/events/fantcha (Cape Verdean singer, previous DROM show)"
+  },
+  "Jonathan Maron": {
+    "genres": [
+      "Jazz/World & Classical",
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.allaboutjazz.com/musicians/jonathan-maron (NYC jazz bassist, Groove Collective co-founder: jazz/funk)"
+  },
+  "A Few Fine Gents": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's calendar (afewfinegents.weebly.com, no description), web search)"
+  },
+  "Nazir Ebo": {
+    "genres": [
+      "Jazz/World & Classical"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://www.allaboutjazz.com/musicians/nazir-ebo (Philadelphia jazz drummer)"
+  },
+  "Earthquake Lights": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://essentiallypop.com/epop/tag/earthquake-lights (NY pop band; site earthquake-lights.com linked from Pete's calendar)"
+  },
+  "Penny": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (no event title; Freddy's searches; name too generic)"
+  },
+  "AMBALEMA": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's calendar (ambalemamusica.com; fetch blocked by approval), web search)"
+  },
+  "Marc Rebillet": {
+    "genres": [
+      "Electronic",
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://en.wikipedia.org/wiki/Marc_Rebillet (infobox: electronic, house, funk, R&B)"
+  },
+  "I.V.A.N.": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's calendar/Eventbrite (no description), name too generic)"
+  },
+  "Militia": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search: several same-name metal acts (Old Bridge NJ, Brooklyn 2013), none confirmed for this TV Eye bill)"
+  },
+  "megagonefree": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search (no results))"
+  },
+  "Orama": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Bowery Palace listings and web search (no artist info))"
+  },
+  "ATLI": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (Pete's calendar (atli.co, not fetched), web search (only unrelated same-name artists))"
+  },
+  "Flurry": {
+    "genres": [],
+    "confirmed": "2026-12-10",
+    "source": "no reliable source found (web search with Elsewhere/Small Pond bill (no matching artist))"
+  },
+  "Two Headed Girl": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-10",
+    "source": "claude-web: https://thedelimag.com/?p=180432 (Deli Mag: emotive indie rock, CT)"
   }
 }

@@ -1,72 +1,82 @@
 [
-  {
-    "venue": "Arlene's Grocery",
-    "room": null,
-    "title": "Confuse Them (with Shy Flyer, Mark Michele)",
-    "date": "2026-12-01",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://aftontickets.com/event/buyticket/68x2nn5kxg/confuse-them-shy-flyer-mark-michele",
-    "status": null
-  },
-  {
-    "venue": "Arlene's Grocery",
-    "room": null,
-    "title": "Danny Ritz (with Desk Job., Charm Bracelet, Campbell Moon)",
-    "date": "2026-12-02",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://aftontickets.com/event/buyticket/1o91nd5dje/danny-ritz-desk-job-charm-bracelet-campbell-moon",
-    "status": null
-  },
-  {
-    "venue": "Arlene's Grocery",
-    "room": null,
-    "title": "The Nude (with Spread Eagle, Honor Among Thieves, All Sinners)",
-    "date": "2026-12-03",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://aftontickets.com/event/buyticket/nvjq3y6rxo/the-nude-spread-eagle-honor-among-thieves-all-sinners",
-    "status": null
-  },
-  {
-    "venue": "Arlene's Grocery",
-    "room": null,
-    "title": "Brett Altman (with Shayna Blass, Noah Landry)",
-    "date": "2026-12-04",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://aftontickets.com/event/buyticket/g3xlkplej6/brett-altman-shayna-blass-noah-landry",
-    "status": null
-  },
-  {
-    "venue": "Arlene's Grocery",
-    "room": null,
-    "title": "Cereal Monogamy (with The Lefty Lucys, Kate Keller)",
-    "date": "2026-12-06",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://aftontickets.com/event/buyticket/38jyeyg4x7/cereal-monogamy-the-lefty-lucys-kate-keller",
-    "status": null
-  },
-  {
-    "venue": "Arlene's Grocery",
-    "room": null,
-    "title": "Misguider (with Underground Sewer Cult, The Kulprits, SHE'S A VAMP)",
-    "date": "2026-12-08",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://aftontickets.com/event/buyticket/68x2ng8kxg/misguider-underground-sewer-cult-the-kulprits-shes-a-vamp",
-    "status": null
-  },
-  {
-    "venue": "Arlene's Grocery",
-    "room": null,
-    "title": "Piatt Pund (with Luca Diadul, Brooke Azzaro, Jessenia)",
-    "date": "2026-12-09",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://aftontickets.com/event/buyticket/57jml3dl9v/piatt-pund-luca-diadul-brooke-azzaro-jessenia",
-    "status": null
-  }
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "Goo Lagoon (with Young in France, Patrick Duffy Band)",
+  "date": "2026-12-10",
+  "doors": "18:30",
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/nvjq31kpxo/goo-lagoon-young-in-france-patrick-duffy-band",
+  "status": null
+ },
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "Multicolored Meat Club (with Jeremy Bunting)",
+  "date": "2026-12-11",
+  "doors": "18:30",
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/7pj6g4ddxr/gnarly-rae-jepsen-multicolored-meat-club-jeremy-bunting",
+  "status": null
+ },
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "frank (with Emergency Tiara, Spent Priests, Voodini)",
+  "date": "2026-12-12",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/zp9kq6z295/frank-emergency-tiara-spent-priests-voodini",
+  "status": null
+ },
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "Stelladrive (with Dog Shaped, Zach Collester, Aisha Sharif)",
+  "date": "2026-12-13",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/qpxvnnld9e/stelladrive-dog-shaped-zach-collester-aisha-sharif",
+  "status": null
+ },
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "Soul Soap (with Second Hand Something, Captain Stan's Good Time Tavern, Margo Flow)",
+  "date": "2026-12-14",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/l3x30g30xd/soul-soapsecond-hand-somethingcaptain-stans-good-time-tavernmargo-flow",
+  "status": null
+ },
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "Dani Deas (with Alina Victoria, Lucia, Melissa Wasserman)",
+  "date": "2026-12-15",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/1o91nnzdje/dani-deas-alina-victoria-lucia-melissa-wasserman",
+  "status": null
+ },
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "The Hips (with Meera Dahlmann, Dead Weight, Density Black Cat)",
+  "date": "2026-12-17",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/57jml1rw9v/the-hips-meera-dahlmann-dead-weight-density-black-cat",
+  "status": null
+ },
+ {
+  "venue": "Arlene's Grocery",
+  "room": null,
+  "title": "Supermarket Parking Lot (with contact321, King Tyrant, Voices in the Void)",
+  "date": "2026-12-18",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://aftontickets.com/event/buyticket/27x03gyoxd/supermarket-parking-lot-contact321-king-tyrant-voices-in-the-void",
+  "status": null
+ }
 ]

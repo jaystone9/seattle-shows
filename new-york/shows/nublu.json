@@ -2,51 +2,21 @@
  {
   "venue": "Nublu",
   "room": null,
-  "title": "Evenson",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/evenson-live-in-nyc",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Voodoo Baby Aliens (with Ciara Moser)",
-  "date": "2026-12-03",
-  "doors": null,
-  "start": "22:00",
-  "url": "https://shotgun.live/events/voodoo-baby-aliens-ciara-moser",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Sam Sample (with Sofia D'Angelo, The Chunch, Silvie)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/welcome-to-the-sa-mily",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Jinyur",
-  "date": "2026-12-07",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/jinyur-dreaming-of-you",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
   "title": "Anna Siciliano & Julieta Iris (with Margaux)",
   "date": "2026-12-10",
   "doors": null,
   "start": "19:00",
   "url": "https://shotgun.live/events/anna-siciliono-julieta-iris-ft-margaux",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": "Nublu Classic",
+  "title": "Brower Sisters (with Carlie Janeway, Jane Doe, Junie)",
+  "date": "2026-12-11",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/brewer-sisters-carlie-janeway-jane-doe-junie",
   "status": null
  },
  {
@@ -82,6 +52,26 @@
  {
   "venue": "Nublu",
   "room": null,
+  "title": "No License (with Stram, Wet Chris)",
+  "date": "2026-12-15",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/no-licence-presents-fine-print",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": null,
+  "title": "Anthony Ramos",
+  "date": "2026-12-16",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/noches-de-familia-5",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": null,
   "title": "Waking Vision",
   "date": "2026-12-17",
   "doors": null,
@@ -97,6 +87,16 @@
   "doors": null,
   "start": "19:00",
   "url": "https://shotgun.live/events/rock-n-roll-holiday-fest",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": "Nublu Classic",
+  "title": "Jonathan Maron (with Moment Machine)",
+  "date": "2026-12-18",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://shotgun.live/events/nc-62-jonathan-maron-2",
   "status": null
  },
  {
@@ -117,6 +117,16 @@
   "doors": null,
   "start": "19:00",
   "url": "https://shotgun.live/events/arthur-ingram-ahk-sair-y-2-kay-one-lovers",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": null,
+  "title": "Nazir Ebo (with Vittorio)",
+  "date": "2026-12-21",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/nazir-ebo-with-vittorio",
   "status": null
  },
  {

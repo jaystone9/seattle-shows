@@ -1,62 +1,62 @@
 [
-  {
-    "venue": "Pianos",
-    "room": null,
-    "title": "Meredith Sheldon",
-    "date": "2026-12-09",
-    "doors": null,
-    "start": null,
-    "url": "https://tickets.songkick.com/concerts/43466508-meredith-sheldon-at-pianos-showroom",
-    "status": null
-  },
-  {
-    "venue": "Pianos",
-    "room": null,
-    "title": "Glasser (with UCC Harlo)",
-    "date": "2026-12-10",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43513817-glasser-at-pianos-showroom",
-    "status": null
-  },
-  {
-    "venue": "Pianos",
-    "room": null,
-    "title": "ghostbells (with BlakLight, Ex-Hyena)",
-    "date": "2026-12-12",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://dice.fm/event/6dyl37-zerozero-presents-synth-goth-serenade-w-ghostbells-blaklight-ex-hyena-12th-dec-pianos-showroom-new-york-tickets",
-    "status": null
-  },
-  {
-    "venue": "Pianos",
-    "room": null,
-    "title": "Theoxenia",
-    "date": "2026-12-13",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43506040-theoxenia-at-pianos",
-    "status": null
-  },
-  {
-    "venue": "Pianos",
-    "room": null,
-    "title": "Delicate Steve",
-    "date": "2026-12-16",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/delicate-steve-pianos-20261216",
-    "status": null
-  },
-  {
-    "venue": "Pianos",
-    "room": null,
-    "title": "Delicate Steve",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/delicate-steve-pianos-20261217",
-    "status": null
-  }
+ {
+  "venue": "Pianos",
+  "room": null,
+  "title": "Glasser (with UCC Harlo)",
+  "date": "2026-12-10",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43513817-glasser-at-pianos-showroom",
+  "status": null
+ },
+ {
+  "venue": "Pianos",
+  "room": null,
+  "title": "ghostbells (with BlakLight, Ex-Hyena)",
+  "date": "2026-12-12",
+  "doors": "19:00",
+  "start": "19:30",
+  "url": "https://dice.fm/event/6dyl37-zerozero-presents-synth-goth-serenade-w-ghostbells-blaklight-ex-hyena-12th-dec-pianos-showroom-new-york-tickets",
+  "status": null
+ },
+ {
+  "venue": "Pianos",
+  "room": null,
+  "title": "Theoxenia",
+  "date": "2026-12-13",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43506040-theoxenia-at-pianos",
+  "status": null
+ },
+ {
+  "venue": "Pianos",
+  "room": null,
+  "title": "Delicate Steve",
+  "date": "2026-12-16",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/delicate-steve-pianos-20261216",
+  "status": null
+ },
+ {
+  "venue": "Pianos",
+  "room": null,
+  "title": "Delicate Steve",
+  "date": "2026-12-17",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://www.jambase.com/show/delicate-steve-pianos-20261217",
+  "status": null
+ },
+ {
+  "venue": "Pianos",
+  "room": null,
+  "title": "Only Son (with Jordan Galland)",
+  "date": "2027-01-02",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43532962-only-son-at-pianos-showroom",
+  "status": null
+ }
 ]

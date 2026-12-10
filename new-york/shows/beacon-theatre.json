@@ -2,20 +2,10 @@
  {
   "venue": "Beacon Theatre",
   "room": null,
-  "title": "Allman Betts Family Revival (with Robert Randolph, Luther Dickinson)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/the-allman-betts-band-beacon-theatre-20261205",
-  "status": null
- },
- {
-  "venue": "Beacon Theatre",
-  "room": null,
   "title": "Shoshana Bean",
   "date": "2026-12-14",
   "doors": null,
-  "start": null,
+  "start": "19:30",
   "url": "https://www.jambase.com/show/shoshana-bean-beacon-theatre-20261214",
   "status": null
  },
@@ -25,7 +15,7 @@
   "title": "Lady A",
   "date": "2026-12-17",
   "doors": null,
-  "start": null,
+  "start": "20:00",
   "url": "https://www.jambase.com/show/lady-a-beacon-theatre-20261217",
   "status": null
  },
@@ -35,7 +25,7 @@
   "title": "Brett Eldredge",
   "date": "2026-12-18",
   "doors": null,
-  "start": null,
+  "start": "20:00",
   "url": "https://www.jambase.com/show/brett-eldredge-beacon-theatre-20261218",
   "status": null
  },
@@ -45,7 +35,7 @@
   "title": "Brett Eldredge",
   "date": "2026-12-19",
   "doors": null,
-  "start": null,
+  "start": "20:00",
   "url": "https://www.jambase.com/show/brett-eldredge-beacon-theatre-20261219",
   "status": null
  },

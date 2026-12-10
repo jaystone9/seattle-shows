@@ -2,58 +2,8 @@
  {
   "venue": "Pete's Candy Store",
   "room": null,
-  "title": "Perigean",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": "20:30",
-  "url": "https://www.petescandystore.com/calendar",
-  "status": null
- },
- {
-  "venue": "Pete's Candy Store",
-  "room": null,
-  "title": "Diana Silvers",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": "21:30",
-  "url": "https://www.petescandystore.com/calendar",
-  "status": null
- },
- {
-  "venue": "Pete's Candy Store",
-  "room": null,
-  "title": "Magherita",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": "22:30",
-  "url": "https://www.petescandystore.com/calendar",
-  "status": null
- },
- {
-  "venue": "Pete's Candy Store",
-  "room": null,
-  "title": "Not Your Mother",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": "20:00",
-  "url": "https://www.petescandystore.com/calendar",
-  "status": null
- },
- {
-  "venue": "Pete's Candy Store",
-  "room": null,
-  "title": "Parks Department",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": "21:00",
-  "url": "https://www.petescandystore.com/calendar",
-  "status": null
- },
- {
-  "venue": "Pete's Candy Store",
-  "room": null,
-  "title": "Starr Anise",
-  "date": "2026-12-05",
+  "title": "Liv Canova",
+  "date": "2026-12-10",
   "doors": null,
   "start": "22:00",
   "url": "https://www.petescandystore.com/calendar",
@@ -62,10 +12,20 @@
  {
   "venue": "Pete's Candy Store",
   "room": null,
-  "title": "Whalebone",
-  "date": "2026-12-08",
+  "title": "Michael Byrde",
+  "date": "2026-12-10",
   "doors": null,
-  "start": "22:30",
+  "start": "22:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Scotty",
+  "date": "2026-12-10",
+  "doors": null,
+  "start": "23:45",
   "url": "https://www.petescandystore.com/calendar",
   "status": null
  },
@@ -102,6 +62,46 @@
  {
   "venue": "Pete's Candy Store",
   "room": null,
+  "title": "Sam Z and the Sackler Family",
+  "date": "2026-12-12",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Jak Lizard",
+  "date": "2026-12-12",
+  "doors": null,
+  "start": "21:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Leadpetal",
+  "date": "2026-12-12",
+  "doors": null,
+  "start": "22:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "LOBO",
+  "date": "2026-12-12",
+  "doors": null,
+  "start": "23:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
   "title": "Laura Jane Vincent",
   "date": "2026-12-13",
   "doors": null,
@@ -116,6 +116,86 @@
   "date": "2026-12-13",
   "doors": null,
   "start": "21:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Ritz Derwitz",
+  "date": "2026-12-13",
+  "doors": null,
+  "start": "22:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Natalie Kiliç",
+  "date": "2026-12-14",
+  "doors": null,
+  "start": "20:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Sanvi Belwal",
+  "date": "2026-12-14",
+  "doors": null,
+  "start": "22:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Mary-Elaine Jenkins",
+  "date": "2026-12-15",
+  "doors": null,
+  "start": "20:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Bandits on the Run",
+  "date": "2026-12-15",
+  "doors": null,
+  "start": "22:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "AG Fleet",
+  "date": "2026-12-16",
+  "doors": null,
+  "start": "22:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Roisin McKeown",
+  "date": "2026-12-16",
+  "doors": null,
+  "start": "23:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Dante",
+  "date": "2026-12-17",
+  "doors": null,
+  "start": "22:30",
   "url": "https://www.petescandystore.com/calendar",
   "status": null
  },
@@ -142,10 +222,20 @@
  {
   "venue": "Pete's Candy Store",
   "room": null,
-  "title": "Robert Bock",
+  "title": "Bock & Apuzzo's Blazin' Grams",
   "date": "2026-12-18",
   "doors": null,
   "start": "23:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "A Few Fine Gents",
+  "date": "2026-12-19",
+  "doors": null,
+  "start": "20:00",
   "url": "https://www.petescandystore.com/calendar",
   "status": null
  },
@@ -166,6 +256,16 @@
   "date": "2026-12-19",
   "doors": null,
   "start": "22:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "The Scrabs",
+  "date": "2026-12-19",
+  "doors": null,
+  "start": "23:00",
   "url": "https://www.petescandystore.com/calendar",
   "status": null
  },
@@ -196,6 +296,146 @@
   "date": "2026-12-21",
   "doors": null,
   "start": "20:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Rabbit Ambush",
+  "date": "2026-12-22",
+  "doors": null,
+  "start": "20:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Earthquake Lights",
+  "date": "2026-12-22",
+  "doors": null,
+  "start": "21:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Catherine Berdie",
+  "date": "2026-12-22",
+  "doors": null,
+  "start": "22:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "AMBALEMA",
+  "date": "2026-12-27",
+  "doors": null,
+  "start": "21:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Matt Pinto",
+  "date": "2026-12-28",
+  "doors": null,
+  "start": "20:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "René Hélène",
+  "date": "2026-12-29",
+  "doors": null,
+  "start": "20:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Nikki Sorrentino",
+  "date": "2026-12-29",
+  "doors": null,
+  "start": "21:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "I.V.A.N.",
+  "date": "2026-12-29",
+  "doors": null,
+  "start": "22:30",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Danny Hanrahan",
+  "date": "2027-01-01",
+  "doors": null,
+  "start": "21:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "ATLI",
+  "date": "2027-01-01",
+  "doors": null,
+  "start": "22:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Bella Cloud",
+  "date": "2027-01-02",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Adam Amram",
+  "date": "2027-01-02",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Tom Henry",
+  "date": "2027-01-02",
+  "doors": null,
+  "start": "21:00",
+  "url": "https://www.petescandystore.com/calendar",
+  "status": null
+ },
+ {
+  "venue": "Pete's Candy Store",
+  "room": null,
+  "title": "Frances De Vargas",
+  "date": "2027-01-02",
+  "doors": null,
+  "start": "22:00",
   "url": "https://www.petescandystore.com/calendar",
   "status": null
  },

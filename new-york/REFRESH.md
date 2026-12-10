@@ -39,3 +39,20 @@ Town Hall comedy and podcasts; MSG's Z100 Jingle Ball; Brooklyn Steel's R.E.M. "
 - Dropped ÖOF TATATÁ (Jason Momoa's band, currently a covers set) as a cover act, Nov 30, 2026.
 - Dropped the Martha & Rufus Wainwright annual holiday benefit show (benefits rule), Nov 30, 2026.
 - Dropped cover acts Jerry / Jeff (Garcia/Tweedy covers) and Out of Pocket (cover band), Nov 30, 2026.
+
+## Refresh Dec 10, 2026 (window Dec 10 – Jan 2)
+Triggered by a r/NYCConcerts reader: Elsewhere's Fri Dec 11 Hall show (Mark William Lewis) was missing because
+New York hadn't been re-collected since Nov 30. Window events 279 → 356; past events trimmed.
+- **New venues (reader request, Dec 7 vibe check):** Bar Freda (Ridgewood; barfreda.com lists nothing, use
+  Songkick 4409565 / JamBase `bar-freda`; schedule mostly via newsletter/Instagram, so coverage is thin) and
+  Freddy's Bar (South Slope; freddysbar.com/events works). Gold Sounds was already in. Young Ethel's still on hold.
+- **Music Hall of Williamsburg:** no listings after Dec 6 anywhere; JamBase reports it closes at the end of 2026.
+  Confirm and remove at the next refresh.
+- Sources that worked this time: villagevanguard.com, bluenotejazz.com, dromnyc.com, publicrecords.nyc,
+  roulette.org/calendar, barclayscenter.com/events, Kings Theatre (atgtickets), Afton Tickets for Arlene's Grocery,
+  Shotgun for Nublu (only ~2 weeks ahead), mercuryeastpresents.com (Bowery Ballroom, Mercury Lounge loaded this time).
+- Nublu "Nc62" events are at Nublu Classic (62 Loisaida Ave): kept named-artist ones with room "Nublu Classic".
+- Dropped this pass (examples): Bill Frisell Roulette benefit; Hot 97 Winter Fest (radio festival bill); Z100 Jingle
+  Ball; Spencer Zahn "Charlie Brown Christmas" set; Fab Faux (Beatles tribute); Labiahead (Radiohead tribute);
+  Pup Punk (cover party); New York String Orchestra (student seminar); ÖOF TATATÁ again (cover act, Nov 30 rule).
+- Joe's Pub and Bar Freda are probably under-covered (sites block fetching).

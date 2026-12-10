@@ -1,102 +1,12 @@
 [
  {
   "venue": "Elsewhere",
-  "room": "Zone One",
-  "title": "Pupsies (with Astrid)",
-  "date": "2026-12-02",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/2003616332386",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
   "room": "Hall",
-  "title": "Static Dress (with I Promised The World, Septemberistheonlytimeidontthinkofyou)",
-  "date": "2026-12-03",
-  "doors": null,
-  "start": "18:30",
-  "url": "https://www.elsewhere.club/events/1996807683534",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Zone One",
-  "title": "melodybloom",
-  "date": "2026-12-03",
+  "title": "Mark William Lewis (with Slauson Malone 1, Operelly)",
+  "date": "2026-12-11",
   "doors": null,
   "start": "19:00",
-  "url": "https://www.elsewhere.club/events/2004973433512",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Hall",
-  "title": "Malibu (with Kelly Moran)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/2000485821945",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Zone One",
-  "title": "Sam Quealy (with Jack Powers)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/1992955422317",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Hall",
-  "title": "daine (with Eilish Constance)",
-  "date": "2026-12-06",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/1997150902110",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Zone One",
-  "title": "Bike Routes (with Good Sleepy, Wormy)",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/2002813604405",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Hall",
-  "title": "Luna (with Starcleaner Reunion, Jimmy Cicero)",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/2001389466771",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Zone One",
-  "title": "TONI (with Bade, Hanna Rojo)",
-  "date": "2026-12-09",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/2004924749898",
-  "status": null
- },
- {
-  "venue": "Elsewhere",
-  "room": "Hall",
-  "title": "They Are Gutting a Body of Water (with Taxidermists)",
-  "date": "2026-12-09",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.elsewhere.club/events/2002961522833",
+  "url": "https://www.elsewhere.club/events/2003988300954",
   "status": null
  },
  {
@@ -105,7 +15,7 @@
   "title": "Lip Critic & the House of 1,000 Drums",
   "date": "2026-12-12",
   "doors": null,
-  "start": "19:00",
+  "start": "18:00",
   "url": "https://www.elsewhere.club/events/2003473419931",
   "status": null
  },
@@ -157,6 +67,16 @@
   "doors": null,
   "start": "19:00",
   "url": "https://www.elsewhere.club/events/2003012533407",
+  "status": null
+ },
+ {
+  "venue": "Elsewhere",
+  "room": "Hall",
+  "title": "Son Lux",
+  "date": "2026-12-19",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://www.elsewhere.club/events/2006005649899",
   "status": null
  },
  {

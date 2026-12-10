@@ -1,612 +1,542 @@
 [
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Static Dress (with I Promised The World, septemberistheonlytimeidontthinkofyou, Car Underwater)",
-    "date": "2026-12-02",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/static-dress/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-04",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-05",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-2/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-06",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-3/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-07",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-4/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-08",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-5/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-09",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-6/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-10",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-7/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Yo La Tengo",
-    "date": "2026-12-11",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-8/",
-    "status": "sold out"
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Wild Pink (with Hiding Places)",
-    "date": "2026-12-12",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/wild-pink/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Mack Keane (with EJ Ross)",
-    "date": "2026-12-13",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/mack-keane/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "EJAE",
-    "date": "2026-12-14",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/christmas-in-new-york-with-ejae-a-holiday-show/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Haley Heynderickx (with John Roseboro)",
-    "date": "2026-12-15",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/haley-heynderickx/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Lenny Kaye",
-    "date": "2026-12-16",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/lenny-kaye-special-guest/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Thee Sinseers (with Taylor Williams)",
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/thee-sinseers-love-stories-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Marc Rebillet",
-    "date": "2026-12-29",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/marc-rebillet/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Marc Rebillet",
-    "date": "2026-12-30",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/marc-rebillet-2/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Marc Rebillet",
-    "date": "2026-12-31",
-    "doors": "21:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/marc-rebillet-3/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Olth (with Since My Beloved, Cash Only Tony's, Lorraine)",
-    "date": "2027-01-07",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/olth/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "The Cab Ellis Orchestra",
-    "date": "2027-01-09",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/the-cab-ellis-orchestra/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Claudio Sanchez",
-    "date": "2027-01-20",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/claudio-sanchez-the-very-first-shows/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Presley Regier",
-    "date": "2027-01-21",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/presley-regier/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Rainer Maria (with First Day Back)",
-    "date": "2027-01-23",
-    "doors": "19:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/rainer-maria-first-day-back/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Mollie Elizabeth",
-    "date": "2027-01-24",
-    "doors": "18:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/mollie-elizabeth-people-pleaser-live/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Mollie Elizabeth",
-    "date": "2027-01-25",
-    "doors": "18:30",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/mollie-elizabeth-people-pleaser-live-2/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "@",
-    "date": "2027-01-27",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/58760/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Hans Williams (with Lyla George)",
-    "date": "2027-01-28",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/hans-williams/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Hans Williams (with Lyla George)",
-    "date": "2027-01-29",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/hans-williams-2/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Monsune",
-    "date": "2027-02-01",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/monsune/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Bella Poarch",
-    "date": "2027-02-03",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/bella-poarch-presents-picnic-at-the-cemetery-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "@ (with June McDoom, Alice Does Computer Music)",
-    "date": "2027-02-06",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/59196/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Bo Staloch (with Ryman)",
-    "date": "2027-02-09",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/bo-staloch/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Jake Minch",
-    "date": "2027-02-10",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/jake-minch-getting-big-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Nemzzz",
-    "date": "2027-02-15",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/nemzzz-2/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Man/Woman/Chainsaw",
-    "date": "2027-02-18",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/man-woman-chainsaw/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "jackzebra",
-    "date": "2027-02-20",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/jackzebra/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "paris jackson (with Identity Crisis)",
-    "date": "2027-02-22",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/paris-jackson/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Thao",
-    "date": "2027-02-24",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/thao-2/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Surfaces",
-    "date": "2027-02-25",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/surfaces/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Ruby Waters (with The Rose Hips)",
-    "date": "2027-02-27",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/ruby-waters-suppreions-north-america-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Katherine Li",
-    "date": "2027-03-03",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/katherine-li-i-love-you-or-whatever-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "COSTA",
-    "date": "2027-03-05",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/costa/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Kaitlin Butts (with Ava Hall)",
-    "date": "2027-03-09",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/kaitlin-butts-the-hello-honky-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Flower Face",
-    "date": "2027-03-10",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/flower-face/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Winona Fighter (with Spaced)",
-    "date": "2027-03-12",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/winona-fighter-is-brutal-extremely-underrated-the-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "DEATHBYROMY (with bodyimage)",
-    "date": "2027-03-13",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/deathybyromy-fever-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Radio Free Alice",
-    "date": "2027-03-15",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/radio-free-alice/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Worldpeace DMT",
-    "date": "2027-03-16",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/worldpeace-dmt/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Beherit (with Pharmakon, Spite)",
-    "date": "2027-03-18",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/beherit/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Midrift (with Modern Color)",
-    "date": "2027-03-19",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/midrift/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Danielle Ponder",
-    "date": "2027-03-24",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/danielle-ponder-everything-has-changed-the-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Arthur Hill",
-    "date": "2027-03-30",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/arthur-hill/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Iceage",
-    "date": "2027-04-12",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/iceage/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Butcher Brown",
-    "date": "2027-04-15",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/butcher-brown/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Gus Dapperton",
-    "date": "2027-04-21",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/gus-dapperton-4-dear-life-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "My New Band Believe (with Threshold)",
-    "date": "2027-04-23",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/my-new-band-believe/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Friendly Fires",
-    "date": "2027-04-29",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/friendly-fires/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Peel Dream Magazine (with Jawdropped)",
-    "date": "2027-04-30",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/peel-dream-magazine/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Keo",
-    "date": "2027-05-02",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/keo/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Delta Goodrem",
-    "date": "2027-05-10",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/delta-goodrem-pure-world-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
-    "title": "Sydney Ross Mitchell",
-    "date": "2027-05-25",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/sydney-ross-mitchell-the-veil-is-thinner-on-tour/",
-    "status": null
-  }
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Yo La Tengo",
+  "date": "2026-12-10",
+  "doors": "19:30",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-4/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Yo La Tengo",
+  "date": "2026-12-11",
+  "doors": "19:30",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/the-8-nights-of-hanukkah-with-yo-la-tengo-5/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Wild Pink (with Hiding Places)",
+  "date": "2026-12-12",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/wild-pink/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Mack Keane (with EJ Ross)",
+  "date": "2026-12-13",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/mack-keane/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "EJAE",
+  "date": "2026-12-14",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/christmas-in-new-york-with-ejae-a-holiday-show/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Haley Heynderickx (with John Roseboro)",
+  "date": "2026-12-15",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/haley-heynderickx/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Lenny Kaye",
+  "date": "2026-12-16",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/lenny-kaye-special-guest/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Thee Sinseers (with Taylor Williams)",
+  "date": "2026-12-17",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/thee-sinseers-love-stories-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Marc Rebillet",
+  "date": "2026-12-29",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/marc-rebillet/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Marc Rebillet",
+  "date": "2026-12-30",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/marc-rebillet-2/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Marc Rebillet",
+  "date": "2026-12-31",
+  "doors": "21:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/marc-rebillet-3/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Olth (with Since My Beloved, Cash Only Tony's, Lorraine)",
+  "date": "2027-01-07",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/olth/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "The Cab Ellis Orchestra",
+  "date": "2027-01-09",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/the-cab-ellis-orchestra/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Claudio Sanchez",
+  "date": "2027-01-20",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/claudio-sanchez-the-very-first-shows/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Presley Regier",
+  "date": "2027-01-21",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/presley-regier/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Rainer Maria (with First Day Back)",
+  "date": "2027-01-23",
+  "doors": "19:30",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/rainer-maria-first-day-back/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Mollie Elizabeth",
+  "date": "2027-01-24",
+  "doors": "18:30",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/mollie-elizabeth-people-pleaser-live/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Mollie Elizabeth",
+  "date": "2027-01-25",
+  "doors": "18:30",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/mollie-elizabeth-people-pleaser-live-2/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "@",
+  "date": "2027-01-27",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/58760/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Hans Williams (with Lyla George)",
+  "date": "2027-01-28",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/hans-williams/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Hans Williams (with Lyla George)",
+  "date": "2027-01-29",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/hans-williams-2/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Monsune",
+  "date": "2027-02-01",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/monsune/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Bella Poarch",
+  "date": "2027-02-03",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/bella-poarch-presents-picnic-at-the-cemetery-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "@ (with June McDoom, Alice Does Computer Music)",
+  "date": "2027-02-06",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/59196/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Bo Staloch (with Ryman)",
+  "date": "2027-02-09",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/bo-staloch/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Jake Minch",
+  "date": "2027-02-10",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/jake-minch-getting-big-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Nemzzz",
+  "date": "2027-02-15",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/nemzzz-2/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Man/Woman/Chainsaw",
+  "date": "2027-02-18",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/man-woman-chainsaw/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "jackzebra",
+  "date": "2027-02-20",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/jackzebra/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "paris jackson (with Identity Crisis)",
+  "date": "2027-02-22",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/paris-jackson/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Thao",
+  "date": "2027-02-24",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/thao-2/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Surfaces",
+  "date": "2027-02-25",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/surfaces/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Ruby Waters (with The Rose Hips)",
+  "date": "2027-02-27",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/ruby-waters-suppreions-north-america-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Katherine Li",
+  "date": "2027-03-03",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/katherine-li-i-love-you-or-whatever-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "COSTA",
+  "date": "2027-03-05",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/costa/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Kaitlin Butts (with Ava Hall)",
+  "date": "2027-03-09",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/kaitlin-butts-the-hello-honky-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Flower Face",
+  "date": "2027-03-10",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/flower-face/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Winona Fighter (with Spaced)",
+  "date": "2027-03-12",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/winona-fighter-is-brutal-extremely-underrated-the-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "DEATHBYROMY (with bodyimage)",
+  "date": "2027-03-13",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/deathybyromy-fever-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Radio Free Alice",
+  "date": "2027-03-15",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/radio-free-alice/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Worldpeace DMT",
+  "date": "2027-03-16",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/worldpeace-dmt/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Beherit (with Pharmakon, Spite)",
+  "date": "2027-03-18",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/beherit/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Midrift (with Modern Color)",
+  "date": "2027-03-19",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/midrift/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Danielle Ponder",
+  "date": "2027-03-24",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/danielle-ponder-everything-has-changed-the-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Arthur Hill",
+  "date": "2027-03-30",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/arthur-hill/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Iceage",
+  "date": "2027-04-12",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/iceage/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Butcher Brown",
+  "date": "2027-04-15",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/butcher-brown/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Gus Dapperton",
+  "date": "2027-04-21",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/gus-dapperton-4-dear-life-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "My New Band Believe (with Threshold)",
+  "date": "2027-04-23",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/my-new-band-believe/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Friendly Fires",
+  "date": "2027-04-29",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/friendly-fires/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Peel Dream Magazine (with Jawdropped)",
+  "date": "2027-04-30",
+  "doors": "20:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/peel-dream-magazine/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Keo",
+  "date": "2027-05-02",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/keo/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Delta Goodrem",
+  "date": "2027-05-10",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/delta-goodrem-pure-world-tour/",
+  "status": null
+ },
+ {
+  "venue": "Bowery Ballroom",
+  "room": null,
+  "title": "Sydney Ross Mitchell",
+  "date": "2027-05-25",
+  "doors": "19:00",
+  "start": null,
+  "url": "https://mercuryeastpresents.com/tm-event/sydney-ross-mitchell-the-veil-is-thinner-on-tour/",
+  "status": null
+ }
 ]

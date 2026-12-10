@@ -1,32 +1,52 @@
 [
  {
   "venue": "City Winery New York",
-  "room": null,
-  "title": "BETTYrules",
-  "date": "2026-12-06",
-  "doors": null,
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43370227-bettyrules-at-city-winery-nyc",
-  "status": null
- },
- {
-  "venue": "City Winery New York",
-  "room": null,
+  "room": "The Loft",
   "title": "Mickey Guyton",
   "date": "2026-12-11",
+  "doors": "18:00",
+  "start": "19:00",
+  "url": "https://tickets.citywinery.com/event/mickey-guyton-friends-holiday-tour-nrb16h",
+  "status": null
+ },
+ {
+  "venue": "City Winery New York",
+  "room": "Main Stage",
+  "title": "Squirrel Nut Zippers",
+  "date": "2026-12-13",
+  "doors": "18:00",
+  "start": "19:30",
+  "url": "https://tickets.citywinery.com/event/an-evening-with-squirrel-nut-zippers-80ovkw",
+  "status": "sold out"
+ },
+ {
+  "venue": "City Winery New York",
+  "room": "The Loft",
+  "title": "The Del Fuegos",
+  "date": "2026-12-20",
+  "doors": "18:00",
+  "start": "19:00",
+  "url": "https://tickets.citywinery.com/event/the-del-fuegos-3y3msh",
+  "status": null
+ },
+ {
+  "venue": "City Winery New York",
+  "room": "The Loft",
+  "title": "The Del Fuegos",
+  "date": "2026-12-21",
   "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/mickey-guyton-city-winery-20261211",
+  "start": "19:00",
+  "url": "https://citywinery.com/pages/genre/the-del-fuegos-nyc-multishow",
   "status": null
  },
  {
   "venue": "City Winery New York",
   "room": null,
-  "title": "Squirrel Nut Zippers",
-  "date": "2026-12-13",
+  "title": "David Broza",
+  "date": "2026-12-25",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/squirrel-nut-zippers-city-winery-20261213",
+  "url": "https://citywinery.com/pages/events/new-york-city",
   "status": null
  },
  {

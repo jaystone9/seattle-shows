@@ -2,49 +2,9 @@
  {
   "venue": "Racket",
   "room": null,
-  "title": "Sasha Alex Sloan (with Macy Todd)",
-  "date": "2026-12-02",
-  "doors": null,
-  "start": null,
-  "url": "https://songkick.com/concerts/43453394-sasha-alex-sloan-at-racket-nyc",
-  "status": null
- },
- {
-  "venue": "Racket",
-  "room": null,
-  "title": "Jeryko",
-  "date": "2026-12-06",
-  "doors": null,
-  "start": null,
-  "url": "https://songkick.com/concerts/43493721-jeryko-at-racket-nyc",
-  "status": null
- },
- {
-  "venue": "Racket",
-  "room": null,
-  "title": "Margaret Glaspy (with Anna Tivel)",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": null,
-  "url": "https://songkick.com/concerts/43252747-margaret-glaspy-at-racket-nyc",
-  "status": null
- },
- {
-  "venue": "Racket",
-  "room": null,
-  "title": "Bit Brigade",
-  "date": "2026-12-09",
-  "doors": null,
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43428208-bit-brigade-at-racket",
-  "status": null
- },
- {
-  "venue": "Racket",
-  "room": null,
   "title": "Miniature Tigers",
   "date": "2026-12-13",
-  "doors": null,
+  "doors": "20:00",
   "start": null,
   "url": "https://songkick.com/concerts/43325741-miniature-tigers-at-racket-nyc",
   "status": null
@@ -54,7 +14,7 @@
   "room": null,
   "title": "Holidelic",
   "date": "2026-12-17",
-  "doors": null,
+  "doors": "20:00",
   "start": null,
   "url": "https://songkick.com/concerts/43453434-holidelic-at-racket-nyc",
   "status": null
@@ -64,7 +24,7 @@
   "room": null,
   "title": "Samsara",
   "date": "2026-12-18",
-  "doors": null,
+  "doors": "20:00",
   "start": null,
   "url": "https://songkick.com/concerts/43485238-samsara-at-racket-nyc",
   "status": null

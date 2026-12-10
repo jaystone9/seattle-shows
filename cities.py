@@ -221,6 +221,7 @@ NYC_VENUES = {
     "The Sultan Room": {"short": "Sultan Room", "hood": "Bushwick", "site": "https://www.thesultanroom.com/"},
     "Purgatory": {"short": "Purgatory", "hood": "Bushwick", "site": "https://www.purgatorybk.com/"},
     "Gold Sounds": {"short": "Gold Sounds", "hood": "Bushwick", "site": "https://www.goldsoundsbar.com/"},
+    "Bar Freda": {"short": "Bar Freda", "hood": "Ridgewood", "site": "https://www.barfreda.com/"},
     # Rest of Brooklyn
     "Brooklyn Paramount": {"short": "Brooklyn Paramount", "hood": "Downtown Brooklyn", "site": "https://www.brooklynparamount.com/"},
     "Kings Theatre": {"short": "Kings Theatre", "hood": "Flatbush", "site": "https://www.kingstheatre.com/"},
@@ -229,6 +230,7 @@ NYC_VENUES = {
     "Littlefield": {"short": "Littlefield", "hood": "Gowanus", "site": "https://littlefieldnyc.com/"},
     "Public Records": {"short": "Public Records", "hood": "Gowanus", "site": "https://publicrecords.nyc/"},
     "Roulette": {"short": "Roulette", "hood": "Downtown Brooklyn", "site": "https://roulette.org/"},
+    "Freddy's Bar": {"short": "Freddy's", "hood": "South Slope", "site": "https://www.freddysbar.com/"},
     # Lower East Side & East Village
     "Bowery Ballroom": {"short": "Bowery Ballroom", "hood": "Lower East Side", "site": "https://mercuryeastpresents.com/boweryballroom/"},
     "Mercury Lounge": {"short": "Mercury Lounge", "hood": "Lower East Side", "site": "https://mercuryeastpresents.com/mercurylounge/"},
@@ -268,7 +270,7 @@ NYC_VENUES = {
 NYC_AREAS = {
     "Williamsburg & Greenpoint": ["Williamsburg", "East Williamsburg", "Greenpoint"],
     "Bushwick & Ridgewood": ["Bushwick", "Ridgewood"],
-    "Rest of Brooklyn": ["Downtown Brooklyn", "Flatbush", "Prospect Heights", "Gowanus", "Park Slope"],
+    "Rest of Brooklyn": ["Downtown Brooklyn", "Flatbush", "Prospect Heights", "Gowanus", "Park Slope", "South Slope"],
     "Lower East Side & East Village": ["Lower East Side", "East Village"],
     "Village & Chelsea": ["Greenwich Village", "West Village", "NoHo", "Union Square", "Chelsea"],
     "Midtown & Uptown": ["Midtown", "Hell's Kitchen", "Upper West Side", "Harlem", "Washington Heights"],
@@ -291,6 +293,8 @@ NYC_ADDR = {
     "The Sultan Room": "The Sultan Room, 234 Starr St, Brooklyn, NY 11237",
     "Purgatory": "Purgatory, 675 Central Ave, Brooklyn, NY 11207",
     "Gold Sounds": "Gold Sounds, 44 Wilson Ave, Brooklyn, NY 11237",
+    "Bar Freda": "Bar Freda, 801 Seneca Ave, Ridgewood, NY 11385",
+    "Freddy's Bar": "Freddy's Bar, 627 5th Ave, Brooklyn, NY 11215",
     "Brooklyn Paramount": "Brooklyn Paramount, 385 Flatbush Ave Ext, Brooklyn, NY 11201",
     "Kings Theatre": "Kings Theatre, 1027 Flatbush Ave, Brooklyn, NY 11226",
     "Barclays Center": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",

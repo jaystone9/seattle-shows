@@ -2,56 +2,6 @@
  {
   "venue": "Brooklyn Paramount",
   "room": null,
-  "title": "Syd (with Hojean)",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/syd-brooklyn-paramount-20261201",
-  "status": null
- },
- {
-  "venue": "Brooklyn Paramount",
-  "room": null,
-  "title": "ZULAN (with Sophie Gray)",
-  "date": "2026-12-04",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/zulan-brooklyn-paramount-20261204",
-  "status": null
- },
- {
-  "venue": "Brooklyn Paramount",
-  "room": null,
-  "title": "Bonobo (with Anish Kumar)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/bonobo-brooklyn-paramount-20261205",
-  "status": null
- },
- {
-  "venue": "Brooklyn Paramount",
-  "room": null,
-  "title": "Underoath (with August Burns Red, Atreyu, As Cities Burn)",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/underoath-brooklyn-paramount-20261208",
-  "status": null
- },
- {
-  "venue": "Brooklyn Paramount",
-  "room": null,
-  "title": "The Dresden Dolls",
-  "date": "2026-12-09",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/the-dresden-dolls-brooklyn-paramount-20261209",
-  "status": null
- },
- {
-  "venue": "Brooklyn Paramount",
-  "room": null,
   "title": "Tinlicker (with Helsloot)",
   "date": "2026-12-11",
   "doors": null,
@@ -82,10 +32,10 @@
  {
   "venue": "Brooklyn Paramount",
   "room": null,
-  "title": "Fcukers (with HiTechideasforconversations)",
+  "title": "Fcukers (with HiTech, ideasforconversations)",
   "date": "2026-12-18",
   "doors": null,
-  "start": null,
+  "start": "20:00",
   "url": "https://www.jambase.com/show/fcukers-brooklyn-paramount-20261218",
   "status": null
  },
@@ -105,7 +55,7 @@
   "title": "Patrice Roberts",
   "date": "2026-12-20",
   "doors": null,
-  "start": null,
+  "start": "19:00",
   "url": "https://www.jambase.com/show/patrice-roberts-brooklyn-paramount-20261220",
   "status": null
  },

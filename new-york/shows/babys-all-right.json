@@ -2,121 +2,21 @@
  {
   "venue": "Baby's All Right",
   "room": null,
-  "title": "Leanna Firestone (with Sydney Sprague)",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.jambase.com/show/leanna-firestone-sydney-sprague-babys-all-right-20261201",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "What?",
-  "date": "2026-12-01",
-  "doors": null,
-  "start": "22:00",
-  "url": "https://www.jambase.com/show/what-babys-all-right-20261201",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Au/Ra",
-  "date": "2026-12-02",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.jambase.com/show/au-ra-babys-all-right-20261202",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "The Nu-Viles",
-  "date": "2026-12-02",
-  "doors": null,
-  "start": "22:00",
-  "url": "https://www.jambase.com/show/the-nu-viles-babys-all-right-20261202",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "The Rat Utopia Experiment",
-  "date": "2026-12-03",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/the-rat-utopia-experiment-babys-all-right-20261203",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Marianne Beaulieu",
-  "date": "2026-12-04",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/marianne-beaulieu-babys-all-right-20261204",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "A Country Western (with KETTLE)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/a-country-western-babys-all-right-20261205",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Lake Dorn (with Tama Gucci, Boyfriend Dick)",
-  "date": "2026-12-06",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/lake-dorn-tama-gucci-boyfriend-dick-babys-all-right-20261206",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Cherry Bomb (with Meg Smith)",
-  "date": "2026-12-07",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/cherry-bomb-babys-all-right-20261207",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Jeffrey Martin (with Corey Parsons)",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.jambase.com/show/jeffrey-martin-corey-parsons-babys-all-right-20261208",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Jeffers Insley",
-  "date": "2026-12-08",
-  "doors": null,
-  "start": "22:00",
-  "url": "https://www.jambase.com/show/jeffers-insley-babys-all-right-20261208",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
   "title": "Stevie Bill",
   "date": "2026-12-10",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/stevie-bill-babys-all-right-20261210",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Whitmer Thomas",
+  "date": "2026-12-11",
+  "doors": "19:00",
+  "start": "19:30",
+  "url": "https://wl.eventim.us/event/whitmer-thomas/702468",
   "status": null
  },
  {
@@ -152,11 +52,31 @@
  {
   "venue": "Baby's All Right",
   "room": null,
+  "title": "454 (with Zack Villere, Benét)",
+  "date": "2026-12-16",
+  "doors": "19:00",
+  "start": "20:00",
+  "url": "https://www.jambase.com/show/454-babys-all-right-20261216",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
   "title": "Olivia C. Dacal",
   "date": "2026-12-17",
   "doors": null,
-  "start": null,
+  "start": "18:30",
   "url": "https://www.jambase.com/show/olivia-c-dacal-babys-all-right-20261217",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Star Moles (with Victoryland, Racecourse)",
+  "date": "2026-12-17",
+  "doors": "21:30",
+  "start": "22:00",
+  "url": "https://www.jambase.com/show/star-moles-victoryland-racecourse-babys-all-right-20261217",
   "status": null
  },
  {
@@ -177,6 +97,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/point-break-jules-wav-andrew-maxman-babys-all-right-20261219",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "ideasforconversations (with Vegyn)",
+  "date": "2026-12-31",
+  "doors": "20:00",
+  "start": "21:30",
+  "url": "https://www.jambase.com/show/ideasforconversations-vegyn-babys-all-right-20261231",
   "status": null
  },
  {

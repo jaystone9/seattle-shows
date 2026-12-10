@@ -2,46 +2,6 @@
  {
   "venue": "Gold Sounds",
   "room": null,
-  "title": "poor york (with Anna Sun)",
-  "date": "2026-12-02",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/poor-york-gold-sounds-20261202",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Alester (with Hazzard)",
-  "date": "2026-12-03",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/alester-gold-sounds-20261203",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Pyrrhon (with Worm Altar, Death Possession, Convulsant)",
-  "date": "2026-12-04",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/pyrrhon-gold-sounds-20261204",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "The Smashing Times (with Mairead Band)",
-  "date": "2026-12-05",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/the-smashing-times-gold-sounds-20261205",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
   "title": "Love of Everything (with Animal, Surrender!, True Summit)",
   "date": "2026-12-10",
   "doors": null,
@@ -52,11 +12,41 @@
  {
   "venue": "Gold Sounds",
   "room": null,
+  "title": "War on Women (with Bad Static)",
+  "date": "2026-12-12",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/war-on-women-gold-sounds-20261212",
+  "status": null
+ },
+ {
+  "venue": "Gold Sounds",
+  "room": null,
+  "title": "Full Body 2 (with yuurusu, CubeNatural, rainsdeaf)",
+  "date": "2026-12-13",
+  "doors": null,
+  "start": "19:30",
+  "url": "https://www.jambase.com/show/full-body-2-gold-sounds-20261213",
+  "status": null
+ },
+ {
+  "venue": "Gold Sounds",
+  "room": null,
   "title": "Massa Nera (with Shy, Low)",
   "date": "2026-12-14",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/massa-nera-gold-sounds-20261214",
+  "status": null
+ },
+ {
+  "venue": "Gold Sounds",
+  "room": null,
+  "title": "Little Slugger (with Cousin Oven, Anna Sun)",
+  "date": "2026-12-16",
+  "doors": null,
+  "start": "18:30",
+  "url": "https://www.jambase.com/show/little-slugger-gold-sounds-20261216",
   "status": null
  },
  {

@@ -2,21 +2,11 @@
  {
   "venue": "Sony Hall",
   "room": null,
-  "title": "David Archuleta",
-  "date": "2026-12-05",
+  "title": "Azealia Banks",
+  "date": "2026-12-14",
   "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/david-archuleta-sony-hall-20261205",
-  "status": null
- },
- {
-  "venue": "Sony Hall",
-  "room": null,
-  "title": "Sun Kil Moon",
-  "date": "2026-12-06",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/sun-kil-moon-sony-hall-20261206",
+  "start": "20:00",
+  "url": "https://www.jambase.com/show/azealia-banks-sony-hall-20261214",
   "status": null
  },
  {
@@ -45,8 +35,48 @@
   "title": "Eric Benét",
   "date": "2026-12-22",
   "doors": null,
-  "start": null,
+  "start": "20:00",
   "url": "https://www.jambase.com/show/eric-benet-sony-hall-20261222",
+  "status": null
+ },
+ {
+  "venue": "Sony Hall",
+  "room": null,
+  "title": "Harlem Gospel Choir",
+  "date": "2026-12-24",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://www.axs.com/au/events/1630049",
+  "status": null
+ },
+ {
+  "venue": "Sony Hall",
+  "room": null,
+  "title": "Harlem Gospel Choir",
+  "date": "2026-12-25",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://www.axs.com/au/events/1630045",
+  "status": null
+ },
+ {
+  "venue": "Sony Hall",
+  "room": null,
+  "title": "Harlem Gospel Choir",
+  "date": "2026-12-26",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://www.axs.com/au/events/1724728",
+  "status": null
+ },
+ {
+  "venue": "Sony Hall",
+  "room": null,
+  "title": "Harlem Gospel Choir",
+  "date": "2026-12-27",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://www.axs.com/au/events/1724772",
   "status": null
  },
  {
