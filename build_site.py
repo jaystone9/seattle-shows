@@ -355,16 +355,16 @@ def nl_attrs(slug, c):
     return ""
 
 
-# Runs first thing in <body>, before the header is drawn: marks subscribers (beehiiv's own
-# first-party "subscribed" cookie, or the city flag common.js saves after a signup) so CSS
-# hides the signup and the "Get the Sunday email" buttons from the first paint. Without it
+# Runs first thing in <body>, before the header is drawn: marks subscribers (the city flag
+# common.js saves after a signup) so CSS hides the "Get the Sunday email" buttons from the first
+# paint. beehiiv's own cookie no longer counts (Dec 11, 2026): Seattle and Chicago share it, and
+# it's set before a reader confirms. The signup section itself is never hidden, only shrunk. Without it
 # they flashed for a moment until beehiiv's form reported "already subscribed" (Jay, Nov 30, 2026).
 # Kit cities use double opt-in, so only a confirmed reader ("c", set when Kit's after-confirm
 # redirect lands here with ?nl=confirmed) is hidden; a pending signup ("p") still sees the form.
 NL_EARLY = ('\n<script>(function(){try{var b=document.body,d=b.dataset,s=false,v=d.nlKey&&localStorage.getItem(d.nlKey);'
             'if(d.nlProvider==="kit"){if(d.nlKey&&/[?&]nl=confirmed\\b/.test(location.search)){localStorage.setItem(d.nlKey,"c");v="c";}if(v==="c")s=true;}'
             'else if(v)s=true;'
-            'else if(d.nlProvider==="beehiiv"&&/(?:^|; )bhv_[^=;]+_subscribed=[^;]/.test(document.cookie))s=true;'
             'if(s)b.classList.add("nl-sub");}catch(e){}})();</script>')
 
 

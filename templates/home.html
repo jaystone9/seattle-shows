@@ -133,14 +133,20 @@
     try { localStorage.setItem(KEY, a.dataset.city); } catch (e) {}
   }));
 
-  // beehiiv hides its form for visitors who already subscribed (one publication for all cities).
-  const pub = (FORMS[cur] || {}).publication_id;
-  const subscribed = pub && document.cookie.split(";").some(c => c.trim().startsWith("bhv_" + pub + "_subscribed="));
-  if (subscribed) {
-    tabs.parentElement.querySelector("span").textContent = "get it every Sunday";
-    tabs.remove();
-    slots.innerHTML = `<p class="nl-done">✓ You're subscribed. The next playlist lands in your inbox Sunday.</p>`;
-    return;
+  // Every city's form stays reachable, always (Jay, Dec 11, 2026). beehiiv's "subscribed" cookie is
+  // shared by Seattle and Chicago and is set even before a reader confirms, so it used to hide the
+  // whole signup here, for every city, from people who weren't actually getting any email. Now a
+  // city that looks signed up gets a short "sign up again" line instead of its form.
+  function direct(f) {
+    if (f.provider === "kit" && f.kit_uid) return "https://2-week-soundcheck.kit.com/" + encodeURIComponent(f.kit_uid);
+    if (f.form_id) return "https://subscribe-forms.beehiiv.com/v3/forms/" + encodeURIComponent(f.form_id) + "?referrer=" + encodeURIComponent(location.origin + "/");
+    return "";
+  }
+  function again(slot, s, sure) {
+    const f = FORMS[s];
+    slot.innerHTML = `<p class="nl-done">${sure ? "✓ This browser is already signed up for " + SC.esc(f.name) + "." : "✓ This browser has signed up for a 2 Week Soundcheck email before."}</p>`
+      + `<a class="nl-direct" href="${SC.esc(direct(f))}" target="_blank" rel="noopener" data-nl-again>Not getting ${SC.esc(f.name)}’s? Sign up again →</a>`;
+    SC.track("signup-already-subscribed", { city: s, how: sure ? "remembered" : "beehiiv", page: "home" });
   }
 
   tabs.innerHTML = slugs.map(s => `<button type="button" data-city="${s}" aria-pressed="false">${SC.esc(FORMS[s].name)}</button>`).join("");
@@ -163,7 +169,7 @@
         const key = "sc_kit_" + FORMS[s].kit_uid; let done = false;
         // Only a confirmed reader ("c") is shown as subscribed; a pending signup ("p") gets the form again (see common.js).
         try { done = localStorage.getItem(key) === "c"; } catch (e) {}
-        if (done) slot.innerHTML = `<p class="nl-done">✓ You're subscribed. The next playlist lands in your inbox Sunday.</p>`;
+        if (done) again(slot, s, true);
         else {
           slot.appendChild(sc);
           try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
@@ -173,7 +179,17 @@
         sc.async = true;
         sc.src = "https://subscribe-forms.beehiiv.com/v3/loader.js";
         sc.setAttribute("data-beehiiv-form", FORMS[s].form_id);
-        slot.appendChild(sc);
+        let mine = false;
+        try { mine = !!localStorage.getItem("sc_bhv_" + FORMS[s].form_id); } catch (e) {}
+        if (mine) again(slot, s, true);
+        else {
+          slot.appendChild(sc);
+          // beehiiv draws no form for anyone with its cookie; show the "sign up again" line instead of a blank.
+          const off = () => { if (!slot.querySelector(".nl-direct")) again(slot, s, false); };
+          sc.addEventListener("beehiiv:form-suppressed", off, { once: true });
+          slot.addEventListener("beehiiv:form-suppressed", off, { once: true });
+          setTimeout(() => { if (sc.hasAttribute("data-bhv-suppressed")) off(); }, 6000);
+        }
       } else slot.innerHTML = `<p class="nl-done">Email signups open soon.</p>`;
       slots.appendChild(slot);
     }

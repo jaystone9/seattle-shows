@@ -441,10 +441,15 @@ body[data-view="shows"] .venue-line{display:none}
   body:not([data-view="shows"]) .wide > .signup{max-width:760px;margin-left:auto;margin-right:auto}
 }
 
-/* Already-subscribed readers (body.nl-sub, set before first paint in <body>): no signup, no
-   "Get the Sunday email" buttons. common.js hides the same things later if beehiiv says so. */
-body.nl-sub #newsletter, body.nl-sub .nl-band, body.nl-sub a[href="#newsletter"], body.nl-sub a[href$="/#newsletter"],
+/* Readers this browser knows signed up for THIS city (body.nl-sub, set before first paint): no
+   "Get the Sunday email" jump buttons up top. The signup section itself always stays at the
+   bottom of the page (Jay, Dec 11, 2026); common.js shrinks it to a "sign up again" line. */
+body.nl-sub a[href="#newsletter"], body.nl-sub a[href$="/#newsletter"],
 body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
+.nl-compact{padding-top:24px;padding-bottom:24px}
+.nl-compact p:not(.nl-done), .nl-compact .nl-note{display:none}
+.nl-compact .nl-done,.home-signup .nl-done,.signup .nl-done,.nl-band .nl-done{margin:0 0 12px;color:inherit}
+.nl-compact .nl-direct,.home-signup .nl-done + .nl-direct{display:inline-flex}
 
 /* One frame for every city page on wide screens (Jay, Nov 30, 2026): the header and nav sat in a
    1240px frame on the city home page but a 760px one everywhere else, so they jumped between pages.

@@ -151,24 +151,39 @@ window.SC = (function () {
     document.addEventListener("visibilitychange", () => { if (document.hidden) clearInterval(iv); }, { once: true });
   }
 
-  // Readers who are already subscribed don't see the signup at all (Jay, Nov 30, 2026): the
-  // whole signup section goes, along with the "Get the Sunday email" buttons that jump to it.
-  function hideSignup(slot, how) {
+  // This city's signup form on its own page (beehiiv's or Kit's hosted form). Entering an email
+  // there again is how a reader who never confirmed, or stopped getting the email, gets back on.
+  function directSignup(nl) {
+    nl = nl || {};
+    if (nl.provider === "kit" && nl.kit_uid) return "https://2-week-soundcheck.kit.com/" + encodeURIComponent(nl.kit_uid);
+    if (nl.form_id) return "https://subscribe-forms.beehiiv.com/v3/forms/" + encodeURIComponent(nl.form_id) + "?referrer=" + encodeURIComponent(location.origin + location.pathname);
+    return nl.subscribe_url || "";
+  }
+
+  // Readers who look subscribed get a short line instead of the full form (Jay, Dec 11, 2026 —
+  // replaces hiding the signup entirely, Nov 30). The signup section never disappears: someone
+  // who signed up but never confirmed, signed up for a different city, or just isn't getting the
+  // email always has a way to sign up again at the bottom of the page. "how" says why we think
+  // they're on the list: "remembered" = this browser signed up for THIS city; "beehiiv" = beehiiv's
+  // publication-wide cookie, which can't tell Seattle from Chicago, so the wording stays neutral.
+  function compactSignup(slot, nl, how) {
     const box = slot.closest("#newsletter, .nl-band, .signup") || slot;
-    box.hidden = true;
-    box.style.display = "none";
-    document.querySelectorAll('a[href="#newsletter"], a[href$="/#newsletter"]').forEach(a => {
-      const li = a.closest("li");
-      (li && li.children.length === 1 ? li : a).hidden = true;
-      a.style.display = "none";
-    });
-    document.body.classList.add("nl-sub");
+    box.classList.add("nl-compact");
+    const alt = slot.nextElementSibling; if (alt && alt.classList.contains("nl-alt")) alt.remove();
+    const city = (document.querySelector("#r1") || {}).textContent || "";
+    const url = directSignup(nl);
+    const lead = how === "remembered"
+      ? `✓ This browser is already signed up${city ? " for " + esc(city) : ""}.`
+      : `✓ This browser has signed up for a 2 Week Soundcheck email before.`;
+    const ask = how === "remembered" ? "Not getting it?" : `Not getting ${city ? esc(city) + "’s" : "this city’s"}?`;
+    slot.innerHTML = `<p class="nl-done">${lead}</p>` + (url
+      ? `<a class="nl-direct" href="${esc(url)}" target="_blank" rel="noopener" data-nl-again>${ask} Sign up again →</a>`
+      : "");
     track("signup-already-subscribed", { city: B.city || "seattle", how });
   }
 
   function fillSignup(slot, nl) {
-    if (document.body.classList.contains("nl-sub")) { hideSignup(slot, "early"); return; }
-    if (nl.form_id && alreadySubscribed(nl)) { hideSignup(slot, "remembered"); return; }
+    if (nl.form_id && alreadySubscribed(nl)) { compactSignup(slot, nl, "remembered"); return; }
     // Kit (kit.com) editions: Kit's script draws the form where the script tag sits.
     if (nl.provider === "kit" && nl.kit_uid) {
       // Kit uses double opt-in: the form's "success" only means "check your email", not "subscribed".
@@ -179,7 +194,7 @@ window.SC = (function () {
       const key = "sc_kit_" + nl.kit_uid;
       let state = null;
       try { state = localStorage.getItem(key); } catch (e) {}
-      if (state === "c") { hideSignup(slot, "remembered"); return; }
+      if (state === "c") { compactSignup(slot, nl, "remembered"); return; }
       slot.innerHTML = "";
       const sc = document.createElement("script");
       sc.async = true;
@@ -229,12 +244,12 @@ window.SC = (function () {
       // beehiiv's loader deliberately draws no form for a visitor it knows is subscribed: it marks
       // the script data-bhv-suppressed and fires beehiiv:form-suppressed (found Nov 30, 2026 — this
       // was most of the "signup-form-blocked" events, which showed subscribers a "Sign up" link).
-      // Treat that as "already on the list" and hide the signup instead of falling back.
+      // That cookie is shared by Seattle and Chicago, and is set even if the reader never confirmed,
+      // so show the short "sign up again" line, never nothing (Jay, Dec 11, 2026).
       const suppressed = () => {
         if (done) return;
         done = true;
-        const alt = slot.nextElementSibling; if (alt && alt.classList.contains("nl-alt")) alt.remove();
-        hideSignup(slot, "beehiiv");
+        compactSignup(slot, nl, "beehiiv");
       };
       sc.addEventListener("beehiiv:form-suppressed", suppressed, { once: true });
       slot.addEventListener("beehiiv:form-suppressed", suppressed, { once: true });
@@ -265,10 +280,8 @@ window.SC = (function () {
     // Always-on, low-key way back in (Jay, Dec 6, 2026): a footer link to this city's signup form on
     // its own page, shown to everyone, subscribed or not. Entering an email there again makes Kit
     // resend a missed confirmation email, and it's how anyone stuck or unsure can sign up again.
-    const again = nl.provider === "kit" && nl.kit_uid ? "https://2-week-soundcheck.kit.com/" + encodeURIComponent(nl.kit_uid)
-      : nl.form_id ? "https://subscribe-forms.beehiiv.com/v3/forms/" + encodeURIComponent(nl.form_id) + "?referrer=" + encodeURIComponent(location.origin + location.pathname)
-      : nl.subscribe_url || "";
-    document.querySelectorAll("[data-nl-again]").forEach(a => {
+    const again = directSignup(nl);
+    document.querySelectorAll("footer [data-nl-again]").forEach(a => {
       if (!again) return;
       a.href = again;
       a.hidden = false;
@@ -357,6 +370,7 @@ window.SC = (function () {
       else if (t.matches(".where a.map")) track("map-click", { city });
       else if (t.id === "pl-transfer") track("copy-playlist", { city });
       else if (t.hasAttribute("data-nl-direct")) track("signup-direct-link", { city });
+      else if (t.hasAttribute("data-nl-again") && !t.closest("footer")) track("signup-again", { city, where: "band" });
       else if (t.hasAttribute("data-tip-jar")) track("tip-jar-click", { city });
       else if (t.classList.contains("nl-cta")) track("sunday-email-button", { city });
       else if (t.closest("#pl-tabs")) track("playlist-pick", { city, kind: "area" });
