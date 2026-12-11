@@ -20,7 +20,7 @@ CHICAGO_VENUES = {
     "Color Club": {"short": "Color Club", "hood": "Avondale", "site": "https://dice.fm/venue/color-club-chicago"},
     "Concord Music Hall": {"short": "Concord Music Hall", "hood": "Logan Square", "site": "https://concordmusichall.com/"},
     "Outset": {"short": "Outset", "hood": "Bucktown", "site": "https://www.outsetchicago.com/"},
-    "The Burlington": {"short": "The Burlington", "hood": "Logan Square", "site": "https://www.songkick.com/venues/1563893-burlington-bar"},
+    "The Burlington": {"short": "The Burlington", "hood": "Logan Square", "site": "https://www.theburlingtonbar.com/"},
     "Livewire Lounge": {"short": "Livewire Lounge", "hood": "Avondale", "site": "https://www.livewireloungechicago.com/"},
     # Lakeview, Lincoln Park & North Side
     "Metro": {"short": "Metro", "hood": "Wrigleyville", "site": "https://metrochicago.com/"},
@@ -234,7 +234,7 @@ NYC_VENUES = {
     # Lower East Side & East Village
     "Bowery Ballroom": {"short": "Bowery Ballroom", "hood": "Lower East Side", "site": "https://mercuryeastpresents.com/boweryballroom/"},
     "Mercury Lounge": {"short": "Mercury Lounge", "hood": "Lower East Side", "site": "https://mercuryeastpresents.com/mercurylounge/"},
-    "Bowery Palace": {"short": "Bowery Palace", "hood": "East Village", "site": "https://www.songkick.com/search?query=bowery+palace"},
+    "Bowery Palace": {"short": "Bowery Palace", "hood": "East Village", "site": "https://www.livenation.com/venue/KovZ917AV7E/bowery-palace-events"},
     "Arlene's Grocery": {"short": "Arlene's Grocery", "hood": "Lower East Side", "site": "https://www.arlenesgrocery.net/"},
     "Pianos": {"short": "Pianos", "hood": "Lower East Side", "site": "https://www.pianosnyc.com/"},
     "Nublu": {"short": "Nublu", "hood": "East Village", "site": "https://nublu.net/"},
