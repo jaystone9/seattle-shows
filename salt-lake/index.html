@@ -570,6 +570,21 @@
     { const f=$("#filters"), setFh=()=>document.documentElement.style.setProperty("--fh", f.offsetHeight+"px");
       setFh(); if(window.ResizeObserver) new ResizeObserver(setFh).observe(f); else addEventListener("resize",setFh); }
     $("#fbar-toggle").addEventListener("click",()=>{ const folded=$("#filters").classList.contains("folded"); foldBar(!folded); if(folded){ SC.track("filters-open"); $("#q").focus({preventScroll:true}); } });
+    // Phones (Jay, Dec 10, 2026): an open filter panel folds back to its one line once you scroll the shows,
+    // so the list gets the whole screen. Not while typing or while the venue/genre checklist is open.
+    { const phone=matchMedia("(max-width:640px)"); let y0=null;
+      addEventListener("scroll",()=>{
+        const f=$("#filters");
+        if(!phone.matches || f.classList.contains("folded")){ y0=null; return; }
+        const a=document.activeElement;
+        if((a && f.contains(a) && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName)) || !$("#venue-panel").hidden || !$("#genre-panel").hidden){ y0=scrollY; return; }
+        if(y0===null){ y0=scrollY; return; }
+        if(scrollY-y0>48){
+          const stuck=f.getBoundingClientRect().top<=1, h=f.offsetHeight;
+          foldBar(true); y0=null;
+          if(stuck) scrollBy(0,-(h-f.offsetHeight));   // keep the show you were looking at in place
+        }
+      },{passive:true}); }
     $("#fbar-clear").addEventListener("click",()=>{ $("#q").value="";gPicked.clear();setGPanel(false);setWhen("");picked.clear();setPanel(false);limit=60;render();genrePlayer(); SC.track("filters-clear"); });
     if(wantVenues){ foldBar(false); setPanel(true); document.getElementById("venue-btn").scrollIntoView(); SC.track("venues-open",{from:"city-page"}); }
     let qT; $("#q").addEventListener("input",()=>{limit=60;render(); clearTimeout(qT); qT=setTimeout(()=>{ if($("#q").value.trim()) SC.track("search"); },1500);});
