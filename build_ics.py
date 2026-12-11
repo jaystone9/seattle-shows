@@ -7,6 +7,7 @@ start HH:MM|null, url, status}. Times are America/Los_Angeles local.
 UIDs are stable (venue+date+title) so weekly rebuilds update in place.
 """
 import json, sys, glob, hashlib, datetime as dt
+from build_site import reader_url
 
 ADDR = {
     "The Sunset Tavern": "The Sunset Tavern, 5433 Ballard Ave NW, Seattle, WA 98107",
@@ -171,7 +172,7 @@ def main(src, out):
             desc.append(f"Show: {ev['start']}")
         if not ev.get("doors") and not ev.get("start"):
             desc.append("Time not listed - check the venue")
-        if ev.get("url"):
+        if reader_url(ev.get("url")):
             desc.append(f"Tickets/info: {ev['url']}")
         L += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{now}"]
         t = ev.get("start") or ev.get("doors")
@@ -186,7 +187,7 @@ def main(src, out):
                   f"DTEND;VALUE=DATE:{d + dt.timedelta(days=1):%Y%m%d}"]
         L += [f"SUMMARY:{esc(summary)}", f"LOCATION:{esc(address(ev))}",
               f"DESCRIPTION:{esc(chr(10).join(desc))}", "TRANSP:TRANSPARENT"]
-        if ev.get("url"):
+        if reader_url(ev.get("url")):
             L.append(f"URL:{ev['url']}")
         if status.lower() == "cancelled":
             L.append("STATUS:CANCELLED")

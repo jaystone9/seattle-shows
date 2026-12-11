@@ -5,6 +5,8 @@ content rules as the other cities: concerts by real artists only; no comedy, pod
 tribute or cover acts, theme/dance/DJ parties, karaoke, open mics, jams, weekly residencies, showcases,
 festivals-as-a-whole, benefits, holiday pops or family shows.
 
+> **Show links (Jay, Dec 11, 2026).** JamBase, Songkick, Bandsintown and ConcertFix are fine for *finding* shows, but never as the show's `url`: readers land on a page with no tickets. Put the ticket page (TicketWeb, Opendate, DICE, AXS, the venue's own event page, etc.) in `url`; if you can't find one, still use the aggregator url — `build_site.py` swaps it for the venue's own site, and the calendar feed leaves it out.
+
 ## Sources (first collection, Nov 30, 2026)
 - **JamBase venue pages** (`https://www.jambase.com/venue/<slug>`) are the main source and list about five
   months with openers, but rarely times. Watch for same-name venues in other cities: `brooklyn-bowl` is

@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:502419bf2f14ed8d800c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[SOLD OUT] Josie Edwards (with Hudson Ingram) @ Kilby Court
@@ -40,7 +40,7 @@ URL:https://www.24tix.com/event/3lqfy7fmjzhn5d73oh5s5btm4m
 END:VEVENT
 BEGIN:VEVENT
 UID:adb8ac794ca3a75c9902@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:The Kilans (with Margot Sinclair) @ Metro Music Hall
@@ -52,7 +52,7 @@ URL:https://www.24tix.com/event/7xud3vpoinbm5mnvahy5dhxuaq
 END:VEVENT
 BEGIN:VEVENT
 UID:128e904a244385dbb46a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261210T190000
 DTEND;TZID=America/Denver:20261210T220000
 SUMMARY:3BallMTY @ The Complex
@@ -64,7 +64,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1603067
 END:VEVENT
 BEGIN:VEVENT
 UID:4ea4453c21b3b800737f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Alison's Halo (with Cathedral Bells) @ Kilby Court
@@ -76,7 +76,7 @@ URL:https://www.24tix.com/event/n3r32lb3bnbnfgnehyhp5woxc4
 END:VEVENT
 BEGIN:VEVENT
 UID:ae8c85ebbfe4a2202a3a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261211T190000
 DTEND;TZID=America/Denver:20261211T220000
 SUMMARY:Ripe (with 19 Miles Per Hour) @ Soundwell
@@ -88,7 +88,7 @@ URL:https://www.eventliveus.com/event/10536/ripe
 END:VEVENT
 BEGIN:VEVENT
 UID:65e56d9ab2609122049f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261211T200000
 DTEND;TZID=America/Denver:20261211T230000
 SUMMARY:Barely Alive (with Smoakland\, Edison Cole) @ The Complex
@@ -100,7 +100,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1566046
 END:VEVENT
 BEGIN:VEVENT
 UID:291285478afa65eb893a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Sunday Cruise X Appleseed (with Dino Gala\, Friend) @ Kilby Court
@@ -112,7 +112,7 @@ URL:https://www.24tix.com/event/fyj77vrsorb5bchqcl7rbmhx2u
 END:VEVENT
 BEGIN:VEVENT
 UID:ed51d69b4da99b576ff8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Born Of Osiris X Miss May I (with Convictions\, Downswing) @ Metro 
@@ -125,7 +125,7 @@ URL:https://www.24tix.com/event/i77mjwcr7nbe7k2nxzr2qhas4i
 END:VEVENT
 BEGIN:VEVENT
 UID:1b3b1cbb9aeb168a380e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261212T200000
 DTEND;TZID=America/Denver:20261212T230000
 SUMMARY:SoDown (with Phyphr) @ The Complex
@@ -137,7 +137,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1551449
 END:VEVENT
 BEGIN:VEVENT
 UID:fe448efb1a8d1451e671@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261212T210000
 DTEND;TZID=America/Denver:20261213T000000
 SUMMARY:Midnight T @ Soundwell
@@ -149,7 +149,7 @@ URL:https://www.eventliveus.com/event/10600/midnightt
 END:VEVENT
 BEGIN:VEVENT
 UID:c304fae5433b9705d9ca@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261213T180000
 DTEND;TZID=America/Denver:20261213T210000
 SUMMARY:Beartooth (with Don Broco\, Magnolia Park\, Windwaker) @ The Union 
@@ -164,7 +164,7 @@ URL:https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-salt-lak
 END:VEVENT
 BEGIN:VEVENT
 UID:a6375f7ee4dcdd46fa98@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Mother Soki (with Girlfriend\, Wife) @ Kilby Court
@@ -176,7 +176,7 @@ URL:https://www.24tix.com/event/pyr4ua7nubdsnk3dhd7etcps3a
 END:VEVENT
 BEGIN:VEVENT
 UID:f7588cd9d47447669501@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261214T173000
 DTEND;TZID=America/Denver:20261214T203000
 SUMMARY:Honey Revenge X Dead Poet Society (with Hunny\, Broadside) @ The Co
@@ -189,7 +189,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1536061
 END:VEVENT
 BEGIN:VEVENT
 UID:b35bc5ca9b03e740c234@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Anna Beck @ Kilby Court
@@ -201,7 +201,7 @@ URL:https://www.24tix.com/event/uasdzklsqbdkvgxebapzyvivei
 END:VEVENT
 BEGIN:VEVENT
 UID:70e4dd490b46b009a652@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Milk & Bone (with Girl From The Interstate) @ Kilby Court
@@ -213,7 +213,7 @@ URL:https://www.24tix.com/event/5xkachbkt5ca7o3ks5xzetkusq
 END:VEVENT
 BEGIN:VEVENT
 UID:b8a7d2a51abe673c318a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Save Ferris @ Metro Music Hall
@@ -225,7 +225,7 @@ URL:https://www.24tix.com/event/wp3bmc7j2nd4jbaw4wze6yzgjy
 END:VEVENT
 BEGIN:VEVENT
 UID:2375771aeafbafdc6440@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Cal Cook (with Micah Willis\, Roo Nostalgia\, Dawn) @ Urban Lounge
@@ -237,7 +237,7 @@ URL:https://www.24tix.com/event/lguedvv3vvegxol6p4mpuhyou4
 END:VEVENT
 BEGIN:VEVENT
 UID:0f12fd7c8113f0b86c3c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261216T190000
 DTEND;TZID=America/Denver:20261216T220000
 SUMMARY:Buffalo Traffic Jam (with Sons of Habit\, Lydia Maes) @ The Complex
@@ -249,7 +249,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1438472
 END:VEVENT
 BEGIN:VEVENT
 UID:90321f19c17772628dd4@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Balduvian Bears (with Brutalust\, The Midnite Judges\, Men In The K
@@ -262,7 +262,7 @@ URL:https://www.24tix.com/event/qifznz7p6nf4pcewghrfbln2k4
 END:VEVENT
 BEGIN:VEVENT
 UID:849926353a69f3a82198@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261217T190000
 DTEND;TZID=America/Denver:20261217T220000
 SUMMARY:The Last Wild Buffalo @ The State Room
@@ -275,7 +275,7 @@ URL:https://thestateroompresents.com/state-room-presents/the-last-wild-buff
 END:VEVENT
 BEGIN:VEVENT
 UID:ca22d4e62c47361042bc@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Girlfriends (with rosecoloredworld) @ Kilby Court
@@ -287,7 +287,7 @@ URL:https://www.24tix.com/event/afllocharfcjvjps2lv4hsm3ey
 END:VEVENT
 BEGIN:VEVENT
 UID:0b59f2759e37c4bb5a28@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:The Rodeo Boys (with The Rubes) @ Urban Lounge
@@ -299,7 +299,7 @@ URL:https://www.24tix.com/event/xpxff4bhpnevjkgsbwdeqccahy
 END:VEVENT
 BEGIN:VEVENT
 UID:b7504c2991b58e923f79@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261218T190000
 DTEND;TZID=America/Denver:20261218T220000
 SUMMARY:JD McPherson @ The Commonwealth Room
@@ -311,7 +311,7 @@ URL:https://thestateroompresents.com/state-room-presents/jd-mcpherson-3
 END:VEVENT
 BEGIN:VEVENT
 UID:350c029beea0786a6ae0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261218T190000
 DTEND;TZID=America/Denver:20261218T220000
 SUMMARY:Patterson Hood @ The State Room
@@ -323,7 +323,7 @@ URL:https://thestateroompresents.com/state-room-presents/patterson-hood-3
 END:VEVENT
 BEGIN:VEVENT
 UID:d8034a90aff84349b53b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261218T210000
 DTEND;TZID=America/Denver:20261219T000000
 SUMMARY:Neumonic (with Boomsayer b2b Ryouup?) @ Soundwell
@@ -335,7 +335,7 @@ URL:https://www.eventliveus.com/event/10632/neumonic
 END:VEVENT
 BEGIN:VEVENT
 UID:38112433d483f8e0309a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cutie (with Allo Monroe) @ Kilby Court
@@ -347,7 +347,7 @@ URL:https://www.24tix.com/event/m5dpl7whrffs7p6lzv34pmbfmq
 END:VEVENT
 BEGIN:VEVENT
 UID:06fa4421911605ad9791@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261219T190000
 DTEND;TZID=America/Denver:20261219T220000
 SUMMARY:The Grouch (with Brother Ali\, Lyrics Born) @ The Complex
@@ -359,7 +359,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1597351
 END:VEVENT
 BEGIN:VEVENT
 UID:56ee35183b6baabf384d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Misdemeanor @ Kilby Court
@@ -371,7 +371,7 @@ URL:https://www.24tix.com/event/gfwlwqyr5be27ckkkh5y2tbbdu
 END:VEVENT
 BEGIN:VEVENT
 UID:0f5806406f354ff2f4c1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Graveyard Violet (with PinkTooth\, Psyche's Cypher) @ Kilby Court
@@ -383,7 +383,7 @@ URL:https://www.24tix.com/event/57t6rg2u35csfpahi4zgup73eq
 END:VEVENT
 BEGIN:VEVENT
 UID:2b8df4fd6b8bf7c2c0ef@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Ganymede (with Gene Freak\, Pine District\, What Goes) @ Kilby Cour
@@ -396,7 +396,7 @@ URL:https://www.24tix.com/event/4vpevsrhwrhxnlgmsiradwvmga
 END:VEVENT
 BEGIN:VEVENT
 UID:1a87992c89699c1e618e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Head Portals (with Nadezhda\, TRNSMTR) @ Urban Lounge
@@ -408,7 +408,7 @@ URL:https://www.24tix.com/event/zxcon5y45bfcdpy3a7psf3w2nm
 END:VEVENT
 BEGIN:VEVENT
 UID:fe6c085f9d260990fc0d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:The Narcs (with Hejira\, Tame Dog) @ Kilby Court
@@ -420,7 +420,7 @@ URL:https://www.24tix.com/event/l3ayddhuiff2jee6h3u4xzzgvm
 END:VEVENT
 BEGIN:VEVENT
 UID:3457e3d728a68d2f0995@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261226T140000
 DTEND;TZID=America/Denver:20261226T170000
 SUMMARY:Mannheim Steamroller Christmas @ Eccles Theater
@@ -433,21 +433,17 @@ URL:https://thestateroompresents.com/state-room-presents/mannheim-steamroll
 END:VEVENT
 BEGIN:VEVENT
 UID:9888ac99f49c11d7b443@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Mannheim Steamroller Christmas @ Eccles Theater
 LOCATION:Eccles Theater\, 131 S Main St\, Salt Lake City\, UT 84111
-DESCRIPTION:Venue: Eccles Theater\nTime not listed - check the venue\nTicke
- ts/info: https://www.songkick.com/concerts/43335052-mannheim-steamroller-a
- t-eccles-theater
+DESCRIPTION:Venue: Eccles Theater\nTime not listed - check the venue
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43335052-mannheim-steamroller-at-eccl
- es-theater
 END:VEVENT
 BEGIN:VEVENT
 UID:2e6f1b3d220f0004c02e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Mabel Elmore (with Bella Woods\, PANTS) @ Kilby Court
@@ -459,7 +455,7 @@ URL:https://www.24tix.com/event/zinyck4m2rd5lpvuod4qfmeipa
 END:VEVENT
 BEGIN:VEVENT
 UID:32ab8417f212ce2b900d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Snav! (with PLUMERIA\, BAGHEAD\, DO NOT RESUSCITATE) @ Kilby Court
@@ -471,7 +467,7 @@ URL:https://www.24tix.com/event/3ezdhohyxbhixbytjbupscakbi
 END:VEVENT
 BEGIN:VEVENT
 UID:ac64d5b369701ccf3600@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Mall Security (with Waterlogged\, Calling Card) @ Kilby Court
@@ -483,7 +479,7 @@ URL:https://www.24tix.com/event/r5ncoxqpizc5rhubklvsr3exvy
 END:VEVENT
 BEGIN:VEVENT
 UID:b081954f74478588d5fb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261230T200000
 DTEND;TZID=America/Denver:20261230T230000
 SUMMARY:ISOxo @ The Complex
@@ -495,7 +491,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1629384
 END:VEVENT
 BEGIN:VEVENT
 UID:3855976820e1dd719399@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Hurtado (with Seeking The Sun\, Stage Fright) @ Kilby Court
@@ -507,7 +503,7 @@ URL:https://www.24tix.com/event/a27t3raijzfx5bdsrqwt4detce
 END:VEVENT
 BEGIN:VEVENT
 UID:4006f1f955a3fe76c323@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261231T190000
 DTEND;TZID=America/Denver:20261231T220000
 SUMMARY:Josh Baker @ The Complex
@@ -519,7 +515,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1631731
 END:VEVENT
 BEGIN:VEVENT
 UID:71a0947d199c3ffa74dd@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261231T200000
 DTEND;TZID=America/Denver:20261231T230000
 SUMMARY:Karl Denson's AfroSonic New Year's Eve @ The Commonwealth Room
@@ -533,7 +529,7 @@ URL:https://thestateroompresents.com/state-room-presents/karl-densons-afros
 END:VEVENT
 BEGIN:VEVENT
 UID:41b2a24e166cdff91bf9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261231T210000
 DTEND;TZID=America/Denver:20270101T000000
 SUMMARY:Moontricks NYE (with Redfoot) @ Soundwell
@@ -545,19 +541,17 @@ URL:https://www.eventliveus.com/event/10637/moontricks
 END:VEVENT
 BEGIN:VEVENT
 UID:21f5fe8da67e67c0a339@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20261231T220000
 DTEND;TZID=America/Denver:20270101T010000
 SUMMARY:Post Malone (with Alesso) @ Delta Center
 LOCATION:Delta Center\, 301 S Temple\, Salt Lake City\, UT 84101
-DESCRIPTION:Venue: Delta Center\nDoors: 22:00\nTickets/info: https://www.so
- ngkick.com/concerts/43490766-post-malone-at-delta-center
+DESCRIPTION:Venue: Delta Center\nDoors: 22:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43490766-post-malone-at-delta-center
 END:VEVENT
 BEGIN:VEVENT
 UID:f36b9c5b462d699a08f9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:HATCHBACK @ Kilby Court
@@ -569,7 +563,7 @@ URL:https://www.24tix.com/event/egfp53o2qnfvnidntaoahwmr44
 END:VEVENT
 BEGIN:VEVENT
 UID:15183d19020fad639daa@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270101T200000
 DTEND;TZID=America/Denver:20270101T230000
 SUMMARY:Klangkuenstler @ The Complex
@@ -581,7 +575,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1631742
 END:VEVENT
 BEGIN:VEVENT
 UID:b0ac7a2d74c6ff0946db@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Sweet Tangerine (with Jade Rae\, Saemore) @ Kilby Court
@@ -593,7 +587,7 @@ URL:https://www.24tix.com/event/iduq7yfwurhotpazb7n6xtdhiy
 END:VEVENT
 BEGIN:VEVENT
 UID:7a18bd1aa0b1706d435e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Eagle Twin (with Oxcross\, LAST) @ Urban Lounge
@@ -605,7 +599,7 @@ URL:https://www.24tix.com/event/7ubnzki7nbgelot3cnjoj6wwqy
 END:VEVENT
 BEGIN:VEVENT
 UID:b3dac77f4730cdc2fafd@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270102T200000
 DTEND;TZID=America/Denver:20270102T230000
 SUMMARY:KETTAMA @ The Complex
@@ -617,7 +611,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1632095
 END:VEVENT
 BEGIN:VEVENT
 UID:7a8b03825bfd767eccaf@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:JD No AP @ Kilby Court
@@ -629,7 +623,7 @@ URL:https://www.24tix.com/event/mdsj34hnevfy7g32awvobwnmay
 END:VEVENT
 BEGIN:VEVENT
 UID:259c61daab0f24969f46@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:MoonTour (with Far From It) @ Kilby Court
@@ -641,7 +635,7 @@ URL:https://www.24tix.com/event/dasye2ce7zd43kcjcasqk3dt5i
 END:VEVENT
 BEGIN:VEVENT
 UID:d1bc0c102fc820eaba57@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Church Of Julia (with Mad Chick Magnets\, We Met Fate) @ Kilby Cour
@@ -654,7 +648,7 @@ URL:https://www.24tix.com/event/7qhbhb763jc7fkdzdqmcno46ci
 END:VEVENT
 BEGIN:VEVENT
 UID:6c98599bf88c2ab81240@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:The Hit (with fossil\, bandinmyroom) @ Urban Lounge
@@ -666,7 +660,7 @@ URL:https://www.24tix.com/event/b5uquighvnc4te5y44i2o3frya
 END:VEVENT
 BEGIN:VEVENT
 UID:7397081517a6adfb31b8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270109T200000
 DTEND;TZID=America/Denver:20270109T230000
 SUMMARY:Melissa Chilinski (with Lake Mary) @ The State Room
@@ -679,7 +673,7 @@ URL:https://thestateroompresents.com/state-room-presents/melissa-chilinski-
 END:VEVENT
 BEGIN:VEVENT
 UID:6d81de0475208662f46e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Robo Pumpkin (with Melancholy Club\, Women In Peril\, Camp Ghost) @
@@ -692,7 +686,7 @@ URL:https://www.24tix.com/event/of4vtwpcrfduhchopcvopmmdiu
 END:VEVENT
 BEGIN:VEVENT
 UID:86e4256ad6802893ba61@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270110T190000
 DTEND;TZID=America/Denver:20270110T220000
 SUMMARY:Patty Griffin @ The State Room
@@ -704,7 +698,7 @@ URL:https://thestateroompresents.com/state-room-presents/patty-griffin
 END:VEVENT
 BEGIN:VEVENT
 UID:260ff5cc978013bdf095@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Kamden Freeman (with Nicole Canaan\, Kal Mara) @ Kilby Court
@@ -716,7 +710,7 @@ URL:https://www.24tix.com/event/yylxrjeufjcmxdzzq5smjdzhp4
 END:VEVENT
 BEGIN:VEVENT
 UID:9c411e135029bc56c24b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270111T200000
 DTEND;TZID=America/Denver:20270111T230000
 SUMMARY:Patty Griffin @ The State Room
@@ -728,7 +722,7 @@ URL:https://thestateroompresents.com/state-room-presents/patty-griffin-2
 END:VEVENT
 BEGIN:VEVENT
 UID:347d28fa20da615a7b6d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Drunk In June (with Herring\, Fairly Often) @ Kilby Court
@@ -740,7 +734,7 @@ URL:https://www.24tix.com/event/jpgqe5byrnaxbot63row34qnmy
 END:VEVENT
 BEGIN:VEVENT
 UID:fc61ef7e7bc7df872f55@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Watterson (with Shag\, Yarrow) @ Kilby Court
@@ -752,7 +746,7 @@ URL:https://www.24tix.com/event/i5myqk6defggtgngntewsqgep4
 END:VEVENT
 BEGIN:VEVENT
 UID:b3a04a8232da69dbb32e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:CAYSN (with Always Her\, miicah) @ Kilby Court
@@ -764,7 +758,7 @@ URL:https://www.24tix.com/event/ffbeqr6cejdebcpk35hm4x5cgy
 END:VEVENT
 BEGIN:VEVENT
 UID:b12a25535b63aeb17982@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Wolves in the Throne Room (with Stygian Bough\, Spirit Possession) 
@@ -777,7 +771,7 @@ URL:https://www.24tix.com/event/ftmsdwwbcfbz3gregpjsc2wrku
 END:VEVENT
 BEGIN:VEVENT
 UID:12ded5cddec9b338322d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Burial Site @ Urban Lounge
@@ -789,7 +783,7 @@ URL:https://www.24tix.com/event/w6t6vd325re65jcdejsekt6vw4
 END:VEVENT
 BEGIN:VEVENT
 UID:efe438bad6338e2bddf2@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Skiimo (with Nadezdha\, Tampa Chess Club\, Glue Coast) @ Kilby Cour
@@ -802,7 +796,7 @@ URL:https://www.24tix.com/event/ysadulimwvfwhkd5llathneeg4
 END:VEVENT
 BEGIN:VEVENT
 UID:b953188523e82b34e95e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270115T210000
 DTEND;TZID=America/Denver:20270116T000000
 SUMMARY:Ian Asher @ The Complex
@@ -814,7 +808,7 @@ URL:https://www.axs.com/events/1705093/ian-asher-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:98b1519d76d6452d0989@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Hurry Up & Wait (with Mom Dad and Me\, Lila Daines) @ Kilby Court
@@ -826,7 +820,7 @@ URL:https://www.24tix.com/event/25oroarn55chpkggatq5oi5pka
 END:VEVENT
 BEGIN:VEVENT
 UID:b88c9f40c643d4ca8a58@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:[SOLD OUT] Seb Lowe @ Kilby Court
@@ -838,7 +832,7 @@ URL:https://www.24tix.com/event/thcur2mcpbcsfcx3psjq2zrzoe
 END:VEVENT
 BEGIN:VEVENT
 UID:beb496ae34d51e458dab@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Vs Self (with Stella) @ Kilby Court
@@ -850,7 +844,7 @@ URL:https://www.24tix.com/event/x6smqyfw3nb6jmfsn43vhe5cjm
 END:VEVENT
 BEGIN:VEVENT
 UID:8e077b785a37c34749e4@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Thee Rat Catchers (with The Midnite Judges\, The Jugs) @ Kilby Cour
@@ -863,7 +857,7 @@ URL:https://www.24tix.com/event/mnjjt6qphjg23lp3qpumolmjoq
 END:VEVENT
 BEGIN:VEVENT
 UID:c5c90d3e2a3da12a9e27@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270120T190000
 DTEND;TZID=America/Denver:20270120T220000
 SUMMARY:The Floozies (with Future Joy\, Bray Radbury) @ Soundwell
@@ -875,7 +869,7 @@ URL:https://www.eventliveus.com/event/10619/thefloozies
 END:VEVENT
 BEGIN:VEVENT
 UID:5245b72168190364d438@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Kudzu @ Kilby Court
@@ -887,7 +881,7 @@ URL:https://www.24tix.com/event/chjynaxagzd3fczxktnxwourru
 END:VEVENT
 BEGIN:VEVENT
 UID:ca3aadef80d3b7f3e081@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Silver Cup (with Dogpaw\, Bentlelou\, Ellis Ivory) @ Metro Music Ha
@@ -900,7 +894,7 @@ URL:https://www.24tix.com/event/x22qklbycbbvnawmwars3yhfyq
 END:VEVENT
 BEGIN:VEVENT
 UID:c49d40ec75e4df623af7@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Front Row Locomotive (with The Pranksters\, Michael J. Williams) @ 
@@ -913,7 +907,7 @@ URL:https://www.24tix.com/event/u5t2ddpdpffgxe3yb4dbe23ppu
 END:VEVENT
 BEGIN:VEVENT
 UID:9a34af47f7e74cc96d98@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Backyard Fever (with Fighter) @ Kilby Court
@@ -925,7 +919,7 @@ URL:https://www.24tix.com/event/xxn5grgurrap5d6wl4inbvu2sm
 END:VEVENT
 BEGIN:VEVENT
 UID:943ec7182f3227fde88c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270122T180000
 DTEND;TZID=America/Denver:20270122T210000
 SUMMARY:Greensky Bluegrass (with Magoo) @ The Complex
@@ -937,7 +931,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1678564
 END:VEVENT
 BEGIN:VEVENT
 UID:3f598f8da9398e74c6da@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270122T190000
 DTEND;TZID=America/Denver:20270122T220000
 SUMMARY:Whitey Morgan & the 78's @ The Commonwealth Room
@@ -950,7 +944,7 @@ URL:https://thestateroompresents.com/state-room-presents/whitey-morgan-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:b3cd7bc0e31d32c74e26@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270122T190000
 DTEND;TZID=America/Denver:20270122T220000
 SUMMARY:Steve Poltz @ The State Room
@@ -962,7 +956,7 @@ URL:https://thestateroompresents.com/state-room-presents/steve-poltz-3
 END:VEVENT
 BEGIN:VEVENT
 UID:d1e10ba568b3f33998aa@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Twin Fin @ Kilby Court
@@ -974,7 +968,7 @@ URL:https://www.24tix.com/event/5an5yvrgbrbuvabzm3ui3twtxm
 END:VEVENT
 BEGIN:VEVENT
 UID:fe7628c63ab3f701cd42@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270123T190000
 DTEND;TZID=America/Denver:20270123T220000
 SUMMARY:Baby Jane @ The Complex
@@ -986,7 +980,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1694847
 END:VEVENT
 BEGIN:VEVENT
 UID:f13669b7156a2d4bf92a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270123T200000
 DTEND;TZID=America/Denver:20270123T230000
 SUMMARY:The Motet @ The Commonwealth Room
@@ -998,7 +992,7 @@ URL:https://thestateroompresents.com/state-room-presents/the-motet-5
 END:VEVENT
 BEGIN:VEVENT
 UID:c82abe5988c891246263@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270123T210000
 DTEND;TZID=America/Denver:20270124T000000
 SUMMARY:CYCLOPS (with Paper Skies) @ Soundwell
@@ -1010,7 +1004,7 @@ URL:https://www.eventliveus.com/event/10582/cyclops
 END:VEVENT
 BEGIN:VEVENT
 UID:3ab0f59377084da1d311@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Madds Buckley @ Kilby Court
@@ -1022,7 +1016,7 @@ URL:https://www.24tix.com/event/m4zsffuyx5b5pjhmd2br3o5kki
 END:VEVENT
 BEGIN:VEVENT
 UID:698afef421d860f0ef45@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Zach Seabaugh @ Kilby Court
@@ -1034,7 +1028,7 @@ URL:https://www.24tix.com/event/sv5hrttadnczzg754r67mc7kiy
 END:VEVENT
 BEGIN:VEVENT
 UID:a6ea636f10e6bdf38dbb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270126T180000
 DTEND;TZID=America/Denver:20270126T210000
 SUMMARY:Lotus @ The Commonwealth Room
@@ -1046,7 +1040,7 @@ URL:https://thestateroompresents.com/state-room-presents/lotus
 END:VEVENT
 BEGIN:VEVENT
 UID:0e91c13bd6d35abccec4@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Foxland: New Songs For A New Year @ Kilby Court
@@ -1058,7 +1052,7 @@ URL:https://www.24tix.com/event/537q7ojh6bbnliskkhusffb2p4
 END:VEVENT
 BEGIN:VEVENT
 UID:c018ce1174b179a9bc15@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Leetham @ Urban Lounge
@@ -1070,7 +1064,7 @@ URL:https://www.24tix.com/event/7lcvpqlcpnd65bsuumvttxxtgq
 END:VEVENT
 BEGIN:VEVENT
 UID:c3ca5a16aa64100947cb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Maz (with Marshall Van Leuven\, Greesy Grace) @ Kilby Court
@@ -1082,7 +1076,7 @@ URL:https://www.24tix.com/event/zhabd7v2crbo5hui6xavx7m2om
 END:VEVENT
 BEGIN:VEVENT
 UID:5aebbf386cc95c59c6ac@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:SnailSex (with Lab Animals\, Transmitter\, Chalk) @ Urban Lounge
@@ -1094,7 +1088,7 @@ URL:https://www.24tix.com/event/sze453kn3fgf5ab2us5kwiduuq
 END:VEVENT
 BEGIN:VEVENT
 UID:8b6b93abab4b49ba59c1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270128T190000
 DTEND;TZID=America/Denver:20270128T220000
 SUMMARY:Dogs in a Pile @ The Commonwealth Room
@@ -1107,7 +1101,7 @@ URL:https://thestateroompresents.com/state-room-presents/dogs-in-a-pile-nig
 END:VEVENT
 BEGIN:VEVENT
 UID:33329faa6fac178f9386@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270129T190000
 DTEND;TZID=America/Denver:20270129T220000
 SUMMARY:Dogs in a Pile @ The Commonwealth Room
@@ -1120,7 +1114,7 @@ URL:https://thestateroompresents.com/state-room-presents/dogs-in-a-pile-nig
 END:VEVENT
 BEGIN:VEVENT
 UID:9d8ca408270d568c082a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270129T190000
 DTEND;TZID=America/Denver:20270129T220000
 SUMMARY:TesseracT @ The Depot
@@ -1133,7 +1127,7 @@ URL:https://www.ticketmaster.com/tesseract-salt-lake-city-utah-01-29-2027/e
 END:VEVENT
 BEGIN:VEVENT
 UID:c81240b2ed8e6ac3b7e0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270129T210000
 DTEND;TZID=America/Denver:20270130T000000
 SUMMARY:Boogie T (with Lumasi\, SHOSH) @ The Complex
@@ -1145,7 +1139,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1695086
 END:VEVENT
 BEGIN:VEVENT
 UID:806bbd54d777d095ed85@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Woodrow Cole (with Fur Foxen\, Caleb Darger) @ Urban Lounge
@@ -1157,7 +1151,7 @@ URL:https://www.24tix.com/event/lzje7gt4mfe4pc4duwzupyyteu
 END:VEVENT
 BEGIN:VEVENT
 UID:f60cba0c91b3327c8744@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270130T180000
 DTEND;TZID=America/Denver:20270130T210000
 SUMMARY:Atmosphere (with Souls of Mischief\, Mac Lethal\, Blueprint) @ The 
@@ -1172,7 +1166,7 @@ URL:https://www.ticketmaster.com/rise-up-select-presents-atmosphere-the-sal
 END:VEVENT
 BEGIN:VEVENT
 UID:9fd4cf7cedc75142c0fa@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270130T190000
 DTEND;TZID=America/Denver:20270130T220000
 SUMMARY:Paul Wall @ The Complex
@@ -1184,7 +1178,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1425506
 END:VEVENT
 BEGIN:VEVENT
 UID:3cd91e7c2dcce0d78ea8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270130T210000
 DTEND;TZID=America/Denver:20270131T000000
 SUMMARY:Grabbitz @ Soundwell
@@ -1196,7 +1190,7 @@ URL:https://www.eventliveus.com/event/10556/grabbitz
 END:VEVENT
 BEGIN:VEVENT
 UID:261a9131019c0db8ea1c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Subterranean @ Kilby Court
@@ -1208,7 +1202,7 @@ URL:https://www.24tix.com/event/uz5ls7pfd5ghtfevwzupidkh64
 END:VEVENT
 BEGIN:VEVENT
 UID:681b1f9d1b8100ebc863@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270201T190000
 DTEND;TZID=America/Denver:20270201T220000
 SUMMARY:Bad Suns @ The Complex
@@ -1220,7 +1214,7 @@ URL:https://www.axs.com/events/1600218/bad-suns-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:e7da53156dc550804e6f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Surf Hat @ Metro Music Hall
@@ -1232,7 +1226,7 @@ URL:https://www.24tix.com/event/vfxlzzwebfbsbjlmbh3i3a34ne
 END:VEVENT
 BEGIN:VEVENT
 UID:f5d0736e6c00d45d74ea@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270203T190000
 DTEND;TZID=America/Denver:20270203T220000
 SUMMARY:Satsang @ Soundwell
@@ -1244,7 +1238,7 @@ URL:https://www.eventliveus.com/event/10541/satsang
 END:VEVENT
 BEGIN:VEVENT
 UID:8490553af6c28196b99d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:KITT @ Kilby Court
@@ -1256,7 +1250,7 @@ URL:https://www.24tix.com/event/7oq32csglncx3mcpv557bgikyy
 END:VEVENT
 BEGIN:VEVENT
 UID:71fb185c7165a0607101@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270204T190000
 DTEND;TZID=America/Denver:20270204T220000
 SUMMARY:Big Richard @ The State Room
@@ -1268,7 +1262,7 @@ URL:https://thestateroompresents.com/state-room-presents/big-richard-5
 END:VEVENT
 BEGIN:VEVENT
 UID:1bede88295e75b6d07e0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Brainstory @ Kilby Court
@@ -1280,19 +1274,17 @@ URL:https://www.24tix.com/event/6qwoqto6sjdkjhqfo6hvixr7v4
 END:VEVENT
 BEGIN:VEVENT
 UID:b495d3a4f9a55d891675@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ty Herndon @ The State Room
 LOCATION:The State Room\, 638 S State St\, Salt Lake City\, UT 84111
-DESCRIPTION:Venue: The State Room\nTime not listed - check the venue\nTicke
- ts/info: https://www.jambase.com/show/ty-herndon-the-state-room-20270205
+DESCRIPTION:Venue: The State Room\nTime not listed - check the venue
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/ty-herndon-the-state-room-20270205
 END:VEVENT
 BEGIN:VEVENT
 UID:997720ec56f26d6f8f60@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270205T190000
 DTEND;TZID=America/Denver:20270205T220000
 SUMMARY:2hollis (with Lucy Bedroque\, Conceal) @ The Complex
@@ -1304,7 +1296,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1669428
 END:VEVENT
 BEGIN:VEVENT
 UID:0e007582436fdbb6f343@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Rare Americans (with Naethan Apollo) @ Metro Music Hall
@@ -1316,7 +1308,7 @@ URL:https://www.24tix.com/event/bctp74ovgrd77dd575mb7v2bbe
 END:VEVENT
 BEGIN:VEVENT
 UID:fff0e476d0c42d5893cb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Jess Williamson @ Urban Lounge
@@ -1328,7 +1320,7 @@ URL:https://www.24tix.com/event/apftvfvocfd3xhua55iqvahyae
 END:VEVENT
 BEGIN:VEVENT
 UID:73087f1fa518375fecc8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270206T200000
 DTEND;TZID=America/Denver:20270206T230000
 SUMMARY:Greylan James @ The State Room
@@ -1340,20 +1332,17 @@ URL:https://thestateroompresents.com/state-room-presents/greylan-james
 END:VEVENT
 BEGIN:VEVENT
 UID:14df212e3f5fd79247c8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Charlie Starr @ The State Room
 LOCATION:The State Room\, 638 S State St\, Salt Lake City\, UT 84111
-DESCRIPTION:Venue: The State Room\nTime not listed - check the venue\nTicke
- ts/info: https://www.songkick.com/concerts/43530269-charlie-starr-at-state
- -room
+DESCRIPTION:Venue: The State Room\nTime not listed - check the venue
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43530269-charlie-starr-at-state-room
 END:VEVENT
 BEGIN:VEVENT
 UID:f659a90f955213188c81@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270207T183000
 DTEND;TZID=America/Denver:20270207T213000
 SUMMARY:Ballyhoo! (with Chad Tepper\, Keep Flying) @ Soundwell
@@ -1365,7 +1354,7 @@ URL:https://www.eventliveus.com/event/10566/ballyhoo
 END:VEVENT
 BEGIN:VEVENT
 UID:d5c924a84691537a577b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270207T200000
 DTEND;TZID=America/Denver:20270207T230000
 SUMMARY:Vincen García @ The State Room
@@ -1377,7 +1366,7 @@ URL:https://thestateroompresents.com/state-room-presents/vincen-garcia
 END:VEVENT
 BEGIN:VEVENT
 UID:1277ca40d3175d7aded5@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Winona Fighter @ Kilby Court
@@ -1389,7 +1378,7 @@ URL:https://www.24tix.com/event/a4fuixydhffjdcsyxlrnrtdr3i
 END:VEVENT
 BEGIN:VEVENT
 UID:ec778349f02ed317e6bc@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270209T190000
 DTEND;TZID=America/Denver:20270209T220000
 SUMMARY:The Sways @ The State Room
@@ -1401,7 +1390,7 @@ URL:https://thestateroompresents.com/state-room-presents/the-sways
 END:VEVENT
 BEGIN:VEVENT
 UID:e2c4147c358d3a1c1bc5@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Riley! (with Super Sometimes\, Shoreline) @ Kilby Court
@@ -1413,7 +1402,7 @@ URL:https://www.24tix.com/event/a2xpcsc74zbpnaowr4i7p2776a
 END:VEVENT
 BEGIN:VEVENT
 UID:2a770fa96b12d5138ce2@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Mouse Powell (with Amp Melo) @ Urban Lounge
@@ -1425,7 +1414,7 @@ URL:https://www.24tix.com/event/wh2wewuqwjbcnltt3mt2grdkei
 END:VEVENT
 BEGIN:VEVENT
 UID:d1059a38faccc1afa09d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:CIARÁN @ Metro Music Hall
@@ -1437,20 +1426,17 @@ URL:https://www.24tix.com/event/4dgttf5sdrdohdbzh2p76cxvbe
 END:VEVENT
 BEGIN:VEVENT
 UID:cf083ca81f3af56a4a3d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270212T200000
 DTEND;TZID=America/Denver:20270212T230000
 SUMMARY:Stella Lefty @ The Union Event Center
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00\nTickets/info: http
- s://www.songkick.com/concerts/43381432-stella-lefty-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43381432-stella-lefty-at-union-event-
- center
 END:VEVENT
 BEGIN:VEVENT
 UID:8658d57515fb4ab55328@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:No Horizon (with Cold Weather Venture\, Loss of Recovery\, Typenull
@@ -1463,7 +1449,7 @@ URL:https://www.24tix.com/event/7qhow6iu2vabflvp4epucx4rmu
 END:VEVENT
 BEGIN:VEVENT
 UID:7eb506c2dc27d598af04@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270213T190000
 DTEND;TZID=America/Denver:20270213T220000
 SUMMARY:La Roux @ The Depot
@@ -1477,7 +1463,7 @@ URL:https://www.ticketmaster.com/la-roux-the-old-flames-tour-salt-lake-city
 END:VEVENT
 BEGIN:VEVENT
 UID:a07f212434696e2633cb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270213T210000
 DTEND;TZID=America/Denver:20270214T000000
 SUMMARY:Softest Hard B2B Capozzi @ Soundwell
@@ -1489,7 +1475,7 @@ URL:https://www.eventliveus.com/event/10598/softesthardb2bcapozzi
 END:VEVENT
 BEGIN:VEVENT
 UID:6bee9a35ab27ce3e751b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Where's West? @ Kilby Court
@@ -1501,20 +1487,17 @@ URL:https://www.24tix.com/event/sbkc2brntncalgsdp57d5hgk2y
 END:VEVENT
 BEGIN:VEVENT
 UID:c27f85855eb98e9341c9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Robert Earl Keen @ The State Room
 LOCATION:The State Room\, 638 S State St\, Salt Lake City\, UT 84111
-DESCRIPTION:Venue: The State Room\nTime not listed - check the venue\nTicke
- ts/info: https://www.jambase.com/show/robert-earl-keen-the-state-room-2027
- 0215
+DESCRIPTION:Venue: The State Room\nTime not listed - check the venue
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/robert-earl-keen-the-state-room-20270215
 END:VEVENT
 BEGIN:VEVENT
 UID:9f2bf865793f297dcf4f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Bella Poarch @ Kilby Court
@@ -1526,20 +1509,17 @@ URL:https://www.24tix.com/event/rf43ojfvdjepbn6synku6uqopq
 END:VEVENT
 BEGIN:VEVENT
 UID:7936d277b8a636c0364f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Robert Earl Keen @ The State Room
 LOCATION:The State Room\, 638 S State St\, Salt Lake City\, UT 84111
-DESCRIPTION:Venue: The State Room\nTime not listed - check the venue\nTicke
- ts/info: https://www.jambase.com/show/robert-earl-keen-the-state-room-2027
- 0216
+DESCRIPTION:Venue: The State Room\nTime not listed - check the venue
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/robert-earl-keen-the-state-room-20270216
 END:VEVENT
 BEGIN:VEVENT
 UID:95e135c999f75e00e70c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270217T190000
 DTEND;TZID=America/Denver:20270217T220000
 SUMMARY:Public Image Ltd (with Plague Vendor) @ The Complex
@@ -1551,7 +1531,7 @@ URL:https://www.axs.com/events/1376493/public-image-ltd-pil-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:7afbdf7aa89b963d2b8b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Camp Bloom Tour (with Alt Bloom & Doublecamp) @ Kilby Court
@@ -1563,7 +1543,7 @@ URL:https://www.24tix.com/event/qmvmz2tbqjarxf2fdzw5wohhxi
 END:VEVENT
 BEGIN:VEVENT
 UID:2dafbf4a09c865aa53c8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Aubory Bugg @ Kilby Court
@@ -1575,7 +1555,7 @@ URL:https://www.24tix.com/event/pbbjgtyecnen7pdpkrmio4jb3e
 END:VEVENT
 BEGIN:VEVENT
 UID:8f29cdb310d7d22d64cb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270219T183000
 DTEND;TZID=America/Denver:20270219T213000
 SUMMARY:Polyphia @ The Depot
@@ -1589,7 +1569,7 @@ URL:https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-salt-lak
 END:VEVENT
 BEGIN:VEVENT
 UID:457c8a0a44b1046ad44c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270219T190000
 DTEND;TZID=America/Denver:20270219T220000
 SUMMARY:Twin Temple (with Nuovo Testamento) @ The Complex
@@ -1601,7 +1581,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1633779
 END:VEVENT
 BEGIN:VEVENT
 UID:6a84013701c626fefce4@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Wyatt Lowe @ Kilby Court
@@ -1613,7 +1593,7 @@ URL:https://www.24tix.com/event/4ycp3bdcs5bgpmtewdgn54wb3y
 END:VEVENT
 BEGIN:VEVENT
 UID:358441cd3a00b86f27fc@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CODEFENDANTS + Jakob Nowell And THE CASTLE @ Urban Lounge
@@ -1625,7 +1605,7 @@ URL:https://www.24tix.com/event/us2wofztuzg3vjnwok7zrqifiq
 END:VEVENT
 BEGIN:VEVENT
 UID:889002bdf41c5374f5c4@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270220T200000
 DTEND;TZID=America/Denver:20270220T230000
 SUMMARY:L.A.B (with Seven Suns) @ Soundwell
@@ -1637,7 +1617,7 @@ URL:https://www.eventliveus.com/event/10568/lab
 END:VEVENT
 BEGIN:VEVENT
 UID:11c431e3a793900c443e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cloud Nothings @ Kilby Court
@@ -1649,20 +1629,17 @@ URL:https://www.24tix.com/event/uguebp3i2fbalmybq5g6cvutka
 END:VEVENT
 BEGIN:VEVENT
 UID:dc5d0a99e4f016fced39@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Mike Gordon @ The Commonwealth Room
 LOCATION:The Commonwealth Room\, 195 W 2100 S\, South Salt Lake\, UT 84115
 DESCRIPTION:Venue: The Commonwealth Room\nTime not listed - check the venue
- \nTickets/info: https://www.jambase.com/show/mike-gordon-the-commonwealth-
- room-20270223
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/mike-gordon-the-commonwealth-room-20270223
 END:VEVENT
 BEGIN:VEVENT
 UID:f001165c0984fb70cb9b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:James Marriott @ Metro Music Hall
@@ -1674,7 +1651,7 @@ URL:https://www.24tix.com/event/2zjkxl4qtvb7lcxvom766jxdj4
 END:VEVENT
 BEGIN:VEVENT
 UID:01fc96b1071d90ed0b2e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Marian Hill ACT TWO (with Terror Jr) @ Urban Lounge
@@ -1686,7 +1663,7 @@ URL:https://www.24tix.com/event/qoqojw4x6rg3zfw7eh7bxy7nxa
 END:VEVENT
 BEGIN:VEVENT
 UID:16df101d90175229ebd5@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270223T190000
 DTEND;TZID=America/Denver:20270223T220000
 SUMMARY:Sungazer @ The State Room
@@ -1698,7 +1675,7 @@ URL:https://thestateroompresents.com/state-room-presents/sungazer-2
 END:VEVENT
 BEGIN:VEVENT
 UID:abc8828b19c892729c69@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:CASKETS (with Nerv\, True North) @ Metro Music Hall
@@ -1710,7 +1687,7 @@ URL:https://www.24tix.com/event/b64khlgv2fbilohtqblaomv3yu
 END:VEVENT
 BEGIN:VEVENT
 UID:39036eb7640692330d5a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Big D & The Kids Table @ Kilby Court
@@ -1722,7 +1699,7 @@ URL:https://www.24tix.com/event/sfsemnwws5dmbjxhviesqsb6ze
 END:VEVENT
 BEGIN:VEVENT
 UID:1e75c247caeaf677fb9d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Kirk Dath and the Bruisers (with Harbor Patrol) @ Urban Lounge
@@ -1734,7 +1711,7 @@ URL:https://www.24tix.com/event/qd7khkceinejlpwho3pzjtwx6q
 END:VEVENT
 BEGIN:VEVENT
 UID:6de3ab24795ae8b1189b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Powerplant (with Faze) @ Kilby Court
@@ -1746,7 +1723,7 @@ URL:https://www.24tix.com/event/e6cq6gjpfbettdvsxyvolmtzae
 END:VEVENT
 BEGIN:VEVENT
 UID:a30ce61c48b282097ee1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270226T203000
 DTEND;TZID=America/Denver:20270226T233000
 SUMMARY:Layton Giordani @ The Complex
@@ -1758,7 +1735,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1642508
 END:VEVENT
 BEGIN:VEVENT
 UID:d63d273b7dd6a52cbbcd@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:[SOLD OUT] Dying Fetus (with Cryptopsy\, Gorgasm) @ Kilby Court
@@ -1770,7 +1747,7 @@ URL:https://www.24tix.com/event/skxu2wokg5e6jilv6j665hst4u
 END:VEVENT
 BEGIN:VEVENT
 UID:86e16ecf41fdcd51ad3e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:The Swinging Lights @ Urban Lounge
@@ -1782,7 +1759,7 @@ URL:https://www.24tix.com/event/4z66zyot2jbm5gzxshtsezzrve
 END:VEVENT
 BEGIN:VEVENT
 UID:00bb0a3c42ebe35f5259@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270227T200000
 DTEND;TZID=America/Denver:20270227T230000
 SUMMARY:Sam Burchfield @ The State Room
@@ -1794,7 +1771,7 @@ URL:https://thestateroompresents.com/state-room-presents/sam-burchfield
 END:VEVENT
 BEGIN:VEVENT
 UID:580fe44b09289b93b732@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Amira Elfeky (with My Upside Down\, Meghan Curtin) @ Metro Music Ha
@@ -1807,7 +1784,7 @@ URL:https://www.24tix.com/event/ifmhxrdddrc33kkqyccb4ksrgy
 END:VEVENT
 BEGIN:VEVENT
 UID:f9e235c6ff6c4cd1ea22@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Anna Shoemaker @ Kilby Court
@@ -1819,7 +1796,7 @@ URL:https://www.24tix.com/event/nzzcxinrkvfwnmj2fyzdpzhmay
 END:VEVENT
 BEGIN:VEVENT
 UID:fb778af3195f12efbbc7@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:DeathByRomy (with bodyimage) @ Kilby Court
@@ -1831,7 +1808,7 @@ URL:https://www.24tix.com/event/dnejyjgddfawff4pp4g6krjdru
 END:VEVENT
 BEGIN:VEVENT
 UID:c9cd4dc78de76621a054@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270302T190000
 DTEND;TZID=America/Denver:20270302T220000
 SUMMARY:49 Winchester @ The Complex
@@ -1843,7 +1820,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1660160
 END:VEVENT
 BEGIN:VEVENT
 UID:68dff11e879420011ae0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270302T190000
 DTEND;TZID=America/Denver:20270302T220000
 SUMMARY:G. Love & Special Sauce @ The State Room
@@ -1856,7 +1833,7 @@ URL:https://thestateroompresents.com/state-room-presents/g-love-special-sau
 END:VEVENT
 BEGIN:VEVENT
 UID:5bd736556029149e5be1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270302T200000
 DTEND;TZID=America/Denver:20270302T230000
 SUMMARY:Ashe (with Claire Rosinkranz) @ The Union Event Center
@@ -1868,7 +1845,7 @@ URL:https://www.ticketmaster.com/event/1E00654FD104A17C
 END:VEVENT
 BEGIN:VEVENT
 UID:f05ec7bf01395fdfe1b9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270303T190000
 DTEND;TZID=America/Denver:20270303T220000
 SUMMARY:G. Love & Special Sauce @ The State Room
@@ -1881,7 +1858,7 @@ URL:https://thestateroompresents.com/state-room-presents/g-love-special-sau
 END:VEVENT
 BEGIN:VEVENT
 UID:75c6750af86fe2bb1abc@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270304T180000
 DTEND;TZID=America/Denver:20270304T210000
 SUMMARY:Currents: Our Fates Lie In Tandem @ The Depot
@@ -1895,7 +1872,7 @@ URL:https://www.ticketmaster.com/currents-our-fates-lie-in-tandem-salt-lake
 END:VEVENT
 BEGIN:VEVENT
 UID:d33b50d518b70af63dc6@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270304T190000
 DTEND;TZID=America/Denver:20270304T220000
 SUMMARY:Sylvan Esso @ The Complex
@@ -1907,7 +1884,7 @@ URL:https://www.axs.com/events/1484006/sylvan-esso-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:09224b8859c8a0bcf36b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270304T190000
 DTEND;TZID=America/Denver:20270304T220000
 SUMMARY:Sqwerv @ The State Room
@@ -1919,7 +1896,7 @@ URL:https://thestateroompresents.com/state-room-presents/sqwerv
 END:VEVENT
 BEGIN:VEVENT
 UID:62f83da0022b1d5be53e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Youth Fountain (with Not My Weekend) @ Kilby Court
@@ -1931,7 +1908,7 @@ URL:https://www.24tix.com/event/lu7se7j44bd4pkhd72btt7egaq
 END:VEVENT
 BEGIN:VEVENT
 UID:6dd9063a17b58b157e8e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Jack Kays (with Jack Kays And His Band\, Willowake\, Dear Cincinnat
@@ -1944,7 +1921,7 @@ URL:https://www.24tix.com/event/djvcd4pcijayroopv4cbug7f6e
 END:VEVENT
 BEGIN:VEVENT
 UID:aaa1c51f309facf3824b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270305T190000
 DTEND;TZID=America/Denver:20270305T220000
 SUMMARY:Blue October @ The Complex
@@ -1956,7 +1933,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1438519
 END:VEVENT
 BEGIN:VEVENT
 UID:3156e8f33c9493ed8070@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270305T190000
 DTEND;TZID=America/Denver:20270305T220000
 SUMMARY:Valley @ The Depot
@@ -1970,7 +1947,7 @@ URL:https://www.ticketmaster.com/valley-do-you-need-to-be-salt-lake-city-ut
 END:VEVENT
 BEGIN:VEVENT
 UID:509009afca564c0bf962@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270305T190000
 DTEND;TZID=America/Denver:20270305T220000
 SUMMARY:Surfer Girl (with South Summit\, Joby!) @ Soundwell
@@ -1982,7 +1959,7 @@ URL:https://www.eventliveus.com/event/10567/surfergirl
 END:VEVENT
 BEGIN:VEVENT
 UID:a001c2d6732651f02695@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270305T190000
 DTEND;TZID=America/Denver:20270305T220000
 SUMMARY:AJ Lee & Blue Summit @ The State Room
@@ -1995,7 +1972,7 @@ URL:https://thestateroompresents.com/state-room-presents/aj-lee-blue-summit
 END:VEVENT
 BEGIN:VEVENT
 UID:bfbbc218fb222458127d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Brooke Alexx @ Kilby Court
@@ -2007,7 +1984,7 @@ URL:https://www.24tix.com/event/bulva4t3ojdd5dbjdvfw4iibpu
 END:VEVENT
 BEGIN:VEVENT
 UID:e433a006a684134477f3@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Penelope Road (with The Takes) @ Metro Music Hall
@@ -2019,7 +1996,7 @@ URL:https://www.24tix.com/event/japkdfe2indg5koqs2lxtnmk3q
 END:VEVENT
 BEGIN:VEVENT
 UID:6ffbaf8fac1d7e391899@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Cursive (with Smidley) @ Urban Lounge
@@ -2031,7 +2008,7 @@ URL:https://www.24tix.com/event/ov23klp44zcnjno7tuszmxip2m
 END:VEVENT
 BEGIN:VEVENT
 UID:2c2b99502e4ed7182328@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Noah Gundersen (with Nathan Evans Fox) @ Urban Lounge
@@ -2043,7 +2020,7 @@ URL:https://www.24tix.com/event/77rrmnyix5bbjhlpzd277lo3fu
 END:VEVENT
 BEGIN:VEVENT
 UID:3632f40337698b457ab7@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270307T190000
 DTEND;TZID=America/Denver:20270307T220000
 SUMMARY:Lissie @ The State Room
@@ -2055,7 +2032,7 @@ URL:https://thestateroompresents.com/state-room-presents/lissie
 END:VEVENT
 BEGIN:VEVENT
 UID:623aa7b6d0ea87994d03@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270308T190000
 DTEND;TZID=America/Denver:20270308T220000
 SUMMARY:Daniel Donato's Cosmic Country @ The State Room
@@ -2069,7 +2046,7 @@ URL:https://thestateroompresents.com/state-room-presents/daniel-donatos-cos
 END:VEVENT
 BEGIN:VEVENT
 UID:60cfa3dff9f60457cda5@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:NERVOSA (with Castrator\, Anger Within) @ Urban Lounge
@@ -2081,7 +2058,7 @@ URL:https://www.24tix.com/event/52egis6dfrgcllq25emjzlcbea
 END:VEVENT
 BEGIN:VEVENT
 UID:448b1c626beb4f925a11@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270309T190000
 DTEND;TZID=America/Denver:20270309T220000
 SUMMARY:Chelsea Cutler (with googly eyes) @ The Complex
@@ -2093,7 +2070,7 @@ URL:https://www.axs.com/events/1625668/chelsea-cutler-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:46bc5fab4cff2e2e7006@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270309T190000
 DTEND;TZID=America/Denver:20270309T220000
 SUMMARY:Daniel Donato's Cosmic Country @ The State Room
@@ -2107,7 +2084,7 @@ URL:https://thestateroompresents.com/state-room-presents/daniel-donatos-cos
 END:VEVENT
 BEGIN:VEVENT
 UID:c99ec08f5ba70680cb1a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Mod Sun (with Public Works) @ Metro Music Hall
@@ -2119,7 +2096,7 @@ URL:https://www.24tix.com/event/7ofatolayzdobcrlws6wymksui
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f40888c3a82402b06c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270310T180000
 DTEND;TZID=America/Denver:20270310T210000
 SUMMARY:Northlane (with Allt\, Aviana\, Reliqa) @ The Complex
@@ -2131,7 +2108,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1622832
 END:VEVENT
 BEGIN:VEVENT
 UID:57f9d959ebb25e217352@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270310T180000
 DTEND;TZID=America/Denver:20270310T210000
 SUMMARY:Clutch (with Corrosion of Conformity\, Agnostic Front\, Chuck Ragan
@@ -2144,7 +2121,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1690830
 END:VEVENT
 BEGIN:VEVENT
 UID:9c2a86aacfeada186fba@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270310T183000
 DTEND;TZID=America/Denver:20270310T213000
 SUMMARY:Noah Rinker @ The Depot
@@ -2158,7 +2135,7 @@ URL:https://www.ticketmaster.com/noah-rinker-salt-lake-city-utah-03-10-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:28a74dc6041f54f2b70e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270310T190000
 DTEND;TZID=America/Denver:20270310T220000
 SUMMARY:Daniel Donato's Cosmic Country @ The State Room
@@ -2172,7 +2149,7 @@ URL:https://thestateroompresents.com/state-room-presents/daniel-donatos-cos
 END:VEVENT
 BEGIN:VEVENT
 UID:a7d3432e3f60f607a941@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Too Many Zooz @ Metro Music Hall
@@ -2184,7 +2161,7 @@ URL:https://www.24tix.com/event/t5ylptjxfrfnlko2oglohjydmm
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a2b2c977917fdaaa20@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270311T183000
 DTEND;TZID=America/Denver:20270311T213000
 SUMMARY:UMPHREY'S McGEE @ The Depot
@@ -2198,7 +2175,7 @@ URL:https://www.ticketmaster.com/umphreys-mcgee-fresh-cut-2027-salt-lake-ci
 END:VEVENT
 BEGIN:VEVENT
 UID:f19f69784e7c87b4bc46@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Bo Staloch @ Kilby Court
@@ -2210,7 +2187,7 @@ URL:https://www.24tix.com/event/kyzsz73x3bf6rdr5bdbdybvgbm
 END:VEVENT
 BEGIN:VEVENT
 UID:28abe9cc6a38b8012881@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270312T180000
 DTEND;TZID=America/Denver:20270312T210000
 SUMMARY:Boundaries @ The Depot
@@ -2224,7 +2201,7 @@ URL:https://www.ticketmaster.com/boundaries-salt-lake-city-utah-03-12-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:f3ae7d9b6054b05553e6@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270312T183000
 DTEND;TZID=America/Denver:20270312T213000
 SUMMARY:Vincent Lima @ The Complex
@@ -2236,7 +2213,7 @@ URL:https://www.axs.com/events/1666810/vincent-lima-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:347e5385598c0831c8ac@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270312T190000
 DTEND;TZID=America/Denver:20270312T220000
 SUMMARY:Rayland Baxter @ The Commonwealth Room
@@ -2248,7 +2225,7 @@ URL:https://thestateroompresents.com/state-room-presents/rayland-baxter-3
 END:VEVENT
 BEGIN:VEVENT
 UID:6801451709451bf0d361@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Danielle Ponder @ Urban Lounge
@@ -2260,7 +2237,7 @@ URL:https://www.24tix.com/event/4t3b6ui6nbbvhpnwxmuekxe2im
 END:VEVENT
 BEGIN:VEVENT
 UID:564fc6c0926259c47688@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270313T190000
 DTEND;TZID=America/Denver:20270313T220000
 SUMMARY:Graham Barham @ Soundwell
@@ -2272,7 +2249,7 @@ URL:https://www.eventliveus.com/event/10558/grahambarham
 END:VEVENT
 BEGIN:VEVENT
 UID:25f425743b308f884198@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Hans Williams @ Metro Music Hall
@@ -2284,7 +2261,7 @@ URL:https://www.24tix.com/event/h5yqw4w4sbgn3jz4wnzcz5nppq
 END:VEVENT
 BEGIN:VEVENT
 UID:876abf8bb8a1c3f39d84@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270314T183000
 DTEND;TZID=America/Denver:20270314T213000
 SUMMARY:Frank Turner & The Sleeping Souls @ The Depot
@@ -2298,7 +2275,7 @@ URL:https://www.ticketmaster.com/frank-turner-the-sleeping-souls-last-salt-
 END:VEVENT
 BEGIN:VEVENT
 UID:9cd43696a2d4537d7e2d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270314T190000
 DTEND;TZID=America/Denver:20270314T220000
 SUMMARY:Eluveitie (with NiNi\, Illumishade) @ The Complex
@@ -2310,7 +2287,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1608419
 END:VEVENT
 BEGIN:VEVENT
 UID:1c0261d74b754c69edbf@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:The Body & Cel Genesis @ Urban Lounge
@@ -2322,7 +2299,7 @@ URL:https://www.24tix.com/event/ih7vl2z72fah5jz7stu32tpoou
 END:VEVENT
 BEGIN:VEVENT
 UID:60f1c4c9abf4b2562b0e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270316T180000
 DTEND;TZID=America/Denver:20270316T210000
 SUMMARY:HAKEN @ The Commonwealth Room
@@ -2334,7 +2311,7 @@ URL:https://thestateroompresents.com/state-room-presents/haken-2
 END:VEVENT
 BEGIN:VEVENT
 UID:5f2a8227e2c47a00ec7a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Temper City @ Kilby Court
@@ -2346,7 +2323,7 @@ URL:https://www.24tix.com/event/oy4vquxqrzexfpewcp3v73qpv4
 END:VEVENT
 BEGIN:VEVENT
 UID:c440e14afd6102264481@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Rio Romeo @ Metro Music Hall
@@ -2358,7 +2335,7 @@ URL:https://www.24tix.com/event/fpg7ipsnnzgv7cpccgy26ivdgm
 END:VEVENT
 BEGIN:VEVENT
 UID:03b7e98d071a103ccdfb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270317T180000
 DTEND;TZID=America/Denver:20270317T210000
 SUMMARY:The Plot In You @ The Complex
@@ -2370,7 +2347,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1674918
 END:VEVENT
 BEGIN:VEVENT
 UID:df57e58f72f0120b1fa1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270317T190000
 DTEND;TZID=America/Denver:20270317T220000
 SUMMARY:Braxton Keith (with Tyla Rodrigues) @ The Complex
@@ -2382,7 +2359,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1616982
 END:VEVENT
 BEGIN:VEVENT
 UID:0e27df1de4e8cdf1d096@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Ruby Waters @ Urban Lounge
@@ -2394,7 +2371,7 @@ URL:https://www.24tix.com/event/uqqy5n76hbezzmekmdthstqn4a
 END:VEVENT
 BEGIN:VEVENT
 UID:61e80a4e0423440a730a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270319T183000
 DTEND;TZID=America/Denver:20270319T213000
 SUMMARY:Grace Potter (with Langhorne Slim) @ The Complex
@@ -2406,7 +2383,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1695042
 END:VEVENT
 BEGIN:VEVENT
 UID:af535bf2337f96f2f977@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270320T190000
 DTEND;TZID=America/Denver:20270320T220000
 SUMMARY:Wheeler Walker Jr. @ The Complex
@@ -2418,7 +2395,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1477887
 END:VEVENT
 BEGIN:VEVENT
 UID:a4ad06937fea926224b8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270320T190000
 DTEND;TZID=America/Denver:20270320T220000
 SUMMARY:Beach Bunny (with Daisy Grenade) @ The Depot
@@ -2432,7 +2409,7 @@ URL:https://www.ticketmaster.com/beach-bunny-out-of-office-tour-salt-lake-c
 END:VEVENT
 BEGIN:VEVENT
 UID:af464b0cae3e9e3a1b7b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270320T190000
 DTEND;TZID=America/Denver:20270320T220000
 SUMMARY:Kash'd Out (with Cydeways\, A-Mac) @ Soundwell
@@ -2444,7 +2421,7 @@ URL:https://www.eventliveus.com/event/10580/kashdout
 END:VEVENT
 BEGIN:VEVENT
 UID:634f4d1f4a54a6029988@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270320T190000
 DTEND;TZID=America/Denver:20270320T220000
 SUMMARY:Micky and the Motorcars x Parker Ryan @ The State Room
@@ -2458,7 +2435,7 @@ URL:https://thestateroompresents.com/state-room-presents/micky-and-the-moto
 END:VEVENT
 BEGIN:VEVENT
 UID:f9b2eb73919aa276d2c5@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Johnnie Guilbert @ Kilby Court
@@ -2470,7 +2447,7 @@ URL:https://www.24tix.com/event/z65mfnoevndddgd5jli2ozy6ze
 END:VEVENT
 BEGIN:VEVENT
 UID:e66c0ed4546949ed17ac@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Dogpark (with The Rose Hips) @ Metro Music Hall
@@ -2482,7 +2459,7 @@ URL:https://www.24tix.com/event/s65qrfqghzajxhmc6t3q773oju
 END:VEVENT
 BEGIN:VEVENT
 UID:f95050ce4da4f75989b1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270323T190000
 DTEND;TZID=America/Denver:20270323T220000
 SUMMARY:Akira Yamaoka @ The Depot
@@ -2496,7 +2473,7 @@ URL:https://www.ticketmaster.com/akira-yamaoka-salt-lake-city-utah-03-23-20
 END:VEVENT
 BEGIN:VEVENT
 UID:539bde076f939f21d700@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270323T200000
 DTEND;TZID=America/Denver:20270323T230000
 SUMMARY:CHVRCHES @ The Complex
@@ -2508,7 +2485,7 @@ URL:https://www.axs.com/events/1704402/chvrches-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:6d05c46f20fd34e003b0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Games We Play (with Bears in Trees) @ Metro Music Hall
@@ -2520,7 +2497,7 @@ URL:https://www.24tix.com/event/5ujc6c3grrep7lfosyiqrtqzsu
 END:VEVENT
 BEGIN:VEVENT
 UID:41360303a2ee4a60480d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270324T190000
 DTEND;TZID=America/Denver:20270324T220000
 SUMMARY:Southall @ Soundwell
@@ -2532,7 +2509,7 @@ URL:https://www.eventliveus.com/event/10602/southall
 END:VEVENT
 BEGIN:VEVENT
 UID:bd5887da84e40eb557f0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Chinese American Bear @ Kilby Court
@@ -2544,7 +2521,7 @@ URL:https://www.24tix.com/event/h642f4u65vdkpgwytvobcvl44q
 END:VEVENT
 BEGIN:VEVENT
 UID:1e7dc10c333c3923c478@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:ASIRIS @ Metro Music Hall
@@ -2556,7 +2533,7 @@ URL:https://www.24tix.com/event/76b4zekwzzcfffr5j6f62zf6ye
 END:VEVENT
 BEGIN:VEVENT
 UID:82dbcb120534b340aede@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Grieves (with Horrorshow\, Street Sweepers) @ Urban Lounge
@@ -2568,7 +2545,7 @@ URL:https://www.24tix.com/event/m7aewylobjd7bmtbtq7rnlflgm
 END:VEVENT
 BEGIN:VEVENT
 UID:c9ed903f7f1076ead761@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270326T183000
 DTEND;TZID=America/Denver:20270326T213000
 SUMMARY:VNV Nation @ The Complex
@@ -2580,7 +2557,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1505213
 END:VEVENT
 BEGIN:VEVENT
 UID:818d0e24c9d459d37c61@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270326T193000
 DTEND;TZID=America/Denver:20270326T223000
 SUMMARY:David Kushner @ The Union Event Center
@@ -2594,7 +2571,7 @@ URL:https://www.ticketmaster.com/david-kushner-salt-lake-city-utah-03-26-20
 END:VEVENT
 BEGIN:VEVENT
 UID:f81078e54990e9056840@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270327T193000
 DTEND;TZID=America/Denver:20270327T223000
 SUMMARY:Hans Zimmer @ Delta Center
@@ -2606,7 +2583,7 @@ URL:https://www.deltacenter.com/events/hans-zimmer/
 END:VEVENT
 BEGIN:VEVENT
 UID:9e387c391cc5cf007e46@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270329T190000
 DTEND;TZID=America/Denver:20270329T220000
 SUMMARY:Greta Van Fleet (with The Kooks\, Sana Sana) @ Delta Center
@@ -2618,7 +2595,7 @@ URL:https://www.deltacenter.com/events/greta-van-fleet/
 END:VEVENT
 BEGIN:VEVENT
 UID:f0d29a31b822c7abdacd@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Saxsquatch @ Urban Lounge
@@ -2630,7 +2607,7 @@ URL:https://www.24tix.com/event/jqfq7rz66vd4jgkfvvatqk7lxq
 END:VEVENT
 BEGIN:VEVENT
 UID:728d863850312bddd4c4@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Narrow Head & Midrift (with Horse Jumper of Love\, Modern Color\, K
@@ -2643,21 +2620,17 @@ URL:https://www.24tix.com/event/4tzjwd4gvrbc7eurc5qtlspu5q
 END:VEVENT
 BEGIN:VEVENT
 UID:6b9908757242386cb4fe@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270331T190000
 DTEND;TZID=America/Denver:20270331T220000
 SUMMARY:Gang of Youths @ The Complex
 LOCATION:The Complex\, 536 W 100 S\, Salt Lake City\, UT 84101
-DESCRIPTION:Venue: The Complex – The Grand\nDoors: 19:00\nTickets/info: h
- ttps://www.songkick.com/concerts/43513745-gang-of-youths-at-grand-the-comp
- lex
+DESCRIPTION:Venue: The Complex – The Grand\nDoors: 19:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43513745-gang-of-youths-at-grand-the-
- complex
 END:VEVENT
 BEGIN:VEVENT
 UID:9746a1e6feaaca6376e7@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270331T190000
 DTEND;TZID=America/Denver:20270331T220000
 SUMMARY:Def Leppard and Goo Goo Dolls @ Delta Center
@@ -2669,7 +2642,7 @@ URL:https://www.deltacenter.com/events/def-leppard-and-goo-goo-dolls/
 END:VEVENT
 BEGIN:VEVENT
 UID:30130608fe912ad88522@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270331T200000
 DTEND;TZID=America/Denver:20270331T230000
 SUMMARY:The Altons @ The Commonwealth Room
@@ -2681,7 +2654,7 @@ URL:https://thestateroompresents.com/state-room-presents/the-altons
 END:VEVENT
 BEGIN:VEVENT
 UID:f1ae08ec683025d3c17d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270401T180000
 DTEND;TZID=America/Denver:20270401T210000
 SUMMARY:Four Year Strong @ The Depot
@@ -2695,7 +2668,7 @@ URL:https://www.ticketmaster.com/four-year-strong-rise-or-die-salt-lake-cit
 END:VEVENT
 BEGIN:VEVENT
 UID:d9551e52c160e47bc0f7@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270402T173000
 DTEND;TZID=America/Denver:20270402T203000
 SUMMARY:From Ashes to New @ The Depot
@@ -2709,7 +2682,7 @@ URL:https://www.ticketmaster.com/from-ashes-to-new-reflections-tour-salt-la
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef9c9abaf63c06930c9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270402T200000
 DTEND;TZID=America/Denver:20270402T230000
 SUMMARY:FEID @ Delta Center
@@ -2721,7 +2694,7 @@ URL:https://www.deltacenter.com/events/feid/
 END:VEVENT
 BEGIN:VEVENT
 UID:298fee06209470ab1c9a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270402T200000
 DTEND;TZID=America/Denver:20270402T230000
 SUMMARY:Islandman @ The State Room
@@ -2733,7 +2706,7 @@ URL:https://thestateroompresents.com/state-room-presents/islandman
 END:VEVENT
 BEGIN:VEVENT
 UID:571cb77003842210c315@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Hotel Fiction @ Kilby Court
@@ -2745,7 +2718,7 @@ URL:https://www.24tix.com/event/sxieulxaxvdd7d6vzjgluwvlxi
 END:VEVENT
 BEGIN:VEVENT
 UID:3783f20096d0751e2e2b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270403T190000
 DTEND;TZID=America/Denver:20270403T220000
 SUMMARY:moe. @ The Commonwealth Room
@@ -2757,7 +2730,7 @@ URL:https://thestateroompresents.com/state-room-presents/moe-3
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ba6b88099b027ffc59@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Wild Pink (with Truth Club) @ Kilby Court
@@ -2769,7 +2742,7 @@ URL:https://www.24tix.com/event/zu3c6w3xsvaetjcsd6hkbzumta
 END:VEVENT
 BEGIN:VEVENT
 UID:79f8f03451875c47e4f9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Jeffrey Martin @ Urban Lounge
@@ -2781,7 +2754,7 @@ URL:https://www.24tix.com/event/7a47k47zzjgf3gl76wekblco7q
 END:VEVENT
 BEGIN:VEVENT
 UID:3a4be16e44dcbb16f975@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270404T190000
 DTEND;TZID=America/Denver:20270404T220000
 SUMMARY:moe. @ The State Room
@@ -2793,7 +2766,7 @@ URL:https://thestateroompresents.com/state-room-presents/moe-night-2
 END:VEVENT
 BEGIN:VEVENT
 UID:7893f1f7753379528aae@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Hudson Freeman (with Sean Solomon\, The Man The Myth The Meatslab) 
@@ -2806,19 +2779,17 @@ URL:https://www.24tix.com/event/s33uflacljhgzpy2s72tlwjcvm
 END:VEVENT
 BEGIN:VEVENT
 UID:158aa74646d5b916a564@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:Okonski @ The State Room
 LOCATION:The State Room\, 638 S State St\, Salt Lake City\, UT 84111
-DESCRIPTION:Venue: The State Room\nTime not listed - check the venue\nTicke
- ts/info: https://www.jambase.com/show/okonski-the-state-room-20270405
+DESCRIPTION:Venue: The State Room\nTime not listed - check the venue
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/okonski-the-state-room-20270405
 END:VEVENT
 BEGIN:VEVENT
 UID:5efd343eb0c2b4ac777d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
 SUMMARY:THAO @ Urban Lounge
@@ -2830,7 +2801,7 @@ URL:https://www.24tix.com/event/cyev4pmahzhrtbumo7ns42qjry
 END:VEVENT
 BEGIN:VEVENT
 UID:8043f27359b95e8d7dec@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270405T190000
 DTEND;TZID=America/Denver:20270405T220000
 SUMMARY:Shygirl @ The Complex
@@ -2842,7 +2813,7 @@ URL:https://www.axs.com/events/1655364/shygirl-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:04a9322833b87e96c9e6@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Oscar Lindsey @ Kilby Court
@@ -2854,7 +2825,7 @@ URL:https://www.24tix.com/event/rjd2g5nhdbbjjfrjskkr4jspde
 END:VEVENT
 BEGIN:VEVENT
 UID:c7a80166434be96bcc10@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270406T183000
 DTEND;TZID=America/Denver:20270406T213000
 SUMMARY:Alexisonfire & Poison the Well @ The Union Event Center
@@ -2868,7 +2839,7 @@ URL:https://www.ticketmaster.com/alexisonfire-poison-the-well-salt-lake-cit
 END:VEVENT
 BEGIN:VEVENT
 UID:b305ad517fc426e5547b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Earth to Eve @ Kilby Court
@@ -2880,19 +2851,17 @@ URL:https://www.24tix.com/event/zrtnwnop7zgtbbhswwrathypeu
 END:VEVENT
 BEGIN:VEVENT
 UID:321ac358edc1d146eb30@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270407T190000
 DTEND;TZID=America/Denver:20270407T220000
 SUMMARY:Prof (with Willie Wonka) @ The Union Event Center
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 19:00\nTickets/info: http
- s://www.songkick.com/concerts/43525196-prof-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 19:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43525196-prof-at-union-event-center
 END:VEVENT
 BEGIN:VEVENT
 UID:c9be86faba13e70c1b2a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Jack & Jack @ Kilby Court
@@ -2904,7 +2873,7 @@ URL:https://www.24tix.com/event/rxxjayefhvcnfi7qm4ribcgrxa
 END:VEVENT
 BEGIN:VEVENT
 UID:39919b172751ac345b93@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270409T190000
 DTEND;TZID=America/Denver:20270409T220000
 SUMMARY:Boy Throb @ The Complex
@@ -2916,7 +2885,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1681864
 END:VEVENT
 BEGIN:VEVENT
 UID:554682755d3d080a7714@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Destroy Boys (with FOIE GRAS\, Illuminati Hotties\, The Rat Utopia 
@@ -2929,20 +2898,17 @@ URL:https://www.24tix.com/event/zrs2aebxyrditp44jowd75py5y
 END:VEVENT
 BEGIN:VEVENT
 UID:01db18bdeea4de22cb7f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270410T200000
 DTEND;TZID=America/Denver:20270410T230000
 SUMMARY:Jesse & Joy @ The Union Event Center
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00\nTickets/info: http
- s://www.songkick.com/concerts/43484997-jesse-and-joy-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43484997-jesse-and-joy-at-union-event
- -center
 END:VEVENT
 BEGIN:VEVENT
 UID:a2cdc4121319339af4d7@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Gus Dapperton @ Metro Music Hall
@@ -2954,7 +2920,7 @@ URL:https://www.24tix.com/event/u6odtoj6mvf73bwkvlyfaoninu
 END:VEVENT
 BEGIN:VEVENT
 UID:1f35e20144e774dfac5a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270413T190000
 DTEND;TZID=America/Denver:20270413T220000
 SUMMARY:Alex Sampson @ The Complex
@@ -2966,7 +2932,7 @@ URL:https://www.axs.com/events/1664462/alex-sampson-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:f03bce958746d0e52442@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270413T190000
 DTEND;TZID=America/Denver:20270413T220000
 SUMMARY:brakence @ The Complex
@@ -2978,7 +2944,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1674590
 END:VEVENT
 BEGIN:VEVENT
 UID:6d68596cfba2c3e95f9e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270414T190000
 DTEND;TZID=America/Denver:20270414T220000
 SUMMARY:The Chats @ The Depot
@@ -2992,7 +2958,7 @@ URL:https://www.ticketmaster.com/the-chats-us-tour-salt-lake-city-utah-04-1
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2c046eaaecfb009fe1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270417T200000
 DTEND;TZID=America/Denver:20270417T230000
 SUMMARY:LSDREAM (with Jaenga\, Ozztin) @ The Complex
@@ -3004,7 +2970,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1686631
 END:VEVENT
 BEGIN:VEVENT
 UID:14ee18160780aa9c36fa@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270417T200000
 DTEND;TZID=America/Denver:20270417T230000
 SUMMARY:Drakulas @ The State Room
@@ -3016,20 +2982,17 @@ URL:https://thestateroompresents.com/state-room-presents/drakulas
 END:VEVENT
 BEGIN:VEVENT
 UID:0cba8bf7b92141a23889@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270417T200000
 DTEND;TZID=America/Denver:20270417T230000
 SUMMARY:Vincent Mason (with Phil Kane) @ The Union Event Center
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00\nTickets/info: http
- s://www.songkick.com/concerts/43498621-vincent-mason-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43498621-vincent-mason-at-union-event
- -center
 END:VEVENT
 BEGIN:VEVENT
 UID:01ed7dfac9c13a2a5983@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Rec Hall @ Kilby Court
@@ -3041,7 +3004,7 @@ URL:https://www.24tix.com/event/y5ikyfoyhngwhembt2huzyned4
 END:VEVENT
 BEGIN:VEVENT
 UID:30e313b622d62f33f06a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Elder (with Blackwater Holylight) @ Urban Lounge
@@ -3053,7 +3016,7 @@ URL:https://www.24tix.com/event/tkdh3ucvqbd77gpjsdfsr7squa
 END:VEVENT
 BEGIN:VEVENT
 UID:dd58be18e4c62313baa3@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Slow Crush (with Seahaven) @ Metro Music Hall
@@ -3065,21 +3028,18 @@ URL:https://www.24tix.com/event/4yysiigmknaulho7bxtrzwxzea
 END:VEVENT
 BEGIN:VEVENT
 UID:73374aff45ffbdaa261b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270419T183000
 DTEND;TZID=America/Denver:20270419T213000
 SUMMARY:Meshuggah (with Testament\, Blood Incantation) @ The Union Event Ce
  nter
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 18:30\nTickets/info: http
- s://www.songkick.com/concerts/43487697-meshuggah-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 18:30
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43487697-meshuggah-at-union-event-cen
- ter
 END:VEVENT
 BEGIN:VEVENT
 UID:1bad54d8fe76b4f3b4ea@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270419T200000
 DTEND;TZID=America/Denver:20270419T230000
 SUMMARY:Charley Crockett @ The Commonwealth Room
@@ -3091,7 +3051,7 @@ URL:https://thestateroompresents.com/state-room-presents/charley-crockett
 END:VEVENT
 BEGIN:VEVENT
 UID:0c36eef641058e554f00@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Peel Dream Magazine (with Dari Bay) @ Kilby Court
@@ -3103,7 +3063,7 @@ URL:https://www.24tix.com/event/eidthn473jgdxduvwk7dsxg7j4
 END:VEVENT
 BEGIN:VEVENT
 UID:0f4828c45aa83ffa5fca@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Clap Your Hands Say Yeah @ Urban Lounge
@@ -3115,7 +3075,7 @@ URL:https://www.24tix.com/event/qhxiieuwwrhkhpp7wc5dhs535e
 END:VEVENT
 BEGIN:VEVENT
 UID:51667f91871620cec850@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270420T200000
 DTEND;TZID=America/Denver:20270420T230000
 SUMMARY:Charley Crockett @ The Commonwealth Room
@@ -3127,7 +3087,7 @@ URL:https://thestateroompresents.com/state-room-presents/charley-crockett-2
 END:VEVENT
 BEGIN:VEVENT
 UID:a103c676c68a83105cac@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:VEAUX @ Kilby Court
@@ -3139,7 +3099,7 @@ URL:https://www.24tix.com/event/sofmyrxycbewdetohlkfg4mtrm
 END:VEVENT
 BEGIN:VEVENT
 UID:56eb084d5748c4101ce8@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270422T183000
 DTEND;TZID=America/Denver:20270422T213000
 SUMMARY:Nickelback (with Don Broco) @ Delta Center
@@ -3151,7 +3111,7 @@ URL:https://www.deltacenter.com/events/nickelback/
 END:VEVENT
 BEGIN:VEVENT
 UID:cb92032b4b460a73a3f9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270423T183000
 DTEND;TZID=America/Denver:20270423T213000
 SUMMARY:SiM (with Aurorawave\, Within Destruction) @ The Complex
@@ -3163,7 +3123,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1454533
 END:VEVENT
 BEGIN:VEVENT
 UID:10ed57fc09773894effc@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Sydney Ross Mitchell @ Kilby Court
@@ -3175,7 +3135,7 @@ URL:https://www.24tix.com/event/26eyailql5aztlaphpq4mtw5p4
 END:VEVENT
 BEGIN:VEVENT
 UID:59287c57615aea92505f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:FAUN @ Metro Music Hall
@@ -3187,7 +3147,7 @@ URL:https://www.24tix.com/event/jw7fgb2vl5cw3ftxud3l6v6x7u
 END:VEVENT
 BEGIN:VEVENT
 UID:a367bf4f281a7a9df290@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Shadow of Intent @ Soundwell
@@ -3201,7 +3161,7 @@ URL:https://metalinjection.net/news/shadow-of-intent-reclaimer-10th-anniver
 END:VEVENT
 BEGIN:VEVENT
 UID:f26bbf001e11a0ca9dd3@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:TWRP (with Jazz Emu) @ Urban Lounge
@@ -3213,7 +3173,7 @@ URL:https://www.24tix.com/event/srdjdeddtzcqpobr2ty5kmbgzm
 END:VEVENT
 BEGIN:VEVENT
 UID:4e9dfec003aefaa2f4ce@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270424T170000
 DTEND;TZID=America/Denver:20270424T200000
 SUMMARY:BUNT. @ The Complex
@@ -3225,21 +3185,18 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1672976
 END:VEVENT
 BEGIN:VEVENT
 UID:5844b955b0888fe8b2a0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270424T183000
 DTEND;TZID=America/Denver:20270424T213000
 SUMMARY:The Interrupters (with Doom Regulator\, Rat Boy) @ The Union Event 
  Center
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 18:30\nTickets/info: http
- s://www.songkick.com/concerts/43429107-interrupters-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 18:30
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43429107-interrupters-at-union-event-
- center
 END:VEVENT
 BEGIN:VEVENT
 UID:b275c23e8124d512b3da@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270424T190000
 DTEND;TZID=America/Denver:20270424T220000
 SUMMARY:The Palms @ The State Room
@@ -3251,7 +3208,7 @@ URL:https://thestateroompresents.com/state-room-presents/the-palms
 END:VEVENT
 BEGIN:VEVENT
 UID:1e675bcc5d7c576709f1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:HENGE @ Urban Lounge
@@ -3263,21 +3220,17 @@ URL:https://www.24tix.com/event/l65mdiagwrdpdexsdkqabbzvk4
 END:VEVENT
 BEGIN:VEVENT
 UID:06b064dd339ad817dd73@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:The Longest Johns @ The Commonwealth Room
 LOCATION:The Commonwealth Room\, 195 W 2100 S\, South Salt Lake\, UT 84115
 DESCRIPTION:Venue: The Commonwealth Room\nTime not listed - check the venue
- \nTickets/info: https://www.jambase.com/show/the-longest-johns-the-commonw
- ealth-room-20270426
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/the-longest-johns-the-commonwealth-room-20
- 270426
 END:VEVENT
 BEGIN:VEVENT
 UID:d6629cbd1e0ea216e224@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270426T200000
 DTEND;TZID=America/Denver:20270426T230000
 SUMMARY:Lola Young (with Sofia and the Antoinettes) @ The Union Event Cente
@@ -3290,7 +3243,7 @@ URL:https://www.ticketmaster.com/event/1E00654190EC5F11
 END:VEVENT
 BEGIN:VEVENT
 UID:5007a1c0007e30d9448f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270427T183000
 DTEND;TZID=America/Denver:20270427T213000
 SUMMARY:Carly Rae Jepsen (with Carol Ades) @ The Complex
@@ -3302,7 +3255,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1638954
 END:VEVENT
 BEGIN:VEVENT
 UID:3cc15c907ea3cc2e3bbb@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270428T190000
 DTEND;TZID=America/Denver:20270428T220000
 SUMMARY:FKJ @ The Complex
@@ -3314,7 +3267,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1465854
 END:VEVENT
 BEGIN:VEVENT
 UID:b47b5b26c58f5835d2a9@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Getdown Services @ Kilby Court
@@ -3326,7 +3279,7 @@ URL:https://www.24tix.com/event/tkmzfap4pzcqtcu6fffpz6guri
 END:VEVENT
 BEGIN:VEVENT
 UID:2ecd5eb360b0c7fcb160@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:GURRIERS @ Kilby Court
@@ -3338,7 +3291,7 @@ URL:https://www.24tix.com/event/w6vbdgiqtzfr3p3l75cmwm2nra
 END:VEVENT
 BEGIN:VEVENT
 UID:6bee297c2edd8197758e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270430T210000
 DTEND;TZID=America/Denver:20270501T000000
 SUMMARY:Sullivan King @ The Complex
@@ -3350,7 +3303,7 @@ URL:https://www.axs.com/events/1698285/sullivan-king-430-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:9d1a41bf8a34104d477d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Mei Semones @ Kilby Court
@@ -3362,7 +3315,7 @@ URL:https://www.24tix.com/event/z2laq2j4yffhxa7cktrnp5tv6y
 END:VEVENT
 BEGIN:VEVENT
 UID:8ee15a6e579f53012783@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270501T190000
 DTEND;TZID=America/Denver:20270501T220000
 SUMMARY:Ricky Montgomery @ The Depot
@@ -3376,7 +3329,7 @@ URL:https://www.ticketmaster.com/ricky-montgomery-the-monty-tour-salt-lake-
 END:VEVENT
 BEGIN:VEVENT
 UID:aa979e793561c345a2fa@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270501T210000
 DTEND;TZID=America/Denver:20270502T000000
 SUMMARY:Sullivan King @ The Complex
@@ -3388,7 +3341,7 @@ URL:https://www.axs.com/events/1698287/sullivan-king-501-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:c21da9fb6836a25b809e@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270502T190000
 DTEND;TZID=America/Denver:20270502T220000
 SUMMARY:Hotel Mira (with Pretty Bitter\, Lisa Heller) @ Soundwell
@@ -3400,20 +3353,17 @@ URL:https://www.eventliveus.com/event/10599/hotelmira
 END:VEVENT
 BEGIN:VEVENT
 UID:68c90765e6be114bd864@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270503T200000
 DTEND;TZID=America/Denver:20270503T230000
 SUMMARY:Bigxthaplug @ The Union Event Center
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00\nTickets/info: http
- s://www.songkick.com/concerts/43519745-bigxthaplug-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 20:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43519745-bigxthaplug-at-union-event-c
- enter
 END:VEVENT
 BEGIN:VEVENT
 UID:5689899e9fd8a3b136b0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270504T190000
 DTEND;TZID=America/Denver:20270504T220000
 SUMMARY:Jack White @ The Union Event Center
@@ -3427,7 +3377,7 @@ URL:https://www.ticketmaster.com/jack-white-live-2027-salt-lake-city-utah-0
 END:VEVENT
 BEGIN:VEVENT
 UID:6704df2e3f47192f089d@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270505T190000
 DTEND;TZID=America/Denver:20270505T220000
 SUMMARY:Calvin Harris @ Delta Center
@@ -3439,7 +3389,7 @@ URL:https://www.deltacenter.com/events/calvin-harris/
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff933ac3592459160f3@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270506T190000
 DTEND;TZID=America/Denver:20270506T220000
 SUMMARY:Panchiko (with Korea Girl) @ The Complex
@@ -3451,7 +3401,7 @@ URL:https://www.axs.com/events/1680079/panchiko-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:b998763d5373350205a6@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270506T190000
 DTEND;TZID=America/Denver:20270506T220000
 SUMMARY:Haiden Henderson @ The Complex
@@ -3463,7 +3413,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1617659
 END:VEVENT
 BEGIN:VEVENT
 UID:86aa45eacc4e79533c5f@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270506T190000
 DTEND;TZID=America/Denver:20270506T220000
 SUMMARY:Palaye Royale @ The Depot
@@ -3477,20 +3427,17 @@ URL:https://www.ticketmaster.com/palaye-royale-salt-lake-city-utah-05-06-20
 END:VEVENT
 BEGIN:VEVENT
 UID:d30057c475b06fc29e81@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270506T193000
 DTEND;TZID=America/Denver:20270506T223000
 SUMMARY:Tinashe @ The Union Event Center
 LOCATION:The Union Event Center\, 235 N 500 W\, Salt Lake City\, UT 84116
-DESCRIPTION:Venue: The Union Event Center\nDoors: 19:30\nTickets/info: http
- s://www.songkick.com/concerts/43472466-tinashe-at-union-event-center
+DESCRIPTION:Venue: The Union Event Center\nDoors: 19:30
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43472466-tinashe-at-union-event-cente
- r
 END:VEVENT
 BEGIN:VEVENT
 UID:db7e7194e0a4032e211a@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Terrian @ Kilby Court
@@ -3502,7 +3449,7 @@ URL:https://www.24tix.com/event/tayx6hx7tvh6xddv52tnflauk4
 END:VEVENT
 BEGIN:VEVENT
 UID:af11975de438bbd24d08@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270507T190000
 DTEND;TZID=America/Denver:20270507T220000
 SUMMARY:CG5 @ The Complex
@@ -3514,35 +3461,27 @@ URL:https://www.axs.com/events/1662635/cg5-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:23f43fa159c9703dd4df@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270507T200000
 DTEND;TZID=America/Denver:20270507T230000
 SUMMARY:Charlie Green @ The Complex
 LOCATION:The Complex\, 536 W 100 S\, Salt Lake City\, UT 84101
-DESCRIPTION:Venue: The Complex – The Grand\nDoors: 20:00\nTickets/info: h
- ttps://www.songkick.com/concerts/43494268-charlie-green-at-grand-the-compl
- ex
+DESCRIPTION:Venue: The Complex – The Grand\nDoors: 20:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43494268-charlie-green-at-grand-the-c
- omplex
 END:VEVENT
 BEGIN:VEVENT
 UID:90fadaccf7e4fa992a11@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Marc Scibilia @ The Commonwealth Room
 LOCATION:The Commonwealth Room\, 195 W 2100 S\, South Salt Lake\, UT 84115
 DESCRIPTION:Venue: The Commonwealth Room\nTime not listed - check the venue
- \nTickets/info: https://www.jambase.com/show/marc-scibilia-the-commonwealt
- h-room-20270508
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/marc-scibilia-the-commonwealth-room-202705
- 08
 END:VEVENT
 BEGIN:VEVENT
 UID:bc60feb7984c4c7a03e4@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270508T200000
 DTEND;TZID=America/Denver:20270508T230000
 SUMMARY:Kaitlin Butts @ The State Room
@@ -3554,19 +3493,17 @@ URL:https://thestateroompresents.com/state-room-presents/kaitlin-butts
 END:VEVENT
 BEGIN:VEVENT
 UID:a10b5a231c1464503bd3@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270509T190000
 DTEND;TZID=America/Denver:20270509T220000
 SUMMARY:Tori Kelly (with HILLARI) @ The Depot
 LOCATION:The Depot\, 13 N 400 W\, Salt Lake City\, UT 84101
-DESCRIPTION:Venue: The Depot\nDoors: 19:00\nTickets/info: https://www.songk
- ick.com/concerts/43519859-tori-kelly-at-depot
+DESCRIPTION:Venue: The Depot\nDoors: 19:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43519859-tori-kelly-at-depot
 END:VEVENT
 BEGIN:VEVENT
 UID:323531cf946a3e46e5ae@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:KEO @ Kilby Court
@@ -3578,7 +3515,7 @@ URL:https://www.24tix.com/event/lbr2srvso5dldk5kin3douomve
 END:VEVENT
 BEGIN:VEVENT
 UID:5de1fb4ea86c1dec99c6@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270511T183000
 DTEND;TZID=America/Denver:20270511T213000
 SUMMARY:Queens of the Stone Age (with Pixies\, Wheelchair Sports Camp) @ De
@@ -3591,7 +3528,7 @@ URL:https://www.deltacenter.com/events/queens-of-the-stone-age/
 END:VEVENT
 BEGIN:VEVENT
 UID:70ef27f4f1581129879c@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270512T190000
 DTEND;TZID=America/Denver:20270512T220000
 SUMMARY:Midnight Generation @ The Complex
@@ -3603,7 +3540,7 @@ URL:https://www.thecomplexslc.com/events/detail?event_id=1690554
 END:VEVENT
 BEGIN:VEVENT
 UID:6486649d4135d992a3dc@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270513T190000
 DTEND;TZID=America/Denver:20270513T220000
 SUMMARY:Our Last Night @ The Complex
@@ -3615,7 +3552,7 @@ URL:https://www.axs.com/events/1660142/our-last-night-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:d0bd6272b4e07830e4b1@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:DIIV (with ZIRP! The World\, she's green) @ Metro Music Hall
@@ -3627,7 +3564,7 @@ URL:https://www.24tix.com/event/csrosi4lcfbxnaps4vvbkzjq6m
 END:VEVENT
 BEGIN:VEVENT
 UID:b548b87185dddb7e0e11@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270519T190000
 DTEND;TZID=America/Denver:20270519T220000
 SUMMARY:The Arcadian Wild @ The State Room
@@ -3640,32 +3577,27 @@ URL:https://thestateroompresents.com/state-room-presents/the-arcadian-wild-
 END:VEVENT
 BEGIN:VEVENT
 UID:92a6c96e0d002f0deb1b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Trey Lewis @ The Commonwealth Room
 LOCATION:The Commonwealth Room\, 195 W 2100 S\, South Salt Lake\, UT 84115
 DESCRIPTION:Venue: The Commonwealth Room\nTime not listed - check the venue
- \nTickets/info: https://www.jambase.com/show/trey-lewis-the-commonwealth-r
- oom-20270520
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/trey-lewis-the-commonwealth-room-20270520
 END:VEVENT
 BEGIN:VEVENT
 UID:eafd30f98ba9359f8d4b@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270521T190000
 DTEND;TZID=America/Denver:20270521T220000
 SUMMARY:Hazlett @ The Complex
 LOCATION:The Complex\, 536 W 100 S\, Salt Lake City\, UT 84101
-DESCRIPTION:Venue: The Complex\nShow: 19:00\nTickets/info: https://www.jamb
- ase.com/show/hazlett-the-complex-20270521
+DESCRIPTION:Venue: The Complex\nShow: 19:00
 TRANSP:TRANSPARENT
-URL:https://www.jambase.com/show/hazlett-the-complex-20270521
 END:VEVENT
 BEGIN:VEVENT
 UID:ad9b5e855b3c0f6939f0@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270521T190000
 DTEND;TZID=America/Denver:20270521T220000
 SUMMARY:Babes in Canyon @ The State Room
@@ -3677,7 +3609,7 @@ URL:https://thestateroompresents.com/state-room-presents/babes-in-canyon
 END:VEVENT
 BEGIN:VEVENT
 UID:f82e3f6c3ed35a7081f3@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270522T183000
 DTEND;TZID=America/Denver:20270522T213000
 SUMMARY:Carpenter Brut (with Drab Majesty\, Sacred Skin) @ The Union Event 
@@ -3692,7 +3624,7 @@ URL:https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-salt-
 END:VEVENT
 BEGIN:VEVENT
 UID:0a400dde49396d660403@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270522T190000
 DTEND;TZID=America/Denver:20270522T220000
 SUMMARY:John Splithoff @ The Commonwealth Room
@@ -3704,32 +3636,28 @@ URL:https://thestateroompresents.com/state-room-presents/john-splithoff-3
 END:VEVENT
 BEGIN:VEVENT
 UID:87fdfa056d0d7851e762@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270525T180000
 DTEND;TZID=America/Denver:20270525T210000
 SUMMARY:John Michael Howell @ The Depot
 LOCATION:The Depot\, 13 N 400 W\, Salt Lake City\, UT 84101
-DESCRIPTION:Venue: The Depot\nDoors: 18:00\nTickets/info: https://www.songk
- ick.com/concerts/43513343-john-michael-howell-at-depot
+DESCRIPTION:Venue: The Depot\nDoors: 18:00
 TRANSP:TRANSPARENT
-URL:https://www.songkick.com/concerts/43513343-john-michael-howell-at-depot
 END:VEVENT
 BEGIN:VEVENT
 UID:a23946568d2d96529a40@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Snot & Nonpoint (with Magdalene Rose) @ The Complex
 LOCATION:The Complex\, 536 W 100 S\, Salt Lake City\, UT 84101
 DESCRIPTION:Venue: The Complex – The Grand\nTime not listed - check the v
- enue\nTickets/info: https://detour.songkick.com/concerts/43551476-snot-at-
- grand-the-complex
+ enue
 TRANSP:TRANSPARENT
-URL:https://detour.songkick.com/concerts/43551476-snot-at-grand-the-complex
 END:VEVENT
 BEGIN:VEVENT
 UID:d6267ba68d80ef7a2046@salt-lake-shows
-DTSTAMP:20261210T155610Z
+DTSTAMP:20261211T224817Z
 DTSTART;TZID=America/Denver:20270609T190000
 DTEND;TZID=America/Denver:20270609T220000
 SUMMARY:The Airborne Toxic Event @ The Depot

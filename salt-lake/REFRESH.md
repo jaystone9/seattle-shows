@@ -4,6 +4,8 @@ Added Nov 10, 2026. 11 venues, one file each in `salt-lake/shows/`. Same content
 (concerts by real artists only; no comedy, tribute acts, theme or dance parties, film-with-orchestra nights,
 showcases or benefits).
 
+> **Show links (Jay, Dec 11, 2026).** JamBase, Songkick, Bandsintown and ConcertFix are fine for *finding* shows, but never as the show's `url`: readers land on a page with no tickets. Put the ticket page (TicketWeb, Opendate, DICE, AXS, the venue's own event page, etc.) in `url`; if you can't find one, still use the aggregator url — `build_site.py` swaps it for the venue's own site, and the calendar feed leaves it out.
+
 ## Sources (all read in the browser; the workspace can't fetch them)
 - **snspresents.com** (S&S Presents homepage): one long list covering Kilby Court, The Urban Lounge, Metro Music Hall
   (All Ages and 21+ rooms are one venue here), plus S&S shows at The Complex, The Depot, Soundwell and The Union.

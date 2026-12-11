@@ -4,6 +4,8 @@ Goal: keep `seattle-shows.ics` (subscribed on Jay's iPhone via
 webcal://2weeksoundcheck.com/seattle-shows.ics) covering every
 music event at the venues below from TODAY through TODAY + 6 months.
 
+> **Show links (Jay, Dec 11, 2026).** JamBase, Songkick, Bandsintown and ConcertFix are fine for *finding* shows, but never as the show's `url`: readers land on a page with no tickets. Put the ticket page (TicketWeb, Opendate, DICE, AXS, the venue's own event page, etc.) in `url`; if you can't find one, still use the aggregator url — `build_site.py` swaps it for the venue's own site, and the calendar feed leaves it out.
+
 ## Venues (one JSON file each in `shows/`)
 | File | Venue | Where to look |
 |---|---|---|

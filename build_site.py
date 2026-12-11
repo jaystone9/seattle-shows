@@ -123,6 +123,17 @@ TICKET_HOSTS = ("tixr.com", "ticketweb.com", "showboxpresents.com", "thecrocodil
                 "ticketmaster.com", "24tix.com", "eventliveus.com", "etix.com", "seetickets", "venuepilot", "eventbrite",
                 "seattlechambermusic.org", "seattlesymphony.org", "opendate", "climatepledgearena.com", "neumos.com", "thebarboza.com")
 
+# Listing aggregators: fine as a source for the weekly collection, useless as a reader's link (no tickets,
+# no venue info). A show whose only link is one of these points at the venue's own site instead (Jay, Dec 11, 2026).
+AGGREGATOR_HOSTS = ("jambase.com", "songkick.com", "bandsintown.com", "concertfix.com")
+
+
+def reader_url(url):
+    """The url if a reader can use it, else "" (aggregator pages are dropped)."""
+    host = re.sub(r"^https?://(www\.)?", "", url or "").split("/")[0].lower()
+    return "" if any(host == h or host.endswith("." + h) for h in AGGREGATOR_HOSTS) else (url or "")
+
+
 PRESENTER = re.compile(r"^(Showbox Presents|Hotel Crocodile Presents|Tractor Presents|KEXP Presents|KBCS Presents|Seattle Symphony)\s*:\s*", re.I)
 
 
@@ -197,7 +208,7 @@ def main(src="shows", pl="playlists.json", out="data/seattle.json"):
             if k in seen:
                 continue
             seen.add(k)
-            url = ev.get("url") or ""
+            url = reader_url(ev.get("url"))
             host = re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
             events.append({
                 "date": ev["date"],

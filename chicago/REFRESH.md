@@ -4,6 +4,8 @@ Same rules as the Seattle `REFRESH.md` (record format, what to keep and drop, ne
 events, stable titles week to week). Times are 24h **Central** (America/Chicago).
 Window: TODAY through TODAY + 6 months. One JSON file per venue in `chicago/shows/`.
 
+> **Show links (Jay, Dec 11, 2026).** JamBase, Songkick, Bandsintown and ConcertFix are fine for *finding* shows, but never as the show's `url`: readers land on a page with no tickets. Put the ticket page (TicketWeb, Opendate, DICE, AXS, the venue's own event page, etc.) in `url`; if you can't find one, still use the aggregator url — `build_site.py` swaps it for the venue's own site, and the calendar feed leaves it out.
+
 ## Venues
 | File | Venue (exact `venue` value) | Where to look |
 |---|---|---|
