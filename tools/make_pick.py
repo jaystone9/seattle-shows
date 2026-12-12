@@ -11,6 +11,7 @@ Served at https://2weeksoundcheck.com/img/picks/<start>-<city>/... once pushed.
 In the email: pick.jpg full width, then the two buttons in one row under the text column
 (left padding 236px), Spotify button -> the artist's Spotify page, tickets -> the show's ticket page.
 
+Brand standard: every wrapped line is balanced (text-wrap: balance), never one word alone on a line.
 Copy: no pronouns for the artist anywhere (bio, buttons, emails); use the name instead.
 Photo: only one Jay supplies, cropped so no album-title text shows; kept in color.
 No photo: the yellow "2" badge is the taped print.
@@ -44,7 +45,8 @@ else:
 
 def shot(name, body, w, h):
     page = f"""<!doctype html><html><head><meta charset="utf-8"><style>*{{box-sizing:border-box;margin:0}}
-body{{width:{w}px;height:{h}px;background:#FBFAF5;color:#121212;font-family:'Special Elite';overflow:hidden}}</style></head><body>{body}</body></html>"""
+body{{width:{w}px;height:{h}px;background:#FBFAF5;color:#121212;font-family:'Special Elite';overflow:hidden}}
+*{{text-wrap:balance}}</style></head><body>{body}</body></html>"""
     open("/tmp/_pick.html", "w").write(page)
     path = os.path.abspath(os.path.join(a.out, name))
     subprocess.run(["google-chrome", "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",

@@ -6,6 +6,7 @@ python3 tools/make_share.py --city "SALT LAKE CITY" --slug salt-lake --artist "M
   [--photo crop.jpg] --out share/
 
 Photo: only one Jay supplies, in color, no album-title text. No photo: the yellow "2" badge.
+Line breaks are balanced (text-wrap: balance): a name that wraps splits evenly, e.g. "Delvon Lamarr / Organ Trio", never one word alone on a line.
 No pronouns for the artist. Needs Special Elite + Permanent Marker installed.
 """
 import argparse, base64, html, os, subprocess
@@ -34,7 +35,8 @@ def render(name, w, h, photo, top, name_top):
     size = 150 if n <= 11 else (120 if n <= 16 else 92)
     sup = f'<div style="font-size:40px;margin-top:10px">with {e(a.support)}</div>' if a.support else ""
     page = f"""<!doctype html><html><head><meta charset="utf-8"><style>*{{box-sizing:border-box;margin:0}}
-body{{width:{w}px;height:{h}px;background:#FBFAF5;color:#121212;font-family:'Special Elite';position:relative;overflow:hidden}}</style></head><body>
+body{{width:{w}px;height:{h}px;background:#FBFAF5;color:#121212;font-family:'Special Elite';position:relative;overflow:hidden}}
+*{{text-wrap:balance}}</style></head><body>
 <div style="position:absolute;top:{top}px;left:0;right:0;text-align:center;font-size:38px;letter-spacing:4px">2 WEEK SOUNDCHECK</div>
 <div style="position:absolute;top:{top+70}px;left:0;right:0;text-align:center"><span style="display:inline-block;background:#FFE14D;padding:8px 22px;font-size:44px;letter-spacing:4px;transform:rotate(-1.5deg)">EDITOR'S PICK · {e(a.city)}</span></div>
 <div style="position:absolute;top:{top+190}px;left:50%;margin-left:-{photo//2}px;width:{photo}px;transform:rotate(-3deg)">
