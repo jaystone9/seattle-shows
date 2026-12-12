@@ -48,3 +48,4 @@
 - 2026-12-11: Editor's pick is now an artist (not a song) in a compact taped block made by tools/make_pick.py (images in img/picks/<start>-<city>/; Listen on Spotify -> artist page, Get tickets). Seattle Dec 13 pick (Star Anna) swapped into the beehiiv draft. Kit builder reads the new editors_pick.json format. No pronouns for artists.
 - 2026-12-11: Salt Lake Dec 13 pick: Milk & Bone (Kilby Court, Wed Dec 16), photo from Jay.
 - 2026-12-11: Chicago Dec 13 pick: Delvon Lamarr Organ Trio (Reggies, Fri Dec 18), photo from Jay.
+- 2026-12-11: New York Dec 13 pick: Rozes (Mercury Lounge, Mon Dec 14), photo from Jay.
