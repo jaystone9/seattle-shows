@@ -49,3 +49,4 @@
 - 2026-12-11: Salt Lake Dec 13 pick: Milk & Bone (Kilby Court, Wed Dec 16), photo from Jay.
 - 2026-12-11: Chicago Dec 13 pick: Delvon Lamarr Organ Trio (Reggies, Fri Dec 18), photo from Jay.
 - 2026-12-11: New York Dec 13 pick: Rozes (Mercury Lounge, Mon Dec 14), photo from Jay.
+- 2026-12-11 — Easy Street Records added as a Seattle venue (Jay's request; overrides the Nov 22 vibe-check exclusion, and keeps his r/SeattleWA promise to add Easy Street's in-stores). 4559 California Ave SW, hood "West Seattle", which gets its own new AREAS group "West Seattle" (no area playlist). Live in-store performances only. easy-street-records.json starts empty: easystreetonline.com/InStores lists only the Dec 11 Alanis Morissette listening party and the Dec 14 Music Quiz (neither counts), and Songkick shows 0 upcoming. Seattle total unchanged at 771.

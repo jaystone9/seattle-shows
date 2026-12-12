@@ -61,6 +61,7 @@ VENUES = {
     "Chop Suey": {"short": "Chop Suey", "hood": "Capitol Hill", "site": "https://chopsuey.com/"},
     "The Kraken Bar & Lounge": {"short": "The Kraken", "hood": "Roosevelt", "site": "https://www.songkick.com/venues/1659243-kraken-bar-and-lounge"},
     "Central Saloon": {"short": "Central Saloon", "hood": "Pioneer Square", "site": "https://centralsaloon.com/"},
+    "Easy Street Records": {"short": "Easy Street", "hood": "West Seattle", "site": "https://easystreetonline.com/InStores"},
 }
 
 # Neighborhood -> area, for the area filter and area playlists. Frelard is the
@@ -71,6 +72,7 @@ AREAS = {
     "Downtown, Seattle Center & SoDo": ["Downtown", "Pike Place", "Seattle Center", "SoDo", "Pioneer Square"],
     "U District & Roosevelt": ["U District", "Roosevelt"],
     "South Seattle": ["Georgetown", "Columbia City"],
+    "West Seattle": ["West Seattle"],
     "Out of town": ["Woodinville", "Tacoma"],
 }
 # Genre playlists, in the order the chips appear. Slugs make shareable links: ?playlist=folk

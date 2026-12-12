@@ -46,6 +46,7 @@ ADDR = {
     "Chop Suey": "Chop Suey, 1325 E Madison St, Seattle, WA 98122",
     "The Kraken Bar & Lounge": "The Kraken Bar & Lounge, 5828 Roosevelt Way NE, Seattle, WA 98105",
     "Central Saloon": "Central Saloon, 207 1st Ave S, Seattle, WA 98104",
+    "Easy Street Records": "Easy Street Records, 4559 California Ave SW, Seattle, WA 98116",
 }
 
 VTZ = """BEGIN:VTIMEZONE
