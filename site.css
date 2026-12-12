@@ -72,6 +72,8 @@ a:hover{color:var(--mark)}
 .scribble path{fill:none;stroke:var(--mark);stroke-width:7;stroke-linecap:round;vector-effect:non-scaling-stroke}
 .hero .when{margin:10px 0 0;font-size:16px;letter-spacing:.12em;text-transform:uppercase;min-height:1.55em}
 #lede{max-width:23em;margin:18px 0 0;font-size:clamp(21px,4vw,30px);line-height:1.25;text-wrap:pretty}
+#lede .lede-hook{display:block;margin:0 0 10px;font-family:var(--marker);font-size:clamp(30px,5.5vw,44px);line-height:1.05;color:var(--ink)}
+#lede{font-size:clamp(18px,3vw,24px)}
 .hero p{max-width:31em;margin:20px 0 0}
 
 /* the two weeks: a typed row of dates. Past days crossed out, today circled, tap to filter */
