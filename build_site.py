@@ -418,6 +418,8 @@ def city_pages():
                     ('const PL_AREAS = ["Frelard", "Downtown, Seattle Center & SoDo"];', f"const PL_AREAS = {json.dumps(c['area_playlists'])};"),
                     ("Seattle", name),
                 ]
+            if not c.get("area_playlists"):   # no neighborhood playlists (Salt Lake): the lede names genres only
+                subs.append(("with playlists by genre and neighborhood.", "with playlists by genre."))
             for a, b in subs:
                 html = html.replace(a, b)
             if page == "shows.html":
