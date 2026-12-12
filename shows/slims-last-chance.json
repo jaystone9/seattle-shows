@@ -2,11 +2,91 @@
   {
     "venue": "Slim's Last Chance",
     "room": null,
+    "title": "Nothing Less Than Angels (with Apotheke, Still Collide, Lost Footage)",
+    "date": "2026-12-11",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "Muertemen (with Johnny Astro, Mai Tai Conspiracy)",
+    "date": "2026-12-12",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "Patient Millions (with Nonmodern, Freeloader)",
+    "date": "2026-12-18",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "Jodie Watts (with The Low Wires, The \"No\" 3)",
+    "date": "2026-12-19",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "Taytonic (with Student Nurse, AIIEE, R.I.P. Romeo)",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "The Indicted (with Grrrizzly, The Disorderlies, Fleamale)",
+    "date": "2027-01-02",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "Loudmotor (with Guerrilla Teens, Patient Millions)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
     "title": "Reverend Horton Heat",
     "date": "2027-02-10",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.jambase.com/show/the-reverend-horton-heat-slims-last-chance-20270210",
     "status": "sold out"
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "John Davis and the Cicadas (with John Swanke, Ruth Davidson)",
+    "date": "2027-02-14",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
   }
 ]

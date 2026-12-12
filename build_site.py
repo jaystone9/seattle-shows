@@ -62,6 +62,15 @@ VENUES = {
     "The Kraken Bar & Lounge": {"short": "The Kraken", "hood": "Roosevelt", "site": "https://www.songkick.com/venues/1659243-kraken-bar-and-lounge"},
     "Central Saloon": {"short": "Central Saloon", "hood": "Pioneer Square", "site": "https://centralsaloon.com/"},
     "Easy Street Records": {"short": "Easy Street", "hood": "West Seattle", "site": "https://easystreetonline.com/InStores"},
+    "Clock-Out Lounge": {"short": "Clock-Out Lounge", "hood": "Beacon Hill", "site": "https://clockoutlounge.com/"},
+    "Sea Monster Lounge": {"short": "Sea Monster", "hood": "Wallingford", "site": "https://www.seamonsterlounge.com/"},
+    "Darrell's Tavern": {"short": "Darrell's", "hood": "Shoreline", "site": "https://darrellstavern.com/live-music-calendar/"},
+    "Lucky Liquor": {"short": "Lucky Liquor", "hood": "Tukwila", "site": "https://luckyliquor.online/events"},
+    "Skylark Cafe & Club": {"short": "Skylark", "hood": "West Seattle", "site": "https://www.skylarkcafe.com/calendar"},
+    "Kenyon Hall": {"short": "Kenyon Hall", "hood": "West Seattle", "site": "https://www.kenyonhall.org/events"},
+    "The Rabbit Box": {"short": "Rabbit Box", "hood": "Pike Place", "site": "https://www.therabbitboxseattle.com/events"},
+    "Jules Maes Saloon": {"short": "Jules Maes", "hood": "Georgetown", "site": "http://julesmaes.wpengine.com/#/events"},
+    "Remlinger Farms": {"short": "Remlinger Farms", "hood": "Carnation", "site": "https://www.stgpresents.org/"},
 }
 
 # Neighborhood -> area, for the area filter and area playlists. Frelard is the
@@ -70,10 +79,10 @@ AREAS = {
     "Frelard": ["Ballard", "Fremont"],
     "Capitol Hill & Belltown": ["Capitol Hill", "Belltown", "Eastlake"],
     "Downtown, Seattle Center & SoDo": ["Downtown", "Pike Place", "Seattle Center", "SoDo", "Pioneer Square"],
-    "U District & Roosevelt": ["U District", "Roosevelt"],
-    "South Seattle": ["Georgetown", "Columbia City"],
+    "U District & Roosevelt": ["U District", "Roosevelt", "Wallingford"],
+    "South Seattle": ["Georgetown", "Columbia City", "Beacon Hill", "Tukwila"],
     "West Seattle": ["West Seattle"],
-    "Out of town": ["Woodinville", "Tacoma"],
+    "Out of town": ["Woodinville", "Tacoma", "Shoreline", "Carnation"],
 }
 # Genre playlists, in the order the chips appear. Slugs make shareable links: ?playlist=folk
 # A city only shows the genres it has playlists for (Seattle added Funk & Blues on Oct 25, 2026;

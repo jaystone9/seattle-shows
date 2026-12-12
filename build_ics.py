@@ -47,6 +47,15 @@ ADDR = {
     "The Kraken Bar & Lounge": "The Kraken Bar & Lounge, 5828 Roosevelt Way NE, Seattle, WA 98105",
     "Central Saloon": "Central Saloon, 207 1st Ave S, Seattle, WA 98104",
     "Easy Street Records": "Easy Street Records, 4559 California Ave SW, Seattle, WA 98116",
+    "Clock-Out Lounge": "Clock-Out Lounge, 4864 Beacon Ave S, Seattle, WA 98108",
+    "Sea Monster Lounge": "Sea Monster Lounge, 2202 N 45th St, Seattle, WA 98103",
+    "Darrell's Tavern": "Darrell's Tavern, 18041 Aurora Ave N, Shoreline, WA 98133",
+    "Lucky Liquor": "Lucky Liquor, 10325 East Marginal Way S, Seattle, WA 98168",
+    "Skylark Cafe & Club": "Skylark Cafe & Club, 3803 Delridge Way SW, Seattle, WA 98106",
+    "Kenyon Hall": "Kenyon Hall, 7904 35th Ave SW, Seattle, WA 98126",
+    "The Rabbit Box": "The Rabbit Box, 94 Pike St, Unit 11, Seattle, WA 98101",
+    "Jules Maes Saloon": "Jules Maes Saloon, 5919 Airport Way S, Seattle, WA 98108",
+    "Remlinger Farms": "Remlinger Farms, 32610 NE 32nd St, Carnation, WA 98014",
 }
 
 VTZ = """BEGIN:VTIMEZONE
