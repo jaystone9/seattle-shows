@@ -9,11 +9,14 @@ Writes <city>/issues/<start>-kit.html (paste into the Kit broadcast as ONE HTML 
 one button, the smaller playlists, Editor's pick, the two weeks by genre (alphabetical), all shows,
 then the reply / share / sponsor lines.
 
-Editor's pick is Jay's each week: put it in <city>/editors_pick.json as
-  {"start": "2026-12-13", "artist": "...", "song": "...", "track_url": "https://open.spotify.com/track/...",
-   "line": "One sentence: style, where they're from, where the show is."}
-If the file is missing or for another week, the issue carries a visible placeholder and the
-check line says so. Never send an issue with the placeholder in it.
+Editor's pick is Jay's each week, an ARTIST (not a song), in the compact taped format (Dec 11, 2026):
+make the images with tools/make_pick.py into img/picks/<start>-<city>/ and push them, then put
+<city>/editors_pick.json as
+  {"start": "2026-12-13", "artist": "...", "artist_url": "https://open.spotify.com/artist/...",
+   "ticket_url": "https://...", "alt": "Editor's pick: artist, bio, date, venue, openers"}
+No pronouns for the artist anywhere. If the file is missing, for another week, or the old song
+format, the issue carries a visible placeholder and the check line says so. Never send an issue
+with the placeholder in it.
 """
 import argparse
 import datetime as dt
@@ -129,15 +132,24 @@ def main():
     pick_ok = False
     try:
         pk = json.load(open(os.path.join(c["dir"], "editors_pick.json")))
-        pick_ok = pk.get("start") == start.isoformat()
+        img_dir = f"img/picks/{start.isoformat()}-{slug}/"
+        pick_ok = (pk.get("start") == start.isoformat() and pk.get("artist_url") and pk.get("ticket_url")
+                   and os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), img_dir, "pick.jpg")))
     except Exception:
         pk = {}
-    h.append(heading("Editor's pick"))
     if pick_ok:
+        # The block carries its own "Editor's pick · CITY" label, so no heading here.
+        base = "https://2weeksoundcheck.com/" + img_dir
         q = shows_url + "?q=" + urllib.parse.quote(pk["artist"])
-        h.append(p(f"{a(q, esc(pk['artist']), bold=True)} — “{esc(pk['song'])}” {a(pk['track_url'], 'listen')}"))
-        h.append(p(esc(pk["line"])))
+        h.append(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#FBFAF5;margin:24px 0 8px;">'
+                 f'<tr><td><a href="{esc(q)}"><img src="{base}pick.jpg" width="600" alt="{esc(pk.get("alt") or pk["artist"])}" '
+                 f'style="display:block;width:100%;max-width:600px;height:auto;border:0;"></a></td></tr>'
+                 f'<tr><td align="center" style="padding:4px 0 18px;">'
+                 f'<a href="{esc(pk["artist_url"])}"><img src="{base}btn_spotify.png" width="178" alt="Listen to {esc(pk["artist"])} on Spotify" style="border:0;vertical-align:middle;"></a>'
+                 f'&nbsp;&nbsp;<a href="{esc(pk["ticket_url"])}"><img src="{base}btn_tickets.png" width="117" alt="Get tickets" style="border:0;vertical-align:middle;"></a>'
+                 f'</td></tr></table>')
     else:
+        h.append(heading("Editor's pick"))
         h.append(p("<strong>[EDITOR'S PICK GOES HERE — Jay's pick for this week]</strong>", "background-color:#FFD6D6;padding:6px;"))
 
     # The two weeks, by genre (alphabetical)
