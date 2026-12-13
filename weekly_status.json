@@ -34,7 +34,13 @@
    "genres_refreshed": "2026-12-05"
   },
   "2026-12-13": {
-   "genres_refreshed": "2026-12-13"
+   "genres_refreshed": "2026-12-13",
+   "sent": {
+    "seattle": "2026-12-13",
+    "chicago": "2026-12-13",
+    "salt-lake": "2026-12-13",
+    "new-york": "2026-12-13"
+   }
   }
  }
 }

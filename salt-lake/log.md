@@ -26,3 +26,4 @@
 
 - 2026-12-10 (prep for the week of 2026-12-13, branch prep/2026-12-13; scheduled task) — Dec 13–26 plans saved (Salt Lake City 66 songs / 22 artists; genre plans at 5 per headliner, Funk & Blues and Jazz empty). 23 shows in the window. Kit issue file salt-lake/issues/2026-12-13-kit.html built; Kit draft 27575931 loaded, test sent to Jay.
 - 2026-12-13 (go-live): prep/2026-12-13 merged into main by the Sunday go-live task; site rebuilt.
+- 2026-12-13 (send) — Kit 27575931 sent ~11:30am PT to Subscribed to Salt Lake signup, 2 subscribers. Editor's pick: Milk & Bone.

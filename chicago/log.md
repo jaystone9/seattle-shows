@@ -39,3 +39,4 @@
 
 - 2026-12-10 (prep for the week of 2026-12-13, branch prep/2026-12-13; scheduled task) — Dec 13–26 plans saved (Chicago 338 songs / 117 artists; Wicker Park & Logan Square 137, West Loop & Pilsen 144, North Suburbs 63; 8 genre plans). 176 shows in the window (276 last issue; holiday weeks). New acts harvested fresh; known acts reuse the Dec 5 harvest; 36 acts skipped. beehiiv draft 36eec501 (duplicated from Dec 6, Chicago readers, 186 recipients) loaded after Jay signed in; test sent to hello@.
 - 2026-12-13 (go-live): prep/2026-12-13 merged into main by the Sunday go-live task; site rebuilt.
+- 2026-12-13 (send) — beehiiv 36eec501 published ~11:26am PT to Chicago readers only, 194 recipients. Editor's pick: Delvon Lamarr Organ Trio.
