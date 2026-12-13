@@ -15501,5 +15501,179 @@
     ],
     "confirmed": "2026-12-10",
     "source": "lastfm-public: dance-punk; bio: Seattle danceable/moshable band"
+  },
+  "Renata Alves": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Sea Monster Lounge event page: live samba / Brazilian music"
+  },
+  "Weston Stuart Trio": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Rabbit Box event page: jazz trio, originals and standards"
+  },
+  "Bob Sumner": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Last.fm bio: Canadian alt-country songwriter (The Sumner Brothers); Rabbit Box page: new album on Fluff & Gravy"
+  },
+  "Black Mariah Theater": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Rabbit Box page + Bandcamp (Seattle): witchy garage rock"
+  },
+  "Grey Storm": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Grey Storm, Seattle): hard rock, northwest"
+  },
+  "Evan Gackstatter": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Rabbit Box page: solo set rooted in traditional American folk"
+  },
+  "Patient Millions": {
+    "genres": [
+      "Indie & Rock",
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Seattle): punk rock, garage, fuzz pop"
+  },
+  "Bonkonomics": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Sea Monster Lounge page: funk, R&B and Afro-Cuban groove band"
+  },
+  "Tripe": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (TRIPE, Seattle): egg punk, riot grrrl"
+  },
+  "Head Plague": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Seattle): punk"
+  },
+  "Eve's Black Heart": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Seattle): post-punk, goth, deathrock; Spotify bio: deathrock band from Seattle"
+  },
+  "Leanna Keith": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Seattle): flutist, modern classical / experimental; Rabbit Box: improvised loop night"
+  },
+  "The War Lovers": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Lucky Liquor listing: NY street punk; Bandcamp (Syracuse NY): Oi!, street punk"
+  },
+  "Delphine Kublin & Chloe Bilstad": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Rabbit Box page: singer-songwriters, Americana and folk pop"
+  },
+  "Taytonic": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Seattle): funk, dance, fusion"
+  },
+  "Delusionaries": {
+    "genres": [
+      "Funk & Blues",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Seattle): funk, jazz fusion, psychedelic rock"
+  },
+  "The Proffits": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "Bandcamp (Olympia, WA): punk, garage, trash rock"
+  },
+  "The Indicted": {
+    "genres": [],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "no reliable source (no Bandcamp/Last.fm page for a WA act)"
+  },
+  "Jodie Watts": {
+    "genres": [],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "no reliable source found"
+  },
+  "The Mrs. Bill Larsens": {
+    "genres": [],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "no reliable source found"
+  },
+  "Leonard and the Sock Monkeys": {
+    "genres": [],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "no reliable source found"
+  },
+  "Vexing Left": {
+    "genres": [],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "no reliable source found"
+  },
+  "Swamp Ass": {
+    "genres": [],
+    "confirmed": "2026-12-13",
+    "source": "claude-web",
+    "note": "three same-name acts on Bandcamp (Nanaimo, Georgia, Austin), none plainly this one"
   }
 }

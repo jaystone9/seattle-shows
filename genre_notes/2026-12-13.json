@@ -264,5 +264,92 @@
   "Hurtado": "no reliable source found (last.fm public page: no page or no usable tags/bio)",
   "HATCHBACK": "no reliable source found (several artists share the name on last.fm)",
   "Sweet Tangerine": "no reliable source found (last.fm public page: no page or no usable tags/bio)"
+ },
+ "sunday_addendum": {
+  "date": "2026-12-13",
+  "by": "Sunday chat (Jay asked)",
+  "why": "Dec 11 venue audit added venues after Thursday prep",
+  "confirmed": {
+   "Renata Alves": [
+    "Jazz, World & Classical"
+   ],
+   "Weston Stuart Trio": [
+    "Jazz, World & Classical"
+   ],
+   "Bob Sumner": [
+    "Folk & Country"
+   ],
+   "Black Mariah Theater": [
+    "Indie & Rock"
+   ],
+   "Grey Storm": [
+    "Indie & Rock"
+   ],
+   "Evan Gackstatter": [
+    "Folk & Country"
+   ],
+   "Patient Millions": [
+    "Indie & Rock",
+    "Punk & Metal"
+   ],
+   "Bonkonomics": [
+    "Funk & Blues"
+   ],
+   "Tripe": [
+    "Punk & Metal"
+   ],
+   "Head Plague": [
+    "Punk & Metal"
+   ],
+   "Eve's Black Heart": [
+    "Punk & Metal"
+   ],
+   "Leanna Keith": [
+    "Jazz, World & Classical"
+   ],
+   "The War Lovers": [
+    "Punk & Metal"
+   ],
+   "Delphine Kublin & Chloe Bilstad": [
+    "Folk & Country"
+   ],
+   "Taytonic": [
+    "Funk & Blues"
+   ],
+   "Delusionaries": [
+    "Funk & Blues",
+    "Indie & Rock"
+   ],
+   "The Proffits": [
+    "Punk & Metal"
+   ]
+  },
+  "sources": {
+   "Renata Alves": "Sea Monster Lounge event page: live samba / Brazilian music",
+   "Weston Stuart Trio": "Rabbit Box event page: jazz trio, originals and standards",
+   "Bob Sumner": "Last.fm bio: Canadian alt-country songwriter (The Sumner Brothers); Rabbit Box page: new album on Fluff & Gravy",
+   "Black Mariah Theater": "Rabbit Box page + Bandcamp (Seattle): witchy garage rock",
+   "Grey Storm": "Bandcamp (Grey Storm, Seattle): hard rock, northwest",
+   "Evan Gackstatter": "Rabbit Box page: solo set rooted in traditional American folk",
+   "Patient Millions": "Bandcamp (Seattle): punk rock, garage, fuzz pop",
+   "Bonkonomics": "Sea Monster Lounge page: funk, R&B and Afro-Cuban groove band",
+   "Tripe": "Bandcamp (TRIPE, Seattle): egg punk, riot grrrl",
+   "Head Plague": "Bandcamp (Seattle): punk",
+   "Eve's Black Heart": "Bandcamp (Seattle): post-punk, goth, deathrock; Spotify bio: deathrock band from Seattle",
+   "Leanna Keith": "Bandcamp (Seattle): flutist, modern classical / experimental; Rabbit Box: improvised loop night",
+   "The War Lovers": "Lucky Liquor listing: NY street punk; Bandcamp (Syracuse NY): Oi!, street punk",
+   "Delphine Kublin & Chloe Bilstad": "Rabbit Box page: singer-songwriters, Americana and folk pop",
+   "Taytonic": "Bandcamp (Seattle): funk, dance, fusion",
+   "Delusionaries": "Bandcamp (Seattle): funk, jazz fusion, psychedelic rock",
+   "The Proffits": "Bandcamp (Olympia, WA): punk, garage, trash rock"
+  },
+  "left_out": {
+   "The Indicted": "no reliable source (no Bandcamp/Last.fm page for a WA act)",
+   "Jodie Watts": "no reliable source found",
+   "The Mrs. Bill Larsens": "no reliable source found",
+   "Leonard and the Sock Monkeys": "no reliable source found",
+   "Vexing Left": "no reliable source found",
+   "Swamp Ass": "three same-name acts on Bandcamp (Nanaimo, Georgia, Austin), none plainly this one"
+  }
  }
 }
