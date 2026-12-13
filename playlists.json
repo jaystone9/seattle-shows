@@ -5,8 +5,8 @@
   "url": "https://open.spotify.com/playlist/2IiCl3vn63vD5OmMYMpTP8",
   "start": "2026-12-13",
   "end": "2026-12-26",
-  "songs": 161,
-  "artists": 55,
+  "songs": 171,
+  "artists": 59,
   "per_artist": 3,
   "standing": true,
   "skipped": [
@@ -25,7 +25,18 @@
    "Si Tu Savais",
    "Gabe Morehouse",
    "Fresh Ears",
-   "Pigpen & The Royal We"
+   "Pigpen & The Royal We",
+   "Grey Storm (Spotify match is a different act)",
+   "Bob Sumner (Spotify match unconfirmed)",
+   "Vexing Left (Spotify match unconfirmed)",
+   "Tripe",
+   "The Mrs. Bill Larsens",
+   "Head Plague",
+   "Leonard and the Sock Monkeys",
+   "Weston Stuart Trio",
+   "Evan Gackstatter",
+   "Patient Millions",
+   "Jodie Watts"
   ]
  },
  {
@@ -87,8 +98,8 @@
   "url": "https://open.spotify.com/playlist/0xbsjpmynDKDqlGZVfraDr",
   "start": "2026-12-13",
   "end": "2026-12-26",
-  "songs": 43,
-  "artists": 15,
+  "songs": 46,
+  "artists": 16,
   "per_artist": 3,
   "standing": true,
   "area": "Downtown, Seattle Center & SoDo",
