@@ -37,6 +37,8 @@ CHICAGO_VENUES = {
     "Kingston Mines": {"short": "Kingston Mines", "hood": "Lincoln Park", "site": "https://kingstonmines.com/"},
     "Bookclub": {"short": "Bookclub", "hood": "Lakeview", "site": "https://bookclubchi.com/events/"},
     "Wrigley Field": {"short": "Wrigley Field", "hood": "Wrigleyville", "site": "https://www.mlb.com/cubs/tickets/concerts"},
+    "Gallagher Way": {"short": "Gallagher Way", "hood": "Wrigleyville", "site": "https://www.gallagherway.com/"},
+    "Cubby Bear": {"short": "Cubby Bear", "hood": "Wrigleyville", "site": "https://www.cubbybear.com/live-music"},
     "Liar's Club": {"short": "Liar's Club", "hood": "Lincoln Park", "site": "https://liarsclubchicago.com/"},
     # Uptown
     "Green Mill": {"short": "Green Mill", "hood": "Uptown", "site": "https://greenmilljazz.com/"},
@@ -79,6 +81,12 @@ CHICAGO_VENUES = {
     "Allstate Arena": {"short": "Allstate Arena", "hood": "Rosemont", "site": "https://www.rosemont.com/allstate/"},
     "Prairie Center for the Arts": {"short": "Prairie Center", "hood": "Schaumburg", "site": "https://www.prairiecenter.org/"},
     "28 Mile Distilling": {"short": "28 Mile", "hood": "Highwood", "site": "https://www.28miledistilling.com/live-music"},
+    "Joe's Live Rosemont": {"short": "Joe's Live", "hood": "Rosemont", "site": "https://www.joesliverosemont.com/music/"},
+    # West & South Suburbs (Jay, Dec 14, 2026, on a Chicago reader's tip)
+    "Arcada Theatre": {"short": "Arcada", "hood": "St. Charles", "site": "https://www.arcadalive.com/events/"},
+    "WC Social Club": {"short": "WC Social Club", "hood": "West Chicago", "site": "https://www.thewcsocialclub.com/"},
+    "RocHaus": {"short": "RocHaus", "hood": "West Dundee", "site": "https://rochaus.com/"},
+    "Cass 22": {"short": "Cass 22", "hood": "Joliet", "site": "https://cass22.com/"},
     # Out of town
     "FitzGerald's": {"short": "FitzGerald's", "hood": "Berwyn", "site": "https://www.fitzgeraldsnightclub.com/"},
     "Credit Union 1 Amphitheatre": {"short": "Credit Union 1 Amphitheatre", "hood": "Tinley Park", "site": "https://www.livenation.com/venue/KovZpZAE6eeA/credit-union-1-amphitheatre-events"},
@@ -92,6 +100,7 @@ CHICAGO_AREAS = {
     "Downtown & South Loop": ["The Loop", "River North", "South Loop", "Northerly Island"],
     "North Suburbs": ["Evanston", "Skokie", "Highland Park", "Lake Forest", "Waukegan", "Arlington Heights",
                       "Des Plaines", "Rosemont", "Schaumburg", "Highwood"],
+    "West & South Suburbs": ["St. Charles", "West Chicago", "West Dundee", "Joliet"],
     "Out of town": ["Berwyn", "Tinley Park"],
 }
 
@@ -122,6 +131,8 @@ CHICAGO_ADDR = {
     "Kingston Mines": "Kingston Mines, 2548 N Halsted St, Chicago, IL 60614",
     "Bookclub": "Bookclub, 2871 N Lincoln Ave, Chicago, IL 60657",
     "Wrigley Field": "Wrigley Field, 1060 W Addison St, Chicago, IL 60613",
+    "Gallagher Way": "Gallagher Way, 3635 N Clark St, Chicago, IL 60613",
+    "Cubby Bear": "Cubby Bear, 1059 W Addison St, Chicago, IL 60613",
     "Liar's Club": "Liar's Club, 1665 W Fullerton Ave, Chicago, IL 60614",
     "Green Mill": "Green Mill, 4802 N Broadway, Chicago, IL 60640",
     "Riviera Theatre": "Riviera Theatre, 4746 N Racine Ave, Chicago, IL 60640",
@@ -149,6 +160,11 @@ CHICAGO_ADDR = {
     "North Shore Center for the Performing Arts": "North Shore Center for the Performing Arts, 9501 Skokie Blvd, Skokie, IL 60077",
     "Skokie Theatre": "Skokie Theatre, 7924 Lincoln Ave, Skokie, IL 60077",
     "Ravinia": "Ravinia, 418 Sheridan Rd, Highland Park, IL 60035",
+    "Joe's Live Rosemont": "Joe's Live Rosemont, 5441 Park Pl, Rosemont, IL 60018",
+    "Arcada Theatre": "Arcada Theatre, 105 E Main St, St. Charles, IL 60174",
+    "WC Social Club": "The WC Social Club, 920 Roosevelt Rd, West Chicago, IL 60185",
+    "RocHaus": "RocHaus, 96 W Main St, West Dundee, IL 60118",
+    "Cass 22": "Cass 22, 22 W Cass St, Joliet, IL 60432",
     "Gorton Center": "Gorton Center, 400 E Illinois Rd, Lake Forest, IL 60045",
     "Genesee Theatre": "Genesee Theatre, 203 N Genesee St, Waukegan, IL 60085",
     "Hey Nonny": "Hey Nonny, 10 S Vail Ave, Arlington Heights, IL 60005",
