@@ -2,31 +2,11 @@
   {
     "venue": "Thalia Hall",
     "room": null,
-    "title": "Thee Sinseers (with Taylor Williams)",
-    "date": "2026-12-10",
+    "title": "Dogs In A Pile",
+    "date": "2026-12-17",
     "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/12/10/thee-sinseers-love-stories-tour-with-taylor-williams-tickets",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "Hollyy (with Nico Segal)",
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/12/11/hollyy-6th-annual-hollyy-days-celebration-tickets",
-    "status": null
-  },
-  {
-    "venue": "Thalia Hall",
-    "room": null,
-    "title": "Temples (with GIFT)",
-    "date": "2026-12-12",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do312.com/events/2026/12/12/temples-the-bliss-tour-with-gift-tickets",
+    "start": null,
+    "url": "https://songkick.com/concerts/43428872-dogs-in-a-pile-at-thalia-hall",
     "status": null
   },
   {
@@ -322,6 +302,26 @@
   {
     "venue": "Thalia Hall",
     "room": null,
+    "title": "Yasuaki Shimizu",
+    "date": "2027-03-30",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43566818-yasuaki-shimizu-at-thalia-hall",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
+    "title": "Hurray for the Riff Raff",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43559230-hurray-for-the-riff-raff-at-thalia-hall",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
     "title": "Gustavo Santaolalla",
     "date": "2027-04-05",
     "doors": null,
@@ -422,6 +422,26 @@
   {
     "venue": "Thalia Hall",
     "room": null,
+    "title": "Marc Scibilia",
+    "date": "2027-05-02",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43566920-marc-scibilia-at-thalia-hall",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
+    "title": "GIFT (with Temples)",
+    "date": "2027-05-03",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43560620-gift-usa-at-thalia-hall",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
     "title": "Antony Szmierek (with Getdown Services)",
     "date": "2027-05-04",
     "doors": "20:00",
@@ -467,6 +487,26 @@
     "doors": "20:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43523130-racing-mount-pleasant-at-thalia-hall",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
+    "title": "Racing Mount Pleasant",
+    "date": "2027-05-22",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43563618-racing-mount-pleasant-at-thalia-hall",
+    "status": null
+  },
+  {
+    "venue": "Thalia Hall",
+    "room": null,
+    "title": "Windhand (with Early Moods)",
+    "date": "2027-06-14",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43553109-windhand-at-thalia-hall",
     "status": null
   }
 ]

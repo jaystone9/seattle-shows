@@ -2,21 +2,11 @@
   {
     "venue": "The Union Event Center",
     "room": null,
-    "title": "Beartooth (with Don Broco, Magnolia Park, Windwaker)",
-    "date": "2026-12-13",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-salt-lake-city-utah-12-13-2026/event/1E0064AC8748616E",
-    "status": null
-  },
-  {
-    "venue": "The Union Event Center",
-    "room": null,
-    "title": "Stella Lefty",
+    "title": "Stella Lefty (with Grace Enger)",
     "date": "2027-02-12",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43381432-stella-lefty-at-union-event-center",
+    "url": "https://www.axs.com/events/1584337",
     "status": null
   },
   {
@@ -62,11 +52,21 @@
   {
     "venue": "The Union Event Center",
     "room": null,
+    "title": "Flyleaf with Lacey Sturm",
+    "date": "2027-04-08",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1741139",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
     "title": "Jesse & Joy",
     "date": "2027-04-10",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43484997-jesse-and-joy-at-union-event-center",
+    "url": "https://www.axs.com/events/1678867",
     "status": null
   },
   {
@@ -76,7 +76,7 @@
     "date": "2027-04-17",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43498621-vincent-mason-at-union-event-center",
+    "url": "https://www.axs.com/events/1689076",
     "status": null
   },
   {
@@ -86,7 +86,7 @@
     "date": "2027-04-19",
     "doors": "18:30",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43487697-meshuggah-at-union-event-center",
+    "url": "https://www.axs.com/events/1678937",
     "status": null
   },
   {
@@ -147,6 +147,16 @@
     "doors": "18:30",
     "start": null,
     "url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-salt-lake-city-utah-05-22-2027/event/1E006581C9AB736C",
+    "status": null
+  },
+  {
+    "venue": "The Union Event Center",
+    "room": null,
+    "title": "John Michael Howell",
+    "date": "2027-05-25",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://www.ticketmaster.com/john-michael-howell-the-poet-tour-salt-lake-city-utah-05-25-2027/event/1E006566C31460CA",
     "status": null
   }
 ]

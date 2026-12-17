@@ -2,16 +2,6 @@
  {
   "venue": "Racket",
   "room": null,
-  "title": "Miniature Tigers",
-  "date": "2026-12-13",
-  "doors": "20:00",
-  "start": null,
-  "url": "https://songkick.com/concerts/43325741-miniature-tigers-at-racket-nyc",
-  "status": null
- },
- {
-  "venue": "Racket",
-  "room": null,
   "title": "Holidelic",
   "date": "2026-12-17",
   "doors": "20:00",
@@ -137,6 +127,26 @@
   "doors": null,
   "start": null,
   "url": "https://songkick.com/concerts/43405945-brooke-alexx-at-racket-nyc",
+  "status": null
+ },
+ {
+  "venue": "Racket",
+  "room": null,
+  "title": "The Wildwoods",
+  "date": "2027-04-07",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43564511-wildwoods-at-racket",
+  "status": null
+ },
+ {
+  "venue": "Racket",
+  "room": null,
+  "title": "The Backfires",
+  "date": "2027-04-08",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43551429-backfires-at-racket",
   "status": null
  },
  {

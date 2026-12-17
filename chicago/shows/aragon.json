@@ -82,11 +82,31 @@
   {
     "venue": "Aragon Ballroom",
     "room": null,
+    "title": "PRESIDENT (with Holding Absence, sace6, ando san)",
+    "date": "2027-04-09",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/festivals/3816589-president-live-across-north-america/id/43549705-president-live-across-north-america-2027",
+    "status": null
+  },
+  {
+    "venue": "Aragon Ballroom",
+    "room": null,
     "title": "Poison The Well & Alexisonfire (with Touché Amoré)",
     "date": "2027-04-10",
     "doors": null,
     "start": "19:00",
     "url": "https://do312.com/events/2027/4/10/poison-the-well-alexisonfire-tickets",
+    "status": null
+  },
+  {
+    "venue": "Aragon Ballroom",
+    "room": null,
+    "title": "Carpenter Brut (with Drab Majesty, sacred skin)",
+    "date": "2027-05-14",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43563236-carpenter-brut-at-byline-bank-aragon-ballroom",
     "status": null
   }
 ]

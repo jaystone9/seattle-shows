@@ -2,26 +2,6 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "Mark Guiliana Beat Music (with The Royal We feat. Skerik, D'Vonne Lewis, Andy Coe, Geoff Harper, Wayne Horvitz)",
-    "date": "2026-12-10",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/mark-guiliana-beat-music-with-guests-the-royal-we-feat-skerik-d-vonne-lewis-andy-coe-geoff-harper-wayne-horvitz-199769",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
-    "title": "Gatsby's American Dream (with The Divorce)",
-    "date": "2026-12-12",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/gatsby-s-american-dream-with-the-divorce-195128",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
     "title": "Cascadia Winter Solstice Weekender (with High Step Society, Willdabeast)",
     "date": "2026-12-17",
     "doors": null,
@@ -47,6 +27,16 @@
     "doors": null,
     "start": "18:30",
     "url": "https://www.tixr.com/groups/hiddenhall/events/cascadia-winter-solstice-weekender-ft-marques-wyatt-sabo-jamie-schwabl-b2b-onyx-michael-manahan-203008",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Winston Jarrett (with Papa Michigan)",
+    "date": "2026-12-27",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1736195",
     "status": null
   },
   {
@@ -187,16 +177,6 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.tixr.com/groups/hiddenhall/events/honeybear-with-annie-j-crossrhythm-trio-214832",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
-    "title": "Skerik & Mike Stone present the music of Charles Mingus (with Jason Cressey, Geoff Harper)",
-    "date": "2027-02-05",
-    "doors": null,
-    "start": "17:30",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/skerik-mike-stone-present-the-music-of-charles-mingus-213311",
     "status": null
   },
   {

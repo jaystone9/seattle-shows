@@ -2,16 +2,6 @@
   {
     "venue": "Urban Lounge",
     "room": null,
-    "title": "Cal Cook (with Micah Willis, Roo Nostalgia, Dawn)",
-    "date": "2026-12-16",
-    "doors": null,
-    "start": null,
-    "url": "https://www.24tix.com/event/lguedvv3vvegxol6p4mpuhyou4",
-    "status": null
-  },
-  {
-    "venue": "Urban Lounge",
-    "room": null,
     "title": "The Rodeo Boys (with The Rubes)",
     "date": "2026-12-18",
     "doors": null,
@@ -122,6 +112,16 @@
   {
     "venue": "Urban Lounge",
     "room": null,
+    "title": "La Roux",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": null,
+    "url": "https://labs.songkick.com/venues/15245-urban-lounge/calendar",
+    "status": null
+  },
+  {
+    "venue": "Urban Lounge",
+    "room": null,
     "title": "CODEFENDANTS + Jakob Nowell And THE CASTLE",
     "date": "2027-02-20",
     "doors": null,
@@ -222,11 +222,31 @@
   {
     "venue": "Urban Lounge",
     "room": null,
-    "title": "Grieves (with Horrorshow, Street Sweepers)",
+    "title": "Bella White",
+    "date": "2027-03-20",
+    "doors": null,
+    "start": null,
+    "url": "https://labs.songkick.com/venues/15245-urban-lounge/calendar",
+    "status": null
+  },
+  {
+    "venue": "Urban Lounge",
+    "room": null,
+    "title": "Grieves (with Horrorshow, The Streetsweepers)",
     "date": "2027-03-26",
     "doors": null,
     "start": null,
     "url": "https://www.24tix.com/event/m7aewylobjd7bmtbtq7rnlflgm",
+    "status": null
+  },
+  {
+    "venue": "Urban Lounge",
+    "room": null,
+    "title": "The Backfires",
+    "date": "2027-03-29",
+    "doors": null,
+    "start": null,
+    "url": "https://labs.songkick.com/venues/15245-urban-lounge/calendar",
     "status": null
   },
   {
@@ -237,6 +257,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.24tix.com/event/jqfq7rz66vd4jgkfvvatqk7lxq",
+    "status": null
+  },
+  {
+    "venue": "Urban Lounge",
+    "room": null,
+    "title": "Nicole Atkins",
+    "date": "2027-04-01",
+    "doors": null,
+    "start": null,
+    "url": "https://labs.songkick.com/venues/15245-urban-lounge/calendar",
     "status": null
   },
   {
@@ -297,6 +327,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.24tix.com/event/l65mdiagwrdpdexsdkqabbzvk4",
+    "status": null
+  },
+  {
+    "venue": "Urban Lounge",
+    "room": null,
+    "title": "Hurray for the Riff Raff",
+    "date": "2027-05-22",
+    "doors": null,
+    "start": null,
+    "url": "https://labs.songkick.com/venues/15245-urban-lounge/calendar",
     "status": null
   }
 ]

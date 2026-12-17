@@ -2,21 +2,21 @@
   {
     "venue": "Clock-Out Lounge",
     "room": null,
-    "title": "Heathen Axe (with Idol Ko Si)",
-    "date": "2026-12-12",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://www.ticketweb.com/event/sold-out-clock-out-lounge-clock-out-lounge-tickets/14942453?theme=clockout",
-    "status": "sold out"
-  },
-  {
-    "venue": "Clock-Out Lounge",
-    "room": null,
     "title": "The Drowns (with Vic Bondi & His Issues, The Chloroforms)",
     "date": "2027-01-30",
     "doors": "20:30",
     "start": null,
     "url": "https://www.ticketweb.com/event/clock-out-lounge-presentsthe-drowns-clock-out-lounge-tickets/14441834?theme=clockout",
+    "status": null
+  },
+  {
+    "venue": "Clock-Out Lounge",
+    "room": null,
+    "title": "The Briefs",
+    "date": "2027-02-05",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/clock-out-lounge",
     "status": null
   },
   {
@@ -47,6 +47,16 @@
     "doors": "20:30",
     "start": null,
     "url": "https://www.ticketweb.com/event/hierophant-booking-presents-thor-w-clock-out-lounge-tickets/14397824?theme=clockout",
+    "status": null
+  },
+  {
+    "venue": "Clock-Out Lounge",
+    "room": null,
+    "title": "Sex Mex (with Wimps)",
+    "date": "2027-05-06",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/venues/3806339-clockout-lounge",
     "status": null
   }
 ]

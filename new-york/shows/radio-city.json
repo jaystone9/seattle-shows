@@ -122,6 +122,16 @@
  {
   "venue": "Radio City Music Hall",
   "room": null,
+  "title": "John Legend",
+  "date": "2027-04-23",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/festivals/3816602-john-legend-muse/id/43550062-john-legend--muse-2027",
+  "status": null
+ },
+ {
+  "venue": "Radio City Music Hall",
+  "room": null,
   "title": "Hermanos Gutiérrez",
   "date": "2027-05-15",
   "doors": null,
@@ -132,11 +142,21 @@
  {
   "venue": "Radio City Music Hall",
   "room": null,
-  "title": "PRESIDENT",
+  "title": "PRESIDENT (with Holding Absence, sace6, ando san)",
   "date": "2027-05-17",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/president-radio-city-music-hall-20270517",
+  "status": null
+ },
+ {
+  "venue": "Radio City Music Hall",
+  "room": null,
+  "title": "Cazzu",
+  "date": "2027-05-27",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43555282-cazzu-at-radio-city-music-hall",
   "status": null
  }
 ]

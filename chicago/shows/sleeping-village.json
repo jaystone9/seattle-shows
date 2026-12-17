@@ -2,16 +2,6 @@
   {
     "venue": "Sleeping Village",
     "room": null,
-    "title": "Eliza McLamb (with Lily Konigsberg)",
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://link.dice.fm/S64cfe1a2e7f",
-    "status": null
-  },
-  {
-    "venue": "Sleeping Village",
-    "room": null,
     "title": "La Armada (with Sarin, Wretched Blessing, Maximum Wage)",
     "date": "2026-12-18",
     "doors": null,
@@ -42,7 +32,7 @@
   {
     "venue": "Sleeping Village",
     "room": null,
-    "title": "V.V. Lightbody",
+    "title": "V.V. Lightbody (with Moontype)",
     "date": "2027-01-15",
     "doors": null,
     "start": "21:00",
@@ -132,11 +122,31 @@
   {
     "venue": "Sleeping Village",
     "room": null,
+    "title": "Knoll",
+    "date": "2027-02-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43556761-knoll-at-sleeping-village",
+    "status": null
+  },
+  {
+    "venue": "Sleeping Village",
+    "room": null,
     "title": "Islandman",
     "date": "2027-03-07",
     "doors": null,
     "start": "20:00",
     "url": "https://www.songkick.com/concerts/43525130-islandman-at-sleeping-village",
+    "status": null
+  },
+  {
+    "venue": "Sleeping Village",
+    "room": null,
+    "title": "New Translations",
+    "date": "2027-03-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43565761-new-translations-at-sleeping-village",
     "status": null
   },
   {
@@ -187,6 +197,16 @@
     "doors": null,
     "start": "21:00",
     "url": "https://link.dice.fm/f84ac77ddbb0",
+    "status": null
+  },
+  {
+    "venue": "Sleeping Village",
+    "room": null,
+    "title": "Forever Grey",
+    "date": "2027-06-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43553920-forever-grey-at-sleeping-village",
     "status": null
   }
 ]

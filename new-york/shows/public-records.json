@@ -2,36 +2,6 @@
  {
   "venue": "Public Records",
   "room": "Sound Room",
-  "title": "Josh Johnson (with Anna Butterss, Ben Lumsdaine)",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://link.dice.fm/a5f37a42c194",
-  "status": null
- },
- {
-  "venue": "Public Records",
-  "room": "Sound Room",
-  "title": "iiisa (with Efraín Rozas, MIRA MIRA)",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://link.dice.fm/A4a61c027fba",
-  "status": null
- },
- {
-  "venue": "Public Records",
-  "room": "Sound Room",
-  "title": "Magic Tuber Stringband (with Old Saw)",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://link.dice.fm/L76e6d80d9f9",
-  "status": null
- },
- {
-  "venue": "Public Records",
-  "room": "Sound Room",
   "title": "Trace Mountains (with Mallory Hawk, The Big Net)",
   "date": "2026-12-17",
   "doors": null,
@@ -62,11 +32,41 @@
  {
   "venue": "Public Records",
   "room": "Sound Room",
+  "title": "Gili Yalo",
+  "date": "2027-01-16",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/Uc8560ff250d",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
   "title": "Lael Neale (with Guy Blakeslee)",
   "date": "2027-01-21",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/lael-neale-sound-room-at-public-records-20270121",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
+  "title": "Surya Botofasina (with SwissChris, Malik Work)",
+  "date": "2027-01-22",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/gb5dc73d684d",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
+  "title": "Dani Murcia",
+  "date": "2027-01-23",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/b60b4bef43db",
   "status": null
  },
  {
@@ -82,7 +82,7 @@
  {
   "venue": "Public Records",
   "room": "Sound Room",
-  "title": "Storefront Church",
+  "title": "Storefront Church (with O Slow)",
   "date": "2027-02-06",
   "doors": null,
   "start": "19:00",
@@ -97,6 +97,26 @@
   "doors": null,
   "start": "19:00",
   "url": "https://link.dice.fm/Bd3266e56f72",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
+  "title": "Underground System",
+  "date": "2027-02-18",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/P43530fce303",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
+  "title": "Laraaji & Imal Gnawa",
+  "date": "2027-02-20",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/od9ebe0d3662",
   "status": null
  },
  {
@@ -122,6 +142,16 @@
  {
   "venue": "Public Records",
   "room": "Sound Room",
+  "title": "John Beltran",
+  "date": "2027-03-12",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/le8dd5c3406f",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
   "title": "Rowena Wise",
   "date": "2027-03-17",
   "doors": null,
@@ -142,6 +172,26 @@
  {
   "venue": "Public Records",
   "room": "Sound Room",
+  "title": "Jaguar Sun",
+  "date": "2027-04-03",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/C62afdf6b627",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
+  "title": "Avishai Cohen's Big Vicious",
+  "date": "2027-04-09",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://link.dice.fm/Kbf41beed760",
+  "status": null
+ },
+ {
+  "venue": "Public Records",
+  "room": "Sound Room",
   "title": "Horse Lords (with Charmaine Lee)",
   "date": "2027-04-14",
   "doors": null,
@@ -152,7 +202,7 @@
  {
   "venue": "Public Records",
   "room": "Sound Room",
-  "title": "Ken Yates",
+  "title": "Ken Yates (with Mariel Buckley)",
   "date": "2027-04-24",
   "doors": null,
   "start": "19:00",

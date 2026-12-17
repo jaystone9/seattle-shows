@@ -2,16 +2,6 @@
   {
     "venue": "Metro",
     "room": null,
-    "title": "Montell Fish",
-    "date": "2026-12-11",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/97541865/?partner_id=100",
-    "status": null
-  },
-  {
-    "venue": "Metro",
-    "room": null,
     "title": "Portugal. The Man (with Anthony Green)",
     "date": "2027-01-12",
     "doors": "19:00",
@@ -88,6 +78,26 @@
     "start": "20:00",
     "url": "https://www.etix.com/ticket/p/58390050/?partner_id=100",
     "status": "sold out"
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "Sincere Engineer",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43570531-sincere-engineer-at-metro",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "Babyfxce E",
+    "date": "2027-03-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43464373-babyfxce-e-at-metro",
+    "status": null
   },
   {
     "venue": "Metro",
@@ -172,6 +182,16 @@
   {
     "venue": "Metro",
     "room": null,
+    "title": "Shadow of Intent (with Archspire, Disembodied Tyrant, Enterprise Earth)",
+    "date": "2027-04-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43556255-shadow-of-intent-at-metro",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
     "title": "The Chats (with Chain Whip, Gymshorts)",
     "date": "2027-04-21",
     "doors": "18:00",
@@ -192,11 +212,31 @@
   {
     "venue": "Metro",
     "room": null,
+    "title": "The Hellp",
+    "date": "2027-05-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43570758-hellp-at-metro",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
     "title": "The Radio Dept.",
     "date": "2027-05-11",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.etix.com/ticket/p/83607086/?partner_id=100",
     "status": "sold out"
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "She Past Away",
+    "date": "2027-06-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43556326-she-past-away-at-metro",
+    "status": null
   }
 ]

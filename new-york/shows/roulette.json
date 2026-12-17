@@ -2,26 +2,6 @@
  {
   "venue": "Roulette",
   "room": null,
-  "title": "Mivos Quartet (with GBSR Duo, Yaron Deutsch)",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": "20:00",
-  "url": "https://roulette.org/event/darmstadt-at-80-festival-mivos-quartet-rebecca-saunders-herbert-brun-yaron-deutsch-gbsr-duo/",
-  "status": null
- },
- {
-  "venue": "Roulette",
-  "room": null,
-  "title": "International Contemporary Ensemble x Tri-Centric (with GBSR Duo)",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": "20:00",
-  "url": "https://roulette.org/event/darmstadt-at-80-international-contemporary-ensemble-x-tri-centric-anthony-braxtons-thunder-music/",
-  "status": null
- },
- {
-  "venue": "Roulette",
-  "room": null,
   "title": "Ka Baird & Chris Ryan Williams (with Leila Bordreuil & Luke Stewart)",
   "date": "2026-12-17",
   "doors": null,
@@ -67,7 +47,7 @@
   "doors": null,
   "start": "20:00",
   "url": "https://roulette.org/event/mary-prescott-ancestral-table/",
-  "status": null
+  "status": "sold out"
  },
  {
   "venue": "Roulette",
@@ -77,6 +57,16 @@
   "doors": null,
   "start": "20:00",
   "url": "https://roulette.org/event/mary-prescott-ancestral-table-2/",
+  "status": "sold out"
+ },
+ {
+  "venue": "Roulette",
+  "room": null,
+  "title": "Ravi Coltrane & Miguel Atwood-Ferguson: Spirits of Coltrane (with Gary Bartz, aja monet, Morgan Guerin, Joel Ross, Brandee Younger, Justin Brown)",
+  "date": "2027-01-19",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://roulette.org/event/spirits-of-coltrane-ravi-coltrane-miguel-atwood-ferguson/",
   "status": null
  },
  {
@@ -162,11 +152,11 @@
  {
   "venue": "Roulette",
   "room": null,
-  "title": "Holodec (with Dorothy Carlos, SCRAAATCH)",
+  "title": "Holodec (with dj blackpower, Dorothy Carlos, SCRAAATCH)",
   "date": "2027-02-13",
   "doors": null,
   "start": "20:00",
-  "url": "https://roulette.org/event/vanessa-amara-holodec-dorothy-carlos-scraaatch/",
+  "url": "https://roulette.org/event/dj-blackpower-holodec-dorothy-carlos-scraaatch/",
   "status": null
  },
  {
@@ -407,6 +397,16 @@
   "doors": null,
   "start": "20:00",
   "url": "https://roulette.org/event/yaz-lancaster/",
+  "status": null
+ },
+ {
+  "venue": "Roulette",
+  "room": null,
+  "title": "Lulu West",
+  "date": "2027-06-02",
+  "doors": null,
+  "start": "20:00",
+  "url": "https://roulette.org/event/lulu-west/",
   "status": null
  }
 ]

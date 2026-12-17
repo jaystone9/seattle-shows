@@ -2,7 +2,7 @@
   {
     "venue": "The State Room",
     "room": null,
-    "title": "The Last Wild Buffalo",
+    "title": "The Last Wild Buffalo (with Daniel Young)",
     "date": "2026-12-17",
     "doors": null,
     "start": "19:00",
@@ -76,7 +76,7 @@
     "date": "2027-02-05",
     "doors": null,
     "start": null,
-    "url": "https://www.jambase.com/show/ty-herndon-the-state-room-20270205",
+    "url": "https://thestateroompresents.com/state-room-presents/ty-herndon",
     "status": null
   },
   {
@@ -87,16 +87,6 @@
     "doors": null,
     "start": "20:00",
     "url": "https://thestateroompresents.com/state-room-presents/greylan-james",
-    "status": null
-  },
-  {
-    "venue": "The State Room",
-    "room": null,
-    "title": "Charlie Starr",
-    "date": "2027-02-07",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43530269-charlie-starr-at-state-room",
     "status": null
   },
   {
@@ -126,7 +116,7 @@
     "date": "2027-02-15",
     "doors": null,
     "start": null,
-    "url": "https://www.jambase.com/show/robert-earl-keen-the-state-room-20270215",
+    "url": "https://thestateroompresents.com/state-room-presents/robert-earl-keen-night-1",
     "status": null
   },
   {
@@ -136,7 +126,7 @@
     "date": "2027-02-16",
     "doors": null,
     "start": null,
-    "url": "https://www.jambase.com/show/robert-earl-keen-the-state-room-20270216",
+    "url": "https://thestateroompresents.com/state-room-presents/robert-earl-keen-night-2",
     "status": null
   },
   {
@@ -157,6 +147,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://thestateroompresents.com/state-room-presents/sam-burchfield",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Honey Island Swamp Band",
+    "date": "2027-02-28",
+    "doors": null,
+    "start": null,
+    "url": "https://thestateroompresents.com/state-room-presents/honey-island-swamp-band",
     "status": null
   },
   {
@@ -197,6 +197,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://thestateroompresents.com/state-room-presents/aj-lee-blue-summit-4",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Ronnie and The Redwoods",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": null,
+    "url": "https://thestateroompresents.com/state-room-presents/ronnie-and-the-redwoods",
     "status": null
   },
   {
@@ -276,7 +286,17 @@
     "date": "2027-04-05",
     "doors": null,
     "start": null,
-    "url": "https://www.jambase.com/show/okonski-the-state-room-20270405",
+    "url": "https://thestateroompresents.com/state-room-presents/okonski",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Gyedu-Blay Ambolley",
+    "date": "2027-04-08",
+    "doors": null,
+    "start": null,
+    "url": "https://thestateroompresents.com/state-room-presents/gyedu-blay-ambolley",
     "status": null
   },
   {
@@ -307,6 +327,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://thestateroompresents.com/state-room-presents/kaitlin-butts",
+    "status": null
+  },
+  {
+    "venue": "The State Room",
+    "room": null,
+    "title": "Earth Tongue",
+    "date": "2027-05-13",
+    "doors": null,
+    "start": null,
+    "url": "https://thestateroompresents.com/state-room-presents/earth-tongue",
     "status": null
   },
   {

@@ -2,41 +2,11 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "MISSIO (with Ryan Oakes, Wrung)",
-    "date": "2026-12-11",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.elcorazonseattle.com/shows/missio-love-heartbreak-tour-11-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
     "title": "The Home Team (with Instant Crush, Palettes, Pine Box)",
     "date": "2026-12-17",
-    "doors": "19:00",
-    "start": "20:00",
+    "doors": "18:30",
+    "start": "19:30",
     "url": "https://www.elcorazonseattle.com/shows/the-home-team-17-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Rain City Doom Fest 2026: YOB (with King Woman, Earthless, Christian Mistress, Early Moods and more)",
-    "date": "2026-12-18",
-    "doors": "18:00",
-    "start": "18:30",
-    "url": "https://www.elcorazonseattle.com/shows/rain-city-doom-fest-2026-18-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Rain City Doom Fest 2026, Day 2: YOB (with Christian Mistress, Early Moods, Witch Ripper, Sorcia and more)",
-    "date": "2026-12-19",
-    "doors": "17:30",
-    "start": "18:00",
-    "url": "https://www.elcorazonseattle.com/shows/rain-city-doom-fest-2026-day-2-19-dec",
     "status": null
   },
   {
@@ -72,8 +42,8 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Haunt Me",
-    "date": "2027-02-07",
+    "title": "Haunt Me (with Midi Memory, Stare Away, Datura)",
+    "date": "2027-02-06",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/haunt-me-07-feb",
@@ -102,7 +72,7 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Codefendants (with Jakob Nowell and The Castle, Visitor Coach)",
+    "title": "Codefendants (with Jakob Nowell and The Castle)",
     "date": "2027-02-24",
     "doors": "19:00",
     "start": "20:00",
@@ -112,7 +82,7 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Madball (with Cutthroat, Brick by Brick)",
+    "title": "Madball (with Cutthroat, Brick by Brick, Wicked Game)",
     "date": "2027-02-25",
     "doors": "18:00",
     "start": "19:00",
@@ -277,6 +247,16 @@
     "doors": "18:30",
     "start": "19:30",
     "url": "https://www.elcorazonseattle.com/shows/point-north-the-monument-world-tour-28-apr",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Korpiklaani (with TrollfesT, Nine Treasures)",
+    "date": "2027-05-01",
+    "doors": "18:00",
+    "start": "18:30",
+    "url": "https://www.elcorazonseattle.com/shows/korpiklaani-01-may",
     "status": null
   },
   {

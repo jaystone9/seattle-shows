@@ -32,16 +32,6 @@
   {
     "venue": "FitzGerald's",
     "room": null,
-    "title": "Classical Blast: Dark Side of the Yule",
-    "date": "2026-12-27",
-    "doors": "12:00",
-    "start": "13:00",
-    "url": "https://www.ticketweb.com/event/classical-blast-dark-side-of-fitzgeralds-nightclub-tickets/14385934",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
     "title": "Kabir Dalawari",
     "date": "2026-12-30",
     "doors": "17:00",
@@ -52,21 +42,21 @@
   {
     "venue": "FitzGerald's",
     "room": null,
-    "title": "Eric Lindell & The West Side Summer League",
-    "date": "2026-12-31",
-    "doors": "20:00",
-    "start": "21:00",
-    "url": "https://www.ticketweb.com/event/new-years-eve-w-eric-fitzgeralds-nightclub-tickets/14370234",
-    "status": null
-  },
-  {
-    "venue": "FitzGerald's",
-    "room": null,
     "title": "Environmental Encroachment",
     "date": "2026-12-31",
     "doors": "20:00",
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/new-years-eve-in-the-fitzgeralds-sidebar-tickets/15059053",
+    "status": null
+  },
+  {
+    "venue": "FitzGerald's",
+    "room": null,
+    "title": "Eric Lindell & The West Side Summer League",
+    "date": "2026-12-31",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/new-years-eve-w-eric-fitzgeralds-nightclub-tickets/14370234",
     "status": null
   },
   {

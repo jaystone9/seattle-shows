@@ -2,57 +2,7 @@
  {
   "venue": "Saint Vitus",
   "room": null,
-  "title": "Emma Ruth Rundle (with Cinder Well)",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/emma-ruth-rundle-saint-vitus-20261210",
-  "status": null
- },
- {
-  "venue": "Saint Vitus",
-  "room": null,
-  "title": "Darkest Hour (with Judiciary, Nehemiah)",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/darkest-hour-saint-vitus-20261211",
-  "status": null
- },
- {
-  "venue": "Saint Vitus",
-  "room": null,
-  "title": "Agriculture (with Wendy Eisenberg)",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/agriculture-saint-vitus-20261212",
-  "status": null
- },
- {
-  "venue": "Saint Vitus",
-  "room": null,
-  "title": "Whores (with Venus Twins, Foreign Body)",
-  "date": "2026-12-13",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/whores-saint-vitus-20261213",
-  "status": null
- },
- {
-  "venue": "Saint Vitus",
-  "room": null,
-  "title": "Eyehategod (with Melissa, Sunrot)",
-  "date": "2026-12-16",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/eyehategod-saint-vitus-20261216",
-  "status": null
- },
- {
-  "venue": "Saint Vitus",
-  "room": null,
-  "title": "108 (with SOMA (AU), Ache)",
+  "title": "108 (with SOMA (AU), Ache, Outburst)",
   "date": "2026-12-17",
   "doors": null,
   "start": null,
@@ -142,6 +92,26 @@
  {
   "venue": "Saint Vitus",
   "room": null,
+  "title": "Sunami (with Life's Question)",
+  "date": "2027-01-22",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43554781-sunami-at-saint-vitus-bar",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
+  "title": "Sunami (with Life's Question)",
+  "date": "2027-01-23",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43562837-sunami-at-saint-vitus-bar",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
   "title": "Vs Self",
   "date": "2027-01-28",
   "doors": null,
@@ -202,11 +172,41 @@
  {
   "venue": "Saint Vitus",
   "room": null,
+  "title": "Knoll",
+  "date": "2027-02-18",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43556758-knoll-at-saint-vitus-bar",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
+  "title": "Bulldozer (with Stress Angel)",
+  "date": "2027-03-05",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43571261-bulldozer-at-saint-vitus-bar",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
   "title": "Trophy Wife (with The Sewing Club)",
   "date": "2027-03-12",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/trophy-wife-saint-vitus-20270312",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
+  "title": "Swervedriver",
+  "date": "2027-03-14",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43560338-swervedriver-at-saint-vitus-bar",
   "status": null
  },
  {
@@ -227,6 +227,26 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/cel-genesis-saint-vitus-20270328",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
+  "title": "Helen",
+  "date": "2027-04-05",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43552447-helen-at-saint-vitus-bar",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
+  "title": "Karen y Los Remedios",
+  "date": "2027-04-07",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43549286-karen-y-los-remedios-at-saint-vitus-bar",
   "status": null
  },
  {
@@ -267,6 +287,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/slow-crush-saint-vitus-20270501",
+  "status": null
+ },
+ {
+  "venue": "Saint Vitus",
+  "room": null,
+  "title": "Snot (with Nonpoint, Lions at the Gate, Magdelene Rose)",
+  "date": "2027-05-14",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43549563-snot-at-saint-vitus-bar",
   "status": null
  }
 ]

@@ -2,36 +2,6 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Henhouse Prowlers (with The Steel Wheels, Aaron Kelly)",
-    "date": "2026-12-11",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://lh-st.com/shows/12-11-2026-henhouse-prowlers/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Pinksqueeze (with Edging, Bev Rage & the Drinks, Clickbait)",
-    "date": "2026-12-12",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-12-2026-pinksqueeze/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "Emma Ruth Rundle (with Cinder Well)",
-    "date": "2026-12-16",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-16-2026-emma-ruth-rundle/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
     "title": "Midwest Blender Company (with The Vacants, The Courts)",
     "date": "2026-12-17",
     "doors": "19:00",
@@ -72,7 +42,7 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Horsegirl",
+    "title": "Horsegirl (with Godstar Megamax, Memory Card)",
     "date": "2027-01-09",
     "doors": "19:00",
     "start": "20:00",
@@ -142,7 +112,7 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Sadurn",
+    "title": "Sadurn (with Hemlock)",
     "date": "2027-01-28",
     "doors": "19:00",
     "start": "20:00",
@@ -182,7 +152,7 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Cloud Nothings (with Weird Nightmare)",
+    "title": "Cloud Nothings (with Weird Nightmare, Attic Reels)",
     "date": "2027-02-03",
     "doors": "19:30",
     "start": "20:30",
@@ -217,6 +187,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/02-10-2027-marian-hill/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Dan Campbell",
+    "date": "2027-02-11",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/02-11-2027-dan-campbell/",
     "status": null
   },
   {
@@ -257,6 +237,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/02-23-2027-empress-of/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Laya (with DJ Trauma)",
+    "date": "2027-02-25",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/02-25-2027-laya/",
     "status": null
   },
   {
@@ -332,7 +322,7 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Forrest Nolan",
+    "title": "Forrest Nolan (with Lola Blue)",
     "date": "2027-03-11",
     "doors": "19:00",
     "start": "20:00",
@@ -362,6 +352,16 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
+    "title": "Victor Jones",
+    "date": "2027-03-14",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-14-2027-victor-jones/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
     "title": "Danielle Ponder",
     "date": "2027-03-19",
     "doors": "19:00",
@@ -377,16 +377,6 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/03-20-2027-games-we-play/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
-    "title": "SOAK",
-    "date": "2027-03-21",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://lh-st.com/shows/03-21-2027-soak/",
     "status": null
   },
   {
@@ -412,6 +402,16 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
+    "title": "Sebastian Mikael",
+    "date": "2027-03-28",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-28-2027-sebastian-mikael/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
     "title": "Charlotte Adigéry & Bolis Pupul (with Mainland Madinina)",
     "date": "2027-03-30",
     "doors": "19:00",
@@ -432,7 +432,7 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Vincent Lima",
+    "title": "Vincent Lima (with Mor)",
     "date": "2027-04-03",
     "doors": "18:30",
     "start": "19:30",
@@ -464,9 +464,9 @@
     "room": null,
     "title": "Bayaan",
     "date": "2027-04-09",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43568249-bayaan-at-lincoln-hall",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-09-2027-bayaan/",
     "status": null
   },
   {
@@ -502,7 +502,17 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Gus Dapperton",
+    "title": "Spencer Sutherland",
+    "date": "2027-04-16",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-16-2027-spencer-sutherland/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Gus Dapperton (with the booyah! kids)",
     "date": "2027-04-17",
     "doors": "19:00",
     "start": "20:00",
@@ -512,11 +522,11 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Beach Weather",
+    "title": "Beach Weather (with Kevian Kraemer, Appleby)",
     "date": "2027-04-21",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43558284-beach-weather-at-lincoln-hall",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-21-2027-beach-weather/",
     "status": null
   },
   {

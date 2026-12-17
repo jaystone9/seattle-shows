@@ -2,6 +2,16 @@
   {
     "venue": "Avondale Music Hall",
     "room": null,
+    "title": "Dani Thorne",
+    "date": "2026-12-18",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43573240-dani-thorne-at-avondale-music-hall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
     "title": "Autumn!",
     "date": "2027-01-08",
     "doors": null,
@@ -62,21 +72,21 @@
   {
     "venue": "Avondale Music Hall",
     "room": null,
-    "title": "DeathbyRomy",
-    "date": "2027-03-06",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.eventim.us/event/deathbyromy/706982?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
     "title": "bodyimage",
     "date": "2027-03-06",
     "doors": "20:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43453228-bodyimage-at-avondale-music-hall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
+    "title": "DeathbyRomy",
+    "date": "2027-03-06",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.eventim.us/event/deathbyromy/706982?afflky=AvondaleMusicHall",
     "status": null
   },
   {
@@ -87,26 +97,6 @@
     "doors": "20:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43548202-andrea-bejar-at-backline-at-avondale-music-hall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
-    "title": "Forever Deaf Fest",
-    "date": "2027-04-09",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://wl.eventim.us/event/forever-deaf-fest/696938?afflky=AvondaleMusicHall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
-    "title": "Forever Deaf Fest",
-    "date": "2027-04-10",
-    "doors": null,
-    "start": null,
-    "url": "https://wl.eventim.us/event/forever-deaf-fest/696938?afflky=AvondaleMusicHall",
     "status": null
   },
   {

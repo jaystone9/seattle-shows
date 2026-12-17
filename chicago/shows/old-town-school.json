@@ -1,12 +1,12 @@
 [
   {
     "venue": "Old Town School of Folk Music",
-    "room": null,
-    "title": "Future Folk Festival: Dill Costa Quintet (with DDG with AKENYA, Shon Dervis)",
-    "date": "2026-12-16",
+    "room": "Maurer Hall",
+    "title": "Richard Daza y Caribe Son",
+    "date": "2027-01-13",
     "doors": null,
-    "start": "18:00",
-    "url": "https://www.oldtownschool.org/concerts/2026/12-16-2026-future-folk-festival",
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/01-13-2027-wmw-richard-daza-y-caribe-son",
     "status": null
   },
   {
@@ -22,11 +22,31 @@
   {
     "venue": "Old Town School of Folk Music",
     "room": "Maurer Hall",
+    "title": "The Dirty Wellies",
+    "date": "2027-01-20",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/01-20-2027-wmw-the-dirty-wellies",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
     "title": "On A Winter's Night: Lucy Kaplansky, Cliff Eberhardt, Patty Larkin & John Gorka",
     "date": "2027-01-21",
     "doors": null,
     "start": "20:00",
     "url": "https://www.oldtownschool.org/concerts/2027/01-21-2027-on-a-winters-night",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
+    "title": "Daniel Ochoa",
+    "date": "2027-01-27",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/01-27-2027-wmw-daniel-ochoa",
     "status": null
   },
   {
@@ -71,12 +91,32 @@
   },
   {
     "venue": "Old Town School of Folk Music",
-    "room": null,
+    "room": "Maurer Hall",
+    "title": "Gary Louris",
+    "date": "2027-01-31",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.oldtownschool.org/concerts/2027/01-31-2027-gary-louris",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
     "title": "Cecilia Zabala",
     "date": "2027-02-03",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43551779-cecilia-zabala-at-old-town-school-of-folk-music",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/02-03-2027-wmw-cecilia-zabala",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
+    "title": "Cecy Santana",
+    "date": "2027-02-10",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/02-10-2027-wmw-cecy-santana-carnaval-celebration",
     "status": null
   },
   {
@@ -86,7 +126,17 @@
     "date": "2027-02-12",
     "doors": null,
     "start": "20:00",
-    "url": "https://www.oldtownschool.org/concerts/2027/02-12-2027-mariachi-herencia-de-mexico",
+    "url": "https://www.oldtownschool.org/concerts/2027/02-11-2027-mariachi-herencia-de-mexico",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Szold Hall",
+    "title": "John R. Miller (with Otis Gibbs)",
+    "date": "2027-02-17",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.oldtownschool.org/concerts/2027/02-17-2027-john-r-miller-otis-gibbs",
     "status": null
   },
   {
@@ -97,6 +147,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.oldtownschool.org/concerts/2027/02-20-2027-solas",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
+    "title": "George Kahumoku Jr. (with Herb Ohta Jr., Sonny Lim)",
+    "date": "2027-02-24",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/02-24-2027-wmw-masters-of-hawaiian-music",
     "status": null
   },
   {
@@ -117,6 +177,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.oldtownschool.org/concerts/2027/02-27-2027-lunasa",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
+    "title": "Claudia Quesada",
+    "date": "2027-03-03",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/03-03-2027-wmw-claudia-quesada",
     "status": null
   },
   {
@@ -151,7 +221,7 @@
   },
   {
     "venue": "Old Town School of Folk Music",
-    "room": "Szold Hall",
+    "room": "Maurer Hall",
     "title": "Bell X1",
     "date": "2027-03-14",
     "doors": null,
@@ -177,6 +247,36 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.oldtownschool.org/concerts/2027/03-20-2027-robbie-fulks",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
+    "title": "Ladysmith Black Mambazo",
+    "date": "2027-03-21",
+    "doors": null,
+    "start": "15:00",
+    "url": "https://www.oldtownschool.org/concerts/2027/03-21-2027-ladysmith-black-mambazo",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
+    "title": "Ladysmith Black Mambazo",
+    "date": "2027-03-21",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://www.oldtownschool.org/concerts/2027/03-21-2027-ladysmith-black-mambazo",
+    "status": null
+  },
+  {
+    "venue": "Old Town School of Folk Music",
+    "room": "Maurer Hall",
+    "title": "BombaJazz",
+    "date": "2027-03-24",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.oldtownschool.org/concerts/2027/03-24-2027-wmw-bombajazz-bambula-vol-1-album-release-celebration",
     "status": null
   },
   {

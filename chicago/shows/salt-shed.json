@@ -202,7 +202,7 @@
   {
     "venue": "The Salt Shed",
     "room": null,
-    "title": "The Plot In You",
+    "title": "The Plot In You (with The Devil Wears Prada, 156/Silence)",
     "date": "2027-04-15",
     "doors": null,
     "start": "19:00",
@@ -317,6 +317,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://do312.com/events/2027/5/12/circa-survive-tickets",
+    "status": null
+  },
+  {
+    "venue": "The Salt Shed",
+    "room": null,
+    "title": "Mayday Parade (with Taylor Acorn)",
+    "date": "2027-05-14",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43578551-mayday-parade-at-shed-the-salt-shed",
     "status": null
   },
   {

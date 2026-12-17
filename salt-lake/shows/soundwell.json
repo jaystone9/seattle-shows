@@ -2,26 +2,6 @@
   {
     "venue": "Soundwell",
     "room": null,
-    "title": "Ripe (with 19 Miles Per Hour)",
-    "date": "2026-12-11",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.eventliveus.com/event/10536/ripe",
-    "status": null
-  },
-  {
-    "venue": "Soundwell",
-    "room": null,
-    "title": "Midnight T",
-    "date": "2026-12-12",
-    "doors": "21:00",
-    "start": null,
-    "url": "https://www.eventliveus.com/event/10600/midnightt",
-    "status": null
-  },
-  {
-    "venue": "Soundwell",
-    "room": null,
     "title": "Neumonic (with Boomsayer b2b Ryouup?)",
     "date": "2026-12-18",
     "doors": "21:00",
@@ -32,11 +12,21 @@
   {
     "venue": "Soundwell",
     "room": null,
+    "title": "The Motet",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": "20:30",
+    "url": "https://www.axs.com/events/1684814",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
     "title": "Moontricks NYE (with Redfoot)",
     "date": "2026-12-31",
     "doors": "21:00",
     "start": null,
-    "url": "https://www.eventliveus.com/event/10637/moontricks",
+    "url": "https://www.axs.com/events/1745572",
     "status": null
   },
   {
@@ -52,11 +42,31 @@
   {
     "venue": "Soundwell",
     "room": null,
+    "title": "The Glitch Mob",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.axs.com/events/1751878",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
     "title": "CYCLOPS (with Paper Skies)",
     "date": "2027-01-23",
     "doors": "21:00",
     "start": null,
     "url": "https://www.eventliveus.com/event/10582/cyclops",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
+    "title": "EMBRZ",
+    "date": "2027-01-29",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.axs.com/events/1747601",
     "status": null
   },
   {
@@ -87,6 +97,16 @@
     "doors": "18:30",
     "start": null,
     "url": "https://www.eventliveus.com/event/10566/ballyhoo",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
+    "title": "Dash Berlin",
+    "date": "2027-02-12",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.axs.com/events/1745482",
     "status": null
   },
   {
@@ -152,7 +172,7 @@
   {
     "venue": "Soundwell",
     "room": null,
-    "title": "Shadow of Intent",
+    "title": "Shadow of Intent (with Archspire, Disembodied Tyrant, Enterprise Earth)",
     "date": "2027-04-24",
     "doors": null,
     "start": null,
@@ -167,6 +187,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.eventliveus.com/event/10599/hotelmira",
+    "status": null
+  },
+  {
+    "venue": "Soundwell",
+    "room": null,
+    "title": "Nurko",
+    "date": "2027-05-08",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/venues/3861809-soundwell/calendar",
     "status": null
   }
 ]

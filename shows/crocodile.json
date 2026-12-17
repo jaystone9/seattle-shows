@@ -1,16 +1,6 @@
 [
   {
     "venue": "The Crocodile",
-    "room": "Hotel Crocodile",
-    "title": "Como Qué - Lobby Session & Night Market",
-    "date": "2026-12-11",
-    "doors": "18:00",
-    "start": "18:00",
-    "url": "https://calendar.thecrocodile.com/shows/the-como-que-lobby-session-night-market-11-dec",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
     "room": null,
     "title": "Magenta Wave (with Clover, Makenna DeCaro)",
     "date": "2026-12-20",
@@ -42,6 +32,16 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Familiar Faces",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-crocodile",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Dark Chisme (with MYXA)",
     "date": "2027-01-21",
     "doors": null,
@@ -52,7 +52,17 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Whitey Morgan and the 78's",
+    "title": "Stamptown",
+    "date": "2027-02-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-crocodile",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Whitey Morgan and the 78's (with Ronnie and the Redwoods)",
     "date": "2027-02-04",
     "doors": "19:00",
     "start": "20:00",
@@ -67,6 +77,16 @@
     "doors": "17:00",
     "start": "18:00",
     "url": "https://calendar.thecrocodile.com/shows/the-sheepdogs-out-all-night-tour-05-feb",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Sawyer Hill",
+    "date": "2027-02-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-crocodile",
     "status": null
   },
   {
@@ -112,7 +132,7 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Beach Weather (with Kid Sistr)",
+    "title": "Beach Weather (with little image, Kid Sistr)",
     "date": "2027-03-07",
     "doors": null,
     "start": null,
@@ -142,21 +162,21 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Noah Gundersen: Rites of Spring Tour (with Nathan Evans Fox)",
-    "date": "2027-03-10",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://calendar.thecrocodile.com/shows/noah-gundersen-10-mar",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
     "title": "Danielle Ponder",
     "date": "2027-03-10",
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/show/danielle-ponder-the-crocodile-20270310",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Noah Gundersen: Rites of Spring Tour (with Nathan Evans Fox)",
+    "date": "2027-03-10",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://calendar.thecrocodile.com/shows/noah-gundersen-10-mar",
     "status": null
   },
   {
@@ -292,7 +312,7 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Getdown Services",
+    "title": "Getdown Services (with Antony Szmierek)",
     "date": "2027-04-26",
     "doors": null,
     "start": "20:00",
@@ -302,11 +322,31 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "The Chameleons",
+    "title": "Absolutely (with NOAH NOAH)",
+    "date": "2027-04-28",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-crocodile",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "The Chameleons (with Rosegarden Funeral Party)",
     "date": "2027-05-01",
     "doors": null,
     "start": "18:00",
     "url": "https://calendar.thecrocodile.com/shows/the-chameleons-01-may",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "The Barbarians of California",
+    "date": "2027-05-07",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-crocodile",
     "status": null
   },
   {
@@ -357,6 +397,16 @@
     "doors": "17:00",
     "start": "18:00",
     "url": "https://calendar.thecrocodile.com/shows/two-lanes-22-may",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Chri$tian Gate$ (with TX2, PINKNOISE)",
+    "date": "2027-06-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-crocodile",
     "status": null
   }
 ]

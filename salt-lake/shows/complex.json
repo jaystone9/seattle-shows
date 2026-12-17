@@ -1,58 +1,8 @@
 [
   {
     "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "3BallMTY",
-    "date": "2026-12-10",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1603067",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
     "room": "The Grand",
-    "title": "Barely Alive (with Smoakland, Edison Cole)",
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1566046",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
-    "title": "SoDown (with Phyphr)",
-    "date": "2026-12-12",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1551449",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Honey Revenge X Dead Poet Society (with Hunny, Broadside)",
-    "date": "2026-12-14",
-    "doors": null,
-    "start": "17:30",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1536061",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "Rockwell",
-    "title": "Buffalo Traffic Jam (with Sons of Habit, Lydia Maes)",
-    "date": "2026-12-16",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.thecomplexslc.com/events/detail?event_id=1438472",
-    "status": null
-  },
-  {
-    "venue": "The Complex",
-    "room": "The Grand",
-    "title": "The Grouch (with Brother Ali, Lyrics Born)",
+    "title": "The Grouch & Eligh (with Brother Ali, Amp Live, Lyrics Born)",
     "date": "2026-12-19",
     "doors": null,
     "start": "19:00",
@@ -172,7 +122,7 @@
   {
     "venue": "The Complex",
     "room": "The Grand",
-    "title": "Public Image Ltd (with Plague Vendor)",
+    "title": "Public Image Ltd (with Plague Vendor, Poppy Jean Crawford)",
     "date": "2027-02-17",
     "doors": null,
     "start": "19:00",
@@ -197,6 +147,16 @@
     "doors": null,
     "start": "20:30",
     "url": "https://www.thecomplexslc.com/events/detail?event_id=1642508",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": "The Grand",
+    "title": "Lennon Stella and Kate Stephenson",
+    "date": "2027-03-01",
+    "doors": null,
+    "start": null,
+    "url": "https://app.songkick.com/venues/1459948-grand-the-complex/calendar",
     "status": null
   },
   {
@@ -272,6 +232,16 @@
   {
     "venue": "The Complex",
     "room": "The Grand",
+    "title": "Escape the Fate (with The Word Alive, Eyes Set to Kill, Haunt)",
+    "date": "2027-03-13",
+    "doors": null,
+    "start": null,
+    "url": "https://app.songkick.com/venues/1459948-grand-the-complex/calendar",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": "The Grand",
     "title": "Eluveitie (with NiNi, Illumishade)",
     "date": "2027-03-14",
     "doors": null,
@@ -342,11 +312,31 @@
   {
     "venue": "The Complex",
     "room": "The Grand",
-    "title": "Gang of Youths",
+    "title": "Gang of Youths (with The Sophs)",
     "date": "2027-03-31",
     "doors": "19:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43513745-gang-of-youths-at-grand-the-complex",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": "Rockwell",
+    "title": "Dayseeker (with Fit for a King, Rain City Drive, Colorblind)",
+    "date": "2027-03-31",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/venues/1625953-rockwell-the-complex/calendar",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": "The Grand",
+    "title": "Enter Shikari (with letlive.)",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": null,
+    "url": "https://app.songkick.com/venues/1459948-grand-the-complex/calendar",
     "status": null
   },
   {
@@ -402,7 +392,17 @@
   {
     "venue": "The Complex",
     "room": "The Grand",
-    "title": "SiM (with Aurorawave, Within Destruction)",
+    "title": "Warlord Colossus",
+    "date": "2027-04-21",
+    "doors": null,
+    "start": null,
+    "url": "https://app.songkick.com/venues/1459948-grand-the-complex/calendar",
+    "status": null
+  },
+  {
+    "venue": "The Complex",
+    "room": "The Grand",
+    "title": "SiM (with Zero, Aurorawave, Within Destruction)",
     "date": "2027-04-23",
     "doors": null,
     "start": "18:30",

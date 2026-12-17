@@ -1,82 +1,122 @@
 [
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Deathblow (with Sleeptalker)",
-  "date": "2026-12-17",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/deathblow-gold-sounds-20261217",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Savak",
-  "date": "2026-12-19",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/savak-gold-sounds-20261219",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Gursday (with soft spot)",
-  "date": "2026-12-27",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/gursday-gold-sounds-20261227",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Fielded (with Ehiorobo)",
-  "date": "2027-01-08",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/fielded-gold-sounds-20270108",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "WAIVER.",
-  "date": "2027-01-10",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/waiver-gold-sounds-20270110",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Marshy (with church crush, Red Tank!)",
-  "date": "2027-01-15",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/marshy-gold-sounds-20270115",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Outta Pocket (with Special Move)",
-  "date": "2027-01-16",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/outta-pocket-gold-sounds-20270116",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Ringing (with Roacher, Bounty)",
-  "date": "2027-01-23",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/ringing-gold-sounds-20270123",
-  "status": null
- }
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Deathblow (with Sleeptalker)",
+    "date": "2026-12-17",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/deathblow-gold-sounds-20261217",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Savak",
+    "date": "2026-12-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/savak-gold-sounds-20261219",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Skarhead (with In Jest, GLDN, SCAM)",
+    "date": "2026-12-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/skarhead-gold-sounds-20261220",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Gursday (with soft spot)",
+    "date": "2026-12-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/gursday-gold-sounds-20261227",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Blue Spruce",
+    "date": "2027-01-06",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/blue-spruce-gold-sounds-20270106",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Fielded (with Ehiorobo)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/fielded-gold-sounds-20270108",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "WAIVER.",
+    "date": "2027-01-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/waiver-gold-sounds-20270110",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Marshy (with church crush, Red Tank!)",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/marshy-gold-sounds-20270115",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Outta Pocket (with Special Move)",
+    "date": "2027-01-16",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/outta-pocket-gold-sounds-20270116",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "poor york",
+    "date": "2027-01-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/poor-york-gold-sounds-20270121",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Ringing (with Roacher, Bounty)",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/ringing-gold-sounds-20270123",
+    "status": null
+  },
+  {
+    "venue": "Gold Sounds",
+    "room": null,
+    "title": "Xeno",
+    "date": "2027-04-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/xeno-gold-sounds-20270401",
+    "status": null
+  }
 ]

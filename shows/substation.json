@@ -2,46 +2,6 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "K?D: Kill The K?D",
-    "date": "2026-12-10",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.eventbrite.com/e/kd-presents-kill-the-kd-tickets-2003375395738",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "Anaya (with MĀGIKA)",
-    "date": "2026-12-10",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.eventbrite.com/e/anaya-tickets-2004329210624",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "Jantsen (with Chozen, BLOSSM)",
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.eventbrite.com/e/jantsen-tickets-2002575413971",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
-    "title": "[IVY], Blossom, Oliverse (with Tent8cle T, Yuxie)",
-    "date": "2026-12-12",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.eventbrite.com/e/neo4ic-takeover-ivy-x-blossom-x-oliverse-tickets-1987553851072",
-    "status": null
-  },
-  {
-    "venue": "Substation",
-    "room": null,
     "title": "Austeria (with Elend Winthrop, Vizix, splash)",
     "date": "2026-12-17",
     "doors": null,
@@ -122,6 +82,16 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "Mycon",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1735375",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "OG Nixin (with Sanzu)",
     "date": "2027-01-09",
     "doors": null,
@@ -152,7 +122,7 @@
   {
     "venue": "Substation",
     "room": null,
-    "title": "True Widow (with Ragana)",
+    "title": "True Widow (with Ragana, Odachi, Sun Crow)",
     "date": "2027-01-16",
     "doors": "18:00",
     "start": null,
@@ -222,6 +192,16 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "Blastoyz",
+    "date": "2027-02-05",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.eventbrite.com/e/2005726569161",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "Jacques Greene",
     "date": "2027-02-11",
     "doors": null,
@@ -282,11 +262,31 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "Party Pupils",
+    "date": "2027-02-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/substation",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "MC4D",
     "date": "2027-03-05",
     "doors": null,
     "start": "22:00",
     "url": "https://www.eventbrite.com/e/mc4d-tickets-1990826433454",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Extermination Dismemberment (with Organectomy)",
+    "date": "2027-03-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/substation",
     "status": null
   },
   {

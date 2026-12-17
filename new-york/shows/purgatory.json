@@ -2,46 +2,6 @@
  {
   "venue": "Purgatory",
   "room": null,
-  "title": "Caroline Kuhn",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43539114-caroline-kuhn-at-purgatory",
-  "status": null
- },
- {
-  "venue": "Purgatory",
-  "room": null,
-  "title": "Rosie Tucker",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/rosie-tucker-purgatory-20261211",
-  "status": null
- },
- {
-  "venue": "Purgatory",
-  "room": null,
-  "title": "Fall of the Albatross (with Flesh Eater, Shrug Dealer)",
-  "date": "2026-12-13",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/fall-of-the-albatross-purgatory-20261213",
-  "status": null
- },
- {
-  "venue": "Purgatory",
-  "room": null,
-  "title": "Jay Rosie",
-  "date": "2026-12-16",
-  "doors": null,
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43557945-jay-rosie-at-purgatory",
-  "status": null
- },
- {
-  "venue": "Purgatory",
-  "room": null,
   "title": "Strawberry Blonde (with Orlando, Greta Keating)",
   "date": "2026-12-17",
   "doors": null,
@@ -102,11 +62,31 @@
  {
   "venue": "Purgatory",
   "room": null,
+  "title": "Funkrust Brass Band",
+  "date": "2027-01-17",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43548583-funkrust-brass-band-at-purgatory",
+  "status": null
+ },
+ {
+  "venue": "Purgatory",
+  "room": null,
   "title": "Wikka (with Squelch, Collapser)",
   "date": "2027-02-06",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/wikka-purgatory-20270206",
+  "status": null
+ },
+ {
+  "venue": "Purgatory",
+  "room": null,
+  "title": "Skeeter de Milo",
+  "date": "2027-03-16",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43559878-skeeter-de-milo-at-purgatory",
   "status": null
  }
 ]

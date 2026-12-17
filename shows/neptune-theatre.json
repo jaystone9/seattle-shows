@@ -2,36 +2,6 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Dean Johnson & Cat Clyde",
-    "date": "2026-12-10",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/dean-johnson-cat-clyde/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "The Pineapple Thief",
-    "date": "2026-12-11",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/the-pineapple-thief/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
-    "title": "Pokey LaFarge",
-    "date": "2026-12-13",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.stgpresents.org/events/pokey-lafarge/",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
     "title": "Dogs In A Pile",
     "date": "2027-01-08",
     "doors": "19:00",
@@ -122,11 +92,31 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
+    "title": "Lennon Stella",
+    "date": "2027-02-24",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
     "title": "Valley",
     "date": "2027-02-26",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.stgpresents.org/events/valley/",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "Yasuharu Takanashi",
+    "date": "2027-03-03",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
     "status": null
   },
   {
@@ -202,6 +192,16 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
+    "title": "This Is Lorelei (with Greg Freeman)",
+    "date": "2027-04-06",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
     "title": "Bruce Cockburn (with Jeff Pevar)",
     "date": "2027-04-07",
     "doors": "19:00",
@@ -217,6 +217,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.stgpresents.org/events/bruce-cockburn/",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "Enter Shikari (with letlive., Initiate)",
+    "date": "2027-04-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
     "status": null
   },
   {
@@ -392,8 +402,58 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
+    "title": "Yo La Tengo",
+    "date": "2027-06-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "Yo La Tengo",
+    "date": "2027-06-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
     "title": "They Might Be Giants",
     "date": "2027-06-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "They Might Be Giants",
+    "date": "2027-06-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "They Might Be Giants",
+    "date": "2027-06-12",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "They Might Be Giants",
+    "date": "2027-06-13",
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/venue/neptune-theatre",

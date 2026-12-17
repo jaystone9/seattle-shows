@@ -2,26 +2,6 @@
   {
     "venue": "Hey Nonny",
     "room": null,
-    "title": "Anthony Bruno: Christmas Spectacular",
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/anthony-bruno-christmas-spectacular-11-dec",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
-    "title": "Classical Blast: Dark Side of the Yule",
-    "date": "2026-12-15",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/classical-blast-dark-side-of-the-yule-15-dec",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
     "title": "On the Lash: A Celtic Christmas",
     "date": "2026-12-18",
     "doors": null,
@@ -177,6 +157,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://www.heynonny.com/shows/dan-ponce-30-jan",
+    "status": null
+  },
+  {
+    "venue": "Hey Nonny",
+    "room": null,
+    "title": "Zach Pietrini",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/zach-pietrini-hey-nonny-20270220",
     "status": null
   }
 ]

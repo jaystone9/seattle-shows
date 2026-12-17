@@ -2,26 +2,6 @@
   {
     "venue": "WaMu Theater",
     "room": null,
-    "title": "Christmas with CeCe Winans (with Angie Winans, Debbie Winans)",
-    "date": "2026-12-10",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.wamutheater.com/events/cece-winans-christmas-2026",
-    "status": null
-  },
-  {
-    "venue": "WaMu Theater",
-    "room": null,
-    "title": "More The Merrier ft. Two Friends (with NGHTMRE, SIPPY, Keeb, ATALI B2B HOTSHOTT)",
-    "date": "2026-12-12",
-    "doors": "19:00",
-    "start": "19:00",
-    "url": "https://www.wamutheater.com/events/more-the-merrier-2026",
-    "status": null
-  },
-  {
-    "venue": "WaMu Theater",
-    "room": null,
     "title": "Slander (with Said the Sky, Nikademis, Nejvex)",
     "date": "2026-12-31",
     "doors": "21:00",
@@ -94,9 +74,9 @@
     "room": null,
     "title": "Jack White",
     "date": "2027-04-29",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/article/jack-white-tour-dates-spring-2027",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.wamutheater.com/events/jack-white-2027",
     "status": null
   },
   {
@@ -144,9 +124,9 @@
     "room": null,
     "title": "Bunt",
     "date": "2027-05-27",
-    "doors": null,
+    "doors": "19:00",
     "start": "20:00",
-    "url": "https://www.songkick.com/concerts/43485396-bunt-at-wamu-theater",
+    "url": "https://www.wamutheater.com/events/bunt",
     "status": null
   }
 ]

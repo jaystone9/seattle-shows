@@ -2,76 +2,6 @@
  {
   "venue": "Nublu",
   "room": null,
-  "title": "Anna Siciliano & Julieta Iris (with Margaux)",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/anna-siciliono-julieta-iris-ft-margaux",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": "Nublu Classic",
-  "title": "Brower Sisters (with Carlie Janeway, Jane Doe, Junie)",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/brewer-sisters-carlie-janeway-jane-doe-junie",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Ari Hoenig and IGS 7",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://shotgun.live/events/ari-hoenig-and-igs-7",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "ANGELCONCEPCION (with YNA, JO REILLY)",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/angelconcepcion-yna-jo-reilly-friends",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Se Te Van Los Pies",
-  "date": "2026-12-13",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/se-te-van-los-pies-2",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "No License (with Stram, Wet Chris)",
-  "date": "2026-12-15",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/no-licence-presents-fine-print",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Anthony Ramos",
-  "date": "2026-12-16",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/noches-de-familia-5",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
   "title": "Waking Vision",
   "date": "2026-12-17",
   "doors": null,
@@ -142,11 +72,51 @@
  {
   "venue": "Nublu",
   "room": null,
+  "title": "Anthony Ramos",
+  "date": "2026-12-23",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/noches-de-familia-6",
+  "status": "sold out"
+ },
+ {
+  "venue": "Nublu",
+  "room": null,
+  "title": "Simaroni",
+  "date": "2026-12-27",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/simaroni-the-finale",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": null,
+  "title": "Joey Key Sade",
+  "date": "2026-12-29",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/joey-key-sade-preset-live-experience",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": null,
   "title": "Bear Bosco & The Shiners (with Always Bethany, Madeline Ritter, Kate Nalon)",
   "date": "2027-01-05",
   "doors": null,
   "start": "19:00",
   "url": "https://shotgun.live/events/live-music-presented-by-nublu",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": "Nublu Classic",
+  "title": "Tsab (with Maze, The Trojan Horns)",
+  "date": "2027-01-07",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/tsab-maze-the-trojan-horns",
   "status": null
  },
  {
@@ -157,6 +127,16 @@
   "doors": null,
   "start": "22:00",
   "url": "https://shotgun.live/events/the-mastadonis-project-the-woo-factor",
+  "status": null
+ },
+ {
+  "venue": "Nublu",
+  "room": null,
+  "title": "Grace Mincks (with Claire Shutters, Gracie Lou)",
+  "date": "2027-01-08",
+  "doors": null,
+  "start": "19:00",
+  "url": "https://shotgun.live/events/gracie-lou-claire-shutters",
   "status": null
  },
  {

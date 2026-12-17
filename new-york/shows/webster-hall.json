@@ -2,36 +2,6 @@
  {
   "venue": "Webster Hall",
   "room": null,
-  "title": "Lucy Bedroque (with pinponpanpon)",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/lucy-bedroque-webster-hall-20261211",
-  "status": null
- },
- {
-  "venue": "Webster Hall",
-  "room": null,
-  "title": "Lucy Bedroque",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://www.jambase.com/show/lucy-bedroque-webster-hall-20261212",
-  "status": null
- },
- {
-  "venue": "Webster Hall",
-  "room": null,
-  "title": "Amtrac",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": "23:59",
-  "url": "https://www.jambase.com/show/amtrac-webster-hall-20261212",
-  "status": null
- },
- {
-  "venue": "Webster Hall",
-  "room": null,
   "title": "Xaviersobased",
   "date": "2026-12-18",
   "doors": null,
@@ -46,7 +16,7 @@
   "date": "2027-01-16",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/the-womack-sisters-webster-hall-20270116",
+  "url": "https://songkick.com/concerts/43453441-womack-sisters-at-webster-hall",
   "status": null
  },
  {
@@ -56,7 +26,7 @@
   "date": "2027-01-29",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/wonho-webster-hall-20270129",
+  "url": "https://songkick.com/concerts/43511550-wonho-at-webster-hall",
   "status": null
  },
  {
@@ -66,7 +36,7 @@
   "date": "2027-02-04",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/dakhabrakha-webster-hall-20270204",
+  "url": "https://songkick.com/concerts/43278182-dakha-brakha-at-webster-hall",
   "status": null
  },
  {
@@ -76,7 +46,7 @@
   "date": "2027-02-05",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/french-79-webster-hall-20270205",
+  "url": "https://songkick.com/concerts/43159810-french-79-at-webster-hall",
   "status": null
  },
  {
@@ -86,7 +56,7 @@
   "date": "2027-02-06",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/trapped-under-ice-webster-hall-20270206",
+  "url": "https://songkick.com/concerts/43515712-trapped-under-ice-at-webster-hall",
   "status": null
  },
  {
@@ -96,7 +66,7 @@
   "date": "2027-02-17",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/asaf-avidan-webster-hall-20270217",
+  "url": "https://songkick.com/concerts/43488111-asaf-avidan-at-webster-hall",
   "status": null
  },
  {
@@ -106,7 +76,7 @@
   "date": "2027-02-18",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/greensky-bluegrass-webster-hall-20270218",
+  "url": "https://songkick.com/concerts/43488113-greensky-bluegrass-at-webster-hall",
   "status": null
  },
  {
@@ -116,7 +86,7 @@
   "date": "2027-02-27",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/ericdoa-webster-hall-20270227",
+  "url": "https://songkick.com/concerts/43524166-ericdoa-at-webster-hall",
   "status": null
  },
  {
@@ -126,7 +96,7 @@
   "date": "2027-03-04",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/twin-temple-webster-hall-20270304",
+  "url": "https://songkick.com/concerts/43442253-twin-temple-at-webster-hall",
   "status": null
  },
  {
@@ -136,17 +106,17 @@
   "date": "2027-03-06",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/mei-semones-webster-hall-20270306",
+  "url": "https://songkick.com/concerts/43442258-mei-semones-at-webster-hall",
   "status": null
  },
  {
   "venue": "Webster Hall",
   "room": null,
-  "title": "Silversun Pickups",
+  "title": "Silversun Pickups (with Hannah Cole)",
   "date": "2027-03-10",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/silversun-pickups-webster-hall-20270310",
+  "url": "https://songkick.com/concerts/43508778-silversun-pickups-at-webster-hall",
   "status": null
  },
  {
@@ -156,7 +126,17 @@
   "date": "2027-03-17",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/valley-webster-hall-20270317",
+  "url": "https://songkick.com/concerts/43424081-valley-at-webster-hall",
+  "status": null
+ },
+ {
+  "venue": "Webster Hall",
+  "room": null,
+  "title": "Lennon Stella (with Kate Stephenson)",
+  "date": "2027-03-18",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43557905-lennon-stella-at-webster-hall",
   "status": null
  },
  {
@@ -166,7 +146,7 @@
   "date": "2027-03-23",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/caroline-rose-webster-hall-20270323",
+  "url": "https://songkick.com/concerts/43476374-caroline-rose-at-webster-hall",
   "status": null
  },
  {
@@ -176,7 +156,17 @@
   "date": "2027-03-25",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/jersey-webster-hall-20270325",
+  "url": "https://songkick.com/concerts/43476378-jersey-at-webster-hall",
+  "status": null
+ },
+ {
+  "venue": "Webster Hall",
+  "room": null,
+  "title": "NTO",
+  "date": "2027-03-26",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43524243-nto-at-webster-hall",
   "status": null
  },
  {
@@ -186,7 +176,7 @@
   "date": "2027-03-30",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/kid-francescoli-webster-hall-20270330",
+  "url": "https://songkick.com/concerts/43405946-kid-francescoli-at-webster-hall",
   "status": null
  },
  {
@@ -196,8 +186,8 @@
   "date": "2027-04-07",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/elder-webster-hall-20270407",
-  "status": null
+  "url": "https://songkick.com/concerts/43213567-elder-at-webster-hall",
+  "status": "postponed"
  },
  {
   "venue": "Webster Hall",
@@ -206,17 +196,37 @@
   "date": "2027-04-08",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/john-splithoff-webster-hall-20270408",
+  "url": "https://songkick.com/concerts/43462943-john-splithoff-at-webster-hall",
   "status": null
  },
  {
   "venue": "Webster Hall",
   "room": null,
-  "title": "Book Of Love",
+  "title": "David Kushner",
+  "date": "2027-04-13",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43561771-david-kushner-at-webster-hall",
+  "status": null
+ },
+ {
+  "venue": "Webster Hall",
+  "room": null,
+  "title": "Bayaan",
+  "date": "2027-04-14",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43561773-bayaan-at-webster-hall",
+  "status": null
+ },
+ {
+  "venue": "Webster Hall",
+  "room": null,
+  "title": "Book of Love",
   "date": "2027-04-16",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/book-of-love-webster-hall-20270416",
+  "url": "https://songkick.com/concerts/43354081-book-of-love-at-webster-hall",
   "status": null
  },
  {
@@ -226,7 +236,7 @@
   "date": "2027-04-17",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/ricky-montgomery-webster-hall-20270417",
+  "url": "https://songkick.com/concerts/43501905-ricky-montgomery-at-webster-hall",
   "status": null
  },
  {
@@ -236,7 +246,7 @@
   "date": "2027-04-21",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/racing-mount-pleasant-webster-hall-20270421",
+  "url": "https://songkick.com/concerts/43524278-racing-mount-pleasant-at-webster-hall",
   "status": null
  },
  {
@@ -246,7 +256,17 @@
   "date": "2027-04-22",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/the-dead-south-webster-hall-20270422",
+  "url": "https://songkick.com/concerts/43508815-dead-south-at-webster-hall",
+  "status": null
+ },
+ {
+  "venue": "Webster Hall",
+  "room": null,
+  "title": "Amigo the Devil",
+  "date": "2027-04-22",
+  "doors": null,
+  "start": null,
+  "url": "https://songkick.com/concerts/43507870-amigo-the-devil-at-webster-hall",
   "status": null
  },
  {
@@ -256,7 +276,7 @@
   "date": "2027-04-30",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/leo-middea-webster-hall-20270430",
+  "url": "https://songkick.com/concerts/43511649-leo-middea-at-webster-hall",
   "status": null
  },
  {
@@ -266,7 +286,7 @@
   "date": "2027-05-01",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/klangphonics-webster-hall-20270501",
+  "url": "https://songkick.com/concerts/43511652-klangphonics-at-webster-hall",
   "status": null
  },
  {
@@ -276,7 +296,7 @@
   "date": "2027-05-04",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/madra-salach-webster-hall-20270504",
+  "url": "https://songkick.com/concerts/43524286-madra-salach-at-webster-hall",
   "status": null
  },
  {
@@ -286,7 +306,7 @@
   "date": "2027-05-06",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/trampled-by-turtles-webster-hall-20270506",
+  "url": "https://songkick.com/concerts/43511657-trampled-by-turtles-at-webster-hall",
   "status": null
  },
  {
@@ -296,7 +316,7 @@
   "date": "2027-05-08",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/mc4d-webster-hall-20270508",
+  "url": "https://songkick.com/concerts/43507179-mc4d-at-webster-hall",
   "status": null
  },
  {
@@ -306,17 +326,17 @@
   "date": "2027-05-10",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/the-radio-dept-webster-hall-20270510",
+  "url": "https://songkick.com/concerts/43511660-radio-dept-at-webster-hall",
   "status": null
  },
  {
   "venue": "Webster Hall",
   "room": null,
-  "title": "Getdown Services",
+  "title": "Antony Szmierek (with Getdown Services)",
   "date": "2027-05-13",
   "doors": null,
   "start": null,
-  "url": "https://www.jambase.com/show/getdown-services-webster-hall-20270513",
+  "url": "https://songkick.com/concerts/43507107-antony-szmierek-at-webster-hall",
   "status": null
  }
 ]

@@ -2,36 +2,6 @@
   {
     "venue": "The Royal Room",
     "room": null,
-    "title": "Taytonic Album Release",
-    "date": "2026-12-12",
-    "doors": null,
-    "start": "23:00",
-    "url": "https://theroyalroomseattle.com/event/taytonic-album-release/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Isabella Isherwood",
-    "date": "2026-12-13",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/isabella-isherwood/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Cascadia Big Band Christmas Show",
-    "date": "2026-12-16",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/cascadia-big-band-christmas-show/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
     "title": "Home for the Holidays: Critical Mass Big Band (with Danny Quintero, Sugartime Trio)",
     "date": "2026-12-17",
     "doors": null,
@@ -187,6 +157,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://theroyalroomseattle.com/event/nordus-sam-cobra/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "The Jazz Police Big Band",
+    "date": "2027-02-10",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/9279/",
     "status": null
   },
   {

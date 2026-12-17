@@ -242,11 +242,31 @@
   {
     "venue": "House of Blues Chicago",
     "room": null,
+    "title": "Saint Levant",
+    "date": "2027-04-03",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43328267-saint-levant-at-house-of-blues-chicago",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
     "title": "Emily Ann Roberts",
     "date": "2027-04-04",
     "doors": "18:00",
     "start": "19:00",
     "url": "https://www.ticketmaster.com/emily-ann-roberts-the-thread-tour-chicago-illinois-04-04-2027/event/04006549C4A1997D",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
+    "title": "Reel Big Fish",
+    "date": "2027-04-06",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43576838-reel-big-fish-at-house-of-blues-chicago",
     "status": null
   },
   {
@@ -297,6 +317,16 @@
     "doors": "17:00",
     "start": null,
     "url": "https://www.ticketmaster.com/frank-turner-the-sleeping-souls-last-chicago-illinois-04-19-2027/event/0400656DC56C82DD",
+    "status": null
+  },
+  {
+    "venue": "House of Blues Chicago",
+    "room": null,
+    "title": "La Santa Cecilia",
+    "date": "2027-04-23",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43573154-la-santa-cecilia-at-house-of-blues-chicago",
     "status": null
   },
   {
@@ -367,16 +397,6 @@
     "doors": null,
     "start": null,
     "url": "https://songkick.com/concerts/43500572-twrp-at-house-of-blues-chicago",
-    "status": null
-  },
-  {
-    "venue": "House of Blues Chicago",
-    "room": null,
-    "title": "The Amy Winehouse Band",
-    "date": "2027-05-04",
-    "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43500195-amy-winehouse-band-at-house-of-blues-chicago",
     "status": null
   },
   {

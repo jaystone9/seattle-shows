@@ -2,7 +2,7 @@
   {
     "venue": "Carol's Pub",
     "room": null,
-    "title": "Greylan James presents \"Wedding Season\" the Tour",
+    "title": "Greylan James",
     "date": "2026-12-17",
     "doors": null,
     "start": "20:00",
@@ -82,11 +82,31 @@
   {
     "venue": "Carol's Pub",
     "room": null,
+    "title": "The Simple Remedy",
+    "date": "2027-01-16",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43573813-simple-remedy-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
     "title": "Patrick Bale & the Pale Ales",
     "date": "2027-01-23",
     "doors": null,
     "start": "21:30",
     "url": "https://www.songkick.com/concerts/43553056-patrick-bale-and-the-pale-ales-at-carols-pub",
+    "status": null
+  },
+  {
+    "venue": "Carol's Pub",
+    "room": null,
+    "title": "South City Revival",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43576148-south-city-revival-at-carols-pub",
     "status": null
   },
   {

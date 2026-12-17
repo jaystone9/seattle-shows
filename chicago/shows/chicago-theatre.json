@@ -12,11 +12,31 @@
   {
     "venue": "The Chicago Theatre",
     "room": null,
+    "title": "Ronnie Wood",
+    "date": "2027-03-11",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.songkick.com/concerts/43561214-ronnie-wood-at-chicago-theatre",
+    "status": null
+  },
+  {
+    "venue": "The Chicago Theatre",
+    "room": null,
     "title": "Stewart Copeland: Police Deranged",
     "date": "2027-04-30",
     "doors": null,
     "start": "20:00",
     "url": "https://www.ticketmaster.com/stewart-copeland-police-deranged-chicago-illinois-04-30-2027/event/07006564CC756805",
+    "status": null
+  },
+  {
+    "venue": "The Chicago Theatre",
+    "room": null,
+    "title": "Crowded House",
+    "date": "2027-05-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43560509-crowded-house-at-chicago-theatre",
     "status": null
   },
   {

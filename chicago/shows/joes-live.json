@@ -32,6 +32,16 @@
   {
     "venue": "Joe's Live Rosemont",
     "room": null,
+    "title": "Tucker Wetmore (with Carter Faith, Scotty McCreery)",
+    "date": "2027-02-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/tucker-wetmore-joes-live-20270210",
+    "status": null
+  },
+  {
+    "venue": "Joe's Live Rosemont",
+    "room": null,
     "title": "Casey Donahew",
     "date": "2027-02-12",
     "doors": null,
@@ -47,6 +57,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.eventbrite.com/e/bachata-fest-with-danny-d-grupo-xtreme-alexandra-mickey-24-horas-tickets-2002386879058",
+    "status": null
+  },
+  {
+    "venue": "Joe's Live Rosemont",
+    "room": null,
+    "title": "Little Big",
+    "date": "2027-02-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/little-big-joes-live-20270221",
     "status": null
   },
   {
@@ -72,11 +92,31 @@
   {
     "venue": "Joe's Live Rosemont",
     "room": null,
+    "title": "Misha Miller",
+    "date": "2027-03-13",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43295743-misha-miller-at-joes-live",
+    "status": "cancelled"
+  },
+  {
+    "venue": "Joe's Live Rosemont",
+    "room": null,
     "title": "Dylan Marlowe (with Cody Lohden)",
     "date": "2027-03-19",
     "doors": null,
     "start": null,
     "url": "https://www.ticketweb.com/event/dylan-marlowe-with-cody-lohden-joes-live-rosemont-tickets/14424774",
+    "status": null
+  },
+  {
+    "venue": "Joe's Live Rosemont",
+    "room": null,
+    "title": "Mumiy Troll",
+    "date": "2027-03-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43495119-mumiytroll-at-joes-live",
     "status": null
   },
   {

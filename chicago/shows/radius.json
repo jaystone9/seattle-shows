@@ -2,16 +2,6 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "Dare (with George Clanton, The Hellp, Neggy Gemmy, SEES00000, Todd Edwards, Two Shell)",
-    "date": "2026-12-18",
-    "doors": "21:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1629388/boiler-room-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
     "title": "Green Velvet (with Carl Craig b2b HoneyLuv, Slugg, DJ Heather)",
     "date": "2026-12-26",
     "doors": "22:00",
@@ -182,21 +172,21 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "ŁASZEWO",
-    "date": "2027-01-16",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1653828/aszewo-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
     "title": "Dennis Cruz",
     "date": "2027-01-16",
     "doors": "22:00",
     "start": null,
     "url": "https://www.axs.com/events/1718705/dennis-cruz-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "ŁASZEWO",
+    "date": "2027-01-16",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1653828/aszewo-tickets?skin=radius",
     "status": null
   },
   {

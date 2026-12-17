@@ -22,16 +22,6 @@
   {
     "venue": "The Depot",
     "room": null,
-    "title": "La Roux",
-    "date": "2027-02-13",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.ticketmaster.com/la-roux-the-old-flames-tour-salt-lake-city-utah-02-13-2027/event/1E00652F93B84953",
-    "status": null
-  },
-  {
-    "venue": "The Depot",
-    "room": null,
     "title": "Polyphia",
     "date": "2027-02-19",
     "doors": null,
@@ -92,7 +82,17 @@
   {
     "venue": "The Depot",
     "room": null,
-    "title": "Frank Turner & The Sleeping Souls",
+    "title": "Chuyin",
+    "date": "2027-03-13",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.ticketmaster.com/chuyin-rehabilitado-tour-salt-lake-city-utah-03-13-2027/event/1E006584C54F9209",
+    "status": null
+  },
+  {
+    "venue": "The Depot",
+    "room": null,
+    "title": "Frank Turner & The Sleeping Souls (with Skinny Lister, Beans On Toast)",
     "date": "2027-03-14",
     "doors": null,
     "start": "18:30",
@@ -142,11 +142,31 @@
   {
     "venue": "The Depot",
     "room": null,
+    "title": "The Starting Line",
+    "date": "2027-04-03",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://www.ticketmaster.com/the-starting-line-salt-lake-city-utah-04-03-2027/event/1E006578F07A74DE",
+    "status": null
+  },
+  {
+    "venue": "The Depot",
+    "room": null,
     "title": "The Chats",
     "date": "2027-04-14",
     "doors": null,
     "start": "19:00",
     "url": "https://www.ticketmaster.com/the-chats-us-tour-salt-lake-city-utah-04-14-2027/event/1E00655C061FBD47",
+    "status": null
+  },
+  {
+    "venue": "The Depot",
+    "room": null,
+    "title": "Point North",
+    "date": "2027-04-25",
+    "doors": null,
+    "start": "18:30",
+    "url": "https://www.ticketmaster.com/point-north-the-monument-world-tour-salt-lake-city-utah-04-25-2027/event/1E006582E831AC16",
     "status": null
   },
   {
@@ -174,19 +194,9 @@
     "room": null,
     "title": "Tori Kelly (with HILLARI)",
     "date": "2027-05-09",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43519859-tori-kelly-at-depot",
-    "status": null
-  },
-  {
-    "venue": "The Depot",
-    "room": null,
-    "title": "John Michael Howell",
-    "date": "2027-05-25",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43513343-john-michael-howell-at-depot",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-salt-lake-city-utah-05-09-2027/event/1E00656CA4A9547F",
     "status": null
   },
   {

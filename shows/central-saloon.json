@@ -2,31 +2,21 @@
   {
     "venue": "Central Saloon",
     "room": null,
-    "title": "Silver Talon (with LUMINATOR, Headless Pez, Inmortui, Mild Annoyance)",
-    "date": "2026-12-11",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.songkick.com/concerts/43536242-silver-talon-at-central-saloon",
-    "status": null
-  },
-  {
-    "venue": "Central Saloon",
-    "room": null,
-    "title": "Oxygen Destroyer (with Xoth, Weald and Woe, Hellslaught, Nosretep)",
-    "date": "2026-12-12",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.songkick.com/festivals/3816829-hail-santa-xvi-night-2/id/43553010-hail-santa-xvi-night-2-2026",
-    "status": null
-  },
-  {
-    "venue": "Central Saloon",
-    "room": null,
     "title": "Eric Blu & the Soul Revue",
     "date": "2026-12-31",
     "doors": "19:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43506047-eric-blu-and-the-soul-revue-at-central-saloon",
+    "status": null
+  },
+  {
+    "venue": "Central Saloon",
+    "room": null,
+    "title": "Not Dead Yet (with Idell Drive)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/venues/205953-central-saloon",
     "status": null
   }
 ]

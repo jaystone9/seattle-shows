@@ -2,16 +2,6 @@
   {
     "venue": "The Vic",
     "room": null,
-    "title": "Kip Moore (with Alyssa Flaherty)",
-    "date": "2026-12-10",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.axs.com/events/1605535/kip-moore-reason-to-believe-acoustic-tour-tickets?skin=thevic",
-    "status": null
-  },
-  {
-    "venue": "The Vic",
-    "room": null,
     "title": "Seb Lowe (with Kate Couriel)",
     "date": "2027-01-22",
     "doors": "18:30",
@@ -92,6 +82,16 @@
   {
     "venue": "The Vic",
     "room": null,
+    "title": "Isaac Brock (with Kevin Morby)",
+    "date": "2027-03-20",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1736930/mr-brock-of-modest-mouse-tickets?skin=thevic",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
     "title": "Calema",
     "date": "2027-03-22",
     "doors": "18:30",
@@ -142,6 +142,26 @@
   {
     "venue": "The Vic",
     "room": null,
+    "title": "Jeff Tweedy",
+    "date": "2027-04-16",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1734310/jeff-tweedy-tickets?skin=thevic",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
+    "title": "Jeff Tweedy",
+    "date": "2027-04-17",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1734313/jeff-tweedy-tickets?skin=thevic",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
     "title": "FAUN",
     "date": "2027-04-20",
     "doors": "19:00",
@@ -154,9 +174,9 @@
     "room": null,
     "title": "Hippie Sabotage",
     "date": "2027-04-24",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/hippie-sabotage-the-vic-theatre-20270424",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1733348/hippie-sabotage-high-off-revolution-tour-2027-tickets?skin=thevic",
     "status": null
   },
   {
@@ -164,9 +184,9 @@
     "room": null,
     "title": "Elbow",
     "date": "2027-05-07",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/elbow-the-vic-theatre-20270507",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1724282/elbow-tickets?skin=thevic",
     "status": null
   },
   {
@@ -187,6 +207,26 @@
     "doors": "18:30",
     "start": "19:30",
     "url": "https://www.axs.com/events/1544420/mass-of-the-fermenting-dregs-tickets?skin=thevic",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
+    "title": "Yo La Tengo (with David Kilgour)",
+    "date": "2027-05-13",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1735829/yo-la-tengo-with-special-guest-david-kilgour-tickets?skin=thevic",
+    "status": null
+  },
+  {
+    "venue": "The Vic",
+    "room": null,
+    "title": "Yo La Tengo (with David Kilgour)",
+    "date": "2027-05-14",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://www.axs.com/events/1736179/yo-la-tengo-with-special-guest-david-kilgour-tickets?skin=thevic",
     "status": null
   },
   {

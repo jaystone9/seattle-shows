@@ -292,6 +292,26 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Radkey",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/radkey-4/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Ramblewood",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/ramblewood-2/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "The Queers (with Toxic Energy, Püssy, The Iron Spiders)",
     "date": "2027-02-25",
     "doors": "19:00",
@@ -327,6 +347,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43555219-minka-at-reggies",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Caspian",
+    "date": "2027-03-13",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/caspian/",
     "status": null
   },
   {
@@ -392,11 +422,41 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "IV and the Strange Band (with Possessed by Paul James)",
+    "date": "2027-03-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/iv-and-the-strange-band-possessed-by-paul-james/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Ricky Chilton",
     "date": "2027-04-04",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/ricky-chilton-reggies-music-joint-tickets/14421694",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "David J",
+    "date": "2027-04-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/david-j/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Guitar Wolf",
+    "date": "2027-04-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/guitar-wolf/",
     "status": null
   },
   {
@@ -412,31 +472,21 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "The Exploited",
+    "date": "2027-04-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/the-exploited/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Sean Chambers & Savoy Brown Rhythm Section (with Rave New World)",
     "date": "2027-04-24",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/sean-chambers-savoy-brown-reggies-banannas-shack-tickets/15050603",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Legions of Metal Fest 2027",
-    "date": "2027-04-30",
-    "doors": "15:00",
-    "start": null,
-    "url": "https://www.ticketweb.com/event/legions-of-metal-2026-reggies-rock-club-tickets/14405674",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Legions of Metal Fest 2027",
-    "date": "2027-05-01",
-    "doors": "15:00",
-    "start": null,
-    "url": "https://www.ticketweb.com/event/legions-of-metal-2026-reggies-rock-club-tickets/14405674",
     "status": null
   }
 ]

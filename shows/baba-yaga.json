@@ -2,11 +2,11 @@
   {
     "venue": "Baba Yaga",
     "room": null,
-    "title": "Josie Edwards",
-    "date": "2026-12-12",
+    "title": "Tara Clerkin Trio",
+    "date": "2027-01-22",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.jambase.com/show/josie-edwards-baba-yaga-20261212",
+    "url": "https://www.axs.com/events/1651491",
     "status": null
   },
   {
@@ -15,8 +15,8 @@
     "title": "Twin Fin",
     "date": "2027-01-29",
     "doors": null,
-    "start": "20:00",
-    "url": "https://www.jambase.com/show/twin-fin-baba-yaga-20270129",
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1651425",
     "status": null
   },
   {
@@ -52,6 +52,16 @@
   {
     "venue": "Baba Yaga",
     "room": null,
+    "title": "The Criticals",
+    "date": "2027-02-21",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1744063",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
     "title": "Tommy Lefroy (with Al Olender)",
     "date": "2027-02-28",
     "doors": null,
@@ -72,11 +82,51 @@
   {
     "venue": "Baba Yaga",
     "room": null,
+    "title": "Claud",
+    "date": "2027-03-03",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1626337",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
+    "title": "Terrian",
+    "date": "2027-03-05",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.axs.com/events/1651437",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
+    "title": "Cowboy Hunters",
+    "date": "2027-03-22",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://americanarenas.com/venue/baba-yaga/",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
     "title": "Nine Perfect Lives",
     "date": "2027-03-30",
     "doors": null,
     "start": "19:00",
     "url": "https://www.jambase.com/show/nine-perfect-lives-baba-yaga-20270330",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
+    "title": "Veaux",
+    "date": "2027-04-25",
+    "doors": null,
+    "start": null,
+    "url": "https://americanarenas.com/venue/baba-yaga/",
     "status": null
   },
   {
@@ -97,6 +147,26 @@
     "doors": "18:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43525036-dylan-chambers-at-baba-yaga",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
+    "title": "Earth Tongue",
+    "date": "2027-05-03",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://ticketsmarter.com/venues/baba-yaga",
+    "status": null
+  },
+  {
+    "venue": "Baba Yaga",
+    "room": null,
+    "title": "Keo",
+    "date": "2027-05-15",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://ticketsmarter.com/venues/baba-yaga",
     "status": null
   }
 ]
