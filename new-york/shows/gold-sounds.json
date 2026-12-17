@@ -2,56 +2,6 @@
  {
   "venue": "Gold Sounds",
   "room": null,
-  "title": "Love of Everything (with Animal, Surrender!, True Summit)",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/love-of-everything-gold-sounds-20261210",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "War on Women (with Bad Static)",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/war-on-women-gold-sounds-20261212",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Full Body 2 (with yuurusu, CubeNatural, rainsdeaf)",
-  "date": "2026-12-13",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://www.jambase.com/show/full-body-2-gold-sounds-20261213",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Massa Nera (with Shy, Low)",
-  "date": "2026-12-14",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/massa-nera-gold-sounds-20261214",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
-  "title": "Little Slugger (with Cousin Oven, Anna Sun)",
-  "date": "2026-12-16",
-  "doors": null,
-  "start": "18:30",
-  "url": "https://www.jambase.com/show/little-slugger-gold-sounds-20261216",
-  "status": null
- },
- {
-  "venue": "Gold Sounds",
-  "room": null,
   "title": "Deathblow (with Sleeptalker)",
   "date": "2026-12-17",
   "doors": null,
@@ -82,6 +32,16 @@
  {
   "venue": "Gold Sounds",
   "room": null,
+  "title": "Fielded (with Ehiorobo)",
+  "date": "2027-01-08",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/fielded-gold-sounds-20270108",
+  "status": null
+ },
+ {
+  "venue": "Gold Sounds",
+  "room": null,
   "title": "WAIVER.",
   "date": "2027-01-10",
   "doors": null,
@@ -92,11 +52,31 @@
  {
   "venue": "Gold Sounds",
   "room": null,
+  "title": "Marshy (with church crush, Red Tank!)",
+  "date": "2027-01-15",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/marshy-gold-sounds-20270115",
+  "status": null
+ },
+ {
+  "venue": "Gold Sounds",
+  "room": null,
   "title": "Outta Pocket (with Special Move)",
   "date": "2027-01-16",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/outta-pocket-gold-sounds-20270116",
+  "status": null
+ },
+ {
+  "venue": "Gold Sounds",
+  "room": null,
+  "title": "Ringing (with Roacher, Bounty)",
+  "date": "2027-01-23",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/ringing-gold-sounds-20270123",
   "status": null
  }
 ]

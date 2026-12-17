@@ -2,46 +2,6 @@
  {
   "venue": "Le Poisson Rouge",
   "room": null,
-  "title": "Steven Page",
-  "date": "2026-12-10",
-  "doors": "19:00",
-  "start": null,
-  "url": "https://lpr.com/lpr_events/spt26nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "King Buffalo (with Handsome Jack)",
-  "date": "2026-12-11",
-  "doors": "18:30",
-  "start": null,
-  "url": "https://lpr.com/lpr_events/kb26nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "Bettye LaVette",
-  "date": "2026-12-13",
-  "doors": "18:30",
-  "start": null,
-  "url": "https://lpr.com/lpr_events/bl26nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
-  "title": "The Bean Tones",
-  "date": "2026-12-15",
-  "doors": "18:30",
-  "start": null,
-  "url": "https://lpr.com/lpr_events/tbt26nyc/",
-  "status": null
- },
- {
-  "venue": "Le Poisson Rouge",
-  "room": null,
   "title": "Jon McLaughlin (with Chris Trapper)",
   "date": "2026-12-17",
   "doors": "18:30",
@@ -112,6 +72,26 @@
  {
   "venue": "Le Poisson Rouge",
   "room": null,
+  "title": "Party Pupils",
+  "date": "2027-01-16",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43549221-party-pupils-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
+  "title": "Ollabelle",
+  "date": "2027-01-21",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43555899-ollabelle-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
   "title": "corto.alto",
   "date": "2027-01-22",
   "doors": null,
@@ -127,6 +107,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.songkick.com/concerts/43479331-james-felice-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
+  "title": "Rammor",
+  "date": "2027-01-23",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43568531-rammor-at-le-poisson-rouge",
   "status": null
  },
  {
@@ -162,11 +152,31 @@
  {
   "venue": "Le Poisson Rouge",
   "room": null,
+  "title": "Helado Negro and So Percussion",
+  "date": "2027-02-07",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43556515-helado-negro-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
   "title": "Cloud Nothings",
   "date": "2027-02-11",
   "doors": null,
   "start": null,
   "url": "https://www.songkick.com/concerts/43500126-cloud-nothings-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
+  "title": "Bing & Ruth",
+  "date": "2027-02-17",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43552484-bing-and-ruth-at-le-poisson-rouge",
   "status": null
  },
  {
@@ -237,6 +247,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.songkick.com/concerts/43500202-knapsack-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
+  "title": "Bell X1",
+  "date": "2027-03-12",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43563612-bell-x1-at-le-poisson-rouge",
   "status": null
  },
  {
@@ -322,6 +342,16 @@
  {
   "venue": "Le Poisson Rouge",
   "room": null,
+  "title": "Goat (JP) (with Leila Bordreuil, Lee Ranaldo)",
+  "date": "2027-03-30",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43570991-goat-jp-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
   "title": "Helena Deland",
   "date": "2027-04-02",
   "doors": null,
@@ -337,6 +367,26 @@
   "doors": null,
   "start": null,
   "url": "https://www.songkick.com/concerts/43522471-teenage-fanclub-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
+  "title": "Teenage Fanclub",
+  "date": "2027-04-04",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43552485-teenage-fanclub-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
+  "title": "Shabaka",
+  "date": "2027-04-06",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43577436-shabaka-at-le-poisson-rouge",
   "status": null
  },
  {
@@ -417,6 +467,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.songkick.com/concerts/43150163-liminanas-at-le-poisson-rouge",
+  "status": null
+ },
+ {
+  "venue": "Le Poisson Rouge",
+  "room": null,
+  "title": "GoGo Penguin",
+  "date": "2027-05-11",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43574257-gogo-penguin-at-le-poisson-rouge",
   "status": null
  },
  {

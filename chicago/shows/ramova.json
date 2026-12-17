@@ -1,46 +1,6 @@
 [
   {
     "venue": "Ramova Theatre",
-    "room": null,
-    "title": "Syd",
-    "date": "2026-12-10",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.tixr.com/groups/ramovatheatre/events/syd-beard-tour-192757",
-    "status": null
-  },
-  {
-    "venue": "Ramova Theatre",
-    "room": null,
-    "title": "Bolo the DJ",
-    "date": "2026-12-11",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.tixr.com/groups/ramovatheatre/events/bolo-the-dj-201989",
-    "status": null
-  },
-  {
-    "venue": "Ramova Theatre",
-    "room": null,
-    "title": "JKYL & HYDE",
-    "date": "2026-12-12",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.tixr.com/groups/ramovatheatre/events/jkyl-hyde-190271",
-    "status": null
-  },
-  {
-    "venue": "Ramova Theatre",
-    "room": null,
-    "title": "Night Lovell",
-    "date": "2026-12-13",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/night-lovell-ramova-theatre-20261213",
-    "status": null
-  },
-  {
-    "venue": "Ramova Theatre",
     "room": "Loft",
     "title": "Roy Davis Jr.",
     "date": "2026-12-31",
@@ -122,6 +82,16 @@
   {
     "venue": "Ramova Theatre",
     "room": null,
+    "title": "Fatima Hajji (with Lindsey Herbert, Negitiv, Flores Negras)",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.tixr.com/groups/ramovatheatre/events/fatima-hajji-lindsey-herbert-negitiv-flores-negras-203700",
+    "status": null
+  },
+  {
+    "venue": "Ramova Theatre",
+    "room": null,
     "title": "Liquid Stranger",
     "date": "2027-02-19",
     "doors": null,
@@ -155,8 +125,18 @@
     "title": "Lil Texas",
     "date": "2027-03-19",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/lil-texas-ramova-theatre-20270319",
+    "start": "22:00",
+    "url": "https://www.tixr.com/groups/ramovatheatre/events/lil-texas-195301",
+    "status": null
+  },
+  {
+    "venue": "Ramova Theatre",
+    "room": null,
+    "title": "POLTERGST",
+    "date": "2027-03-20",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.tixr.com/groups/ramovatheatre/events/poltergst-206464",
     "status": null
   },
   {
@@ -175,8 +155,8 @@
     "title": "Altégo",
     "date": "2027-05-01",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/altego-ramova-theatre-20270501",
+    "start": "22:00",
+    "url": "https://www.tixr.com/groups/ramovatheatre/events/alt-go-213588",
     "status": null
   }
 ]

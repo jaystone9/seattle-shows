@@ -2,16 +2,6 @@
  {
   "venue": "Barclays Center",
   "room": null,
-  "title": "Wang Leehom",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": null,
-  "url": "https://www.barclayscenter.com/events/detail/wang-leehom-2026",
-  "status": null
- },
- {
-  "venue": "Barclays Center",
-  "room": null,
   "title": "Ms. Lauryn Hill & Wyclef Jean (with Clipse)",
   "date": "2026-12-17",
   "doors": null,
@@ -52,6 +42,16 @@
  {
   "venue": "Barclays Center",
   "room": null,
+  "title": "Mary J. Blige",
+  "date": "2026-12-30",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/mary-j-blige-barclays-center-20261230",
+  "status": null
+ },
+ {
+  "venue": "Barclays Center",
+  "room": null,
   "title": "Olivia Rodrigo (with The Last Dinner Party, Devon Again)",
   "date": "2027-02-11",
   "doors": null,
@@ -67,6 +67,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.barclayscenter.com/events/detail/olivia-rodrigo",
+  "status": null
+ },
+ {
+  "venue": "Barclays Center",
+  "room": null,
+  "title": "Keith Sweat (with Spragga Benz, Lady Lava, Mr. Vegas)",
+  "date": "2027-02-13",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/keith-sweat-barclays-center-20270213",
   "status": null
  },
  {
@@ -327,6 +337,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.barclayscenter.com/events/detail/papa-roach-2027",
+  "status": null
+ },
+ {
+  "venue": "Barclays Center",
+  "room": null,
+  "title": "Snoh Aalegra",
+  "date": "2027-05-22",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/snoh-aalegra-barclays-center-20270522",
   "status": null
  }
 ]

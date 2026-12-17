@@ -2,66 +2,6 @@
  {
   "venue": "Baby's All Right",
   "room": null,
-  "title": "Stevie Bill",
-  "date": "2026-12-10",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/stevie-bill-babys-all-right-20261210",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Whitmer Thomas",
-  "date": "2026-12-11",
-  "doors": "19:00",
-  "start": "19:30",
-  "url": "https://wl.eventim.us/event/whitmer-thomas/702468",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Adanna Duru (with Phoenix James)",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.jambase.com/show/adanna-duru-babys-all-right-20261212",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Anna Luna (with Pictureplane4evr)",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": "22:30",
-  "url": "https://www.jambase.com/show/anna-luna-babys-all-right-20261212",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "Knife Thrower (with Ov Love)",
-  "date": "2026-12-14",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/knife-thrower-babys-all-right-20261214",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
-  "title": "454 (with Zack Villere, Benét)",
-  "date": "2026-12-16",
-  "doors": "19:00",
-  "start": "20:00",
-  "url": "https://www.jambase.com/show/454-babys-all-right-20261216",
-  "status": null
- },
- {
-  "venue": "Baby's All Right",
-  "room": null,
   "title": "Olivia C. Dacal",
   "date": "2026-12-17",
   "doors": null,
@@ -117,6 +57,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/the-buzz-shady-nasty-brutus-viii-babys-all-right-20270101",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Kingsland (with The Ruckus)",
+  "date": "2027-01-02",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/kingsland-babys-all-right-20270102",
   "status": null
  },
  {
@@ -212,6 +162,16 @@
  {
   "venue": "Baby's All Right",
   "room": null,
+  "title": "Or Best Offer (with Asher White, Crate)",
+  "date": "2027-01-23",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/or-best-offer-babys-all-right-20270123",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
   "title": "La Reezy",
   "date": "2027-01-27",
   "doors": null,
@@ -282,11 +242,31 @@
  {
   "venue": "Baby's All Right",
   "room": null,
+  "title": "Hot Freaks",
+  "date": "2027-02-04",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/hot-freaks-babys-all-right-20270204",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
   "title": "Autumn Drive (with Nate Livingston)",
   "date": "2027-02-06",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/autumn-drive-nate-livingston-babys-all-right-20270206",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Evolfo (with ISTA)",
+  "date": "2027-02-06",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/evolfo-babys-all-right-20270206",
   "status": null
  },
  {
@@ -332,11 +312,61 @@
  {
   "venue": "Baby's All Right",
   "room": null,
+  "title": "Cut Worms (with Lightheaded)",
+  "date": "2027-02-12",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/cut-worms-babys-all-right-20270212",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "BIG SIS",
+  "date": "2027-02-13",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/big-sis-babys-all-right-20270213",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Cut Worms",
+  "date": "2027-02-13",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/cut-worms-babys-all-right-20270213",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Sorcha Richardson",
+  "date": "2027-02-16",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/sorcha-richardson-babys-all-right-20270216",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
   "title": "Westwood (with pryme!)",
   "date": "2027-02-18",
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/westwood-pryme-babys-all-right-20270218",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Quail",
+  "date": "2027-02-19",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/quail-babys-all-right-20270219",
   "status": null
  },
  {
@@ -357,6 +387,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/lydia-loveless-babys-all-right-20270225",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Maryam Turkey",
+  "date": "2027-02-27",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/maryam-turkey-babys-all-right-20270227",
   "status": null
  },
  {
@@ -412,6 +452,36 @@
  {
   "venue": "Baby's All Right",
   "room": null,
+  "title": "nomi.",
+  "date": "2027-03-12",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/nomi-babys-all-right-20270312",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Andrea Bejar",
+  "date": "2027-03-13",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/andrea-bejar-babys-all-right-20270313",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Sebastian Mikael",
+  "date": "2027-03-17",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/sebastian-mikael-babys-all-right-20270317",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
   "title": "DUG",
   "date": "2027-03-18",
   "doors": null,
@@ -427,6 +497,26 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/dj-suzy-babys-all-right-20270325",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Couch Dog",
+  "date": "2027-03-31",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/couch-dog-babys-all-right-20270331",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Felix Ames (with Giovanna)",
+  "date": "2027-04-01",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/felix-ames-babys-all-right-20270401",
   "status": null
  },
  {
@@ -457,6 +547,16 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/bryan-andrews-lou-ridley-babys-all-right-20270410",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "MAAPS",
+  "date": "2027-04-11",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/maaps-babys-all-right-20270411",
   "status": null
  },
  {
@@ -507,6 +607,66 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/dylan-chambers-babys-all-right-20270418",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Nico Play",
+  "date": "2027-04-18",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/nico-play-babys-all-right-20270418",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Gwenifer Raymond (with Beefheart & McQuinn)",
+  "date": "2027-04-20",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/gwenifer-raymond-babys-all-right-20270420",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Spike Fuck",
+  "date": "2027-04-22",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/spike-fuck-babys-all-right-20270422",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Gatta Morta",
+  "date": "2027-04-23",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/gatta-morta-babys-all-right-20270423",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Bay Ledges",
+  "date": "2027-04-24",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/bay-ledges-babys-all-right-20270424",
+  "status": null
+ },
+ {
+  "venue": "Baby's All Right",
+  "room": null,
+  "title": "Mike Watt + The Missingmen",
+  "date": "2027-04-27",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/mike-watt-the-missingmen-babys-all-right-20270427",
   "status": null
  }
 ]

@@ -48,5 +48,25 @@
   "start": "20:00",
   "url": "https://littlefieldnyc.com/event/?wfea_eb_id=2004336463317",
   "status": null
+ },
+ {
+  "venue": "Littlefield",
+  "room": null,
+  "title": "Jungle Brothers",
+  "date": "2027-02-28",
+  "doors": "19:00",
+  "start": "19:30",
+  "url": "https://littlefieldnyc.com/event/?wfea_eb_id=2006656641031",
+  "status": null
+ },
+ {
+  "venue": "Littlefield",
+  "room": null,
+  "title": "Shayfer James (with Candi Carpenter)",
+  "date": "2027-05-13",
+  "doors": "19:00",
+  "start": "20:00",
+  "url": "https://littlefieldnyc.com/event/?wfea_eb_id=2006135738999",
+  "status": null
  }
 ]

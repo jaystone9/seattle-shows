@@ -2,26 +2,6 @@
  {
   "venue": "Madison Square Garden",
   "room": null,
-  "title": "Ryan Castro",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/ryan-castro-madison-square-garden-20261212",
-  "status": null
- },
- {
-  "venue": "Madison Square Garden",
-  "room": null,
-  "title": "Andrea Bocelli",
-  "date": "2026-12-16",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/andrea-bocelli-madison-square-garden-20261216",
-  "status": null
- },
- {
-  "venue": "Madison Square Garden",
-  "room": null,
   "title": "Andrea Bocelli",
   "date": "2026-12-17",
   "doors": null,
@@ -127,6 +107,36 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/carly-rae-jepsen-madison-square-garden-20270515",
+  "status": null
+ },
+ {
+  "venue": "Madison Square Garden",
+  "room": null,
+  "title": "Ella Langley (with Muscadine Bloodline, Gabriella Rose)",
+  "date": "2027-05-27",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43555157-ella-langley-at-madison-square-garden",
+  "status": null
+ },
+ {
+  "venue": "Madison Square Garden",
+  "room": null,
+  "title": "Ella Langley (with Muscadine Bloodline, Gabriella Rose)",
+  "date": "2027-05-28",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43555216-ella-langley-at-madison-square-garden",
+  "status": null
+ },
+ {
+  "venue": "Madison Square Garden",
+  "room": null,
+  "title": "Megadeth (with Anthrax, Kerry King)",
+  "date": "2027-06-15",
+  "doors": null,
+  "start": null,
+  "url": "https://www.songkick.com/concerts/43519294-megadeth-at-madison-square-garden",
   "status": null
  }
 ]

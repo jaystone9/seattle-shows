@@ -2,21 +2,11 @@
  {
   "venue": "Market Hotel",
   "room": null,
-  "title": "Gorilla Glue",
-  "date": "2026-12-11",
+  "title": "Southsidesilhouette (with EA TJPercaso)",
+  "date": "2027-01-09",
   "doors": null,
   "start": null,
-  "url": "https://www.songkick.com/concerts/43516574-gorilla-glue-at-market-hotel",
-  "status": null
- },
- {
-  "venue": "Market Hotel",
-  "room": null,
-  "title": "Model/Actriz",
-  "date": "2026-12-16",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/model-actriz-market-hotel-20261216",
+  "url": "https://www.jambase.com/show/southsidesilhouette-market-hotel-20270109",
   "status": null
  },
  {
@@ -37,6 +27,36 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/youth-fountain-market-hotel-20270219",
+  "status": null
+ },
+ {
+  "venue": "Market Hotel",
+  "room": null,
+  "title": "Mandy, Indiana",
+  "date": "2027-03-26",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/mandy-indiana-market-hotel-20270326",
+  "status": null
+ },
+ {
+  "venue": "Market Hotel",
+  "room": null,
+  "title": "Switch Angel",
+  "date": "2027-04-05",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/switch-angel-market-hotel-20270405",
+  "status": null
+ },
+ {
+  "venue": "Market Hotel",
+  "room": null,
+  "title": "Guitar Wolf",
+  "date": "2027-04-16",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/guitar-wolf-market-hotel-20270416",
   "status": null
  }
 ]

@@ -2,16 +2,6 @@
  {
   "venue": "Beacon Theatre",
   "room": null,
-  "title": "Shoshana Bean",
-  "date": "2026-12-14",
-  "doors": null,
-  "start": "19:30",
-  "url": "https://www.jambase.com/show/shoshana-bean-beacon-theatre-20261214",
-  "status": null
- },
- {
-  "venue": "Beacon Theatre",
-  "room": null,
   "title": "Lady A",
   "date": "2026-12-17",
   "doors": null,
@@ -237,6 +227,26 @@
   "doors": null,
   "start": null,
   "url": "https://www.jambase.com/show/slash-beacon-theatre-20270512",
+  "status": null
+ },
+ {
+  "venue": "Beacon Theatre",
+  "room": null,
+  "title": "Bonnie Raitt (with Bruce Hornsby & The Noisemakers)",
+  "date": "2027-06-08",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/bonnie-raitt-beacon-theatre-20270608",
+  "status": null
+ },
+ {
+  "venue": "Beacon Theatre",
+  "room": null,
+  "title": "Bonnie Raitt (with Bruce Hornsby & The Noisemakers)",
+  "date": "2027-06-09",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/bonnie-raitt-beacon-theatre-20270609",
   "status": null
  }
 ]

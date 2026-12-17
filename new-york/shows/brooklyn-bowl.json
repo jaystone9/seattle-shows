@@ -2,26 +2,6 @@
  {
   "venue": "Brooklyn Bowl",
   "room": null,
-  "title": "Matisyahu (with Matt Jalbert Band)",
-  "date": "2026-12-12",
-  "doors": "18:00",
-  "start": "20:00",
-  "url": "https://brooklyn.brooklynbowl.com/events/detail/matisyahu-k7vgf_32pzch3",
-  "status": null
- },
- {
-  "venue": "Brooklyn Bowl",
-  "room": null,
-  "title": "Matisyahu (with Brothers of Redemption)",
-  "date": "2026-12-13",
-  "doors": "18:00",
-  "start": "20:00",
-  "url": "https://brooklyn.brooklynbowl.com/events/detail/matisyahu-k7vgf_324xudu",
-  "status": null
- },
- {
-  "venue": "Brooklyn Bowl",
-  "room": null,
   "title": "Tab Benoit (with Bonerama)",
   "date": "2026-12-19",
   "doors": "18:00",
@@ -52,6 +32,16 @@
  {
   "venue": "Brooklyn Bowl",
   "room": null,
+  "title": "Slick Rick",
+  "date": "2027-01-15",
+  "doors": "18:00",
+  "start": "20:00",
+  "url": "https://brooklyn.brooklynbowl.com/events/detail/slick-rick-k7vgf_9dlhxs4",
+  "status": null
+ },
+ {
+  "venue": "Brooklyn Bowl",
+  "room": null,
   "title": "Silverada (with Abe Partridge)",
   "date": "2027-02-10",
   "doors": "18:00",
@@ -77,6 +67,16 @@
   "doors": "19:30",
   "start": "20:00",
   "url": "https://brooklyn.brooklynbowl.com/events/detail/surfer-girl-k7vgf_klo_48u",
+  "status": null
+ },
+ {
+  "venue": "Brooklyn Bowl",
+  "room": null,
+  "title": "Spafford",
+  "date": "2027-03-13",
+  "doors": "18:00",
+  "start": "20:00",
+  "url": "https://brooklyn.brooklynbowl.com/events/detail/spafford-k7vgf_bdh2bdb",
   "status": null
  },
  {

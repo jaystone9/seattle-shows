@@ -2,21 +2,11 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "Mika Heggemann, Davyboi, Emilija & Alt8 (with Dirtymoney, Nevaeh)",
-    "date": "2026-12-12",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1705164/mika-heggemann-davyboi-emilija-alt8-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
     "title": "Dare (with George Clanton, The Hellp, Neggy Gemmy, SEES00000, Todd Edwards, Two Shell)",
     "date": "2026-12-18",
     "doors": "21:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43508700-dare-at-radius",
+    "url": "https://www.axs.com/events/1629388/boiler-room-tickets?skin=radius",
     "status": null
   },
   {
@@ -42,7 +32,7 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "I Hate Models (with Daria Kolosova)",
+    "title": "I Hate Models (with Daria Kolosova, Valentina Cappellari)",
     "date": "2026-12-27",
     "doors": "22:00",
     "start": null,
@@ -82,7 +72,7 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "Gorgon City",
+    "title": "Gorgon City (with Murda Beatz, KDAY, JESSD)",
     "date": "2026-12-29",
     "doors": "22:00",
     "start": null,
@@ -112,7 +102,7 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "Omar+",
+    "title": "Omar+ (with Virago, Clowver)",
     "date": "2026-12-30",
     "doors": "22:00",
     "start": null,
@@ -242,6 +232,16 @@
   {
     "venue": "Radius",
     "room": null,
+    "title": "Space Laces (with Moody Good, Automhate)",
+    "date": "2027-01-30",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1734442/space-laces-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
     "title": "Swimming Paul",
     "date": "2027-02-05",
     "doors": "22:00",
@@ -302,11 +302,41 @@
   {
     "venue": "Radius",
     "room": null,
+    "title": "KUKO (with Vendex, Onlynumbers, Cara Elizabeth, Azzel 447)",
+    "date": "2027-02-19",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1746930/kuko-vendex-onlynumbers-cara-elizabeth-azzel-447-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "Rafael",
+    "date": "2027-02-20",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1744806/rafael-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "Funk Tribu",
+    "date": "2027-02-26",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1723604/funk-tribu-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
     "title": "KLOUD",
     "date": "2027-02-27",
     "doors": "22:00",
     "start": null,
-    "url": "https://www.axs.com/events/1723603",
+    "url": "https://www.axs.com/events/1723603/kloud-tickets?skin=radius",
     "status": null
   },
   {
@@ -327,6 +357,16 @@
     "doors": "22:00",
     "start": null,
     "url": "https://www.axs.com/events/1669434/kayzo-x-hhunter-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "Devault",
+    "date": "2027-03-13",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1734443/devault-tickets?skin=radius",
     "status": null
   },
   {

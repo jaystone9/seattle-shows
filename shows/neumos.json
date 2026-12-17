@@ -2,66 +2,6 @@
   {
     "venue": "Neumos",
     "room": "Barboza",
-    "title": "Terra Nobody (with Iris Kymm, The Sleepy Haunts)",
-    "date": "2026-12-10",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/terra-nobody-tickets-1542434",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
-    "title": "Anna Justen (with Exiter)",
-    "date": "2026-12-11",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/anna-justen-tickets-1640220",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "Casi x Love So Deep (with Visitor Coach)",
-    "date": "2026-12-11",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/casi-x-love-so-deep-tickets-1619051",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
-    "title": "Ruby Haunt (with VHS Ghost)",
-    "date": "2026-12-12",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.thebarboza.com/events/detail/ruby-haunt-tickets-1518704",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "Pedro the Lion (with St. Yuma)",
-    "date": "2026-12-12",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/pedro-the-lion-tickets-1455616",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "Swervedriver (with Waves Crashing)",
-    "date": "2026-12-16",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://www.neumos.com/events/detail/swervedriver-tickets-1443845",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": "Barboza",
     "title": "Esebree (with Leo Kraz, MessiDeLaCH, Doble D)",
     "date": "2026-12-17",
     "doors": "19:00",
@@ -101,6 +41,16 @@
   },
   {
     "venue": "Neumos",
+    "room": null,
+    "title": "ZULAN (with Sophie Gray)",
+    "date": "2026-12-19",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/zulan-tickets-1731040",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": "Barboza",
     "title": "Couch Dog (with Dark Dazey)",
     "date": "2026-12-20",
@@ -117,6 +67,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.neumos.com/events/detail/r-e-p-o-s-a-d-o-tickets-1708186",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "palettes (with Zailee Haze, waltzerr)",
+    "date": "2027-01-07",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/palettes-tickets-1726776",
     "status": null
   },
   {
@@ -147,6 +107,16 @@
     "doors": "18:30",
     "start": null,
     "url": "https://www.neumos.com/events/detail/bazaar-tickets-1704263",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Samara Lennoxx (with Makenna DeCaro, Percephone Darke)",
+    "date": "2027-01-15",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/samara-lennoxx-tickets-1726890",
     "status": null
   },
   {
@@ -192,6 +162,16 @@
   {
     "venue": "Neumos",
     "room": "Barboza",
+    "title": "Black Whales (with The Royal Firecrackers)",
+    "date": "2027-01-23",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/black-whales-tickets-1738290",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
     "title": "Sage Francis",
     "date": "2027-01-24",
     "doors": "19:00",
@@ -224,9 +204,9 @@
     "room": "Barboza",
     "title": "Nat & Alex Wolff",
     "date": "2027-01-31",
-    "doors": null,
+    "doors": "19:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43551317-nat-and-alex-wolff-at-barboza-at-neumos",
+    "url": "https://www.thebarboza.com/events/detail/nat-alex-wolff-tickets-1718690",
     "status": null
   },
   {
@@ -261,6 +241,16 @@
   },
   {
     "venue": "Neumos",
+    "room": "Barboza",
+    "title": "iris kymm (with Aurora Ave., i///u)",
+    "date": "2027-02-05",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/iris-kymm-tickets-1694870",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": null,
     "title": "BabyTron",
     "date": "2027-02-05",
@@ -271,12 +261,32 @@
   },
   {
     "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Joint Souls (with Geneva, Rose Peak)",
+    "date": "2027-02-06",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/joint-souls-tickets-1732829",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": null,
     "title": "Winona Fighter (with Max Diaz)",
     "date": "2027-02-06",
     "doors": "19:00",
     "start": null,
     "url": "https://www.neumos.com/events/detail/winona-fighter-tickets-1645256",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Nero's Day at Disneyland (with Switch Angel, Ada Rook)",
+    "date": "2027-02-08",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/neros-day-at-disneyland-tickets-1732800",
     "status": null
   },
   {
@@ -374,9 +384,29 @@
     "room": null,
     "title": "Deerhoof",
     "date": "2027-02-18",
-    "doors": null,
+    "doors": "19:00",
     "start": null,
-    "url": "https://songkick.com/concerts/43549352-deerhoof-at-neumos",
+    "url": "https://www.neumos.com/events/detail/deerhoof-tickets-1644096",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "BIG SIS",
+    "date": "2027-02-19",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/big-sis-tickets-1736968",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Kami Kehoe",
+    "date": "2027-02-20",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/kami-kehoe-tickets-1746726",
     "status": null
   },
   {
@@ -391,12 +421,32 @@
   },
   {
     "venue": "Neumos",
+    "room": null,
+    "title": "Lady Radiator (with LORRAINE, BRAYTON)",
+    "date": "2027-02-25",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/lady-radiator-tickets-1744557",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": "Barboza",
     "title": "Hot Freaks",
     "date": "2027-02-27",
     "doors": "18:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/hot-freaks-tickets-1631710",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Russian Blue (with Dining Dead, Shime)",
+    "date": "2027-02-27",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/russian-blue-tickets-1746790",
     "status": null
   },
   {
@@ -437,6 +487,26 @@
     "doors": "18:30",
     "start": null,
     "url": "https://www.neumos.com/events/detail/vincent-lima-tickets-1664472",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "The Free Label",
+    "date": "2027-03-11",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/the-free-label-tickets-1731188",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Bungalow Collect",
+    "date": "2027-03-11",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/bungalow-collect-tickets-1738398",
     "status": null
   },
   {
@@ -552,6 +622,26 @@
   {
     "venue": "Neumos",
     "room": "Barboza",
+    "title": "Bay Ledges",
+    "date": "2027-03-23",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/bay-ledges-tickets-1737260",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Victor Jones",
+    "date": "2027-03-23",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/victor-jones-tickets-1729164",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
     "title": "Games We Play (with Bears in Trees)",
     "date": "2027-03-26",
     "doors": "18:00",
@@ -567,6 +657,16 @@
     "doors": "18:00",
     "start": null,
     "url": "https://www.neumos.com/events/detail/dan-peggy-reeder-tickets-1520019",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "The Backfires",
+    "date": "2027-03-27",
+    "doors": "18:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/the-backfires-tickets-1700593",
     "status": null
   },
   {
@@ -611,22 +711,22 @@
   },
   {
     "venue": "Neumos",
+    "room": null,
+    "title": "Mandy, Indiana",
+    "date": "2027-03-30",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/mandy-indiana-tickets-1726778",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": "Barboza",
     "title": "Worldpeace DMT",
     "date": "2027-03-30",
     "doors": "19:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/worldpeace-dmt-tickets-1668771",
-    "status": null
-  },
-  {
-    "venue": "Neumos",
-    "room": null,
-    "title": "mumiytroll_",
-    "date": "2027-03-30",
-    "doors": null,
-    "start": null,
-    "url": "https://songkick.com/concerts/43495125-mumiytroll-at-neumos",
     "status": null
   },
   {
@@ -647,6 +747,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/hotel-fiction-tickets-1694852",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "JUSTB",
+    "date": "2027-04-01",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/justb-tickets-1737192",
     "status": null
   },
   {
@@ -692,11 +802,51 @@
   {
     "venue": "Neumos",
     "room": null,
+    "title": "Fat Dog",
+    "date": "2027-04-03",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/fat-dog-tickets-1726779",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Gotts Street Park",
+    "date": "2027-04-04",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/gotts-street-park-tickets-1723561",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
     "title": "Eartheater",
     "date": "2027-04-05",
-    "doors": null,
+    "doors": "19:00",
     "start": null,
-    "url": "https://songkick.com/concerts/43551428-eartheater-at-neumos",
+    "url": "https://www.neumos.com/events/detail/eartheater-tickets-1722467",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Martin Luke Brown",
+    "date": "2027-04-05",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/martin-luke-brown-tickets-1735986",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Robert Lester Folsom (with Alex Amen)",
+    "date": "2027-04-06",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/robert-lester-folsom-tickets-1732812",
     "status": null
   },
   {
@@ -754,9 +904,9 @@
     "room": null,
     "title": "SZN4",
     "date": "2027-04-12",
-    "doors": null,
+    "doors": "19:00",
     "start": null,
-    "url": "https://songkick.com/concerts/43551437-szn4-at-neumos",
+    "url": "https://www.neumos.com/events/detail/szn4-tickets-1721115",
     "status": null
   },
   {
@@ -767,6 +917,16 @@
     "doors": "18:00",
     "start": null,
     "url": "https://www.neumos.com/events/detail/destroy-boys-tickets-1670884",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Kumo 99",
+    "date": "2027-04-15",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/kumo-99-tickets-1729174",
     "status": null
   },
   {
@@ -821,6 +981,16 @@
   },
   {
     "venue": "Neumos",
+    "room": null,
+    "title": "Greyson Chance",
+    "date": "2027-04-22",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/greyson-chance-tickets-1730981",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": "Barboza",
     "title": "The F16s",
     "date": "2027-04-24",
@@ -834,9 +1004,9 @@
     "room": null,
     "title": "DJ_DAVE",
     "date": "2027-04-24",
-    "doors": null,
+    "doors": "20:00",
     "start": null,
-    "url": "https://songkick.com/concerts/43551443-djdave-at-neumos",
+    "url": "https://www.neumos.com/events/detail/dj-dave-tickets-1723914",
     "status": null
   },
   {
@@ -901,12 +1071,32 @@
   },
   {
     "venue": "Neumos",
+    "room": "Barboza",
+    "title": "NERIAH",
+    "date": "2027-05-10",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/neriah-tickets-1736767",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
     "room": null,
     "title": "Cleopatrick",
     "date": "2027-05-12",
     "doors": "19:00",
     "start": null,
     "url": "https://www.neumos.com/events/detail/cleopatrick-tickets-1645218",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Rehash",
+    "date": "2027-05-13",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/rehash-tickets-1744550",
     "status": null
   },
   {
@@ -922,11 +1112,41 @@
   {
     "venue": "Neumos",
     "room": "Barboza",
+    "title": "zouz",
+    "date": "2027-05-23",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/zouz-tickets-1738342",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
     "title": "Knives",
     "date": "2027-05-26",
     "doors": "19:00",
     "start": null,
     "url": "https://www.thebarboza.com/events/detail/knives-tickets-1704246",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "NSQK (with mosca)",
+    "date": "2027-06-12",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/nsqk-tickets-1673695",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Xana",
+    "date": "2027-06-17",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/xana-tickets-1702568",
     "status": null
   }
 ]

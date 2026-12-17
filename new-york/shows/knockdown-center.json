@@ -2,46 +2,6 @@
  {
   "venue": "Knockdown Center",
   "room": null,
-  "title": "LCD Soundsystem",
-  "date": "2026-12-10",
-  "doors": "19:00",
-  "start": "20:00",
-  "url": "https://www.jambase.com/show/lcd-soundsystem-knockdown-center-20261210",
-  "status": null
- },
- {
-  "venue": "Knockdown Center",
-  "room": null,
-  "title": "LCD Soundsystem",
-  "date": "2026-12-11",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/lcd-soundsystem-knockdown-center-20261211",
-  "status": null
- },
- {
-  "venue": "Knockdown Center",
-  "room": null,
-  "title": "LCD Soundsystem",
-  "date": "2026-12-12",
-  "doors": null,
-  "start": "20:00",
-  "url": "https://www.jambase.com/show/lcd-soundsystem-knockdown-center-20261212",
-  "status": null
- },
- {
-  "venue": "Knockdown Center",
-  "room": null,
-  "title": "LCD Soundsystem",
-  "date": "2026-12-13",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/lcd-soundsystem-knockdown-center-20261213",
-  "status": null
- },
- {
-  "venue": "Knockdown Center",
-  "room": null,
   "title": "The Dare",
   "date": "2026-12-19",
   "doors": null,
@@ -142,11 +102,41 @@
  {
   "venue": "Knockdown Center",
   "room": null,
+  "title": "Amelia Holt",
+  "date": "2027-02-19",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/amelia-holt-knockdown-center-20270219",
+  "status": null
+ },
+ {
+  "venue": "Knockdown Center",
+  "room": null,
+  "title": "DVS1 (with D.Dan, Hiro Kone, Holden Federico)",
+  "date": "2027-02-20",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/dvs1-knockdown-center-20270220",
+  "status": null
+ },
+ {
+  "venue": "Knockdown Center",
+  "room": null,
   "title": "Yanamaste",
   "date": "2027-02-26",
   "doors": null,
   "start": "22:00",
   "url": "https://www.jambase.com/show/yanamaste-knockdown-center-20270226",
+  "status": null
+ },
+ {
+  "venue": "Knockdown Center",
+  "room": null,
+  "title": "Ben Sterling",
+  "date": "2027-03-05",
+  "doors": null,
+  "start": null,
+  "url": "https://www.jambase.com/show/ben-sterling-knockdown-center-20270305",
   "status": null
  },
  {
