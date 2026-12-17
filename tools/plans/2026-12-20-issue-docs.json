@@ -1,0 +1,3381 @@
+{
+ "seattle": {
+  "title": "Seattle's next two weeks: 59 shows, a playlist for every taste",
+  "subtitle": "Hear the artists first, then pick a show. Dec 20–Jan 2.",
+  "audience": "Seattle readers",
+  "shows": 59,
+  "playlist_links": [
+   "https://open.spotify.com/playlist/2IiCl3vn63vD5OmMYMpTP8",
+   "https://open.spotify.com/playlist/3AnhcPXMdLkrdLq6H8dljn",
+   "https://open.spotify.com/playlist/0xbsjpmynDKDqlGZVfraDr",
+   "https://open.spotify.com/playlist/2UeMpvFCNOIEtaHC6m5asF",
+   "https://open.spotify.com/playlist/3xp63ElmPkWM1ORiA8Hga9",
+   "https://open.spotify.com/playlist/35GDqKEz34wFNoVK52R1Zv",
+   "https://open.spotify.com/playlist/0cTNVqAXYPGgCzJG1UCbit",
+   "https://open.spotify.com/playlist/3HcRSO057WS9UqZ88zgyWJ",
+   "https://open.spotify.com/playlist/5HNgVRlRYbrDkwZAKIV7vC",
+   "https://open.spotify.com/playlist/24ApPpkPeQQwxjbBZgTmIo"
+  ],
+  "doc": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "d0270aff-c802-4232-af0a-0498bc183795",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "SEATTLE · DEC 20–JAN 2 · 59 SHOWS",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "8c712f03-3aff-478d-936d-ce91f60b4dce",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "The Seattle playlist has new songs today: 99 songs from 33 artists playing in the next two weeks."
+      }
+     ]
+    },
+    {
+     "type": "button",
+     "attrs": {
+      "id": "97361515-c05c-4329-bb08-7ac03e845ad6",
+      "size": "normal",
+      "fullWidth": false,
+      "alignment": "left",
+      "href": "https://open.spotify.com/playlist/2IiCl3vn63vD5OmMYMpTP8",
+      "target": "_blank",
+      "isCustom": true,
+      "customBackgroundColor": "#FFE14D",
+      "customTextColor": "#121212",
+      "customBackgroundColorFieldKey": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "▶ Play the Seattle playlist",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "4aed7ab2-0899-4c9f-a586-9a62b8cdadbc",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Or a smaller one: "
+      },
+      {
+       "type": "text",
+       "text": "Frelard",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/3AnhcPXMdLkrdLq6H8dljn",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " | "
+      },
+      {
+       "type": "text",
+       "text": "Downtown, Seattle Center & SoDo",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/0xbsjpmynDKDqlGZVfraDr",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "83bef9f7-5586-46c7-b0c7-4a5045a9ccef",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Save one on Spotify, once. The link never changes; the songs do, every Sunday."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "9955fc7e-95a1-425b-a1f5-e5ab5ff0baf6",
+      "anchorEnabled": true,
+      "anchorTitle": "EDITOR'S PICK",
+      "anchorId": "editor-s-pick",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "EDITOR'S PICK",
+       "marks": [
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "8e80d9ef-43d9-4305-9e76-7e99fe53c865",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "[EDITOR'S PICK GOES HERE — Jay's pick for this week]",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "4e3db002-30d8-494a-98d3-21f87e77800d",
+      "anchorEnabled": true,
+      "anchorTitle": "THE TWO WEEKS, BY GENRE",
+      "anchorId": "the-two-weeks--by-genre",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "THE TWO WEEKS, BY GENRE",
+       "marks": [
+        {
+         "type": "underline"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "aea167e3-3925-4b5b-a39a-9d458d783a2d",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Every genre has its own playlist: tap ▶ playlist."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "476e5d83-8e0f-4c72-9dbb-70aae60abccc",
+      "anchorEnabled": true,
+      "anchorTitle": "ELECTRONIC",
+      "anchorId": "electronic",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "ELECTRONIC",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/2UeMpvFCNOIEtaHC6m5asF",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/2UeMpvFCNOIEtaHC6m5asF",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "6661e9bb-d97c-429b-8a18-ff2f0068a59d",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "DLR",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=DLR",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Substation, Fremont"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "a5acb266-da03-4142-a405-b516f2f16315",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Thu Dec 31 · "
+      },
+      {
+       "type": "text",
+       "text": "Slander",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Slander",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · WaMu Theater, SoDo"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "909d8a8d-ef29-4b98-852d-838afb9836b7",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Fri Jan 1 · "
+      },
+      {
+       "type": "text",
+       "text": "Fisher",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Fisher",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · WaMu Theater, SoDo"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "0ff1f158-6446-47f5-b780-5d5222aacd77",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 5 Electronic shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?genre=electronic",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "81a5aafc-e2fe-42cd-a994-6cfb6e43bf58",
+      "anchorEnabled": true,
+      "anchorTitle": "FOLK & COUNTRY",
+      "anchorId": "folk---country",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "FOLK & COUNTRY",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/3xp63ElmPkWM1ORiA8Hga9",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/3xp63ElmPkWM1ORiA8Hga9",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "a6d7be40-650a-4949-8530-71bf9484b0dc",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Wed Dec 23 · "
+      },
+      {
+       "type": "text",
+       "text": "Origami Ghosts",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Origami%20Ghosts",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Sunset Tavern, Ballard"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "39817375-8c40-4416-bd37-e19d48e2cce6",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Wed Dec 30 · "
+      },
+      {
+       "type": "text",
+       "text": "Old Coast",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Old%20Coast",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Sunset Tavern, Ballard"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "067a158a-4607-4b31-941f-72f93f7b2fd8",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Jan 2 · "
+      },
+      {
+       "type": "text",
+       "text": "Nora Brown",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Nora%20Brown",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Fremont Abbey"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "73d732ee-59e6-40ae-a2d0-20a47bc7e77b",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 5 Folk & Country shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?genre=folk",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "cbfcec9c-0cc8-41b4-a786-f5c02e507a26",
+      "anchorEnabled": true,
+      "anchorTitle": "FUNK & BLUES",
+      "anchorId": "funk---blues",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "FUNK & BLUES",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/35GDqKEz34wFNoVK52R1Zv",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/35GDqKEz34wFNoVK52R1Zv",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "d44227b4-d9c0-4ef3-88fb-d1fe57e58f94",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Dec 26 · "
+      },
+      {
+       "type": "text",
+       "text": "True Loves",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=True%20Loves",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Nectar Lounge, Fremont"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "46cf74d3-9de6-4434-8620-23ce719115b2",
+      "anchorEnabled": true,
+      "anchorTitle": "HIP-HOP & R&B",
+      "anchorId": "hip-hop---r-b",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "HIP-HOP & R&B",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/0cTNVqAXYPGgCzJG1UCbit",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/0cTNVqAXYPGgCzJG1UCbit",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "9b60494d-f899-4ecf-8286-60bb22fd4719",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Dec 26 · "
+      },
+      {
+       "type": "text",
+       "text": "True Loves",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=True%20Loves",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Nectar Lounge, Fremont"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "17fc0cd2-000c-48d1-8e06-eec19e8c8d75",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 27 · "
+      },
+      {
+       "type": "text",
+       "text": "Knowmads",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Knowmads",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Nectar Lounge, Fremont"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "65cb85be-0009-401b-8d35-11c99aeb3314",
+      "anchorEnabled": true,
+      "anchorTitle": "INDIE & ROCK",
+      "anchorId": "indie---rock",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "INDIE & ROCK",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/3HcRSO057WS9UqZ88zgyWJ",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/3HcRSO057WS9UqZ88zgyWJ",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "660f3be7-0dbe-4c05-bbbc-9223f67cdc0f",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "Couch Dog",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Couch%20Dog",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Barboza, Capitol Hill"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "3c04f4aa-2ee9-4640-acf4-7ac337aacf02",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Tue Dec 29 · "
+      },
+      {
+       "type": "text",
+       "text": "Glitterfox",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Glitterfox",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Tractor Tavern, Ballard"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "b479d6d9-77ee-4c74-938f-c0b00f0dac4c",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Thu Dec 31 · "
+      },
+      {
+       "type": "text",
+       "text": "The Long Winters",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=The%20Long%20Winters",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Triple Door, Downtown"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "811b8f26-4305-4c55-bf6b-0e0780821c71",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 14 Indie & Rock shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?genre=indie",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "f181971d-1789-496f-ae50-268e8e6e6f32",
+      "anchorEnabled": true,
+      "anchorTitle": "JAZZ, WORLD & CLASSICAL",
+      "anchorId": "jazz--world---classical",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "JAZZ, WORLD & CLASSICAL",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/5HNgVRlRYbrDkwZAKIV7vC",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/5HNgVRlRYbrDkwZAKIV7vC",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "51e774f1-f88b-4e97-98a2-7bc27415857e",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Wed Dec 30 · "
+      },
+      {
+       "type": "text",
+       "text": "Kat Edmonson",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Kat%20Edmonson",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Triple Door, Downtown"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "c6f49fde-fcb7-43f5-901c-1674030a8a26",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 4 Jazz, World & Classical shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?genre=jazz",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "9549c243-597e-47a0-9e95-f81abeb81b8a",
+      "anchorEnabled": true,
+      "anchorTitle": "PUNK & METAL",
+      "anchorId": "punk---metal",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "PUNK & METAL",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/24ApPpkPeQQwxjbBZgTmIo",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/24ApPpkPeQQwxjbBZgTmIo",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "3ba185e8-cfc4-417e-bd90-865577d077c8",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "Eve's Black Heart",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Eve%27s%20Black%20Heart",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Lucky Liquor, Tukwila"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "be3b2e27-e5b6-462a-8aa9-492fd11970f5",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Thu Dec 31 · "
+      },
+      {
+       "type": "text",
+       "text": "Zookraught (NYE)",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Zookraught%20%28NYE%29",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Add-a-Ball, Fremont"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "e41682a8-9cc4-4660-af2c-6e3637dd66f4",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Jan 2 · "
+      },
+      {
+       "type": "text",
+       "text": "The Proffits",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=The%20Proffits",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Lucky Liquor, Tukwila"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "15db2324-0d65-4e2a-a310-d4fb83b48638",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 6 Punk & Metal shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?genre=punk",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "ec3c2ffd-c486-4862-aec0-b0ad78bf8f0e",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "All 59 shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/shows.html",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "ba7b12c7-1c5d-4dbe-a3f5-911ace8bc8c5",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Which venue or neighborhood are we missing? Reply and tell us."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "6906075b-b801-4a43-af16-b34210b444a5",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Every share really helps. Forward this to a friend, or send them "
+      },
+      {
+       "type": "text",
+       "text": "https://2weeksoundcheck.com/seattle/",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/seattle/",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "7398a222-646b-4048-b2b2-bcd579131f64",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Run a venue or local business? Sponsor an issue. Just reply to this email."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "098ca19a-4e1d-440e-9990-d8bd5380aeb5",
+      "anchorEnabled": true,
+      "anchorTitle": "KEEP THE LIGHTS ON",
+      "anchorId": "keep-the-lights-on",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "KEEP THE LIGHTS ON",
+       "marks": [
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "a59a1257-a020-4b52-9674-a08f8eb2e6b8",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "If 2 Week Soundcheck has helped you find a show, a few bucks goes a long way. It supports the site and newsletter and keeps the lights on."
+      }
+     ]
+    },
+    {
+     "type": "button",
+     "attrs": {
+      "id": "92ba4775-4eea-41ca-9f12-901410160e31",
+      "size": "normal",
+      "fullWidth": false,
+      "alignment": "left",
+      "href": "https://buymeacoffee.com/2weeksoundcheck",
+      "target": "_blank",
+      "isCustom": true,
+      "customBackgroundColor": "#FFE14D",
+      "customTextColor": "#121212",
+      "customBackgroundColorFieldKey": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Chip in a few bucks →",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "9e3e0675-6f7a-4acb-9488-8a3dcc40a575",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "No account, no subscription, just a one-time thanks."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "chicago": {
+  "title": "Chicago's next two weeks: 123 shows, a playlist for every taste",
+  "subtitle": "Hear the artists first, then pick a show. Dec 20–Jan 2.",
+  "audience": "Chicago readers",
+  "shows": 123,
+  "playlist_links": [
+   "https://open.spotify.com/playlist/6moaNK4s5vkeaQNF0Vb4wx",
+   "https://open.spotify.com/playlist/03iBC8ZXxFFgKFv8MqaBYk",
+   "https://open.spotify.com/playlist/6hcjOaWAbYK45HhD9OVX9H",
+   "https://open.spotify.com/playlist/2bTBntJfvCN3PFPq7VrVIB",
+   "https://open.spotify.com/playlist/6EoQk3Zh7ktbTBgYMtorU0",
+   "https://open.spotify.com/playlist/35nQUQI0XJyLOLPRqYbMCl",
+   "https://open.spotify.com/playlist/5J8mAWi9QTtmxvAkXE4iy5",
+   "https://open.spotify.com/playlist/4JgkU2lu5ytPAP2apnZxgb",
+   "https://open.spotify.com/playlist/0S4sJW9bRNW17CflCxxwxz",
+   "https://open.spotify.com/playlist/00ZyMFHVxZF0rDItopHJvp",
+   "https://open.spotify.com/playlist/5fhgaqGLzgLom3UWbO7Omv",
+   "https://open.spotify.com/playlist/6h4uvj2Wq83EuKD4zq3FLl"
+  ],
+  "doc": {
+   "type": "doc",
+   "content": [
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "8c4db15b-939f-4c43-a367-64b6c45d6bcc",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "CHICAGO · DEC 20–JAN 2 · 123 SHOWS",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "c1c2fabe-117f-4e4e-bd7d-1eba0337f217",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "The Chicago playlist has new songs today: 230 songs from 79 artists playing in the next two weeks."
+      }
+     ]
+    },
+    {
+     "type": "button",
+     "attrs": {
+      "id": "e6d63bd0-dd2c-46d8-8049-ae34ab78982c",
+      "size": "normal",
+      "fullWidth": false,
+      "alignment": "left",
+      "href": "https://open.spotify.com/playlist/6moaNK4s5vkeaQNF0Vb4wx",
+      "target": "_blank",
+      "isCustom": true,
+      "customBackgroundColor": "#FFE14D",
+      "customTextColor": "#121212",
+      "customBackgroundColorFieldKey": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "▶ Play the Chicago playlist",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "2ca3a61e-84e2-4bf2-9ca9-a290a0d0a06f",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Or a smaller one: "
+      },
+      {
+       "type": "text",
+       "text": "Wicker Park & Logan Square",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/03iBC8ZXxFFgKFv8MqaBYk",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " | "
+      },
+      {
+       "type": "text",
+       "text": "West Loop & Pilsen",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/6hcjOaWAbYK45HhD9OVX9H",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " | "
+      },
+      {
+       "type": "text",
+       "text": "North Suburbs",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/2bTBntJfvCN3PFPq7VrVIB",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "10a1eb3c-8cdd-45c4-9988-7d52a21f6c34",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Save one on Spotify, once. The link never changes; the songs do, every Sunday."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "a0d8501d-f256-4f84-980f-c7bed5fef6ab",
+      "anchorEnabled": true,
+      "anchorTitle": "EDITOR'S PICK",
+      "anchorId": "editor-s-pick",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "EDITOR'S PICK",
+       "marks": [
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "1e91137c-1b18-44f3-8f05-67913fbaeeb2",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "[EDITOR'S PICK GOES HERE — Jay's pick for this week]",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "fa8514d1-8d90-4f53-a364-662dfef1bded",
+      "anchorEnabled": true,
+      "anchorTitle": "THE TWO WEEKS, BY GENRE",
+      "anchorId": "the-two-weeks--by-genre",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "THE TWO WEEKS, BY GENRE",
+       "marks": [
+        {
+         "type": "underline"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "e81a9d27-4838-45db-a51b-199e40572485",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Every genre has its own playlist: tap ▶ playlist."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "d83283c0-6c52-4441-942a-896dbcd62b7f",
+      "anchorEnabled": true,
+      "anchorTitle": "ELECTRONIC",
+      "anchorId": "electronic",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "ELECTRONIC",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/6EoQk3Zh7ktbTBgYMtorU0",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/6EoQk3Zh7ktbTBgYMtorU0",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "2866e7e7-fe4a-4325-9c91-4cf9f8392ff9",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Dec 26 · "
+      },
+      {
+       "type": "text",
+       "text": "Conrad Taylor",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Conrad%20Taylor",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Concord Music Hall, Logan Square"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "02c27990-81ff-4969-a792-f1341ba02556",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Wed Dec 30 · "
+      },
+      {
+       "type": "text",
+       "text": "Beltran",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Beltran",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Radius, Pilsen"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "b6d67627-e4ac-47e1-8b5e-b0996fc39a4e",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Jan 2 · "
+      },
+      {
+       "type": "text",
+       "text": "Odd Mob",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Odd%20Mob",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Radius, Pilsen"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "a747a9f1-eadb-426c-b182-62269c3d4ece",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 16 Electronic shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?genre=electronic",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "4177868c-ff38-4995-9dda-88554182648f",
+      "anchorEnabled": true,
+      "anchorTitle": "FOLK & COUNTRY",
+      "anchorId": "folk---country",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "FOLK & COUNTRY",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/35nQUQI0XJyLOLPRqYbMCl",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/35nQUQI0XJyLOLPRqYbMCl",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "0ed2602b-ff3b-4861-9f9b-4fcc384e37c2",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "Joel Paterson Hi-Fi Christmas",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Joel%20Paterson%20Hi-Fi%20Christmas",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · SPACE, Evanston"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "274060e8-b578-49ed-84b0-757a90542d8d",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Mon Dec 28 · "
+      },
+      {
+       "type": "text",
+       "text": "Jaye Jayle",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Jaye%20Jayle",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Empty Bottle, Ukrainian Village"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "aa6ee7c0-b5d6-47f0-9aaf-ce423cb3423a",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Jan 2 · "
+      },
+      {
+       "type": "text",
+       "text": "Mark Lavengood",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Mark%20Lavengood",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · SPACE, Evanston"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "b4ab9952-f1be-46b0-9dec-37a09cbfb02c",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 14 Folk & Country shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?genre=folk",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "fc8b52ec-8567-4ee0-82de-2c769b93e1b1",
+      "anchorEnabled": true,
+      "anchorTitle": "FUNK & BLUES",
+      "anchorId": "funk---blues",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "FUNK & BLUES",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/5J8mAWi9QTtmxvAkXE4iy5",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/5J8mAWi9QTtmxvAkXE4iy5",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "7f09224e-86bd-4fb7-be50-42ab34601414",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "Joel Paterson Hi-Fi Christmas",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Joel%20Paterson%20Hi-Fi%20Christmas",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · SPACE, Evanston"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "06693d01-4ec0-47ac-9101-5fd957a9d62b",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Dec 26 · "
+      },
+      {
+       "type": "text",
+       "text": "Demetria Taylor",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Demetria%20Taylor",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Buddy Guy's, South Loop"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "eca6bea4-fa64-4c8c-b957-f1ed1a5b27a1",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Thu Dec 31 · "
+      },
+      {
+       "type": "text",
+       "text": "Mike Wheeler",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Mike%20Wheeler",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Buddy Guy's, South Loop"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "cea6b297-58f8-442c-83a5-665d57f14819",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 12 Funk & Blues shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?genre=blues",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "a80ddc98-246a-42be-960f-77ca67efbc3a",
+      "anchorEnabled": true,
+      "anchorTitle": "HIP-HOP & R&B",
+      "anchorId": "hip-hop---r-b",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "HIP-HOP & R&B",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/4JgkU2lu5ytPAP2apnZxgb",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/4JgkU2lu5ytPAP2apnZxgb",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "dff50b2c-183b-4187-8928-9c6bfe0b7189",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "Baby Smoove",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Baby%20Smoove",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · House of Blues, River North"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "fb69320a-a522-4695-94b3-fa5bc0bda0bb",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Mon Dec 21 · "
+      },
+      {
+       "type": "text",
+       "text": "MIRIAH",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=MIRIAH",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Schubas, Lakeview"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "2167eb96-6467-49ec-9c1d-4398459f18d1",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Dec 26 · "
+      },
+      {
+       "type": "text",
+       "text": "HiTech",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=HiTech",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Radius, Pilsen"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "ac39457f-4558-4e05-8d74-13c8966256a8",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 4 Hip-hop & R&B shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?genre=hip-hop",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "68180afa-3cd3-454c-b041-9e08c99a4dbe",
+      "anchorEnabled": true,
+      "anchorTitle": "INDIE & ROCK",
+      "anchorId": "indie---rock",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "INDIE & ROCK",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/0S4sJW9bRNW17CflCxxwxz",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/0S4sJW9bRNW17CflCxxwxz",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "32fc30c5-c9ac-4091-a5b8-f06189a2f4d6",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "The Ides of March",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=The%20Ides%20of%20March",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Des Plaines Theatre"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "13b319c0-20da-4b22-bded-9cf78effa426",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Dec 26 · "
+      },
+      {
+       "type": "text",
+       "text": "Hello Dave",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Hello%20Dave",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Hey Nonny, Arlington Heights"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "eaf3d936-5ea7-4340-a7bd-689e073555de",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Thu Dec 31 · "
+      },
+      {
+       "type": "text",
+       "text": "Local H",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Local%20H",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Bottom Lounge, West Loop"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "16db9e1b-887b-48b9-b6c3-240aa4b5542f",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 23 Indie & Rock shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?genre=indie",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "083a7ad8-8c60-4804-a050-fe5e122593f6",
+      "anchorEnabled": true,
+      "anchorTitle": "JAZZ, WORLD & CLASSICAL",
+      "anchorId": "jazz--world---classical",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "JAZZ, WORLD & CLASSICAL",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/00ZyMFHVxZF0rDItopHJvp",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/00ZyMFHVxZF0rDItopHJvp",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "253b16c5-481e-4c91-bf1e-0c8118bc91ca",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "Tim Warfield's Jazzy Christmas",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Tim%20Warfield%27s%20Jazzy%20Christmas",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Jazz Showcase, South Loop"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "10be877f-fac2-4172-87d9-15d583264460",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Dec 26 · "
+      },
+      {
+       "type": "text",
+       "text": "Marquis Hill",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Marquis%20Hill",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Jazz Showcase, South Loop"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "0325d42e-67e3-4ae5-ad07-99c220e3edd3",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sat Jan 2 · "
+      },
+      {
+       "type": "text",
+       "text": "Marquis Hill",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Marquis%20Hill",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Jazz Showcase, South Loop"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "6e8f41eb-7f23-4174-acd2-93a00dea9ff2",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 22 Jazz, World & Classical shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?genre=jazz",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "22443f69-7290-4c56-a6ae-bbf165b87d79",
+      "anchorEnabled": true,
+      "anchorTitle": "POP",
+      "anchorId": "pop",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "POP",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/5fhgaqGLzgLom3UWbO7Omv",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/5fhgaqGLzgLom3UWbO7Omv",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "e7e0945d-1535-472b-b69f-65e6a377c05b",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Mon Dec 21 · "
+      },
+      {
+       "type": "text",
+       "text": "Kacie Brown & The Vision",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Kacie%20Brown%20%26%20The%20Vision",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · The Burlington, Logan Square"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "15daed20-cb9e-48e3-8177-b5c096018053",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Mon Dec 21 · "
+      },
+      {
+       "type": "text",
+       "text": "Liam Kazar & Sima Cunningham",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Liam%20Kazar%20%26%20Sima%20Cunningham",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Hideout, Goose Island"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "d525dc70-cbd1-4732-8676-a9fe37ad5e07",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Mon Dec 28 · "
+      },
+      {
+       "type": "text",
+       "text": "SG Lewis",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=SG%20Lewis",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Radius, Pilsen"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "38e4a25f-1e92-43be-8ef0-7daf41b2f463",
+      "anchorEnabled": true,
+      "anchorTitle": "PUNK & METAL",
+      "anchorId": "punk---metal",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "PUNK & METAL",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/6h4uvj2Wq83EuKD4zq3FLl",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(18, 18, 18)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "  "
+      },
+      {
+       "type": "text",
+       "text": "▶ playlist",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://open.spotify.com/playlist/6h4uvj2Wq83EuKD4zq3FLl",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "ac30da59-a869-4926-a137-4bdda23c5d16",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Sun Dec 20 · "
+      },
+      {
+       "type": "text",
+       "text": "Action/Adventure",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Action/Adventure",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Bottom Lounge, West Loop"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "9c2812db-33ce-490a-b2bb-1104a15d6188",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Mon Dec 21 · "
+      },
+      {
+       "type": "text",
+       "text": "Bursting",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Bursting",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Empty Bottle, Ukrainian Village"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "34e34a2f-7db7-4273-978b-5f01b693720e",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Thu Dec 31 · "
+      },
+      {
+       "type": "text",
+       "text": "The Spits",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=The%20Spits",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": " · Empty Bottle, Ukrainian Village"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "8b3eab6b-c864-4e85-b45b-b680ae9ffd2a",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "all 6 Punk & Metal shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?genre=punk",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "82f8e6cb-191e-4982-b41a-29e49a22e32d",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "All 123 shows",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/shows.html",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        },
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "57fab17b-c42d-4de1-9b67-d9049bfdb290",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Which venue or neighborhood are we missing? Reply and tell us."
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "9c976df9-bb15-42da-b984-0a4bc9e98fba",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Every share really helps. Forward this to a friend, or send them "
+      },
+      {
+       "type": "text",
+       "text": "https://2weeksoundcheck.com/chicago/",
+       "marks": [
+        {
+         "type": "link",
+         "attrs": {
+          "href": "https://2weeksoundcheck.com/chicago/",
+          "target": "_blank",
+          "rel": "noopener noreferrer nofollow",
+          "class": null,
+          "color": "rgb(31, 79, 216)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "64d0cda3-6402-403b-8f4f-322f2ad14b56",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Run a venue or local business? Sponsor an issue. Just reply to this email."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "attrs": {
+      "id": "560d0b89-de9c-4fdc-8cc0-56209734e1f4",
+      "anchorEnabled": true,
+      "anchorTitle": "KEEP THE LIGHTS ON",
+      "anchorId": "keep-the-lights-on",
+      "anchorTitleSync": true,
+      "anchorIdSync": true,
+      "textAlign": null,
+      "level": 3
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "KEEP THE LIGHTS ON",
+       "marks": [
+        {
+         "type": "highlight",
+         "attrs": {
+          "color": "rgb(255, 225, 77)",
+          "colorFieldKey": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "4fc563c0-07a0-44a6-952f-ebe7cdd2f3d0",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "If 2 Week Soundcheck has helped you find a show, a few bucks goes a long way. It supports the site and newsletter and keeps the lights on."
+      }
+     ]
+    },
+    {
+     "type": "button",
+     "attrs": {
+      "id": "b4458e8d-7c83-48f2-8ca8-4ccf9fafe451",
+      "size": "normal",
+      "fullWidth": false,
+      "alignment": "left",
+      "href": "https://buymeacoffee.com/2weeksoundcheck",
+      "target": "_blank",
+      "isCustom": true,
+      "customBackgroundColor": "#FFE14D",
+      "customTextColor": "#121212",
+      "customBackgroundColorFieldKey": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "Chip in a few bucks →",
+       "marks": [
+        {
+         "type": "bold"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "attrs": {
+      "id": "5c27bb53-bfed-44b6-9d57-c22c1cd2276d",
+      "textAlign": null
+     },
+     "content": [
+      {
+       "type": "text",
+       "text": "No account, no subscription, just a one-time thanks."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

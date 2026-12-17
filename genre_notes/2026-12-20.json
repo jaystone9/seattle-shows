@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-17",
+ "window": "2026-12-20/2027-01-09",
+ "by": "Thursday prep (run from chat)",
+ "note": "Public last.fm artist pages read in the built-in browser. Confirmed only where tags/bio plainly fit the billed act; everything else recorded as [] (Other / Local).",
+ "confirmed": {
+  "Riley Downing": [
+   "Folk & Country"
+  ],
+  "Brandi Carlile": [
+   "Folk & Country"
+  ],
+  "Los Lobos": [
+   "Indie & Rock",
+   "Folk & Country"
+  ],
+  "Ninajirachi": [
+   "Electronic"
+  ],
+  "palettes": [
+   "Punk & Metal"
+  ],
+  "Veriteras": [
+   "Punk & Metal"
+  ],
+  "Bone Thugs-N-Harmony": [
+   "Hip-hop & R&B"
+  ],
+  "Dear Nora": [
+   "Indie & Rock"
+  ],
+  "WONHO": [
+   "Pop"
+  ],
+  "The Fall-Outs": [
+   "Punk & Metal"
+  ],
+  "OG Nixin": [
+   "Electronic"
+  ],
+  "Torture": [
+   "Punk & Metal"
+  ],
+  "Blue Öyster Cult": [
+   "Indie & Rock"
+  ],
+  "Anne Hills": [
+   "Folk & Country"
+  ],
+  "Buddy Guy": [
+   "Funk & Blues"
+  ],
+  "New Jazz Underground": [
+   "Jazz, World & Classical"
+  ],
+  "Stuck": [
+   "Indie & Rock",
+   "Punk & Metal"
+  ],
+  "J Bambii": [
+   "Hip-hop & R&B"
+  ],
+  "Alan Vuong": [
+   "Hip-hop & R&B"
+  ],
+  "The Spine Stealers": [
+   "Folk & Country"
+  ],
+  "The Temptations": [
+   "Hip-hop & R&B",
+   "Funk & Blues"
+  ],
+  "The Bad Examples": [
+   "Indie & Rock"
+  ],
+  "G. Love & Special Sauce": [
+   "Funk & Blues",
+   "Indie & Rock"
+  ],
+  "blood club": [
+   "Indie & Rock"
+  ],
+  "sunshy": [
+   "Indie & Rock"
+  ],
+  "Social Cig": [
+   "Indie & Rock"
+  ],
+  "Horsegirl": [
+   "Indie & Rock"
+  ],
+  "Hollow Bastion": [
+   "Indie & Rock"
+  ],
+  "Sparklmami": [
+   "Jazz, World & Classical",
+   "Hip-hop & R&B"
+  ],
+  "Webb Wilder & The Beatnecks": [
+   "Indie & Rock",
+   "Folk & Country"
+  ],
+  "daarling": [
+   "Indie & Rock"
+  ],
+  "Mary J. Blige": [
+   "Hip-hop & R&B"
+  ],
+  "Cory Henry": [
+   "Jazz, World & Classical",
+   "Funk & Blues"
+  ],
+  "Tesseract": [
+   "Punk & Metal"
+  ],
+  "Olth": [
+   "Punk & Metal"
+  ],
+  "Kiwi Jr.": [
+   "Indie & Rock"
+  ],
+  "Fielded": [
+   "Electronic"
+  ],
+  "The World Is A Beautiful Place & I Am No Longer Afraid To Die": [
+   "Indie & Rock"
+  ],
+  "Portugal. The Man": [
+   "Indie & Rock"
+  ],
+  "Elle Varner": [
+   "Hip-hop & R&B"
+  ],
+  "Southsidesilhouette": [
+   "Hip-hop & R&B"
+  ],
+  "Soul Blind": [
+   "Indie & Rock"
+  ],
+  "Silver Cup": [
+   "Indie & Rock"
+  ],
+  "60 juno": [
+   "Indie & Rock"
+  ],
+  "MoonTour": [
+   "Indie & Rock"
+  ]
+ },
+ "left_out": {
+  "Shame Banger": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Guilhem Fourty Quartet": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Susie Philipsen x Barton Carroll x Warren Jackson Hearne": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Sweat": "last.fm page is an LA hardcore band; not confirmed as the billed act",
+  "Azalee Schwartz": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "R E P O S A D O": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Ordo Orfika": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "X-Ray": "several acts share the name",
+  "Fine Arts": "last.fm page is a 90s trance act; not the billed act",
+  "THEM": "last.fm page is the 60s British band; not confirmed",
+  "Loudmotor": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "The Graceland Five": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Carl Christensen & The Rain Delay": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Ray Skjelbred Trio": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Bosaya": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Fear of Horses": "last.fm page is an Australian screamo band; not confirmed",
+  "Clash Valian": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Something United": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Charles Wicklander": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Esculis": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Cesare Salad and the Spicy Croutons": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Delani Flores": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Shreeve x Bernhard": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Rat Hole": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Arm Candy": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Henry Carpender": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Brass Calf": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Aimee Zarder": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Victor Garcia Quartet": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Dilator": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Vow": "several acts share the name",
+  "Cold Court": "small last.fm page, not confirmed as the billed act",
+  "House of Heavy": "last.fm page is a Swedish band; not confirmed",
+  "Silk Parlor": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Dogs With Hats": "no tags",
+  "C.H.E.F.": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Zakhoury": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Chicken Bone": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "ERFnLO": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Ava Brennan": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Brandon Good": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Pure Intention": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "All the Wine": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Killmoves": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Ur Mom": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Stella Soleil & The Gypsy Carnivale": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "The Long Goodbyes": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Kingsland": "last.fm page is a UK boy band; not confirmed",
+  "Torso": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Bear Bosco & The Shiners": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Head Level Pipe": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Metalleg": "no last.fm page",
+  "The Mastadonis Project": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Pets Dot Com": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Huron Hash": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Georgia Marshall": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "DUUNES": "no tags",
+  "Big Iron Echoes": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Seth WJ Hunt": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Mert Firat": "last.fm tags too thin to confirm",
+  "The Cab Ellis Orchestra": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Squirrels From Hell": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Wonny Jane": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Nose": "last.fm page is a UK band; not confirmed",
+  "JD No AP": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "Church Of Julia": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)",
+  "The Hit": "last.fm page is a Dallas band; not confirmed",
+  "Melissa Chilinski": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+ }
+}

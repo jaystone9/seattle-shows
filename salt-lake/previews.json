@@ -938,7 +938,7 @@
   "Post Malone": {
     "artist": "246dkjvS1zLTtiykXe5h60",
     "track": "0RiRZpuVRbi7oqRdSMwhQY",
-    "song": "Sunflower - Spider-Man: Into the Spider-Verse",
+    "song": "Sunflower",
     "name": "Post Malone"
   },
   "Hurtado": {
@@ -976,5 +976,29 @@
     "track": "0OKnnA4M5lIO9AQMBMVLgC",
     "song": "I Liked It Better When We Were Friends",
     "name": "Sweet Tangerine"
+  },
+  "Josh Baker": {
+    "artist": "4zf8Awb8y1X9qwL4oiVRd6",
+    "track": "06PtUjF9NsdCYLaYag104S",
+    "song": "My Place",
+    "name": "Josh Baker"
+  },
+  "MoonTour": {
+    "artist": "5VyrllDdykdfCT0z0oqRvc",
+    "track": "3jeFTDLdvTP4iQNq37b3p3",
+    "song": "Honeybee",
+    "name": "MoonTour"
+  },
+  "Church Of Julia": {
+    "artist": "6xLTlMJa4TBSUSlmQRth4k",
+    "track": "2nq4aLlZhUhAeajganQER0",
+    "song": "Empty Spaces",
+    "name": "Church Of Julia"
+  },
+  "Melissa Chilinski": {
+    "artist": "2QGKFiOOuZapRwNglrJbRb",
+    "track": "0tIIuTaa8I2QXSvZ4cBP1w",
+    "song": "Why Leave at All",
+    "name": "Melissa Chilinski"
   }
 }

@@ -15675,5 +15675,735 @@
     "confirmed": "2026-12-13",
     "source": "claude-web",
     "note": "three same-name acts on Bandcamp (Nanaimo, Georgia, Austin), none plainly this one"
+  },
+  "Shame Banger": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Riley Downing": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bluegrass/folk singer-songwriter; tags country"
+  },
+  "Guilhem Fourty Quartet": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Brandi Carlile": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: folk, singer-songwriter, alt-country"
+  },
+  "Susie Philipsen x Barton Carroll x Warren Jackson Hearne": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Los Lobos": {
+    "genres": [
+      "Indie & Rock",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: rock, tex-mex, americana"
+  },
+  "Ninajirachi": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: electro house, electronic"
+  },
+  "Sweat": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is an LA hardcore band; not confirmed as the billed act"
+  },
+  "Azalee Schwartz": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "R E P O S A D O": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "palettes": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: pop punk, seattle"
+  },
+  "Ordo Orfika": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "X-Ray": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "several acts share the name"
+  },
+  "Fine Arts": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is a 90s trance act; not the billed act"
+  },
+  "THEM": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is the 60s British band; not confirmed"
+  },
+  "Loudmotor": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Veriteras": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bio: Seattle melodic death metal band"
+  },
+  "Bone Thugs-N-Harmony": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: hip-hop, rap"
+  },
+  "The Graceland Five": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Carl Christensen & The Rain Delay": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Ray Skjelbred Trio": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Dear Nora": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: indie pop, lo-fi"
+  },
+  "Bosaya": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Fear of Horses": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is an Australian screamo band; not confirmed"
+  },
+  "Clash Valian": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "WONHO": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: k-pop"
+  },
+  "The Fall-Outs": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: garage punk; bio: Seattle band since the mid-80s (Estrus Records)"
+  },
+  "Something United": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Charles Wicklander": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "OG Nixin": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: dubstep, riddim"
+  },
+  "Esculis": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Torture": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: thrash/death metal"
+  },
+  "Blue Öyster Cult": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: hard rock, classic rock"
+  },
+  "Cesare Salad and the Spicy Croutons": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Delani Flores": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Shreeve x Bernhard": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Anne Hills": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bio: American folk singer-songwriter"
+  },
+  "Rat Hole": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Arm Candy": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Henry Carpender": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Brass Calf": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Buddy Guy": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: blues, chicago blues"
+  },
+  "Aimee Zarder": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "New Jazz Underground": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: jazz; bio: American jazz trio"
+  },
+  "Victor Garcia Quartet": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Stuck": {
+    "genres": [
+      "Indie & Rock",
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: post-punk, noise rock (Chicago)"
+  },
+  "J Bambii": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: rap, chicago"
+  },
+  "Alan Vuong": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: rnb"
+  },
+  "The Spine Stealers": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bio: Wisconsin folk duo"
+  },
+  "Dilator": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Vow": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "several acts share the name"
+  },
+  "The Temptations": {
+    "genres": [
+      "Hip-hop & R&B",
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: soul, motown, funk"
+  },
+  "Cold Court": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "small last.fm page, not confirmed as the billed act"
+  },
+  "The Bad Examples": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bio: Chicago alternative pop rock group; power pop"
+  },
+  "House of Heavy": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is a Swedish band; not confirmed"
+  },
+  "Silk Parlor": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "G. Love & Special Sauce": {
+    "genres": [
+      "Funk & Blues",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: blues, alternative, hip-hop"
+  },
+  "Dogs With Hats": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no tags"
+  },
+  "blood club": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: post-punk, coldwave, dream pop"
+  },
+  "C.H.E.F.": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Zakhoury": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "sunshy": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bio: shoegaze duo from Chicago"
+  },
+  "Chicken Bone": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "ERFnLO": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Ava Brennan": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Brandon Good": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Pure Intention": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "All the Wine": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Killmoves": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Social Cig": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: indie, indie emo"
+  },
+  "Ur Mom": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Horsegirl": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: indie rock, shoegaze (Chicago)"
+  },
+  "Stella Soleil & The Gypsy Carnivale": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Hollow Bastion": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: shoegaze, indie rock, chicago"
+  },
+  "Sparklmami": {
+    "genres": [
+      "Jazz, World & Classical",
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: jazz, neo-soul, chicago"
+  },
+  "Webb Wilder & The Beatnecks": {
+    "genres": [
+      "Indie & Rock",
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: rock, alt-country, americana"
+  },
+  "daarling": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bio: Chicago-based shoegaze"
+  },
+  "The Long Goodbyes": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Mary J. Blige": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: rnb, soul"
+  },
+  "Kingsland": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is a UK boy band; not confirmed"
+  },
+  "Torso": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Bear Bosco & The Shiners": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Cory Henry": {
+    "genres": [
+      "Jazz, World & Classical",
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: jazz, funk"
+  },
+  "Head Level Pipe": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Tesseract": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: progressive metal, djent"
+  },
+  "Metalleg": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no last.fm page"
+  },
+  "Olth": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: screamo, metalcore"
+  },
+  "The Mastadonis Project": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Kiwi Jr.": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: indie rock, power pop"
+  },
+  "Fielded": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: bio: Brooklyn producer and vocalist, electronic"
+  },
+  "The World Is A Beautiful Place & I Am No Longer Afraid To Die": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: emo, post-rock, indie rock"
+  },
+  "Pets Dot Com": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Huron Hash": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Georgia Marshall": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "DUUNES": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no tags"
+  },
+  "Big Iron Echoes": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Portugal. The Man": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: indie rock"
+  },
+  "Elle Varner": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: r&b, soul"
+  },
+  "Southsidesilhouette": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: rap, hip-hop"
+  },
+  "Soul Blind": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: shoegaze, alternative rock"
+  },
+  "Seth WJ Hunt": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Silver Cup": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: indie pop, utah"
+  },
+  "Mert Firat": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm tags too thin to confirm"
+  },
+  "60 juno": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: post-punk, dream pop"
+  },
+  "The Cab Ellis Orchestra": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Squirrels From Hell": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Wonny Jane": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "Nose": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is a UK band; not confirmed"
+  },
+  "JD No AP": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "MoonTour": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-17",
+    "source": "lastfm-public: alternative, indie rock"
+  },
+  "Church Of Julia": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
+  },
+  "The Hit": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "last.fm page is a Dallas band; not confirmed"
+  },
+  "Melissa Chilinski": {
+    "genres": [],
+    "confirmed": "2026-12-17",
+    "source": "claude-web",
+    "note": "no reliable source found (no last.fm page, or too few listeners/tags to confirm the act)"
   }
 }

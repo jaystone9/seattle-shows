@@ -247,8 +247,8 @@
   },
   "Boydream": {
     "artist": "1di04o6FOVSnNQmuWA1iSE",
-    "track": "6x042NDkuhfHuawRzOhubm",
-    "song": "Goood grief",
+    "track": "2ib8s7soaXnXzDaF8ruqjf",
+    "song": "Reticent",
     "name": "Boydream"
   },
   "Jalen Ngonda: Doctrine of Love Tour": {
@@ -565,8 +565,8 @@
   },
   "The Jaws of Brooklyn": {
     "artist": "0G8ZAUGVk9uCR2xycfkepP",
-    "track": "0W06fnact30zGJPHHxPIGD",
-    "song": "Unstoppable",
+    "track": "0msrtNnhvJ0JGznG3yalXd",
+    "song": "Lie To Me",
     "name": "The Jaws of Brooklyn"
   },
   "Whitechapel - 20th Anniversary Tour": {
@@ -2407,7 +2407,7 @@
   },
   "DLR": {
     "artist": "6kgD8l1FG4hgYgW9kk0dvs",
-    "track": "6Kd1UahlpoVP5oWALSuTNR",
+    "track": "1mqJzEFe56WiaKDoUvhMLm",
     "song": "Smoke Screen",
     "name": "DLR"
   },
@@ -2449,8 +2449,8 @@
   },
   "Pilot Seat": {
     "artist": "7LLPe0OTnxlpluqZzyosza",
-    "track": "3Sd4XqGKTzU2rNInTbr2pW",
-    "song": "Gazing Away",
+    "track": "3Dyya42HEEXQVV1SXxZO5j",
+    "song": "A Place Like Nowhere Else",
     "name": "Pilot Seat"
   },
   "Shining Wire": {
@@ -2503,8 +2503,8 @@
   },
   "Eric Blu & the Soul Revue": {
     "artist": "6NDHNXHjXLEwNPpN6U7PdK",
-    "track": "1mZTuHwq96UTSvvT24tQoz",
-    "song": "Tell The Truth and Shame The Devil",
+    "track": "5y6HCTzLi5zSTjM7TAIjkA",
+    "song": "Get On Your Horse",
     "name": "Eric Blu & the Soul Revue"
   },
   "The Long Winters": {
@@ -2528,7 +2528,7 @@
   "The Glitch Mob": {
     "artist": "3a9qv6NLHnsVxJUtKOMHvD",
     "track": "4IiuExPFijOGZnVxGsKWcc",
-    "song": "Seven Nation Army - The Glitch Mob Remix",
+    "song": "Seven Nation Army",
     "name": "The Glitch Mob"
   },
   "Zookraught (NYE)": {
@@ -2584,5 +2584,155 @@
     "track": "54N7JG5NO7iAdTPw04iHZR",
     "song": "Sines",
     "name": "Creatura"
+  },
+  "Eve's Black Heart": {
+    "artist": "7bWdc4y9rFxRcK76dlIIGK",
+    "track": "4QupUwmOllYZnARGGUeVHs",
+    "song": "Dark Heart",
+    "name": "Eve's Black Heart"
+  },
+  "The War Lovers": {
+    "artist": "1gV1EUYR5g5XW4TAdhCctB",
+    "track": "6j4IunM9dP3pIZBe9jIsSd",
+    "song": "Steal Shit from Walmart",
+    "name": "The War Lovers"
+  },
+  "The Indicted": {
+    "artist": "2afnkvOkd9kV24ZdnGPB8V",
+    "track": "7KHenl7Xc29g6jbTZXjWn0",
+    "song": "Stash Spot - Demo",
+    "name": "The Indicted"
+  },
+  "The Proffits": {
+    "artist": "1sul2BFRuR73rQVN2XzPIX",
+    "track": "3olYurLYMWNSEaMa1moJ05",
+    "song": "Bad Girl Beat",
+    "name": "The Proffits"
+  },
+  "Riley Downing": {
+    "artist": "1CUUaD4QTSHjEfrLohLaW6",
+    "track": "5qE94OKsoL0S9pe265Kn90",
+    "song": "Grand Junction",
+    "name": "Riley Downing"
+  },
+  "Shame Banger": {
+    "artist": "0XsfRSFOAqIsT0ndsqOryn",
+    "track": "2GH6GAZdF1f9NprVWOyrk4",
+    "song": "Our Fortress",
+    "name": "Shame Banger"
+  },
+  "Brandi Carlile": {
+    "artist": "2sG4zTOLvjKG1PSoOyf5Ej",
+    "track": "0EKBV6GybPtALXUgWqWrym",
+    "song": "The Story",
+    "name": "Brandi Carlile"
+  },
+  "Los Lobos": {
+    "artist": "6OWapcJm9xd55ci9CYbAuT",
+    "track": "0uMMLry3hzWGn3q3loqMkm",
+    "song": "La Bamba",
+    "name": "Los Lobos"
+  },
+  "Ninajirachi": {
+    "artist": "3MekbRujJg5VZThubOlrkR",
+    "track": "1xqT27jSG1Y15vOXfsV0gv",
+    "song": "iPod Touch",
+    "name": "Ninajirachi"
+  },
+  "Camaira Metz": {
+    "artist": "23gtVrSMuVg4ekjX2LRDV0",
+    "track": "4uZjAaqA5ADtZPJyDfw4q5",
+    "song": "right place, right time",
+    "name": "Camaira Metz"
+  },
+  "Azalee Schwartz": {
+    "artist": "7v9hacKxcxWosFUDXahyLf",
+    "track": "0ffgatsUth2LQGh4ckgTaI",
+    "song": "WISH YOU WERE DEAD - demo/interlude",
+    "name": "Azalee Schwartz"
+  },
+  "palettes": {
+    "artist": "6fktdsYeSWl3qSGekown62",
+    "track": "0bAtcM9V9vLWMvKd4nC0dR",
+    "song": "onyx. (like glue)",
+    "name": "palettes"
+  },
+  "Lord Huron": {
+    "artist": "6ltzsmQQbmdoHHbLZ4ZN25",
+    "track": "5yJaXWIErrrsjQ3J0eR5aK",
+    "song": "The Night We Met",
+    "name": "Lord Huron"
+  },
+  "Sweat": {
+    "artist": "2rHjzMZMelbREOO0liIVS4",
+    "track": "2P0bGpm5ZDPeN3EnXZxHeR",
+    "song": "Hilary",
+    "name": "Sweat"
+  },
+  "Veriteras": {
+    "artist": "47Jmgane5nxarmytXkeMo3",
+    "track": "5NSg4Q6yai6RjFqf10Dt16",
+    "song": "Dust to Dust",
+    "name": "Veriteras"
+  },
+  "Bone Thugs-N-Harmony": {
+    "artist": "5spEJXLwD1sKUdC2bnOHPg",
+    "track": "7qHAjAL7CpadaZLamuBZRm",
+    "song": "Thuggish Ruggish Bone",
+    "name": "Bone Thugs-N-Harmony"
+  },
+  "Dogs In A Pile": {
+    "artist": "5lObmA5WxJpUj8QO6YX7yF",
+    "track": "72o2p7ulbH0uhwfok8ZUKa",
+    "song": "Today",
+    "name": "Dogs In A Pile"
+  },
+  "Fine Arts": {
+    "artist": "5ZTxjMQqEKBrnG4kNaWOIt",
+    "track": "5QYrhLTSjCMMCrwjbWirIA",
+    "song": "Caterpillar Hill (Outsider Recording)",
+    "name": "Fine Arts"
+  },
+  "Dear Nora": {
+    "artist": "1imEozQrzLhh9b8LOZESx5",
+    "track": "5eQxML6gZi4oX3QW0PjYRS",
+    "song": "To Fall Is Not to Fail",
+    "name": "Dear Nora"
+  },
+  "Clash Valian": {
+    "artist": "5SwHo4NEQN4FJDXC1aJ606",
+    "track": "6A97tBNhesGgqFOjDvBggK",
+    "song": "Warplane",
+    "name": "Clash Valian"
+  },
+  "WONHO": {
+    "artist": "6pC3vnUgNVITdYMMXefi6D",
+    "track": "68ql8vGJN8bYP3Rl7s0l9P",
+    "song": "Don’t Wake Me Up!",
+    "name": "WONHO"
+  },
+  "Charles Wicklander": {
+    "artist": "164OXBDlv4MoJQ5N1mMp3g",
+    "track": "2o1g4t4cEuj8306M70mALL",
+    "song": "Forgotten Highway",
+    "name": "Charles Wicklander"
+  },
+  "Something United": {
+    "artist": "0LV178CoczhSytpCg40YG6",
+    "track": "7qFK8XMz5A8Kf5dsS1UEuU",
+    "song": "Never Let You Go",
+    "name": "Something United"
+  },
+  "The Fall-Outs": {
+    "artist": "0jVFuMYWveuwKE7gGawLYG",
+    "track": "66cU2CNISCvkQ2ExfzZN7s",
+    "song": "Fine Young Man",
+    "name": "The Fall-Outs"
+  },
+  "OG Nixin": {
+    "artist": "6AzehpPyhn3Qrwg6pQfPXz",
+    "track": "6ldYa3yxX6P7WxyCmTzmu0",
+    "song": "Shelter - OG Nixin Remix",
+    "name": "OG Nixin"
   }
 }

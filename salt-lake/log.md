@@ -28,3 +28,4 @@
 - 2026-12-13 (go-live): prep/2026-12-13 merged into main by the Sunday go-live task; site rebuilt.
 - 2026-12-13 (send) — Kit 27575931 sent ~11:30am PT to Subscribed to Salt Lake signup, 2 subscribers. Editor's pick: Milk & Bone.
 - 2026-12-17 (Thursday prep, venue refresh, run from chat) — 290 upcoming events. the rest keep last week's listings (refresh cut short: the chat session's web-fetch approvals were prompting Jay per site; the scheduled run had been suspended because the laptop was offline at 7:37am).
+- 2026-12-17 (prep for the week of 2026-12-20, branch prep/2026-12-20; run from chat) — Dec 20–Jan 2 plans saved (Salt Lake City 51 songs / 17 artists; genre plans at 5 per headliner, Indie & Rock, Folk & Country, Funk & Blues and Jazz empty). 21 shows in the window. Kit issue file salt-lake/issues/2026-12-20-kit.html built.

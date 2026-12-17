@@ -4,8 +4,8 @@
   "name": "Chicago · Pop — 2 Week Soundcheck",
   "id": "5fhgaqGLzgLom3UWbO7Omv",
   "url": "https://open.spotify.com/playlist/5fhgaqGLzgLom3UWbO7Omv",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
+  "start": "2026-12-20",
+  "end": "2027-01-02",
   "songs": 9,
   "artists": 3,
   "per_artist": 3
@@ -15,10 +15,10 @@
   "name": "Chicago · Indie & Rock — 2 Week Soundcheck",
   "id": "0S4sJW9bRNW17CflCxxwxz",
   "url": "https://open.spotify.com/playlist/0S4sJW9bRNW17CflCxxwxz",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "songs": 79,
-  "artists": 27,
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "songs": 40,
+  "artists": 14,
   "per_artist": 3
  },
  {
@@ -26,10 +26,10 @@
   "name": "Chicago · Folk & Country — 2 Week Soundcheck",
   "id": "35nQUQI0XJyLOLPRqYbMCl",
   "url": "https://open.spotify.com/playlist/35nQUQI0XJyLOLPRqYbMCl",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "songs": 42,
-  "artists": 15,
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "songs": 27,
+  "artists": 9,
   "per_artist": 3
  },
  {
@@ -37,10 +37,10 @@
   "name": "Chicago · Electronic — 2 Week Soundcheck",
   "id": "6EoQk3Zh7ktbTBgYMtorU0",
   "url": "https://open.spotify.com/playlist/6EoQk3Zh7ktbTBgYMtorU0",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "songs": 12,
-  "artists": 4,
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "songs": 45,
+  "artists": 15,
   "per_artist": 3
  },
  {
@@ -48,10 +48,10 @@
   "name": "Chicago · Hip-hop & R&B — 2 Week Soundcheck",
   "id": "4JgkU2lu5ytPAP2apnZxgb",
   "url": "https://open.spotify.com/playlist/4JgkU2lu5ytPAP2apnZxgb",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "songs": 33,
-  "artists": 11,
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "songs": 12,
+  "artists": 4,
   "per_artist": 3
  },
  {
@@ -59,10 +59,10 @@
   "name": "Chicago · Punk & Metal — 2 Week Soundcheck",
   "id": "6h4uvj2Wq83EuKD4zq3FLl",
   "url": "https://open.spotify.com/playlist/6h4uvj2Wq83EuKD4zq3FLl",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "songs": 42,
-  "artists": 14,
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "songs": 18,
+  "artists": 6,
   "per_artist": 3
  },
  {
@@ -70,10 +70,10 @@
   "name": "Chicago · Funk & Blues — 2 Week Soundcheck",
   "id": "5J8mAWi9QTtmxvAkXE4iy5",
   "url": "https://open.spotify.com/playlist/5J8mAWi9QTtmxvAkXE4iy5",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "songs": 37,
-  "artists": 14,
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "songs": 21,
+  "artists": 7,
   "per_artist": 3
  },
  {
@@ -81,10 +81,10 @@
   "name": "Chicago · Jazz, World & Classical — 2 Week Soundcheck",
   "id": "00ZyMFHVxZF0rDItopHJvp",
   "url": "https://open.spotify.com/playlist/00ZyMFHVxZF0rDItopHJvp",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "songs": 49,
-  "artists": 17,
+  "start": "2026-12-20",
+  "end": "2027-01-02",
+  "songs": 13,
+  "artists": 5,
   "per_artist": 3
  }
 ]
