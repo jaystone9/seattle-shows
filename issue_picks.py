@@ -7,8 +7,10 @@ Rules (Jay, Dec 20, 2026):
 1. No artist appears twice in an issue. That covers an artist tagged with two genres (Post Malone
    was listed under both Hip-hop & R&B and Pop in the Salt Lake issue on Dec 20), an artist with
    two dates, and the Editor's pick (the pick is never listed again under a genre).
-2. Venues are spread out. Within one genre, no venue is listed twice. Across the issue, a venue
-   that hasn't been listed yet is preferred over one that has.
+2. Venues are spread out when possible (Jay, Dec 20, 2026: "it should just be diversified when
+   possible. If not possible, it's ok to have the same venue for 3 shows"). Within one genre a
+   different venue is preferred; across the issue a venue not listed yet is preferred. A venue may
+   repeat when the genre has nothing else.
 Then, as before: up to 3 shows per genre, spread across the two weeks (earliest, middle, latest),
 preferring shows with a "hear them" song. Genres stay in alphabetical order in the issue.
 
@@ -75,9 +77,9 @@ def choose(events, genres, pick_artist=None, per=PER_GENRE):
             best = None
             for i, e in enumerate(cand):
                 a = artist_key(e["title"])
-                if a in artists_here or e["venue"] in venues_here or e in picks:
+                if a in artists_here or e in picks:
                     continue
-                score = (abs(i - t) // near, e["venue"] in used_venues, abs(i - t), i)
+                score = (e["venue"] in venues_here, abs(i - t) // near, e["venue"] in used_venues, abs(i - t), i)
                 if best is None or score < best[0]:
                     best = (score, e)
             if best:
@@ -98,9 +100,6 @@ def check(chosen, pick_artist=None):
     """Problems with a choice (empty list = fine). check_week-style guard for the rules above."""
     probs, seen = [], {artist_key(pick_artist): "Editor's pick"} if pick_artist else {}
     for g, v in chosen.items():
-        vs = [e["venue"] for e in v["shows"]]
-        if len(vs) != len(set(vs)):
-            probs.append(f"{g}: a venue is listed twice")
         for e in v["shows"]:
             a = artist_key(e["title"])
             if a in seen:
