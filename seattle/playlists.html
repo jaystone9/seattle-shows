@@ -90,10 +90,12 @@ SC.load().then(data=>{
   const {esc,range} = SC;
   // Every playlist here is standing (Jay, Nov 17, 2026): one link per city, neighborhood and
   // genre, refreshed in place every Sunday. No dated history any more — just what's live now.
-  const mains = (data.playlists||[]).filter(p=>p.standing).sort((a,b)=>!!a.area - !!b.area);  // citywide first
+  // Neighborhood and genre playlists with no artists this window are hidden until they have songs
+  // again (Jay, Dec 20, 2026); their Spotify description says "No new ... shows" meanwhile.
+  const mains = (data.playlists||[]).filter(p=>p.standing && (!p.area || p.songs>0)).sort((a,b)=>!!a.area - !!b.area);  // citywide first
   const order = (data.genres||[]).map(g=>g.genre);
   const slug = Object.fromEntries((data.genres||[]).map(g=>[g.genre,g.slug]));
-  const gens = [...(data.genre_playlists||[])].sort((a,b)=>order.indexOf(a.genre)-order.indexOf(b.genre));
+  const gens = [...(data.genre_playlists||[])].filter(p=>p.songs>0).sort((a,b)=>order.indexOf(a.genre)-order.indexOf(b.genre));
   const city = data.edition || "Seattle";
   const first = mains[0] || gens[0];
   const r = first ? range(first.start, first.end) : "";

@@ -238,7 +238,9 @@
     const where = a => ({"Frelard":"the small rooms in Ballard and Fremont","Downtown, Seattle Center & SoDo":"Downtown, Seattle Center and SoDo","West Loop & Pilsen":"West Loop & Pilsen",
                          "North Suburbs":"the North Shore and northwest suburbs"})[a] || `${a}'s small rooms`;
     // Standing genre playlists (Pop, Indie & Rock, ...): one chip each, refreshed every Sunday.
-    const genres = data.genre_playlists || [];
+    // A genre playlist with no artists this window still holds last week's songs: leave it out of the
+    // player until it has songs again (Jay, Dec 20, 2026). The genre filter for shows is separate.
+    const genres = (data.genre_playlists || []).filter(g=>g.songs>0);
     let plTab = "", plGenre = "";
     function showPlaylist(area, genre){
       plTab = area; plGenre = genre || "";
