@@ -28,6 +28,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from cities import CITIES  # noqa: E402
+from issue_picks import check, choose  # noqa: E402
 from tip_note import BODY as TIP_BODY, HEADING as TIP_HEADING, NOTE as TIP_NOTE, donate, label as tip_label  # noqa: E402
 
 INK, BLUE, YELLOW, MUTED = "#121212", "#1F4FD8", "#FFE14D", "#5A6476"
@@ -156,18 +157,22 @@ def main():
     h.append(f'<h2 style="font-family:Helvetica, Arial, sans-serif;font-size:21px;font-weight:800;text-transform:uppercase;'
              f'color:{INK};margin:34px 0 4px;text-decoration:underline;text-decoration-color:{BLUE};text-decoration-thickness:3px;">The two weeks, by genre</h2>')
     h.append(p("Every genre has its own playlist: tap ▶ playlist.", f"color:{MUTED};font-size:14px;"))
-    gpl = {g["genre"]: g for g in d.get("genre_playlists") or []}
+    # Featured shows come from issue_picks.choose: no artist twice in the issue (Editor's pick included),
+    # no venue twice in a genre, venues spread across the issue (Jay, Dec 20, 2026).
+    gpl = {g["genre"]: g for g in d.get("genre_playlists") or [] if g.get("songs")}  # empty playlists stay out
     slugs = {g["genre"]: g["slug"] for g in d.get("genres") or []}
-    for genre in sorted(gpl):
-        ge = [e for e in evs if genre in (e.get("genres") or [])]
-        if not ge:
-            continue
+    chosen = choose(evs, list(gpl), pk.get("artist") if pick_ok else None)
+    problems = check(chosen, pk.get("artist") if pick_ok else None)
+    for genre, v in chosen.items():
         h.append(heading(genre, gpl[genre].get("url")))
-        with_song = [e for e in ge if e.get("preview")] or ge
-        for e in spread(with_song):
+        for e in v["shows"]:
             h.append(show_line(e))
-        if len(ge) > 3:
-            h.append(p(a(f"{shows_url}?genre={slugs.get(genre, '')}", f"all {len(ge)} {esc(genre)} shows"), "font-size:14px;"))
+        n = v["total"]
+        genre_url = f"{shows_url}?genre={slugs.get(genre, '')}"
+        if not v["shows"]:
+            h.append(p(a(genre_url, f"See the {n} {esc(genre)} show{'s' if n != 1 else ''}"), "font-size:14px;"))
+        elif n > len(v["shows"]):
+            h.append(p(a(genre_url, f"all {n} {esc(genre)} shows"), "font-size:14px;"))
 
     h.append(p(a(shows_url, f"All {n_shows} shows", bold=True), "margin-top:28px;font-size:17px;"))
     h.append(p("Which venue or neighborhood are we missing? Reply and tell us."))
@@ -190,7 +195,8 @@ def main():
     open(base + ".txt", "w").write(
         f"SUBJECT: {subject}\nPREVIEW: {preview}\nSEND TO: Subscribed to → forms → {form} (only)\n"
         f"TEMPLATE: 2 Week Soundcheck (HTML)\nEDITOR'S PICK: {'ok' if pick_ok else 'MISSING — do not send'}\n"
-        f"SHOWS: {n_shows}  PLAYLIST: {pl.get('songs')} songs / {pl.get('artists')} artists  {pl['url']}\n")
+        f"SHOWS: {n_shows}  PLAYLIST: {pl.get('songs')} songs / {pl.get('artists')} artists  {pl['url']}\n"
+        f"REPEATS / VENUES: {'ok' if not problems else 'PROBLEM — ' + '; '.join(problems)}\n")
     print(base + ".html")
     print(open(base + ".txt").read())
 
