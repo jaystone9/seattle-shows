@@ -1,4 +1,10 @@
-# Sunday run (2 Week Soundcheck · Seattle + Chicago + Salt Lake City)
+# Sunday run (2 Week Soundcheck · Seattle + Chicago + New York)
+
+> **Salt Lake City is PAUSED (Jay, Dec 20, 2026), after its Dec 20 send.** Leave it out of every weekly step:
+> no venue refresh, no `build_ics.py`/`build_site.py --city salt-lake` in the routine, no Spotify playlist refresh,
+> no Kit draft, no send, no `--mark sent:salt-lake`. `check_week.py` no longer expects it. Its /salt-lake/ pages are a
+> "paused" note (`templates/paused.html`); its data, venue files, Kit list and playlists are kept for a relaunch
+> (steps in the `salt-lake` entry of `cities.py`). The Salt Lake section below is kept for that relaunch.
 
 > **Close-out rule (Jay, Nov 17, 2026): a week is not finished until `python3 check_week.py` passes.**
 > On Sunday Nov 15, 2026 nobody ran the Sunday steps: the site kept the Nov 8–21 playlists until Tuesday,
@@ -9,11 +15,11 @@
 > 2. **Sunday go-live** (scheduled task "Soundcheck Sunday go-live", early Sunday, no laptop needed) merges
 >    `prep/<this Sunday>` into `main`: keep main's `previews.json` (all cities), `genres.json`, templates, CSS and JS
 >    when they are supersets (check, don't assume); take the branch's playlists, genre playlists, issues,
->    genre notes and log lines; rebuild all three cities and the three `.ics` files; push.
+>    genre notes and log lines; rebuild every live city and its `.ics` file (not Salt Lake while paused); push.
 > 3. **All 32 standing playlists** (city, neighborhoods and genres; see the notes at the top of PLAYLIST.md)
 >    are refreshed in place on Sunday in the builder page (needs Jay's laptop), then `python3 check_week.py --mark genres`.
 > 4. **Sends happen only on Jay's OK in chat.** After each send: `python3 check_week.py --mark sent:<city>`
->    (`seattle`, `chicago`, `salt-lake`) and a "(send)" line in that city's log. If Jay decides not to send:
+>    (`seattle`, `chicago`, `new-york`) and a "(send)" line in that city's log. If Jay decides not to send:
 >    `--mark skipped:<city> "reason"`.
 > 5. Finish every Sunday session by running `python3 check_week.py`, committing `weekly_status.json`, and telling
 >    Jay exactly which lines are still open. A scheduled Sunday-evening check runs the same script and alerts him.
@@ -51,7 +57,7 @@ Pilsen, headliners + openers, like Frelard), a North Suburbs playlist (Jay's dad
 issue says so) and 8 genre playlists named `Chicago · <Genre> — 2 Week Soundcheck`, listed in `chicago/genre_playlists.json`.
 `genres.json` is shared by both cities.
 
-**Salt Lake City (added Nov 10, 2026) is part of the weekly prep.** Same steps with `--city salt-lake`
+**Salt Lake City (added Nov 10, 2026; PAUSED Dec 20, 2026, skip this paragraph until it relaunches).** Same steps with `--city salt-lake`
 (see `salt-lake/REFRESH.md`, 11 venue files in `salt-lake/shows/`): refresh, `python3 build_ics.py
 salt-lake/shows salt-lake-shows.ics --city salt-lake`, `python3 build_site.py --city salt-lake`, the standing citywide
 playlist `Salt Lake City — 2 Week Soundcheck` (3 songs per headliner, its `salt-lake/playlists.json` entry

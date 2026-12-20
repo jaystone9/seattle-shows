@@ -323,7 +323,8 @@ def city_picker():
     """The <select id="city"> options for every page: Seattle, then each other edition,
     linked once it's live and "coming soon" (disabled) until then."""
     from cities import CITIES
-    opts = [("seattle", "Seattle", False)] + [(k, c["name"] if c["live"] else f"{c['name']} (coming soon)", not c["live"]) for k, c in CITIES.items()]
+    opts = [("seattle", "Seattle", False)] + [(k, c["name"] if c["live"] else f"{c['name']} (coming soon)", not c["live"])
+                                              for k, c in CITIES.items() if not c.get("paused")]
     return opts
 
 
@@ -397,8 +398,17 @@ def city_pages():
                        for k, label, off in opts)
         return re.sub(r'(<select id="city" aria-label="City">).*?(\s*</select>)', lambda m: m.group(1) + body + m.group(2), html, flags=re.S)
 
+    links = "\n".join(f'      <a href="/{k}/">{e["name"]}<span>see the shows →</span></a>' for k, e in editions() if e.get("live"))
     for slug, c in editions():
         name = c["name"]
+        if c.get("paused"):   # taken down for now: every page of the city is the same short note
+            note = open("templates/paused.html").read().replace("<!--CITY_NAME-->", name).replace("<!--CITY_LINKS-->", links)
+            os.makedirs(slug, exist_ok=True)
+            for page, _ in PAGES:
+                out = f"{slug}/{page}"
+                if not glob.glob(out) or open(out).read() != note:
+                    open(out, "w").write(note)
+            continue
         for page, tpl in PAGES:
             html = open(tpl).read()
             subs = [

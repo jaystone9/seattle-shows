@@ -9,6 +9,8 @@ pages are generated at /seattle/ like every other city's, and the homepage lists
 
 `live` controls the city picker: False shows "Chicago (coming soon)" and keeps the
 /chicago/ pages out of the menu and off the homepage; True links them from every page.
+`paused` (with live False) hides the city everywhere, even from the picker, and replaces its
+pages with templates/paused.html, for a city taken down to relaunch later.
 """
 
 CHICAGO_VENUES = {
@@ -373,7 +375,12 @@ CITIES = {
         "areas": SLC_AREAS,
         "addr": SLC_ADDR,
         "area_playlists": [],                # no neighborhood playlist yet
-        "live": True,
+        # Paused Dec 20, 2026 (Jay): off the picker, homepage, sitemap and weekly routine; its
+        # /salt-lake/ pages become a short "paused" note (templates/paused.html). Data, venues,
+        # Kit list and Spotify playlists are kept. To relaunch: drop "paused", set "live": True,
+        # remove salt-lake from LAST_WEEK in check_week.py, rebuild every city.
+        "live": False,
+        "paused": True,
     },
     "new-york": {
         "name": "New York",

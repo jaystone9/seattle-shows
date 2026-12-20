@@ -21,10 +21,13 @@ CITIES = [("seattle", ""), ("chicago", "chicago"), ("salt-lake", "salt-lake"), (
 # New York went live Mon Nov 30, 2026 with its Dec 6-19 playlists already built (Jay's call), so the
 # weekly check covers it from the week of Dec 6. Its first newsletter is Dec 13 (mark Dec 6 skipped).
 FIRST_WEEK = {"new-york": "2026-12-06"}
+# Salt Lake was paused after its Dec 20, 2026 send (Jay): no playlists, site data or send expected
+# after that week. Remove it from here when it relaunches (see cities.py).
+LAST_WEEK = {"salt-lake": "2026-12-20"}
 
 
 def cities_for(week):
-    return [(c, f) for c, f in CITIES if week >= FIRST_WEEK.get(c, "")]
+    return [(c, f) for c, f in CITIES if FIRST_WEEK.get(c, "") <= week <= LAST_WEEK.get(c, "9999")]
 STATUS = os.path.join(ROOT, "weekly_status.json")
 
 
@@ -136,7 +139,7 @@ def main():
         for g in gaps:
             print(" -", g)
         sys.exit(1)
-    print(f"All done for the week of {week}: playlists, genre playlists, site and all three sends.")
+    print(f"All done for the week of {week}: playlists, genre playlists, site and every city's send.")
 
 
 if __name__ == "__main__":

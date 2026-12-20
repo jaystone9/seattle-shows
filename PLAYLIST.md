@@ -6,6 +6,8 @@
 > - Genre: `<City> · <Genre> — 2 Week Soundcheck`, e.g. `Seattle · Folk & Country — 2 Week Soundcheck`, `Salt Lake City · Pop — 2 Week Soundcheck`
 > - Spotify's current name is the source of truth: match playlists by `id`, never by name, and copy Spotify's name into the JSON if they differ.
 >
+> **Salt Lake City is paused (Jay, Dec 20, 2026):** don't plan or refresh its 9 playlists. They keep their last songs and the "older playlist" description until it relaunches.
+>
 > **No dated copies at all (Jay, Nov 29, 2026).** Only the 32 standing playlists exist: Seattle 11 (city, Frelard, Downtown/Seattle Center/SoDo, 8 genres), Chicago 12 (city, 3 neighborhoods, 8 genres), Salt Lake City 9 (city, 8 genres). Same id and link forever, refreshed in place every Sunday. Never build a weekly dated copy of any of them, and never add an `"archive": true` entry or a `genre_archive.json`. All 141 old dated copies were deleted from Spotify on Nov 29, 2026, and their entries removed from the repo. Why: Jay's library was crowded and he opened an old dated copy thinking the playlists were behind. If a check ever seems to want a dated copy, change the check.
 >
 > **The weekly routine (save-once, since Nov 22, 2026):**
