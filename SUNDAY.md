@@ -18,6 +18,8 @@
 > 5. Finish every Sunday session by running `python3 check_week.py`, committing `weekly_status.json`, and telling
 >    Jay exactly which lines are still open. A scheduled Sunday-evening check runs the same script and alerts him.
 
+> **Newsletter: no repeats, varied venues (Jay, Dec 20, 2026).** No artist appears twice in an issue (two-genre artists go under one genre; the Editor's pick is never listed again under a genre); no venue twice within a genre; venues not yet listed come first. `issue_picks.py` chooses the featured shows for every city (`tools/build_kit_issue.py` uses it; for beehiiv run `python3 issue_picks.py --city <city> --start <Sunday> --pick "<pick artist>"`). After adding an Editor's pick to a draft, re-run it with `--pick` and swap any rows that changed.
+
 > **Three weeks of previews and genres (Jay, Nov 13, 2026).** The site now shows a rolling two weeks from *today*, not from Sunday, so by Saturday it reaches six days past the playlist. Playlists are still built for two weeks (Sunday → Sunday + 13). But `previews.json` (the "hear them" buttons) and the genre confirmations in `genres.json` must cover **three weeks** (Sunday → Sunday + 20) for every city. List those acts with `python3 lineup.py --days 21 --start <Sunday>` (add `--city …`). `build_site.py` tags genres for the same three weeks.
 
 
