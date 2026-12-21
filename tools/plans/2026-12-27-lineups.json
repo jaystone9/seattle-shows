@@ -1,0 +1,8053 @@
+{
+ "window": "2026-12-27",
+ "lineups": {
+  "seattle": {
+   "city": {
+    "area": null,
+    "start": "2026-12-27",
+    "end": "2027-01-09",
+    "acts": [
+     {
+      "name": "The War Lovers",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Lucky Liquor"
+     },
+     {
+      "name": "Patrick Porter & Shane Leinster (Surf the Pines)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Winston Jarrett",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "The Smallest Bear With The Biggest Paws",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Knowmads",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Nectar Lounge"
+     },
+     {
+      "name": "Pigpen & The Royal We",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Delphine Kublin & Chloe Bilstad",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Rabbit Box"
+     },
+     {
+      "name": "Looking for Jazz, I Found Samba",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Glitterfox",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Old Coast",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Andy Coe Band - Night One",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Songs of Dreams (Fredy Andrés & The Essence)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Kat Edmonson",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Dillon Francis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "The Crocodile"
+     },
+     {
+      "name": "Swamp Ass",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Lucky Liquor"
+     },
+     {
+      "name": "Eric Blu & the Soul Revue",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Central Saloon"
+     },
+     {
+      "name": "New Years Eve with Justified",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Taytonic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Slim's Last Chance"
+     },
+     {
+      "name": "The Long Winters",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Andy Coe Band - Night Two (NYE)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Zookraught (NYE)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Add-a-Ball"
+     },
+     {
+      "name": "New Year's Eve with Storm Large and Jimmie Herrod",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Benaroya Hall"
+     },
+     {
+      "name": "Lindstrom and the Limit - New Years Eve",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "The Glitch Mob",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Substation"
+     },
+     {
+      "name": "Artist Home's 13th Annual NYE Bash",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Slander",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "WaMu Theater"
+     },
+     {
+      "name": "Constant Lovers - NYE Bash",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "The Jaws of Brooklyn",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Rabbit Box"
+     },
+     {
+      "name": "High On Fire",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Showbox"
+     },
+     {
+      "name": "Sean Atkins",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Lady Faith & LNY TNZ",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Substation"
+     },
+     {
+      "name": "Fisher",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "WaMu Theater"
+     },
+     {
+      "name": "The Proffits",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Lucky Liquor"
+     },
+     {
+      "name": "Creatura",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Pilot Seat",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Chop Suey"
+     },
+     {
+      "name": "The Indicted",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Slim's Last Chance"
+     },
+     {
+      "name": "Conjurer",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Substation"
+     },
+     {
+      "name": "Nora Brown",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Fremont Abbey"
+     },
+     {
+      "name": "Goose Vargis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Delusionaries",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Silvertooth",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Jkyl & Hyde",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Showbox"
+     },
+     {
+      "name": "Sick Moranis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "The Funhouse"
+     },
+     {
+      "name": "Shame Banger",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Riley Downing",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Guilhem Fourty Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Brandi Carlile",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Paramount"
+     },
+     {
+      "name": "Susie Philipsen x Barton Carroll x Warren Jackson Hearne",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Los Lobos",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Muñeca",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Chop Suey"
+     },
+     {
+      "name": "Ninajirachi",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Showbox SoDo"
+     },
+     {
+      "name": "Sweat",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Camaira Metz",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Nectar Lounge"
+     },
+     {
+      "name": "Azalee Schwartz",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "R E P O S A D O",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Neumos"
+     },
+     {
+      "name": "palettes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Barboza"
+     },
+     {
+      "name": "Atomic Pines",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Ordo Orfika",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Lord Huron",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Paramount"
+     },
+     {
+      "name": "Not Dead Yet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Central Saloon"
+     },
+     {
+      "name": "X-Ray",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Skylark"
+     },
+     {
+      "name": "Fine Arts",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "THEM",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Barboza"
+     },
+     {
+      "name": "Loudmotor",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Slim's Last Chance"
+     },
+     {
+      "name": "Mycon",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Substation"
+     },
+     {
+      "name": "Veriteras",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "The Funhouse"
+     },
+     {
+      "name": "Bone Thugs-N-Harmony",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "The Crocodile"
+     },
+     {
+      "name": "The Graceland Five",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Carl Christensen & The Rain Delay",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Dogs In A Pile",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "The Neptune"
+     },
+     {
+      "name": "Ray Skjelbred Trio",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Dear Nora",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Black Lodge"
+     },
+     {
+      "name": "Bosaya",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Fremont Abbey"
+     },
+     {
+      "name": "Fear of Horses",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Vera Project"
+     },
+     {
+      "name": "Clash Valian",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Kenyon Hall"
+     },
+     {
+      "name": "WONHO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "The Moore"
+     },
+     {
+      "name": "The Fall-Outs",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Belltown Yacht Club"
+     },
+     {
+      "name": "Something United",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Charles Wicklander",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "OG Nixin",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Substation"
+     }
+    ]
+   },
+   "areas": {
+    "Frelard": {
+     "area": "Frelard",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "Patrick Porter & Shane Leinster (Surf the Pines)",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Brian Burke",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Winston Jarrett",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Papa Michigan",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "The Smallest Bear With The Biggest Paws",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Merchant Mariner",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "One Machine Heart",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Knowmads",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Nectar Lounge"
+      },
+      {
+       "name": "Karma Knows",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Nectar Lounge"
+      },
+      {
+       "name": "Glitterfox",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "guests",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Old Coast",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Mike Frazier",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Brenna Bruce",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Andy Coe Band - Night One",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Andy Coe Band - Night Two (NYE)",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Zookraught (NYE)",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Add-a-Ball"
+      },
+      {
+       "name": "Beautiful Freaks",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Add-a-Ball"
+      },
+      {
+       "name": "Black Ends",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Add-a-Ball"
+      },
+      {
+       "name": "Lindstrom and the Limit - New Years Eve",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Sugar Bones",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "The Glitch Mob",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Substation"
+      },
+      {
+       "name": "Sam Binga",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Substation"
+      },
+      {
+       "name": "Klippee",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Substation"
+      },
+      {
+       "name": "Artist Home's 13th Annual NYE Bash",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "members of Smokey Brights",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Shaina Shepherd",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Warren Dunes",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Packaging",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Marshall Law Band",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Prom Queen",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Acapulco Lips",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Constant Lovers - NYE Bash",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Anthers",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Stetson Heat Seeker",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Sean Atkins",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Brand New Companion",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Tahoma",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Will Roesner",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Lady Faith & LNY TNZ",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Substation"
+      },
+      {
+       "name": "Softest Hard",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Substation"
+      },
+      {
+       "name": "Donk Donk Goose",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Substation"
+      },
+      {
+       "name": "Creatura",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Greenriver Thrillers",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Punktuals",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Conjurer",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Substation"
+      },
+      {
+       "name": "Armed for Apocalypse",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Substation"
+      },
+      {
+       "name": "Smearing",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Substation"
+      },
+      {
+       "name": "Cherub Chains",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Substation"
+      },
+      {
+       "name": "Nora Brown",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Fremont Abbey"
+      },
+      {
+       "name": "Sami Braman",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Fremont Abbey"
+      },
+      {
+       "name": "Allison de Groot",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Fremont Abbey"
+      },
+      {
+       "name": "Quinn Bachand",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Fremont Abbey"
+      },
+      {
+       "name": "Goose Vargis",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Pachinko Royale",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Grand Arson",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Silvertooth",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Upleft",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Maybe Even",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Shame Banger",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "poysenberry",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Bad Wallpaper",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Riley Downing",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Stephanie Anne Johnson",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Susie Philipsen x Barton Carroll x Warren Jackson Hearne",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Tractor Tavern"
+      },
+      {
+       "name": "Sweat",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Neighborhood Brats",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Camaira Metz",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Nectar Lounge"
+      },
+      {
+       "name": "Charles Zaid",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Nectar Lounge"
+      },
+      {
+       "name": "Kina Pak",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Nectar Lounge"
+      },
+      {
+       "name": "Azalee Schwartz",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "KingDow",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Witcher",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Atomic Pines",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Intrinsic",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Far Far Far",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Fine Arts",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Jessie Thoreson",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Pampa",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Mycon",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Substation"
+      },
+      {
+       "name": "Carl Christensen & The Rain Delay",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Amy Hall",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Aseda Safoa",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Hidden Hall"
+      },
+      {
+       "name": "Bosaya",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Fremont Abbey"
+      },
+      {
+       "name": "Something United",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Daphne",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Delridge",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Conor Byrne"
+      },
+      {
+       "name": "Charles Wicklander",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "Nat Meek",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Sunset Tavern"
+      },
+      {
+       "name": "OG Nixin",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Substation"
+      },
+      {
+       "name": "Sanzu",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Substation"
+      }
+     ]
+    },
+    "Downtown, Seattle Center & SoDo": {
+     "area": "Downtown, Seattle Center & SoDo",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "Delphine Kublin & Chloe Bilstad",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Rabbit Box"
+      },
+      {
+       "name": "Kat Edmonson",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Triple Door"
+      },
+      {
+       "name": "Eric Blu & the Soul Revue",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Central Saloon"
+      },
+      {
+       "name": "The Long Winters",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Triple Door"
+      },
+      {
+       "name": "New Year's Eve with Storm Large and Jimmie Herrod",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Benaroya Hall"
+      },
+      {
+       "name": "Slander",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "Said the Sky",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "Nikademis",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "Nejvex",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "The Jaws of Brooklyn",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Rabbit Box"
+      },
+      {
+       "name": "Blackie",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Rabbit Box"
+      },
+      {
+       "name": "High On Fire",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Showbox"
+      },
+      {
+       "name": "ZEKE",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Showbox"
+      },
+      {
+       "name": "Fisher",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "Odd Mob",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "Eve Lauren",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "AMP",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "WaMu Theater"
+      },
+      {
+       "name": "Jkyl & Hyde",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Showbox"
+      },
+      {
+       "name": "Klo",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Showbox"
+      },
+      {
+       "name": "Nghtrunr",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Showbox"
+      },
+      {
+       "name": "Brandi Carlile",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Paramount"
+      },
+      {
+       "name": "Los Lobos",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Triple Door"
+      },
+      {
+       "name": "Ninajirachi",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Showbox SoDo"
+      },
+      {
+       "name": "iKeda",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Showbox SoDo"
+      },
+      {
+       "name": "Lord Huron",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Paramount"
+      },
+      {
+       "name": "Not Dead Yet",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Central Saloon"
+      },
+      {
+       "name": "Idell Drive",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Central Saloon"
+      },
+      {
+       "name": "Fear of Horses",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Vera Project"
+      },
+      {
+       "name": "Sailor Set Sail",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Vera Project"
+      },
+      {
+       "name": "No Leaders",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Vera Project"
+      },
+      {
+       "name": "Please!",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Vera Project"
+      },
+      {
+       "name": "Dear",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Vera Project"
+      },
+      {
+       "name": "Eleanor",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Vera Project"
+      }
+     ]
+    }
+   },
+   "three": {
+    "area": null,
+    "start": "2026-12-27",
+    "end": "2027-01-16",
+    "acts": [
+     {
+      "name": "The War Lovers",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Lucky Liquor"
+     },
+     {
+      "name": "Patrick Porter & Shane Leinster (Surf the Pines)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Winston Jarrett",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "The Smallest Bear With The Biggest Paws",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Knowmads",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Nectar Lounge"
+     },
+     {
+      "name": "Pigpen & The Royal We",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Delphine Kublin & Chloe Bilstad",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Rabbit Box"
+     },
+     {
+      "name": "Looking for Jazz, I Found Samba",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Glitterfox",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Old Coast",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Andy Coe Band - Night One",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Songs of Dreams (Fredy Andrés & The Essence)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Kat Edmonson",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Dillon Francis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "The Crocodile"
+     },
+     {
+      "name": "Swamp Ass",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Lucky Liquor"
+     },
+     {
+      "name": "Eric Blu & the Soul Revue",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Central Saloon"
+     },
+     {
+      "name": "New Years Eve with Justified",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Taytonic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Slim's Last Chance"
+     },
+     {
+      "name": "The Long Winters",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Andy Coe Band - Night Two (NYE)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Zookraught (NYE)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Add-a-Ball"
+     },
+     {
+      "name": "New Year's Eve with Storm Large and Jimmie Herrod",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Benaroya Hall"
+     },
+     {
+      "name": "Lindstrom and the Limit - New Years Eve",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "The Glitch Mob",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Substation"
+     },
+     {
+      "name": "Artist Home's 13th Annual NYE Bash",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Slander",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "WaMu Theater"
+     },
+     {
+      "name": "Constant Lovers - NYE Bash",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "The Jaws of Brooklyn",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Rabbit Box"
+     },
+     {
+      "name": "High On Fire",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Showbox"
+     },
+     {
+      "name": "Sean Atkins",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Lady Faith & LNY TNZ",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Substation"
+     },
+     {
+      "name": "Fisher",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "WaMu Theater"
+     },
+     {
+      "name": "The Proffits",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Lucky Liquor"
+     },
+     {
+      "name": "Creatura",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Pilot Seat",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Chop Suey"
+     },
+     {
+      "name": "The Indicted",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Slim's Last Chance"
+     },
+     {
+      "name": "Conjurer",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Substation"
+     },
+     {
+      "name": "Nora Brown",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Fremont Abbey"
+     },
+     {
+      "name": "Goose Vargis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Delusionaries",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Silvertooth",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Jkyl & Hyde",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Showbox"
+     },
+     {
+      "name": "Sick Moranis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "The Funhouse"
+     },
+     {
+      "name": "Shame Banger",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Riley Downing",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Guilhem Fourty Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Brandi Carlile",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Paramount"
+     },
+     {
+      "name": "Susie Philipsen x Barton Carroll x Warren Jackson Hearne",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Los Lobos",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Muñeca",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Chop Suey"
+     },
+     {
+      "name": "Ninajirachi",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Showbox SoDo"
+     },
+     {
+      "name": "Sweat",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Camaira Metz",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Nectar Lounge"
+     },
+     {
+      "name": "Azalee Schwartz",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "R E P O S A D O",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Neumos"
+     },
+     {
+      "name": "palettes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Barboza"
+     },
+     {
+      "name": "Atomic Pines",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Ordo Orfika",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Lord Huron",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Paramount"
+     },
+     {
+      "name": "Not Dead Yet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Central Saloon"
+     },
+     {
+      "name": "X-Ray",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Skylark"
+     },
+     {
+      "name": "Fine Arts",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "THEM",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Barboza"
+     },
+     {
+      "name": "Loudmotor",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Slim's Last Chance"
+     },
+     {
+      "name": "Mycon",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Substation"
+     },
+     {
+      "name": "Veriteras",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "The Funhouse"
+     },
+     {
+      "name": "Bone Thugs-N-Harmony",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "The Crocodile"
+     },
+     {
+      "name": "The Graceland Five",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Carl Christensen & The Rain Delay",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Dogs In A Pile",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "The Neptune"
+     },
+     {
+      "name": "Ray Skjelbred Trio",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Dear Nora",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Black Lodge"
+     },
+     {
+      "name": "Bosaya",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Fremont Abbey"
+     },
+     {
+      "name": "Fear of Horses",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Vera Project"
+     },
+     {
+      "name": "Clash Valian",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Kenyon Hall"
+     },
+     {
+      "name": "WONHO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "The Moore"
+     },
+     {
+      "name": "The Fall-Outs",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Belltown Yacht Club"
+     },
+     {
+      "name": "Something United",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Conor Byrne"
+     },
+     {
+      "name": "Charles Wicklander",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "OG Nixin",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Substation"
+     },
+     {
+      "name": "Brake Down",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "The Funhouse"
+     },
+     {
+      "name": "Dingolay and Friends",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Taryn Hadfield",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Rabbit Box"
+     },
+     {
+      "name": "Anna von Hausswolff",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Neumos"
+     },
+     {
+      "name": "Robo Pumpkin",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Black Lodge"
+     },
+     {
+      "name": "Swirlies",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Vera Project"
+     },
+     {
+      "name": "Perennial",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Belltown Yacht Club"
+     },
+     {
+      "name": "Bazaar",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Neumos"
+     },
+     {
+      "name": "Palatine Ave",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Mustard Plug",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "El Corazón"
+     },
+     {
+      "name": "Sex Mitten",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Skylark"
+     },
+     {
+      "name": "The Stardust Crush",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Stylust",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Substation"
+     },
+     {
+      "name": "Familiar Faces",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "The Crocodile"
+     },
+     {
+      "name": "Samara Lennoxx",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Barboza"
+     },
+     {
+      "name": "Elvin Bishop",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Aryana León",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Mbrascatu",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Muppet Fuckers",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Darrell's"
+     },
+     {
+      "name": "Skeleton Suits",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "The Funhouse"
+     },
+     {
+      "name": "Meldrop",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "The Neptune"
+     },
+     {
+      "name": "The Bale Jumpers",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Skylark"
+     },
+     {
+      "name": "Void Dancer",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Sunset Tavern"
+     },
+     {
+      "name": "Swindler",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Tractor Tavern"
+     },
+     {
+      "name": "Frontliner & Vertile",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Substation"
+     },
+     {
+      "name": "Bloqueador Solar",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Hidden Hall"
+     },
+     {
+      "name": "Girl Parallel",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Barboza"
+     },
+     {
+      "name": "True Widow",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Substation"
+     },
+     {
+      "name": "Ranger and the Re-Arrangers",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Triple Door"
+     },
+     {
+      "name": "Ms Vee and a Badass Band",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Royal Room"
+     },
+     {
+      "name": "Riot in Rhythm",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "The Funhouse"
+     },
+     {
+      "name": "Clinton Fearon",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Nectar Lounge"
+     },
+     {
+      "name": "veggi",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Hidden Hall"
+     }
+    ]
+   }
+  },
+  "chicago": {
+   "city": {
+    "area": null,
+    "start": "2026-12-27",
+    "end": "2027-01-09",
+    "acts": [
+     {
+      "name": "Chicago Jazz Composers Collective",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Green Mill"
+     },
+     {
+      "name": "Chronic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Hello Dave",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "Ike Reilly",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "Marquis Hill",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Jazz Showcase"
+     },
+     {
+      "name": "Delani Flores",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Torch The Hive",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Dave Specter",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Rempis/Abrams/Ra + Baker",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Hungry Brain"
+     },
+     {
+      "name": "I Hate Models",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Radius"
+     },
+     {
+      "name": "Joe Kay",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Radius"
+     },
+     {
+      "name": "Jaye Jayle",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Disco Dom",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Radius"
+     },
+     {
+      "name": "SG Lewis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Radius"
+     },
+     {
+      "name": "Sybris",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "The Imperial Sound",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "Waco Brothers [Night 1]",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Hideout"
+     },
+     {
+      "name": "Neptune's Core",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "Steve Gunn",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Gorgon City",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Radius"
+     },
+     {
+      "name": "Maceo Plex + Ben UFO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Radius"
+     },
+     {
+      "name": "Gorilla Tuesday",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Cobra Lounge"
+     },
+     {
+      "name": "Kabir Dalawari",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "BoDeans",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Arcada"
+     },
+     {
+      "name": "Phillip-Michael Scales",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "Camp Edwards",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Ben Kweller",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Waco Brothers [Night 2]",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Hideout"
+     },
+     {
+      "name": "Shreeve x Bernhard",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Greensky Bluegrass",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Salt Shed"
+     },
+     {
+      "name": "Mindchatter",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Outset"
+     },
+     {
+      "name": "Beltran",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Radius"
+     },
+     {
+      "name": "Omar+",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Radius"
+     },
+     {
+      "name": "russelbuck",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Outset"
+     },
+     {
+      "name": "Breathing Light",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Rico McFarland",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Kingston Mines"
+     },
+     {
+      "name": "Mike Wheeler",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Roy Davis Jr.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Ramova"
+     },
+     {
+      "name": "The Spits",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Environmental Encroachment",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Eric Lindell & The West Side Summer League",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Manwolves Presents NYE",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Martyrs'"
+     },
+     {
+      "name": "Runner and Bobby",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Knockaround the Clock",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Carol's Pub"
+     },
+     {
+      "name": "Local H",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Bottom Lounge"
+     },
+     {
+      "name": "Dylan Brady",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Concord Music Hall"
+     },
+     {
+      "name": "D.O.D",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Radius"
+     },
+     {
+      "name": "LP Giobbi",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Radius"
+     },
+     {
+      "name": "Nico Moreno",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Radius"
+     },
+     {
+      "name": "Dia Jane",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Cobra Lounge"
+     },
+     {
+      "name": "Charity Work",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "Broken Demeanor",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Flake Michigan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Mark Lavengood",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "SPACE"
+     },
+     {
+      "name": "The 1-800s",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Derek Caruso",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Stomatopod",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Odd Mob",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Radius"
+     },
+     {
+      "name": "Ernst",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Hungry Brain"
+     },
+     {
+      "name": "Anne Hills",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Mike Wheeler Band",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Rat Hole",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Arm Candy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Organic Music Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Henry Carpender",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "KATSEYE",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "United Center"
+     },
+     {
+      "name": "Brass Calf",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Buddy Guy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Aimee Zarder",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Color Club"
+     },
+     {
+      "name": "New Jazz Underground",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Victor Garcia Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Jazz Showcase"
+     },
+     {
+      "name": "Stuck",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "Manifest West",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Reggies"
+     },
+     {
+      "name": "J Bambii",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Alan Vuong",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "The Spine Stealers",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Dilator",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "RocHaus"
+     },
+     {
+      "name": "Vow",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "WC Social Club"
+     },
+     {
+      "name": "Autumn!",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Avondale Music Hall"
+     },
+     {
+      "name": "The Temptations",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Genesee"
+     },
+     {
+      "name": "Cold Court",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Ramova"
+     },
+     {
+      "name": "The Bad Examples",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "House of Heavy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Cobra Lounge"
+     },
+     {
+      "name": "Silk Parlor",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Cubby Bear"
+     },
+     {
+      "name": "G. Love & Special Sauce",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Garcia's"
+     },
+     {
+      "name": "Dogs With Hats",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "blood club",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "C.H.E.F.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Martyrs'"
+     },
+     {
+      "name": "Zakhoury",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Reggies"
+     },
+     {
+      "name": "sunshy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Chicken Bone",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "SPACE"
+     },
+     {
+      "name": "ERFnLO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Ava Brennan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Hungry Brain"
+     },
+     {
+      "name": "Brandon Good",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Carol's Pub"
+     },
+     {
+      "name": "Pure Intention",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "All the Wine",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Killmoves",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Ramova"
+     },
+     {
+      "name": "Social Cig",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "Paul Marinaro",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "SCUF",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Cubby Bear"
+     },
+     {
+      "name": "Ur Mom",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "Horsegirl",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "Stella Soleil & The Gypsy Carnivale",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Hollow Bastion",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Sparklmami",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Constellation"
+     },
+     {
+      "name": "Webb Wilder & The Beatnecks",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "daarling",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "The Long Goodbyes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Carol's Pub"
+     }
+    ]
+   },
+   "areas": {
+    "Wicker Park & Logan Square": {
+     "area": "Wicker Park & Logan Square",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "Chronic",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Jock",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Lip Service",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Constant Pain",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Carion Feeder",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Jaye Jayle",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Just a Fire",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Documa",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Sybris",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Interlay",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Carlile",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Mindchatter",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Outset"
+      },
+      {
+       "name": "Smoko Ono",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Outset"
+      },
+      {
+       "name": "NOTE2SELF",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Outset"
+      },
+      {
+       "name": "russelbuck",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Outset"
+      },
+      {
+       "name": "passengerprincess",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Outset"
+      },
+      {
+       "name": "sixwing",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Outset"
+      },
+      {
+       "name": "Kittenhouse",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Outset"
+      },
+      {
+       "name": "Demifiend",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Outset"
+      },
+      {
+       "name": "sulffffffur",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Outset"
+      },
+      {
+       "name": "care_online",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Outset"
+      },
+      {
+       "name": "Breathing Light",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "The Spits",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Uranium Club",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Dylan Brady",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Concord Music Hall"
+      },
+      {
+       "name": "umru",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Concord Music Hall"
+      },
+      {
+       "name": "Miss Madeline",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Concord Music Hall"
+      },
+      {
+       "name": "Kirk B2B DJ Thank You",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Concord Music Hall"
+      },
+      {
+       "name": "Broken Demeanor",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Moon Rules Apply",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Dulcit",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Frontega",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "The 1-800s",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "888nja",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Lucid Redd",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "FRIXKO",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "VELLSTON3",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "levalarie",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "OUTKX$T CLIQUE",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "5srael",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Stomatopod",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Prichard",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "The Most Distant Object",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "The Fuzzbox DJs",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Rat Hole",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Arm Candy",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "overfields",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Good Eve",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Organic Music Quartet",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Smooie",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Mr. Yipeman",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Brass Calf",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Blue Stoplights",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Aimee Zarder",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Color Club"
+      },
+      {
+       "name": "Cat Merkle",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Color Club"
+      },
+      {
+       "name": "Efi Malliaras",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Color Club"
+      },
+      {
+       "name": "Alan Vuong",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "Morning Silk",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Subterranean"
+      },
+      {
+       "name": "The Spine Stealers",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Doc Mino",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Nora Kenny",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Torch The Hive",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Claw Toe",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Heavy Sleeper",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Panther Style",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Autumn!",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Avondale Music Hall"
+      },
+      {
+       "name": "Pure Intention",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Heet Deth",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Babe Report",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Bog Power",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "All the Wine",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Caitlin Edwards",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "Acceptor",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "The Burlington"
+      },
+      {
+       "name": "daarling",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Plum",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Tapegun",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Empty Bottle"
+      },
+      {
+       "name": "Snowcuffs",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Empty Bottle"
+      }
+     ]
+    },
+    "West Loop & Pilsen": {
+     "area": "West Loop & Pilsen",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "I Hate Models",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Radius"
+      },
+      {
+       "name": "Daria Kolosova",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Radius"
+      },
+      {
+       "name": "Valentina Cappellari",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Radius"
+      },
+      {
+       "name": "Joe Kay",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Radius"
+      },
+      {
+       "name": "CTRLZORA",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Radius"
+      },
+      {
+       "name": "Disco Dom",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Radius"
+      },
+      {
+       "name": "Disco Deli",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Radius"
+      },
+      {
+       "name": "SG Lewis",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Radius"
+      },
+      {
+       "name": "Derrick Carter",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Radius"
+      },
+      {
+       "name": "Dazzle Camouflage",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Radius"
+      },
+      {
+       "name": "Waco Brothers [Night 1]",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Hideout"
+      },
+      {
+       "name": "The Handcuffs",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Hideout"
+      },
+      {
+       "name": "Gorgon City",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Radius"
+      },
+      {
+       "name": "Murda Beatz",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Radius"
+      },
+      {
+       "name": "KDAY",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Radius"
+      },
+      {
+       "name": "JESSD",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Radius"
+      },
+      {
+       "name": "Maceo Plex + Ben UFO",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Radius"
+      },
+      {
+       "name": "HotPretty",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Radius"
+      },
+      {
+       "name": "Gorilla Tuesday",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "The Raspberry Jams",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "Sweetie",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "Waco Brothers [Night 2]",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Hideout"
+      },
+      {
+       "name": "Trash Kickers",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Hideout"
+      },
+      {
+       "name": "Greensky Bluegrass",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Salt Shed"
+      },
+      {
+       "name": "Beltran",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Radius"
+      },
+      {
+       "name": "Kinahau b2b Sapian",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Radius"
+      },
+      {
+       "name": "Alves",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Radius"
+      },
+      {
+       "name": "Omar+",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Radius"
+      },
+      {
+       "name": "Virago",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Radius"
+      },
+      {
+       "name": "Clowver",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Radius"
+      },
+      {
+       "name": "Roy Davis Jr.",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Ramova"
+      },
+      {
+       "name": "Local H",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Bottom Lounge"
+      },
+      {
+       "name": "Masonic Wave",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Bottom Lounge"
+      },
+      {
+       "name": "D.O.D",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Radius"
+      },
+      {
+       "name": "Chris Luno b2b Gene Farris",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Radius"
+      },
+      {
+       "name": "LP Giobbi",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Radius"
+      },
+      {
+       "name": "Joplyn",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Radius"
+      },
+      {
+       "name": "Nico Moreno",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Radius"
+      },
+      {
+       "name": "NOVAH",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Radius"
+      },
+      {
+       "name": "Sim0neSim0ne",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Radius"
+      },
+      {
+       "name": "Jenny Fox",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Radius"
+      },
+      {
+       "name": "Dia Jane",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "Same Old Story",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "One Armed Boxer",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "Goldwaite",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "Odd Mob",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Radius"
+      },
+      {
+       "name": "Murphy's Law",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Radius"
+      },
+      {
+       "name": "Amal Nemer b2b Facu Baez",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Radius"
+      },
+      {
+       "name": "KATSEYE",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "United Center"
+      },
+      {
+       "name": "Cold Court",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Ramova"
+      },
+      {
+       "name": "House of Heavy",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Cobra Lounge"
+      },
+      {
+       "name": "G. Love & Special Sauce",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Garcia's"
+      },
+      {
+       "name": "Todd Carey",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Garcia's"
+      },
+      {
+       "name": "Killmoves",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Ramova"
+      }
+     ]
+    },
+    "North Suburbs": {
+     "area": "North Suburbs",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "Hello Dave",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Hey Nonny"
+      },
+      {
+       "name": "The Imperial Sound",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Hey Nonny"
+      },
+      {
+       "name": "Steve Gunn",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "SPACE"
+      },
+      {
+       "name": "James Elkington",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "SPACE"
+      },
+      {
+       "name": "Phillip-Michael Scales",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Hey Nonny"
+      },
+      {
+       "name": "Ben Kweller",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "SPACE"
+      },
+      {
+       "name": "Case Oats",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "SPACE"
+      },
+      {
+       "name": "Mark Lavengood",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "SPACE"
+      },
+      {
+       "name": "Anne Hills",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "SPACE"
+      },
+      {
+       "name": "New Jazz Underground",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "SPACE"
+      },
+      {
+       "name": "The Temptations",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Genesee"
+      },
+      {
+       "name": "The Bad Examples",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Hey Nonny"
+      },
+      {
+       "name": "Chicken Bone",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "SPACE"
+      },
+      {
+       "name": "Paul Marinaro",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Hey Nonny"
+      }
+     ]
+    }
+   },
+   "three": {
+    "area": null,
+    "start": "2026-12-27",
+    "end": "2027-01-16",
+    "acts": [
+     {
+      "name": "Chicago Jazz Composers Collective",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Green Mill"
+     },
+     {
+      "name": "Chronic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Hello Dave",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "Ike Reilly",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "Marquis Hill",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Jazz Showcase"
+     },
+     {
+      "name": "Delani Flores",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Torch The Hive",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Dave Specter",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Rempis/Abrams/Ra + Baker",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Hungry Brain"
+     },
+     {
+      "name": "I Hate Models",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Radius"
+     },
+     {
+      "name": "Joe Kay",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Radius"
+     },
+     {
+      "name": "Jaye Jayle",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Disco Dom",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Radius"
+     },
+     {
+      "name": "SG Lewis",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Radius"
+     },
+     {
+      "name": "Sybris",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "The Imperial Sound",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "Waco Brothers [Night 1]",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Hideout"
+     },
+     {
+      "name": "Neptune's Core",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "Steve Gunn",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Gorgon City",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Radius"
+     },
+     {
+      "name": "Maceo Plex + Ben UFO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Radius"
+     },
+     {
+      "name": "Gorilla Tuesday",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Cobra Lounge"
+     },
+     {
+      "name": "Kabir Dalawari",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "BoDeans",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Arcada"
+     },
+     {
+      "name": "Phillip-Michael Scales",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "Camp Edwards",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Ben Kweller",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Waco Brothers [Night 2]",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Hideout"
+     },
+     {
+      "name": "Shreeve x Bernhard",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Greensky Bluegrass",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Salt Shed"
+     },
+     {
+      "name": "Mindchatter",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Outset"
+     },
+     {
+      "name": "Beltran",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Radius"
+     },
+     {
+      "name": "Omar+",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Radius"
+     },
+     {
+      "name": "russelbuck",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Outset"
+     },
+     {
+      "name": "Breathing Light",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Rico McFarland",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Kingston Mines"
+     },
+     {
+      "name": "Mike Wheeler",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Roy Davis Jr.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Ramova"
+     },
+     {
+      "name": "The Spits",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Environmental Encroachment",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Eric Lindell & The West Side Summer League",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Manwolves Presents NYE",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Martyrs'"
+     },
+     {
+      "name": "Runner and Bobby",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Knockaround the Clock",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Carol's Pub"
+     },
+     {
+      "name": "Local H",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Bottom Lounge"
+     },
+     {
+      "name": "Dylan Brady",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Concord Music Hall"
+     },
+     {
+      "name": "D.O.D",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Radius"
+     },
+     {
+      "name": "LP Giobbi",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Radius"
+     },
+     {
+      "name": "Nico Moreno",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Radius"
+     },
+     {
+      "name": "Dia Jane",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Cobra Lounge"
+     },
+     {
+      "name": "Charity Work",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "Broken Demeanor",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Flake Michigan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Mark Lavengood",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "SPACE"
+     },
+     {
+      "name": "The 1-800s",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Derek Caruso",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Stomatopod",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Odd Mob",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Radius"
+     },
+     {
+      "name": "Ernst",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Hungry Brain"
+     },
+     {
+      "name": "Anne Hills",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Mike Wheeler Band",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Rat Hole",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Arm Candy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Organic Music Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Henry Carpender",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "KATSEYE",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "United Center"
+     },
+     {
+      "name": "Brass Calf",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Buddy Guy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Buddy Guy's"
+     },
+     {
+      "name": "Aimee Zarder",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Color Club"
+     },
+     {
+      "name": "New Jazz Underground",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Victor Garcia Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Jazz Showcase"
+     },
+     {
+      "name": "Stuck",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "Manifest West",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Reggies"
+     },
+     {
+      "name": "J Bambii",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Alan Vuong",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "The Spine Stealers",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Dilator",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "RocHaus"
+     },
+     {
+      "name": "Vow",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "WC Social Club"
+     },
+     {
+      "name": "Autumn!",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Avondale Music Hall"
+     },
+     {
+      "name": "The Temptations",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Genesee"
+     },
+     {
+      "name": "Cold Court",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Ramova"
+     },
+     {
+      "name": "The Bad Examples",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "House of Heavy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Cobra Lounge"
+     },
+     {
+      "name": "Silk Parlor",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Cubby Bear"
+     },
+     {
+      "name": "G. Love & Special Sauce",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Garcia's"
+     },
+     {
+      "name": "Dogs With Hats",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "blood club",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "C.H.E.F.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Martyrs'"
+     },
+     {
+      "name": "Zakhoury",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Reggies"
+     },
+     {
+      "name": "sunshy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Chicken Bone",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "SPACE"
+     },
+     {
+      "name": "ERFnLO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Ava Brennan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Hungry Brain"
+     },
+     {
+      "name": "Brandon Good",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Carol's Pub"
+     },
+     {
+      "name": "Pure Intention",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "All the Wine",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Killmoves",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Ramova"
+     },
+     {
+      "name": "Social Cig",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "Paul Marinaro",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "SCUF",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Cubby Bear"
+     },
+     {
+      "name": "Ur Mom",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "Horsegirl",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "Stella Soleil & The Gypsy Carnivale",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Hollow Bastion",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Sparklmami",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Constellation"
+     },
+     {
+      "name": "Webb Wilder & The Beatnecks",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "daarling",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "The Long Goodbyes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Carol's Pub"
+     },
+     {
+      "name": "Kangaroo",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "The Red Rose Jazz Band",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Gorton Center"
+     },
+     {
+      "name": "Rudolf Buchbinder",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Symphony Center"
+     },
+     {
+      "name": "Ninajirachi",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Radius"
+     },
+     {
+      "name": "Madame Starlet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Color Club"
+     },
+     {
+      "name": "Chicago Soul Jazz Collective",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Sam Robinson Quintet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Erez Dessel, An Encounter at Nippur",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Constellation"
+     },
+     {
+      "name": "ALL(H)OURS",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Joe's Live"
+     },
+     {
+      "name": "Civic Orchestra of Chicago",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Symphony Center"
+     },
+     {
+      "name": "Freddie Dixon Blues Band",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Astrobrite",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Pouch",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Paul Spring",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "Portugal. The Man",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Metro"
+     },
+     {
+      "name": "MANCHO sounds",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Chris Greene Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Stefan Hillesheim Band",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "Richard Daza y Caribe Son",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Old Town School"
+     },
+     {
+      "name": "Antje Duvekot & David Berkeley",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "SPACE"
+     },
+     {
+      "name": "MISSIO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "Refestramus",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Weaklung",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Taylor Bennett",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Garcia's"
+     },
+     {
+      "name": "The Grackles",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Allison Mahal & Ben Mulwana",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "FitzGerald's"
+     },
+     {
+      "name": "Parachute Day",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Rufus Sims & Kastaway",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "tenmonthsummer",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Sleeping Village"
+     },
+     {
+      "name": "Braxton Keith",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Joe's Live"
+     },
+     {
+      "name": "2 Minute Life",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "WC Social Club"
+     },
+     {
+      "name": "Apasionado Duo",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Gorton Center"
+     },
+     {
+      "name": "Chicago Farmer",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Hey Nonny"
+     },
+     {
+      "name": "AB Lag",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Cubby Bear"
+     },
+     {
+      "name": "Ultra Lights",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "Swirlies",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "The Roots",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Salt Shed"
+     },
+     {
+      "name": "John Roseboro",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Rebirth Brass Band",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Anna von Hausswolff",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Thalia Hall"
+     },
+     {
+      "name": "Lundberg / Meryhew / Henneman Shaw & Kwan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Constellation"
+     },
+     {
+      "name": "Om In Gold",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Reggies"
+     },
+     {
+      "name": "Arman Sangalang Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Hungry Brain"
+     },
+     {
+      "name": "V.V. Lightbody",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Sleeping Village"
+     },
+     {
+      "name": "Sunfallen",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Carol's Pub"
+     },
+     {
+      "name": "Regulator Watts",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "Nicole Moudaber",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Radius"
+     },
+     {
+      "name": "Ruptura and Witchhammer",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "The Burlington"
+     },
+     {
+      "name": "Black Cross Hotel",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Cobra Lounge"
+     },
+     {
+      "name": "Telehealth",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Ramova"
+     },
+     {
+      "name": "Night Spice",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Beat Kitchen"
+     },
+     {
+      "name": "zombAe",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Subterranean"
+     },
+     {
+      "name": "Gash",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "GMan Tavern"
+     },
+     {
+      "name": "Wussy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Hideout"
+     },
+     {
+      "name": "Chrissy Chlapecka",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Lincoln Hall"
+     },
+     {
+      "name": "Them & I",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Schubas"
+     },
+     {
+      "name": "Wild Horses",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "SPACE"
+     },
+     {
+      "name": "Scurvy Jazzby",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Constellation"
+     },
+     {
+      "name": "North By North",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Empty Bottle"
+     },
+     {
+      "name": "bbymutha",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Sleeping Village"
+     },
+     {
+      "name": "The Simple Remedy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Carol's Pub"
+     },
+     {
+      "name": "Dennis Cruz",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Radius"
+     },
+     {
+      "name": "ŁASZEWO",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Radius"
+     }
+    ]
+   }
+  },
+  "new-york": {
+   "city": {
+    "area": null,
+    "start": "2026-12-27",
+    "end": "2027-01-09",
+    "acts": [
+     {
+      "name": "Popcaan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Barclays Center"
+     },
+     {
+      "name": "Gursday",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "Kenny Barron Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Village Vanguard"
+     },
+     {
+      "name": "Chris Botti",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "Simaroni",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Bobby Amaru & Veda",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "City Winery"
+     },
+     {
+      "name": "Harlem Gospel Choir",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "Autumn Jones",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Bitter End"
+     },
+     {
+      "name": "AMBALEMA",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Alex Jean",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "Matt Pinto",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Jack Adams",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Outernational",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Bowery Palace"
+     },
+     {
+      "name": "Chris Potter Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Village Vanguard"
+     },
+     {
+      "name": "Marc Rebillet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Bowery Ballroom"
+     },
+     {
+      "name": "Joey Key Sade",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Dar Williams",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Bell House"
+     },
+     {
+      "name": "René Hélène",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "I.V.A.N.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Medeski, Martin, Metzger + Cline",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Le Poisson Rouge"
+     },
+     {
+      "name": "lespecial",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "Militia",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "DJR",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Phish",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "MSG"
+     },
+     {
+      "name": "The Sloppy Boys",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Littlefield"
+     },
+     {
+      "name": "Ripe",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Brooklyn Bowl"
+     },
+     {
+      "name": "Nowhere",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "megagonefree",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Purgatory"
+     },
+     {
+      "name": "Ian Asher",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Terminal 5"
+     },
+     {
+      "name": "ideasforconversations",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "William Black",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Brooklyn Steel"
+     },
+     {
+      "name": "The Buzz",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Orama",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Bowery Palace"
+     },
+     {
+      "name": "Polo & Pan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Knockdown Center"
+     },
+     {
+      "name": "Chrisette Michele",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "City Winery"
+     },
+     {
+      "name": "Parlour Magic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Danny Hanrahan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "ATLI",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Kingsland",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "John Dorney",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Bowery Palace"
+     },
+     {
+      "name": "The Breaks",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Le Poisson Rouge"
+     },
+     {
+      "name": "The Schwegs",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Josh Carus",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Flurry",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Bella Cloud",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Only Son",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pianos"
+     },
+     {
+      "name": "Adam Amram",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Two Headed Girl",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Tom Henry",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Frances De Vargas",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Torso",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Evi Bliss",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Rookie Mistake",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Dizzy Gillespie All-Stars",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-04",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "Yellow Eyes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Union Pool"
+     },
+     {
+      "name": "Bear Bosco & The Shiners",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Cory Henry",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "Head Level Pipe",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "My Friend Matthew",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Madilina",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Blue Spruce",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "Leah Hennessy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Brett Horton",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Cheap Steak",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Metalleg",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Olth",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Bowery Ballroom"
+     },
+     {
+      "name": "Tesseract",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Irving Plaza"
+     },
+     {
+      "name": "Tsab",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Kunal Merchant & Friends",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Public Records"
+     },
+     {
+      "name": "The Mastadonis Project",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Kiwi Jr.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Fielded",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "If The Shoe Fits",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Purgatory"
+     },
+     {
+      "name": "Carissa's Wierd",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Rough Trade"
+     },
+     {
+      "name": "The World Is A Beautiful Place & I Am No Longer Afraid To Die",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Saint Vitus"
+     },
+     {
+      "name": "TimaLikesMusic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Sultan Room"
+     },
+     {
+      "name": "Alan Vuong",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Pets Dot Com",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Grace Mincks",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Huron Hash",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Gentlewife",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Annsy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Sam Obrist",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "DUUNES",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Big Iron Echoes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Bitter End"
+     },
+     {
+      "name": "Southsidesilhouette",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Market Hotel"
+     },
+     {
+      "name": "Soul Blind",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Saint Vitus"
+     },
+     {
+      "name": "Otay:onii",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Seth WJ Hunt",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Silver Cup",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Elle Varner",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "City Winery"
+     },
+     {
+      "name": "Mert Firat",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Drom"
+     },
+     {
+      "name": "60 juno",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Terrace Martin",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "The Cab Ellis Orchestra",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Bowery Ballroom"
+     },
+     {
+      "name": "Portugal. The Man",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Brooklyn Steel"
+     },
+     {
+      "name": "Squirrels From Hell",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Wonny Jane",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Nose",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Static Erratic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Pete's Candy Store"
+     }
+    ]
+   },
+   "areas": {
+    "Williamsburg & Greenpoint": {
+     "area": "Williamsburg & Greenpoint",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "AMBALEMA",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Matt Pinto",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Jack Adams",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-28",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "René Hélène",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "I.V.A.N.",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Ripe",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Brooklyn Bowl"
+      },
+      {
+       "name": "ideasforconversations",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "Vegyn",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "William Black",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Brooklyn Steel"
+      },
+      {
+       "name": "The Buzz",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "Shady Nasty",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "Brutus VIII",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "Danny Hanrahan",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "ATLI",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Kingsland",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "The Ruckus",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "Bella Cloud",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Adam Amram",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Tom Henry",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Frances De Vargas",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Evi Bliss",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Rookie Mistake",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Yellow Eyes",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Union Pool"
+      },
+      {
+       "name": "Head Level Pipe",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "My Friend Matthew",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Madilina",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Kiwi Jr.",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "The World Is A Beautiful Place & I Am No Longer Afraid To Die",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Saint Vitus"
+      },
+      {
+       "name": "Snowing",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Saint Vitus"
+      },
+      {
+       "name": "Combat",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Saint Vitus"
+      },
+      {
+       "name": "Gentlewife",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Sam Obrist",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "DUUNES",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Baby's All Right"
+      },
+      {
+       "name": "Soul Blind",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Saint Vitus"
+      },
+      {
+       "name": "Bleed",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Saint Vitus"
+      },
+      {
+       "name": "The Virgos",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Saint Vitus"
+      },
+      {
+       "name": "MX LONELY",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Saint Vitus"
+      },
+      {
+       "name": "Portugal. The Man",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Brooklyn Steel"
+      },
+      {
+       "name": "Anthony Green",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Brooklyn Steel"
+      },
+      {
+       "name": "Squirrels From Hell",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Wonny Jane",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Pete's Candy Store"
+      },
+      {
+       "name": "Static Erratic",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Pete's Candy Store"
+      }
+     ]
+    },
+    "Bushwick & Ridgewood": {
+     "area": "Bushwick & Ridgewood",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "Gursday",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "soft spot",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "Militia",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Genitalia",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Nowhere",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "Doolittle",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "little slicer",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "megagonefree",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Purgatory"
+      },
+      {
+       "name": "eevie echoes",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Purgatory"
+      },
+      {
+       "name": "Outer Shapes",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-31",
+       "venue": "Purgatory"
+      },
+      {
+       "name": "Parlour Magic",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "Ryal",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "Flurry",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "Small Pond",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "Boris & The Mess",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "Torso",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Warboy",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-03",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Blue Spruce",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "Leah Hennessy",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Scout Gillett",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Oceanator",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Girl Puppy",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Frankie Sunswept & The Silver Moons",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "12090 AD",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-06",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Metalleg",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Mala Vista",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Ravagers",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Fielded",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "Ehiorobo",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Gold Sounds"
+      },
+      {
+       "name": "If The Shoe Fits",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Purgatory"
+      },
+      {
+       "name": "TimaLikesMusic",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Sultan Room"
+      },
+      {
+       "name": "Pets Dot Com",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "Feedback",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "The History Of",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Elsewhere"
+      },
+      {
+       "name": "Southsidesilhouette",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Market Hotel"
+      },
+      {
+       "name": "EA TJPercaso",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Market Hotel"
+      },
+      {
+       "name": "Otay:onii",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "The HIRS Collective",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "Fed Ash",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "TV Eye"
+      },
+      {
+       "name": "60 juno",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Elsewhere"
+      }
+     ]
+    },
+    "Lower East Side & East Village": {
+     "area": "Lower East Side & East Village",
+     "start": "2026-12-27",
+     "end": "2027-01-09",
+     "acts": [
+      {
+       "name": "Simaroni",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-27",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Outernational",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Bowery Palace"
+      },
+      {
+       "name": "Marc Rebillet",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Bowery Ballroom"
+      },
+      {
+       "name": "Joey Key Sade",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-29",
+       "venue": "Nublu"
+      },
+      {
+       "name": "DJR",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Circle Drive",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "2/14",
+       "role": "opener",
+       "songs": 3,
+       "date": "2026-12-30",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Orama",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-01",
+       "venue": "Bowery Palace"
+      },
+      {
+       "name": "John Dorney",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Bowery Palace"
+      },
+      {
+       "name": "The Schwegs",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Meow Meow",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Only Son",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Pianos"
+      },
+      {
+       "name": "Jordan Galland",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Pianos"
+      },
+      {
+       "name": "Two Headed Girl",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Sky Castles",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "At Risk",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Desk Job",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-02",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Bear Bosco & The Shiners",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Always Bethany",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Madeline Ritter",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Kate Nalon",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-05",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Brett Horton",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "whippoorwill",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Cheap Steak",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Shoulder",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Olth",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Bowery Ballroom"
+      },
+      {
+       "name": "Since My Beloved",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Bowery Ballroom"
+      },
+      {
+       "name": "Cash Only Tony's",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Bowery Ballroom"
+      },
+      {
+       "name": "Lorraine",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Bowery Ballroom"
+      },
+      {
+       "name": "Tsab",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Maze",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Nublu"
+      },
+      {
+       "name": "The Trojan Horns",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Nublu"
+      },
+      {
+       "name": "The Mastadonis Project",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-07",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Alan Vuong",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Makeout City",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Morning Silk",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Grace Mincks",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Claire Shutters",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Gracie Lou",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Huron Hash",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Coco Sachs & The Nuts",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Annsy",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Silent H",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-08",
+       "venue": "Nublu"
+      },
+      {
+       "name": "Silver Cup",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Issadora Ava",
+       "role": "opener",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Mercury Lounge"
+      },
+      {
+       "name": "Mert Firat",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Drom"
+      },
+      {
+       "name": "The Cab Ellis Orchestra",
+       "role": "headliner",
+       "songs": 3,
+       "date": "2027-01-09",
+       "venue": "Bowery Ballroom"
+      }
+     ]
+    }
+   },
+   "three": {
+    "area": null,
+    "start": "2026-12-27",
+    "end": "2027-01-16",
+    "acts": [
+     {
+      "name": "Popcaan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Barclays Center"
+     },
+     {
+      "name": "Gursday",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "Kenny Barron Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Village Vanguard"
+     },
+     {
+      "name": "Chris Botti",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "Simaroni",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Bobby Amaru & Veda",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "City Winery"
+     },
+     {
+      "name": "Harlem Gospel Choir",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "Autumn Jones",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Bitter End"
+     },
+     {
+      "name": "AMBALEMA",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-27",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Alex Jean",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "Matt Pinto",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Jack Adams",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-28",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Outernational",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Bowery Palace"
+     },
+     {
+      "name": "Chris Potter Quartet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Village Vanguard"
+     },
+     {
+      "name": "Marc Rebillet",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Bowery Ballroom"
+     },
+     {
+      "name": "Joey Key Sade",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Dar Williams",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Bell House"
+     },
+     {
+      "name": "René Hélène",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "I.V.A.N.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-29",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Medeski, Martin, Metzger + Cline",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Le Poisson Rouge"
+     },
+     {
+      "name": "lespecial",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "Militia",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "DJR",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Phish",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "MSG"
+     },
+     {
+      "name": "The Sloppy Boys",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Littlefield"
+     },
+     {
+      "name": "Ripe",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-30",
+      "venue": "Brooklyn Bowl"
+     },
+     {
+      "name": "Nowhere",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "megagonefree",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Purgatory"
+     },
+     {
+      "name": "Ian Asher",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Terminal 5"
+     },
+     {
+      "name": "ideasforconversations",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "William Black",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2026-12-31",
+      "venue": "Brooklyn Steel"
+     },
+     {
+      "name": "The Buzz",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Orama",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Bowery Palace"
+     },
+     {
+      "name": "Polo & Pan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Knockdown Center"
+     },
+     {
+      "name": "Chrisette Michele",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "City Winery"
+     },
+     {
+      "name": "Parlour Magic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Danny Hanrahan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "ATLI",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-01",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Kingsland",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "John Dorney",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Bowery Palace"
+     },
+     {
+      "name": "The Breaks",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Le Poisson Rouge"
+     },
+     {
+      "name": "The Schwegs",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Josh Carus",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Flurry",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Bella Cloud",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Only Son",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pianos"
+     },
+     {
+      "name": "Adam Amram",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Two Headed Girl",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Tom Henry",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Frances De Vargas",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-02",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Torso",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Evi Bliss",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Rookie Mistake",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-03",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Dizzy Gillespie All-Stars",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-04",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "Yellow Eyes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Union Pool"
+     },
+     {
+      "name": "Bear Bosco & The Shiners",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Cory Henry",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "Head Level Pipe",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "My Friend Matthew",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Madilina",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-05",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Blue Spruce",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "Leah Hennessy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-06",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Brett Horton",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Cheap Steak",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Metalleg",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Olth",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Bowery Ballroom"
+     },
+     {
+      "name": "Tesseract",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Irving Plaza"
+     },
+     {
+      "name": "Tsab",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Kunal Merchant & Friends",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Public Records"
+     },
+     {
+      "name": "The Mastadonis Project",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-07",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Kiwi Jr.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Fielded",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "If The Shoe Fits",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Purgatory"
+     },
+     {
+      "name": "Carissa's Wierd",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Rough Trade"
+     },
+     {
+      "name": "The World Is A Beautiful Place & I Am No Longer Afraid To Die",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Saint Vitus"
+     },
+     {
+      "name": "TimaLikesMusic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Sultan Room"
+     },
+     {
+      "name": "Alan Vuong",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Pets Dot Com",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Grace Mincks",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Huron Hash",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Gentlewife",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Annsy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Sam Obrist",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-08",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "DUUNES",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Big Iron Echoes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Bitter End"
+     },
+     {
+      "name": "Southsidesilhouette",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Market Hotel"
+     },
+     {
+      "name": "Soul Blind",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Saint Vitus"
+     },
+     {
+      "name": "Otay:onii",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "TV Eye"
+     },
+     {
+      "name": "Seth WJ Hunt",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Silver Cup",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Elle Varner",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "City Winery"
+     },
+     {
+      "name": "Mert Firat",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Drom"
+     },
+     {
+      "name": "60 juno",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Terrace Martin",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "The Cab Ellis Orchestra",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Bowery Ballroom"
+     },
+     {
+      "name": "Portugal. The Man",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Brooklyn Steel"
+     },
+     {
+      "name": "Squirrels From Hell",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Wonny Jane",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Nose",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Static Erratic",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-09",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "WAIVER.",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "Jennifer Zetlan",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Roulette"
+     },
+     {
+      "name": "Lilah Larson",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Union Pool"
+     },
+     {
+      "name": "Dan Bern",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Sofia Victoria",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Elena Schlax",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Valentine",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-10",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Aleksi",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Bowery Palace"
+     },
+     {
+      "name": "Orchestra of St. Luke's",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Carnegie Hall"
+     },
+     {
+      "name": "Bright Eyes",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Brooklyn Paramount"
+     },
+     {
+      "name": "Joe Vanable",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Kota & Friends",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-11",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "Jean-Michel Blais",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Le Poisson Rouge"
+     },
+     {
+      "name": "June McDoom",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Union Pool"
+     },
+     {
+      "name": "Kris Davis Trio",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Village Vanguard"
+     },
+     {
+      "name": "Tender Misfit",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Damon Locks Black Monument Ensemble",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Roulette"
+     },
+     {
+      "name": "PAOLA CRUZ",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Nublu"
+     },
+     {
+      "name": "Messer Chups",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Littlefield"
+     },
+     {
+      "name": "INK & Ebony Riley",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "DJ Goldfinger",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "David Foster",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Lianne Smith",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-12",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Ara Dinkjian and Marius Van Den Brink",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Drom"
+     },
+     {
+      "name": "Annie Blackman",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Told Slant",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Union Pool"
+     },
+     {
+      "name": "Ara Dinkjian & The New York Gypsy All-Stars",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Drom"
+     },
+     {
+      "name": "Nappy Roots",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Blue Note"
+     },
+     {
+      "name": "William Parker",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Roulette"
+     },
+     {
+      "name": "Keenan TreVon",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-13",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Josh Conway",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Someone Upstairs",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "david halo",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Purgatory"
+     },
+     {
+      "name": "Obituary",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Saint Vitus"
+     },
+     {
+      "name": "Lakecia Benjamin",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Le Poisson Rouge"
+     },
+     {
+      "name": "Mayva",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Doree",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Anywhere",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Marji Shemanski",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-14",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Tsons of Tsunami",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Baby's All Right"
+     },
+     {
+      "name": "Marshy",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "Ultra Deluxe",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Purgatory"
+     },
+     {
+      "name": "Mei Semones",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Rough Trade"
+     },
+     {
+      "name": "Bobby Rush",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Sony Hall"
+     },
+     {
+      "name": "Boolymon",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Res",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Public Records"
+     },
+     {
+      "name": "Slick Rick",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Brooklyn Bowl"
+     },
+     {
+      "name": "Mary Prescott",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Roulette"
+     },
+     {
+      "name": "Sink or Swim",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Brandon Batson",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Dr. J",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-15",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Outta Pocket",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Gold Sounds"
+     },
+     {
+      "name": "Party Pupils",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Le Poisson Rouge"
+     },
+     {
+      "name": "Inara George",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Union Pool"
+     },
+     {
+      "name": "The Womack Sisters",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Webster Hall"
+     },
+     {
+      "name": "Amani Burnham",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Mercury Lounge"
+     },
+     {
+      "name": "Sam Burton",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Elsewhere"
+     },
+     {
+      "name": "Jess Williamson",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Irving Plaza"
+     },
+     {
+      "name": "Gili Yalo",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Public Records"
+     },
+     {
+      "name": "ASTRLPLNE",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Rose Lee",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Freddy's"
+     },
+     {
+      "name": "Trouble With Kittens (Casbur solo)",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "American Anymen",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Pete's Candy Store"
+     },
+     {
+      "name": "Out Of System Transfer",
+      "role": "headliner",
+      "songs": 3,
+      "date": "2027-01-16",
+      "venue": "Pete's Candy Store"
+     }
+    ]
+   }
+  }
+ }
+}

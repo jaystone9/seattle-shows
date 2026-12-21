@@ -1,0 +1,1010 @@
+{
+ "date": "2026-12-21",
+ "window": "2026-12-27",
+ "by": "Sunday-night prep (scheduled task, fired Mon Dec 21)",
+ "note": "Headliners Dec 27–Jan 16 with no genres.json entry. NOT looked up yet: Jay's laptop (built-in browser, needed for the public last.fm pages) kept dropping offline, and WebSearch/WebFetch were used up by the venue refresh. Nothing was guessed; these show as Other / Local until a run with the laptop confirms them.",
+ "pending": [
+  {
+   "name": "Anna von Hausswolff",
+   "city": "seattle",
+   "date": "2027-01-12",
+   "venue": "Neumos"
+  },
+  {
+   "name": "Aryana León",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Hidden Hall"
+  },
+  {
+   "name": "Atomic Pines",
+   "city": "seattle",
+   "date": "2027-01-07",
+   "venue": "Conor Byrne"
+  },
+  {
+   "name": "Bazaar",
+   "city": "seattle",
+   "date": "2027-01-14",
+   "venue": "Neumos"
+  },
+  {
+   "name": "Bloqueador Solar",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "Hidden Hall"
+  },
+  {
+   "name": "Brake Down",
+   "city": "seattle",
+   "date": "2027-01-10",
+   "venue": "The Funhouse"
+  },
+  {
+   "name": "Clinton Fearon",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "Nectar Lounge"
+  },
+  {
+   "name": "Dingolay and Friends",
+   "city": "seattle",
+   "date": "2027-01-10",
+   "venue": "Royal Room"
+  },
+  {
+   "name": "Elvin Bishop",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Triple Door"
+  },
+  {
+   "name": "Familiar Faces",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "The Crocodile"
+  },
+  {
+   "name": "Frontliner & Vertile",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Substation"
+  },
+  {
+   "name": "Girl Parallel",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "Barboza"
+  },
+  {
+   "name": "Mbrascatu",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Royal Room"
+  },
+  {
+   "name": "Meldrop",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "The Neptune"
+  },
+  {
+   "name": "Ms Vee and a Badass Band",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "Royal Room"
+  },
+  {
+   "name": "Muppet Fuckers",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Darrell's"
+  },
+  {
+   "name": "Palatine Ave",
+   "city": "seattle",
+   "date": "2027-01-14",
+   "venue": "Hidden Hall"
+  },
+  {
+   "name": "Perennial",
+   "city": "seattle",
+   "date": "2027-01-13",
+   "venue": "Belltown Yacht Club"
+  },
+  {
+   "name": "Ranger and the Re-Arrangers",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "Triple Door"
+  },
+  {
+   "name": "Riot in Rhythm",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "The Funhouse"
+  },
+  {
+   "name": "Robo Pumpkin",
+   "city": "seattle",
+   "date": "2027-01-13",
+   "venue": "Black Lodge"
+  },
+  {
+   "name": "Samara Lennoxx",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Barboza"
+  },
+  {
+   "name": "Sean Atkins",
+   "city": "seattle",
+   "date": "2027-01-01",
+   "venue": "Conor Byrne"
+  },
+  {
+   "name": "Sex Mitten",
+   "city": "seattle",
+   "date": "2027-01-14",
+   "venue": "Skylark"
+  },
+  {
+   "name": "Skeleton Suits",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "The Funhouse"
+  },
+  {
+   "name": "Stylust",
+   "city": "seattle",
+   "date": "2027-01-14",
+   "venue": "Substation"
+  },
+  {
+   "name": "Swindler",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Tractor Tavern"
+  },
+  {
+   "name": "Swirlies",
+   "city": "seattle",
+   "date": "2027-01-13",
+   "venue": "Vera Project"
+  },
+  {
+   "name": "Taryn Hadfield",
+   "city": "seattle",
+   "date": "2027-01-11",
+   "venue": "Rabbit Box"
+  },
+  {
+   "name": "The Bale Jumpers",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Skylark"
+  },
+  {
+   "name": "The Stardust Crush",
+   "city": "seattle",
+   "date": "2027-01-14",
+   "venue": "Darrell's"
+  },
+  {
+   "name": "True Widow",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "Substation"
+  },
+  {
+   "name": "Void Dancer",
+   "city": "seattle",
+   "date": "2027-01-15",
+   "venue": "Sunset Tavern"
+  },
+  {
+   "name": "veggi",
+   "city": "seattle",
+   "date": "2027-01-16",
+   "venue": "Hidden Hall"
+  },
+  {
+   "name": "2 Minute Life",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "WC Social Club"
+  },
+  {
+   "name": "AB Lag",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Cubby Bear"
+  },
+  {
+   "name": "ALL(H)OURS",
+   "city": "chicago",
+   "date": "2027-01-11",
+   "venue": "Joe's Live"
+  },
+  {
+   "name": "Allison Mahal & Ben Mulwana",
+   "city": "chicago",
+   "date": "2027-01-14",
+   "venue": "FitzGerald's"
+  },
+  {
+   "name": "Anna von Hausswolff",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Thalia Hall"
+  },
+  {
+   "name": "Antje Duvekot & David Berkeley",
+   "city": "chicago",
+   "date": "2027-01-13",
+   "venue": "SPACE"
+  },
+  {
+   "name": "Apasionado Duo",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Gorton Center"
+  },
+  {
+   "name": "Arman Sangalang Quartet",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Hungry Brain"
+  },
+  {
+   "name": "Astrobrite",
+   "city": "chicago",
+   "date": "2027-01-11",
+   "venue": "Empty Bottle"
+  },
+  {
+   "name": "Black Cross Hotel",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Cobra Lounge"
+  },
+  {
+   "name": "Braxton Keith",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Joe's Live"
+  },
+  {
+   "name": "Chicago Farmer",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Hey Nonny"
+  },
+  {
+   "name": "Chicago Soul Jazz Collective",
+   "city": "chicago",
+   "date": "2027-01-10",
+   "venue": "SPACE"
+  },
+  {
+   "name": "Chrissy Chlapecka",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Lincoln Hall"
+  },
+  {
+   "name": "Chronic",
+   "city": "chicago",
+   "date": "2026-12-27",
+   "venue": "Subterranean"
+  },
+  {
+   "name": "Dennis Cruz",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Radius"
+  },
+  {
+   "name": "Erez Dessel, An Encounter at Nippur",
+   "city": "chicago",
+   "date": "2027-01-10",
+   "venue": "Constellation"
+  },
+  {
+   "name": "Ernst",
+   "city": "chicago",
+   "date": "2027-01-03",
+   "venue": "Hungry Brain"
+  },
+  {
+   "name": "Freddie Dixon Blues Band",
+   "city": "chicago",
+   "date": "2027-01-11",
+   "venue": "SPACE"
+  },
+  {
+   "name": "Gash",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "GMan Tavern"
+  },
+  {
+   "name": "John Roseboro",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Schubas"
+  },
+  {
+   "name": "Kangaroo",
+   "city": "chicago",
+   "date": "2027-01-10",
+   "venue": "The Burlington"
+  },
+  {
+   "name": "Lundberg / Meryhew / Henneman Shaw & Kwan",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Constellation"
+  },
+  {
+   "name": "MANCHO sounds",
+   "city": "chicago",
+   "date": "2027-01-13",
+   "venue": "Empty Bottle"
+  },
+  {
+   "name": "Mike Wheeler Band",
+   "city": "chicago",
+   "date": "2027-01-05",
+   "venue": "FitzGerald's"
+  },
+  {
+   "name": "Nicole Moudaber",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Radius"
+  },
+  {
+   "name": "Night Spice",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Beat Kitchen"
+  },
+  {
+   "name": "North By North",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Empty Bottle"
+  },
+  {
+   "name": "Om In Gold",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Reggies"
+  },
+  {
+   "name": "Organic Music Quartet",
+   "city": "chicago",
+   "date": "2027-01-06",
+   "venue": "Empty Bottle"
+  },
+  {
+   "name": "Parachute Day",
+   "city": "chicago",
+   "date": "2027-01-14",
+   "venue": "Subterranean"
+  },
+  {
+   "name": "Paul Spring",
+   "city": "chicago",
+   "date": "2027-01-12",
+   "venue": "Beat Kitchen"
+  },
+  {
+   "name": "Pouch",
+   "city": "chicago",
+   "date": "2027-01-12",
+   "venue": "The Burlington"
+  },
+  {
+   "name": "Rebirth Brass Band",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "SPACE"
+  },
+  {
+   "name": "Refestramus",
+   "city": "chicago",
+   "date": "2027-01-13",
+   "venue": "Reggies"
+  },
+  {
+   "name": "Regulator Watts",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Empty Bottle"
+  },
+  {
+   "name": "Richard Daza y Caribe Son",
+   "city": "chicago",
+   "date": "2027-01-13",
+   "venue": "Old Town School"
+  },
+  {
+   "name": "Rudolf Buchbinder",
+   "city": "chicago",
+   "date": "2027-01-10",
+   "venue": "Symphony Center"
+  },
+  {
+   "name": "Rufus Sims & Kastaway",
+   "city": "chicago",
+   "date": "2027-01-14",
+   "venue": "Beat Kitchen"
+  },
+  {
+   "name": "Ruptura and Witchhammer",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "The Burlington"
+  },
+  {
+   "name": "SCUF",
+   "city": "chicago",
+   "date": "2027-01-09",
+   "venue": "Cubby Bear"
+  },
+  {
+   "name": "Sam Robinson Quintet",
+   "city": "chicago",
+   "date": "2027-01-10",
+   "venue": "Reggies"
+  },
+  {
+   "name": "Scurvy Jazzby",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Constellation"
+  },
+  {
+   "name": "Stefan Hillesheim Band",
+   "city": "chicago",
+   "date": "2027-01-13",
+   "venue": "Hey Nonny"
+  },
+  {
+   "name": "Sunfallen",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Carol's Pub"
+  },
+  {
+   "name": "Swirlies",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Lincoln Hall"
+  },
+  {
+   "name": "Sybris",
+   "city": "chicago",
+   "date": "2026-12-29",
+   "venue": "Empty Bottle"
+  },
+  {
+   "name": "Taylor Bennett",
+   "city": "chicago",
+   "date": "2027-01-14",
+   "venue": "Garcia's"
+  },
+  {
+   "name": "Telehealth",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Ramova"
+  },
+  {
+   "name": "The Grackles",
+   "city": "chicago",
+   "date": "2027-01-14",
+   "venue": "The Burlington"
+  },
+  {
+   "name": "The Red Rose Jazz Band",
+   "city": "chicago",
+   "date": "2027-01-10",
+   "venue": "Gorton Center"
+  },
+  {
+   "name": "The Roots",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Salt Shed"
+  },
+  {
+   "name": "Them & I",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Schubas"
+  },
+  {
+   "name": "V.V. Lightbody",
+   "city": "chicago",
+   "date": "2027-01-15",
+   "venue": "Sleeping Village"
+  },
+  {
+   "name": "Weaklung",
+   "city": "chicago",
+   "date": "2027-01-14",
+   "venue": "Empty Bottle"
+  },
+  {
+   "name": "Wild Horses",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "SPACE"
+  },
+  {
+   "name": "Wussy",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Hideout"
+  },
+  {
+   "name": "tenmonthsummer",
+   "city": "chicago",
+   "date": "2027-01-14",
+   "venue": "Sleeping Village"
+  },
+  {
+   "name": "zombAe",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Subterranean"
+  },
+  {
+   "name": "ŁASZEWO",
+   "city": "chicago",
+   "date": "2027-01-16",
+   "venue": "Radius"
+  },
+  {
+   "name": "ASTRLPLNE",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Freddy's"
+  },
+  {
+   "name": "Aleksi",
+   "city": "new-york",
+   "date": "2027-01-11",
+   "venue": "Bowery Palace"
+  },
+  {
+   "name": "Amani Burnham",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Mercury Lounge"
+  },
+  {
+   "name": "American Anymen",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Annie Blackman",
+   "city": "new-york",
+   "date": "2027-01-13",
+   "venue": "Mercury Lounge"
+  },
+  {
+   "name": "Annsy",
+   "city": "new-york",
+   "date": "2027-01-08",
+   "venue": "Nublu"
+  },
+  {
+   "name": "Anywhere",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Ara Dinkjian & The New York Gypsy All-Stars",
+   "city": "new-york",
+   "date": "2027-01-13",
+   "venue": "Drom"
+  },
+  {
+   "name": "Ara Dinkjian and Marius Van Den Brink",
+   "city": "new-york",
+   "date": "2027-01-13",
+   "venue": "Drom"
+  },
+  {
+   "name": "Bobby Amaru & Veda",
+   "city": "new-york",
+   "date": "2026-12-27",
+   "venue": "City Winery"
+  },
+  {
+   "name": "Boolymon",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Elsewhere"
+  },
+  {
+   "name": "Brandon Batson",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Bright Eyes",
+   "city": "new-york",
+   "date": "2027-01-11",
+   "venue": "Brooklyn Paramount"
+  },
+  {
+   "name": "Chrisette Michele",
+   "city": "new-york",
+   "date": "2027-01-01",
+   "venue": "City Winery"
+  },
+  {
+   "name": "DJ Goldfinger",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Sony Hall"
+  },
+  {
+   "name": "Damon Locks Black Monument Ensemble",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Roulette"
+  },
+  {
+   "name": "Dan Bern",
+   "city": "new-york",
+   "date": "2027-01-10",
+   "venue": "Mercury Lounge"
+  },
+  {
+   "name": "David Foster",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Doree",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Dr. J",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Elena Schlax",
+   "city": "new-york",
+   "date": "2027-01-10",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Gili Yalo",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Public Records"
+  },
+  {
+   "name": "INK & Ebony Riley",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Blue Note"
+  },
+  {
+   "name": "If The Shoe Fits",
+   "city": "new-york",
+   "date": "2027-01-08",
+   "venue": "Purgatory"
+  },
+  {
+   "name": "Inara George",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Union Pool"
+  },
+  {
+   "name": "Jean-Michel Blais",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Le Poisson Rouge"
+  },
+  {
+   "name": "Jennifer Zetlan",
+   "city": "new-york",
+   "date": "2027-01-10",
+   "venue": "Roulette"
+  },
+  {
+   "name": "Jess Williamson",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Irving Plaza"
+  },
+  {
+   "name": "Joe Vanable",
+   "city": "new-york",
+   "date": "2027-01-11",
+   "venue": "Nublu"
+  },
+  {
+   "name": "Josh Conway",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Baby's All Right"
+  },
+  {
+   "name": "Kota & Friends",
+   "city": "new-york",
+   "date": "2027-01-11",
+   "venue": "Blue Note"
+  },
+  {
+   "name": "Kris Davis Trio",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Village Vanguard"
+  },
+  {
+   "name": "Kunal Merchant & Friends",
+   "city": "new-york",
+   "date": "2027-01-07",
+   "venue": "Public Records"
+  },
+  {
+   "name": "Lakecia Benjamin",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Le Poisson Rouge"
+  },
+  {
+   "name": "Leah Hennessy",
+   "city": "new-york",
+   "date": "2027-01-06",
+   "venue": "TV Eye"
+  },
+  {
+   "name": "Lianne Smith",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Lilah Larson",
+   "city": "new-york",
+   "date": "2027-01-10",
+   "venue": "Union Pool"
+  },
+  {
+   "name": "Marji Shemanski",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Marshy",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Gold Sounds"
+  },
+  {
+   "name": "Mary Prescott",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Roulette"
+  },
+  {
+   "name": "Mayva",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Elsewhere"
+  },
+  {
+   "name": "Mei Semones",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Rough Trade"
+  },
+  {
+   "name": "Messer Chups",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Littlefield"
+  },
+  {
+   "name": "Nappy Roots",
+   "city": "new-york",
+   "date": "2027-01-13",
+   "venue": "Blue Note"
+  },
+  {
+   "name": "Nowhere",
+   "city": "new-york",
+   "date": "2026-12-31",
+   "venue": "Gold Sounds"
+  },
+  {
+   "name": "Obituary",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Saint Vitus"
+  },
+  {
+   "name": "Orchestra of St. Luke's",
+   "city": "new-york",
+   "date": "2027-01-11",
+   "venue": "Carnegie Hall"
+  },
+  {
+   "name": "Otay:onii",
+   "city": "new-york",
+   "date": "2027-01-09",
+   "venue": "TV Eye"
+  },
+  {
+   "name": "Out Of System Transfer",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Outta Pocket",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Gold Sounds"
+  },
+  {
+   "name": "PAOLA CRUZ",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Nublu"
+  },
+  {
+   "name": "Party Pupils",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Le Poisson Rouge"
+  },
+  {
+   "name": "Res",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Public Records"
+  },
+  {
+   "name": "Rose Lee",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Freddy's"
+  },
+  {
+   "name": "Sam Burton",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Elsewhere"
+  },
+  {
+   "name": "Sink or Swim",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Mercury Lounge"
+  },
+  {
+   "name": "Slick Rick",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Brooklyn Bowl"
+  },
+  {
+   "name": "Sofia Victoria",
+   "city": "new-york",
+   "date": "2027-01-10",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Someone Upstairs",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Mercury Lounge"
+  },
+  {
+   "name": "Tender Misfit",
+   "city": "new-york",
+   "date": "2027-01-12",
+   "venue": "Mercury Lounge"
+  },
+  {
+   "name": "Terrace Martin",
+   "city": "new-york",
+   "date": "2027-01-09",
+   "venue": "Blue Note"
+  },
+  {
+   "name": "The Schwegs",
+   "city": "new-york",
+   "date": "2027-01-02",
+   "venue": "Mercury Lounge"
+  },
+  {
+   "name": "The Womack Sisters",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Webster Hall"
+  },
+  {
+   "name": "TimaLikesMusic",
+   "city": "new-york",
+   "date": "2027-01-08",
+   "venue": "Sultan Room"
+  },
+  {
+   "name": "Told Slant",
+   "city": "new-york",
+   "date": "2027-01-13",
+   "venue": "Union Pool"
+  },
+  {
+   "name": "Trouble With Kittens (Casbur solo)",
+   "city": "new-york",
+   "date": "2027-01-16",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "Tsons of Tsunami",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Baby's All Right"
+  },
+  {
+   "name": "Ultra Deluxe",
+   "city": "new-york",
+   "date": "2027-01-15",
+   "venue": "Purgatory"
+  },
+  {
+   "name": "Valentine",
+   "city": "new-york",
+   "date": "2027-01-10",
+   "venue": "Pete's Candy Store"
+  },
+  {
+   "name": "WAIVER.",
+   "city": "new-york",
+   "date": "2027-01-10",
+   "venue": "Gold Sounds"
+  },
+  {
+   "name": "William Parker",
+   "city": "new-york",
+   "date": "2027-01-13",
+   "venue": "Roulette"
+  },
+  {
+   "name": "Yellow Eyes",
+   "city": "new-york",
+   "date": "2027-01-05",
+   "venue": "Union Pool"
+  },
+  {
+   "name": "david halo",
+   "city": "new-york",
+   "date": "2027-01-14",
+   "venue": "Purgatory"
+  }
+ ]
+}
