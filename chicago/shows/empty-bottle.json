@@ -2,26 +2,6 @@
   {
     "venue": "Empty Bottle",
     "room": null,
-    "title": "Packaging",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/packaging-empty-bottle-20261217",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
-    "title": "The Repent (with Cel Ray, Animatronic)",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.songkick.com/concerts/43525901-repent-at-empty-bottle",
-    "status": null
-  },
-  {
-    "venue": "Empty Bottle",
-    "room": null,
     "title": "Bursting (with French Inhaler, Sour House, Palace Guard)",
     "date": "2026-12-21",
     "doors": "20:00",
@@ -72,6 +52,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Sybris (with Interlay, Carlile)",
+    "date": "2026-12-29",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/sybris-empty-bottle-20261229",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "The Spits (with Uranium Club)",
     "date": "2026-12-31",
     "doors": "20:00",
@@ -97,6 +87,16 @@
     "doors": null,
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/arm-candy-album-release-empty-bottle-tickets/14451004",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Organic Music Quartet (with Smooie, Mr. Yipeman)",
+    "date": "2027-01-06",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/organic-music-quartet-empty-bottle-20270106",
     "status": null
   },
   {
@@ -152,6 +152,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Weaklung (with Model Living, Shouldered, Stick Horse)",
+    "date": "2027-01-14",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/weaklung-empty-bottle-20270114",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Regulator Watts (with Bursting, Mike Lust DJ Set)",
     "date": "2027-01-15",
     "doors": "21:00",
@@ -177,6 +187,26 @@
     "doors": null,
     "start": "21:00",
     "url": "https://www.ticketweb.com/event/free-monday-w-toadvine-empty-bottle-tickets/15095753",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Groovy Magic (with Yin Waster, La Croix Mystique)",
+    "date": "2027-01-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/groovy-magic-empty-bottle-20270119",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Sylvia Ivy Spirit Ensemble (with gs70)",
+    "date": "2027-01-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/sylvia-ivy-spirit-ensemble-empty-bottle-20270120",
     "status": null
   },
   {
@@ -212,11 +242,61 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "NightFreak (with Perro Mundo, Ritual Cross, Sociedad Salvaje)",
+    "date": "2027-01-25",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/nightfreak-empty-bottle-20270125",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Iron Years (with Slow Riser, Shading the Sun)",
+    "date": "2027-01-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/iron-years-empty-bottle-20270126",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Sham (with Frances Chang, The Maxwell Blast)",
+    "date": "2027-01-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/sham-empty-bottle-20270127",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Ve'ondre",
     "date": "2027-01-29",
     "doors": null,
     "start": "22:00",
     "url": "https://www.ticketweb.com/event/veondre-empty-bottle-tickets/15088693",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Ratboys (with The Flooding, Graham Hunt, Just Penelope)",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/ratboys-empty-bottle-20270130",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Cocojoey (with Pudding, Club Drippy)",
+    "date": "2027-02-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/cocojoey-empty-bottle-20270201",
     "status": null
   },
   {
@@ -252,6 +332,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Runner and Bobby",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/runner-and-bobby-empty-bottle-20270213",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Bonny Doon",
     "date": "2027-02-17",
     "doors": "20:00",
@@ -282,12 +372,42 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "deBasement",
+    "date": "2027-02-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/debasement-empty-bottle-20270221",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Mia Joy (with Starcharm, Sleeper's Bell)",
+    "date": "2027-02-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/mia-joy-empty-bottle-20270226",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Way Dynamic (with Star Moles)",
     "date": "2027-03-05",
     "doors": "21:00",
     "start": "22:00",
     "url": "https://www.ticketweb.com/event/sold-out-way-dynamic-empty-bottle-tickets/14936823",
     "status": "sold out"
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Mdou Moctar",
+    "date": "2027-03-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/mdou-moctar-empty-bottle-20270309",
+    "status": null
   },
   {
     "venue": "Empty Bottle",
@@ -412,6 +532,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Gwenifer Raymond (with Beefheart & McQuinn)",
+    "date": "2027-04-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/gwenifer-raymond-empty-bottle-20270411",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "Gyasi (with Daisychain)",
     "date": "2027-04-15",
     "doors": "20:00",
@@ -442,6 +572,16 @@
   {
     "venue": "Empty Bottle",
     "room": null,
+    "title": "Gyedu-Blay Ambolley",
+    "date": "2027-05-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/gyedu-blay-ambolley-empty-bottle-20270502",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
     "title": "The Limiñanas (with Native Sun)",
     "date": "2027-05-09",
     "doors": "20:00",
@@ -457,6 +597,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/show/zouz-empty-bottle-20270512",
+    "status": null
+  },
+  {
+    "venue": "Empty Bottle",
+    "room": null,
+    "title": "Earth Tongue",
+    "date": "2027-06-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/earth-tongue-empty-bottle-20270627",
     "status": null
   }
 ]

@@ -2,21 +2,11 @@
   {
     "venue": "Brooklyn Steel",
     "room": null,
-    "title": "LYNY",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/lyny-brooklyn-steel-20261218",
-    "status": null
-  },
-  {
-    "venue": "Brooklyn Steel",
-    "room": null,
     "title": "William Black",
     "date": "2026-12-31",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/william-black-brooklyn-steel-20261231",
+    "start": "22:00",
+    "url": "https://www.axs.com/events/1610753",
     "status": null
   },
   {
@@ -25,8 +15,8 @@
     "title": "Portugal. The Man (with Anthony Green)",
     "date": "2027-01-09",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/portugal-the-man-brooklyn-steel-20270109",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1676077",
     "status": null
   },
   {
@@ -35,8 +25,8 @@
     "title": "3BallMTY",
     "date": "2027-01-22",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/3ballmty-brooklyn-steel-20270122",
+    "start": "21:00",
+    "url": "https://www.axs.com/events/1605544",
     "status": null
   },
   {
@@ -45,8 +35,8 @@
     "title": "SABAI (with Hoang)",
     "date": "2027-01-23",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/sabai-brooklyn-steel-20270123",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1527345",
     "status": null
   },
   {
@@ -55,8 +45,8 @@
     "title": "feeble little horse (with Snuggle)",
     "date": "2027-02-04",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/feeble-little-horse-brooklyn-steel-20270204",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1457698",
     "status": null
   },
   {
@@ -65,8 +55,8 @@
     "title": "La Roux",
     "date": "2027-02-05",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/la-roux-brooklyn-steel-20270205",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1613779",
     "status": null
   },
   {
@@ -75,8 +65,8 @@
     "title": "Dinosaur Jr.",
     "date": "2027-02-11",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/dinosaur-jr-brooklyn-steel-20270211",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1587767",
     "status": null
   },
   {
@@ -85,8 +75,8 @@
     "title": "Dinosaur Jr. (with Starcrawler)",
     "date": "2027-02-12",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/dinosaur-jr-brooklyn-steel-20270212",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1587768",
     "status": null
   },
   {
@@ -95,8 +85,8 @@
     "title": "Effin",
     "date": "2027-02-13",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/effin-brooklyn-steel-20270213",
+    "start": "21:00",
+    "url": "https://www.axs.com/events/1656520",
     "status": null
   },
   {

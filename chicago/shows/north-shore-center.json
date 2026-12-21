@@ -121,6 +121,16 @@
   },
   {
     "venue": "North Shore Center for the Performing Arts",
+    "room": null,
+    "title": "Third Coast Symphony: Mahler 2",
+    "date": "2027-04-18",
+    "doors": null,
+    "start": "15:00",
+    "url": "https://www.ticketmaster.com/third-coast-symphony-mahler-2-skokie-illinois-04-18-2027/event/0700658BE6E2BD67",
+    "status": null
+  },
+  {
+    "venue": "North Shore Center for the Performing Arts",
     "room": "George Van Dusen Theatre",
     "title": "The Allman Betts Band",
     "date": "2027-05-28",

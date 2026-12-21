@@ -2,16 +2,6 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "The Home Team (with Instant Crush, Palettes, Pine Box)",
-    "date": "2026-12-17",
-    "doors": "18:30",
-    "start": "19:30",
-    "url": "https://www.elcorazonseattle.com/shows/the-home-team-17-dec",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
     "title": "Mustard Plug (with The Planet Smashers, The Venomous Pinks, Mister Blank)",
     "date": "2027-01-14",
     "doors": "19:00",
@@ -43,7 +33,7 @@
     "venue": "El Corazón",
     "room": null,
     "title": "Haunt Me (with Midi Memory, Stare Away, Datura)",
-    "date": "2027-02-06",
+    "date": "2027-02-07",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/haunt-me-07-feb",
@@ -217,6 +207,26 @@
     "doors": "20:00",
     "start": "20:30",
     "url": "https://www.elcorazonseattle.com/shows/aesthetic-perfection-13-apr",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Aesthetic Perfection",
+    "date": "2027-04-13",
+    "doors": "20:30",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43543542-aesthetic-perfection-at-el-corazon",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Council Hill",
+    "date": "2027-04-14",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://songkick.com/concerts/43543554-council-hill-at-el-corazon",
     "status": null
   },
   {

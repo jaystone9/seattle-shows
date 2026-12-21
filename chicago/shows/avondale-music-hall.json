@@ -2,20 +2,10 @@
   {
     "venue": "Avondale Music Hall",
     "room": null,
-    "title": "Dani Thorne",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": null,
-    "url": "https://songkick.com/concerts/43573240-dani-thorne-at-avondale-music-hall",
-    "status": null
-  },
-  {
-    "venue": "Avondale Music Hall",
-    "room": null,
     "title": "Autumn!",
     "date": "2027-01-08",
     "doors": null,
-    "start": null,
+    "start": "19:00",
     "url": "https://wl.eventim.us/event/autumn/710216?afflky=AvondaleMusicHall",
     "status": null
   },
@@ -66,7 +56,7 @@
     "date": "2027-02-20",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43567199-protect-at-avondale-music-hall",
+    "url": "https://www.axs.com/events/1744079",
     "status": null
   },
   {
@@ -96,7 +86,17 @@
     "date": "2027-03-10",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43548202-andrea-bejar-at-backline-at-avondale-music-hall",
+    "url": "https://www.axs.com/events/1730895",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
+    "title": "Warlord Colossus",
+    "date": "2027-04-13",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1746636",
     "status": null
   },
   {

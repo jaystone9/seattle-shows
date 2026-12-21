@@ -2,56 +2,6 @@
   {
     "venue": "Elsewhere",
     "room": "Zone One",
-    "title": "Reverend Baron (with John Andrews and the Yawns)",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.elsewhere.club/events/2004310948000",
-    "status": null
-  },
-  {
-    "venue": "Elsewhere",
-    "room": "Hall",
-    "title": "Combo Chimbita (with Yasser Tejeda, Discolocas)",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.elsewhere.club/events/2004442030070",
-    "status": null
-  },
-  {
-    "venue": "Elsewhere",
-    "room": "Zone One",
-    "title": "SosMula (with Ricky Hil)",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.elsewhere.club/events/2002591068795",
-    "status": null
-  },
-  {
-    "venue": "Elsewhere",
-    "room": "Hall",
-    "title": "Son Lux",
-    "date": "2026-12-19",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.elsewhere.club/events/2006005649899",
-    "status": null
-  },
-  {
-    "venue": "Elsewhere",
-    "room": "Zone One",
-    "title": "Sour Widows (with Taxidermists, Dimitri Giannopoulos)",
-    "date": "2026-12-19",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://www.elsewhere.club/events/2003012533407",
-    "status": null
-  },
-  {
-    "venue": "Elsewhere",
-    "room": "Zone One",
     "title": "Parlour Magic (with Ryal)",
     "date": "2027-01-01",
     "doors": null,
@@ -291,12 +241,42 @@
   },
   {
     "venue": "Elsewhere",
+    "room": null,
+    "title": "Purity Ring",
+    "date": "2027-02-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43465184-purity-ring-at-elsewhere",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
     "room": "Hall",
     "title": "Ikkimel",
     "date": "2027-02-19",
     "doors": null,
     "start": "19:00",
     "url": "https://www.elsewhere.club/events/2001022137078",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
+    "room": null,
+    "title": "Cult Member",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43565369-cult-member-at-elsewhere",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
+    "room": null,
+    "title": "Shadow Wizard Money Gang",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43570934-shadow-wizard-money-gang-at-elsewhere",
     "status": null
   },
   {
@@ -331,12 +311,32 @@
   },
   {
     "venue": "Elsewhere",
+    "room": null,
+    "title": "BAUGRUPPE90 (with Faster Horses)",
+    "date": "2027-02-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43567373-baugruppe90-at-elsewhere",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
     "room": "Zone One",
     "title": "Beach Vacation (with Makeout City, Dead Love Triangle)",
     "date": "2027-02-27",
     "doors": null,
     "start": "19:00",
     "url": "https://www.elsewhere.club/events/2002081708284",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
+    "room": null,
+    "title": "Petit Biscuit",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43572006-petit-biscuit-at-elsewhere",
     "status": null
   },
   {
@@ -417,6 +417,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.elsewhere.club/events/2003357876337",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
+    "room": null,
+    "title": "Billy Marchiafava",
+    "date": "2027-04-15",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43586783-billy-marchiafava-at-elsewhere",
     "status": null
   },
   {

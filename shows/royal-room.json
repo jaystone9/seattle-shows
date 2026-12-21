@@ -2,26 +2,6 @@
   {
     "venue": "The Royal Room",
     "room": null,
-    "title": "Home for the Holidays: Critical Mass Big Band (with Danny Quintero, Sugartime Trio)",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/home-for-the-holidays-critical-mass-big-band/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Crack Sabbath Xmas Show",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/crack-sabbath-xmas-show-2/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
     "title": "Fresh Ears Featuring the Nate Wuethrich Quartet",
     "date": "2026-12-22",
     "doors": null,
@@ -97,6 +77,16 @@
     "doors": null,
     "start": "15:00",
     "url": "https://theroyalroomseattle.com/event/ray-skjelbred-trio-hot-chicago-jazz-2/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Dingolay and Friends",
+    "date": "2027-01-10",
+    "doors": "17:30",
+    "start": "18:30",
+    "url": "https://theroyalroomseattle.com/event/dingolay-and-friends-caribbean-music/",
     "status": null
   },
   {

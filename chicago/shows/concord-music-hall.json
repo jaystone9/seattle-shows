@@ -122,11 +122,31 @@
   {
     "venue": "Concord Music Hall",
     "room": null,
+    "title": "Ravenscoon",
+    "date": "2027-04-16",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://americanarenas.com/venue/concord-music-hall/",
+    "status": null
+  },
+  {
+    "venue": "Concord Music Hall",
+    "room": null,
     "title": "Klangphonics",
     "date": "2027-04-27",
     "doors": "20:00",
     "start": null,
     "url": "https://concordmusichall.com/calendar/klangphonics/",
+    "status": null
+  },
+  {
+    "venue": "Concord Music Hall",
+    "room": null,
+    "title": "Infekt",
+    "date": "2027-05-22",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://americanarenas.com/venue/concord-music-hall/",
     "status": null
   }
 ]

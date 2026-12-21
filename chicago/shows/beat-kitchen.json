@@ -2,26 +2,6 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "No Info (with Nick Von, Yin Waster)",
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/no-info/712089",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
-    "title": "The Dog & Everything (with Andrew Volpe from Ludo, Champions, Saraphine)",
-    "date": "2026-12-19",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://wl.seetickets.us/event/the-dog-and-everything-a-very-2003-holiday-show/704716",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
     "title": "Pat McCurdy",
     "date": "2026-12-21",
     "doors": "19:00",
@@ -42,21 +22,21 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
-    "title": "Mélissa",
-    "date": "2027-01-08",
-    "doors": null,
-    "start": null,
-    "url": "https://songkick.com/concerts/43475575-melissa-at-beat-kitchen",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
     "title": "Social Cig (with Totally Cashed, DURTNAP, Pure Intention, Whelmed)",
     "date": "2027-01-09",
     "doors": "19:00",
     "start": "19:30",
     "url": "https://wl.seetickets.us/event/social-cig/709436",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Paul Spring (with Al Scorch)",
+    "date": "2027-01-12",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/paul-spring/714672?afflky=BKBGManagementCo",
     "status": null
   },
   {
@@ -92,6 +72,16 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
+    "title": "Nature Club (with Nova Celestia, Sad House Guest)",
+    "date": "2027-01-21",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/nature-club-album-release-show/714682?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
     "title": "Choose Your Character (with Bardware, Indoorsmen)",
     "date": "2027-01-22",
     "doors": "19:00",
@@ -107,16 +97,6 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/isabel-van-gelder/699486",
-    "status": null
-  },
-  {
-    "venue": "Beat Kitchen",
-    "room": null,
-    "title": "Hot Freaks",
-    "date": "2027-01-28",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://wl.seetickets.us/event/hot-freaks/706431",
     "status": null
   },
   {
@@ -192,6 +172,26 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
+    "title": "DOOM GONG",
+    "date": "2027-02-27",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/doom-gong/713531?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Babehoven (with Shoulderbird)",
+    "date": "2027-03-01",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/babehoven/700921?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
     "title": "asiris",
     "date": "2027-03-02",
     "doors": "18:00",
@@ -207,6 +207,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/coey-redd/707808",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Combat (with Chris Farren, Hey, ily!)",
+    "date": "2027-03-05",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/combat/714689?afflky=BKBGManagementCo",
     "status": null
   },
   {
@@ -262,11 +272,41 @@
   {
     "venue": "Beat Kitchen",
     "room": null,
+    "title": "Martin Luke Brown",
+    "date": "2027-03-22",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://wl.seetickets.us/event/martin-luke-brown/713844?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Tobacco Road",
+    "date": "2027-03-25",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://wl.seetickets.us/event/tobacco-road/714676?afflky=BKBGManagementCo",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
     "title": "Love Letter",
     "date": "2027-03-28",
     "doors": "18:00",
     "start": "19:00",
     "url": "https://wl.seetickets.us/event/love-letter/711798",
+    "status": null
+  },
+  {
+    "venue": "Beat Kitchen",
+    "room": null,
+    "title": "Orca (with Kinji)",
+    "date": "2027-04-09",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://wl.seetickets.us/event/orca-shed-tour/714368?afflky=BKBGManagementCo",
     "status": null
   },
   {

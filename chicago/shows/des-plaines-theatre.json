@@ -2,36 +2,6 @@
   {
     "venue": "Des Plaines Theatre",
     "room": null,
-    "title": "Cherry Poppin' Daddies (with The Flat Cats)",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.etix.com/ticket/p/97744076/cherry-poppindaddies-dance-floor-will-be-open-des-plaines-des-plaines-theatre",
-    "status": null
-  },
-  {
-    "venue": "Des Plaines Theatre",
-    "room": null,
-    "title": "Lou Gramm (with Fran Cosmo, Kevin Chalfant)",
-    "date": "2026-12-19",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.etix.com/ticket/p/69930826/lou-gramm-des-plaines-des-plaines-theatre",
-    "status": null
-  },
-  {
-    "venue": "Des Plaines Theatre",
-    "room": null,
-    "title": "The Ides of March (with Megon McDonough)",
-    "date": "2026-12-20",
-    "doors": null,
-    "start": "15:00",
-    "url": "https://www.etix.com/ticket/p/94389044/ides-of-march-christmas-show-des-plaines-des-plaines-theatre",
-    "status": null
-  },
-  {
-    "venue": "Des Plaines Theatre",
-    "room": null,
     "title": "Saving Abel (with Tantric, Flaw, Oray)",
     "date": "2027-02-04",
     "doors": null,
@@ -112,6 +82,16 @@
   {
     "venue": "Des Plaines Theatre",
     "room": null,
+    "title": "Tommy James and the Shondells",
+    "date": "2027-04-03",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43574855-tommy-james-and-the-shondells-at-des-plaines-theatre",
+    "status": null
+  },
+  {
+    "venue": "Des Plaines Theatre",
+    "room": null,
     "title": "38 Special",
     "date": "2027-04-09",
     "doors": null,
@@ -142,11 +122,41 @@
   {
     "venue": "Des Plaines Theatre",
     "room": null,
+    "title": "A Flock of Seagulls (with Men Without Hats, Gene Loves Jezebel)",
+    "date": "2027-04-17",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43574874-flock-of-seagulls-at-des-plaines-theatre",
+    "status": null
+  },
+  {
+    "venue": "Des Plaines Theatre",
+    "room": null,
+    "title": "Everclear",
+    "date": "2027-04-30",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43579333-everclear-at-des-plaines-theatre",
+    "status": null
+  },
+  {
+    "venue": "Des Plaines Theatre",
+    "room": null,
     "title": "The Wailers",
     "date": "2027-05-02",
     "doors": null,
     "start": "17:00",
     "url": "https://www.etix.com/ticket/p/72103614/the-wailers-des-plaines-des-plaines-theatre",
+    "status": null
+  },
+  {
+    "venue": "Des Plaines Theatre",
+    "room": null,
+    "title": "The Mavericks",
+    "date": "2027-05-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43570754-mavericks-at-des-plaines-theatre",
     "status": null
   }
 ]

@@ -2,46 +2,6 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Emily Cavanagh (with Carl Banks)",
-    "date": "2026-12-17",
-    "doors": "18:00",
-    "start": "18:30",
-    "url": "https://lh-st.com/shows/12-17-2026-emily-cavanagh/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Arkose (with C.H.E.F.)",
-    "date": "2026-12-18",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-18-2026-arkose/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Superkick (with Superdime, Supercorp, Super Brick)",
-    "date": "2026-12-19",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-19-2026-super-show-2/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Bike Routes (with Good Sleepy, House & Home)",
-    "date": "2026-12-20",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://lh-st.com/shows/12-20-2026-bike-routes/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
     "title": "MIRIAH (with Ausar, DJ Ca$h Era)",
     "date": "2026-12-21",
     "doors": "19:30",
@@ -282,21 +242,21 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Dan Campbell",
-    "date": "2027-02-11",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/02-11-2027-dan-campbell/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
     "title": "The Vulgar Boatmen",
     "date": "2027-02-12",
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/02-12-2027-the-vulgar-boatmen/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Isobel",
+    "date": "2027-02-15",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/02-15-2027-isobel/",
     "status": null
   },
   {
@@ -322,21 +282,21 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Westwood (with pryme!)",
-    "date": "2027-02-21",
+    "title": "Sheeba",
+    "date": "2027-02-19",
     "doors": "19:30",
     "start": "20:00",
-    "url": "https://lh-st.com/shows/02-21-2027-westwood-pryme/",
+    "url": "https://lh-st.com/shows/02-19-2027-sheeba/",
     "status": null
   },
   {
     "venue": "Schubas",
     "room": null,
-    "title": "Danz CM",
-    "date": "2027-02-22",
+    "title": "Westwood (with pryme!)",
+    "date": "2027-02-21",
     "doors": "19:30",
     "start": "20:00",
-    "url": "https://lh-st.com/shows/02-22-2027-danz-cm/",
+    "url": "https://lh-st.com/shows/02-21-2027-westwood-pryme/",
     "status": null
   },
   {
@@ -532,6 +492,16 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Couch Dog",
+    "date": "2027-03-24",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-24-2027-couch-dog/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "Cassandra Coleman",
     "date": "2027-03-25",
     "doors": "19:30",
@@ -572,11 +542,41 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Rockie Rode",
+    "date": "2027-03-29",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-29-2027-rockie-rode/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Under the Rug (with Dedric Clark)",
+    "date": "2027-03-31",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/03-31-2027-under-the-rug/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "The Backfires",
     "date": "2027-04-02",
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/04-02-2027-the-backfires/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Hayd",
+    "date": "2027-04-03",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/04-03-2027-hayd/",
     "status": null
   },
   {
@@ -682,11 +682,41 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Magic Giant",
+    "date": "2027-05-04",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/05-04-2027-magic-giant/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Mike Watt and The Missingmen",
+    "date": "2027-05-06",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://lh-st.com/shows/05-06-2027-mike-watt-and-the-missingmen/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "Dillom",
     "date": "2027-05-14",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/05-14-2027-dillom/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Danz CM",
+    "date": "2027-06-01",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/06-01-2027-danz-cm/",
     "status": null
   }
 ]

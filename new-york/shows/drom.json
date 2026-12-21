@@ -2,46 +2,6 @@
   {
     "venue": "Drom",
     "room": null,
-    "title": "Anatolian Folk Ensemble",
-    "date": "2026-12-17",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://dromnyc.com/event/anatolian-folk-ensemble/",
-    "status": null
-  },
-  {
-    "venue": "Drom",
-    "room": null,
-    "title": "Fantcha",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://dromnyc.com/event/fantcha-cesaria-evora-15-year-anniversary/",
-    "status": null
-  },
-  {
-    "venue": "Drom",
-    "room": null,
-    "title": "NY Gypsy All-Stars",
-    "date": "2026-12-18",
-    "doors": "22:30",
-    "start": null,
-    "url": "https://dromnyc.com/event/ny-gypsy-all-stars-holiday-party-3/",
-    "status": null
-  },
-  {
-    "venue": "Drom",
-    "room": null,
-    "title": "Sertab Erener",
-    "date": "2026-12-20",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://dromnyc.com/event/sertab-erener-2/",
-    "status": null
-  },
-  {
-    "venue": "Drom",
-    "room": null,
     "title": "Mert Firat",
     "date": "2027-01-09",
     "doors": "19:00",
@@ -52,21 +12,21 @@
   {
     "venue": "Drom",
     "room": null,
-    "title": "Ara Dinkjian & The New York Gypsy All-Stars",
+    "title": "Ara Dinkjian and Marius Van Den Brink",
     "date": "2027-01-13",
-    "doors": "18:30",
+    "doors": null,
     "start": null,
-    "url": "https://dromnyc.com/event/ara-dinkjian-the-new-york-gypsy-all-stars/",
+    "url": "https://songkick.com/concerts/43564588-ara-dinkjian-at-drom",
     "status": null
   },
   {
     "venue": "Drom",
     "room": null,
-    "title": "Ara Dinkjian and Marius Van Den Brink",
+    "title": "Ara Dinkjian & The New York Gypsy All-Stars",
     "date": "2027-01-13",
-    "doors": null,
+    "doors": "18:30",
     "start": null,
-    "url": "https://songkick.com/venues/33696-drom",
+    "url": "https://dromnyc.com/event/ara-dinkjian-the-new-york-gypsy-all-stars/",
     "status": null
   },
   {
@@ -97,6 +57,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://dromnyc.com/event/gripin-3/",
+    "status": null
+  },
+  {
+    "venue": "Drom",
+    "room": null,
+    "title": "Proleter",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43435862-proleter-at-drom",
     "status": null
   },
   {

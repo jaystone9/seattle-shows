@@ -2,26 +2,6 @@
   {
     "venue": "Park West",
     "room": null,
-    "title": "DJ Meredith Marks (with FINN)",
-    "date": "2026-12-18",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1610957/dj-meredith-marks-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
-    "title": "Brendan Bayliss and a Few of His Friends (with Cousin Eli, Duane Trucks, Jason Narducy, Allie Kral, Jen Hartswick, Mike Racky, Pat Muldoon)",
-    "date": "2026-12-19",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.axs.com/events/1670883/brendan-bayliss-and-a-few-of-his-friends-tickets?skin=parkwest",
-    "status": null
-  },
-  {
-    "venue": "Park West",
-    "room": null,
     "title": "Six Foot Blonde",
     "date": "2027-01-23",
     "doors": "18:30",
@@ -47,6 +27,16 @@
     "doors": "18:30",
     "start": "19:30",
     "url": "https://www.axs.com/events/1617108/valley-do-you-need-to-be-entertained-tour-tickets?skin=parkwest",
+    "status": null
+  },
+  {
+    "venue": "Park West",
+    "room": null,
+    "title": "Bad Boy Bill (with Gettoblaster)",
+    "date": "2027-02-13",
+    "doors": "20:00",
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1752710/bad-boy-bill-tickets?skin=parkwest",
     "status": null
   },
   {

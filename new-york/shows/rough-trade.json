@@ -1,62 +1,42 @@
 [
- {
-  "venue": "Rough Trade NYC",
-  "room": "Rough Trade Below",
-  "title": "Victoryland",
-  "date": "2026-12-17",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/victoryland-rough-trade-below-20261217",
-  "status": null
- },
- {
-  "venue": "Rough Trade NYC",
-  "room": "Rough Trade Below",
-  "title": "Big Ass Truck I.E.",
-  "date": "2026-12-18",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/big-ass-truck-i-e-rough-trade-below-20261218",
-  "status": null
- },
- {
-  "venue": "Rough Trade NYC",
-  "room": "Rough Trade Below",
-  "title": "Carissa's Wierd",
-  "date": "2027-01-08",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/carissas-wierd-rough-trade-below-20270108",
-  "status": null
- },
- {
-  "venue": "Rough Trade NYC",
-  "room": "Rough Trade Below",
-  "title": "Mei Semones",
-  "date": "2027-01-15",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/mei-semones-rough-trade-below-20270115",
-  "status": null
- },
- {
-  "venue": "Rough Trade NYC",
-  "room": "Rough Trade Below",
-  "title": "Elderbrook",
-  "date": "2027-01-22",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/elderbrook-rough-trade-below-20270122",
-  "status": null
- },
- {
-  "venue": "Rough Trade NYC",
-  "room": "Rough Trade Below",
-  "title": "Noga Erez",
-  "date": "2027-02-26",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/noga-erez-rough-trade-below-20270226",
-  "status": null
- }
+  {
+    "venue": "Rough Trade NYC",
+    "room": "Rough Trade Below",
+    "title": "Carissa's Wierd",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/carissas-wierd-rough-trade-below-20270108",
+    "status": null
+  },
+  {
+    "venue": "Rough Trade NYC",
+    "room": "Rough Trade Below",
+    "title": "Mei Semones",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/mei-semones-rough-trade-below-20270115",
+    "status": null
+  },
+  {
+    "venue": "Rough Trade NYC",
+    "room": "Rough Trade Below",
+    "title": "Elderbrook",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/elderbrook-rough-trade-below-20270122",
+    "status": null
+  },
+  {
+    "venue": "Rough Trade NYC",
+    "room": "Rough Trade Below",
+    "title": "Noga Erez",
+    "date": "2027-02-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/noga-erez-rough-trade-below-20270226",
+    "status": null
+  }
 ]

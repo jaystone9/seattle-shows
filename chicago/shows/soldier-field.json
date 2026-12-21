@@ -68,5 +68,25 @@
     "start": null,
     "url": "https://songkick.com/concerts/43416949-harry-styles-at-soldier-field",
     "status": null
+  },
+  {
+    "venue": "Soldier Field",
+    "room": null,
+    "title": "Stray Kids",
+    "date": "2027-06-18",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43507597-stray-kids-at-soldier-field",
+    "status": null
+  },
+  {
+    "venue": "Soldier Field",
+    "room": null,
+    "title": "Stray Kids",
+    "date": "2027-06-19",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.ticketmaster.com/stray-kids-world-tour-run-it-chicago-illinois-06-19-2027/event/04006570705C1A68",
+    "status": null
   }
 ]

@@ -2,36 +2,6 @@
   {
     "venue": "Le Poisson Rouge",
     "room": null,
-    "title": "Jon McLaughlin (with Chris Trapper)",
-    "date": "2026-12-17",
-    "doors": "18:30",
-    "start": null,
-    "url": "https://lpr.com/lpr_events/jm26nyc/",
-    "status": null
-  },
-  {
-    "venue": "Le Poisson Rouge",
-    "room": null,
-    "title": "The Slackers (with The Bandulus, Ratas En Zelo)",
-    "date": "2026-12-18",
-    "doors": "18:00",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43374698-slackers-at-le-poisson-rouge",
-    "status": null
-  },
-  {
-    "venue": "Le Poisson Rouge",
-    "room": null,
-    "title": "The Weight Band",
-    "date": "2026-12-20",
-    "doors": "18:30",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43371285-weight-band-at-le-poisson-rouge",
-    "status": null
-  },
-  {
-    "venue": "Le Poisson Rouge",
-    "room": null,
     "title": "Medeski, Martin, Metzger + Cline",
     "date": "2026-12-30",
     "doors": null,
@@ -315,6 +285,16 @@
     "title": "SML",
     "date": "2027-03-25",
     "doors": null,
+    "start": "20:00",
+    "url": "https://www.jambase.com/show/sml-le-poisson-rouge-20270325",
+    "status": null
+  },
+  {
+    "venue": "Le Poisson Rouge",
+    "room": null,
+    "title": "SML",
+    "date": "2027-03-25",
+    "doors": null,
     "start": "22:45",
     "url": "https://www.jambase.com/show/sml-le-poisson-rouge-20270325-2",
     "status": null
@@ -497,6 +477,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43574257-gogo-penguin-at-le-poisson-rouge",
+    "status": null
+  },
+  {
+    "venue": "Le Poisson Rouge",
+    "room": null,
+    "title": "J. Roddy Walston",
+    "date": "2027-05-13",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/j-roddy-walston-le-poisson-rouge-20270513",
     "status": null
   },
   {

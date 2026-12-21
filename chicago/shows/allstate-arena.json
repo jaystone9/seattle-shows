@@ -52,16 +52,6 @@
   {
     "venue": "Allstate Arena",
     "room": null,
-    "title": "Camila",
-    "date": "2027-03-12",
-    "doors": null,
-    "start": null,
-    "url": "https://songkick.com/venues/674-allstate-arena/calendar",
-    "status": null
-  },
-  {
-    "venue": "Allstate Arena",
-    "room": null,
     "title": "Westlife (with O-Town)",
     "date": "2027-03-17",
     "doors": null,
@@ -85,8 +75,18 @@
     "title": "Ricardo Arjona",
     "date": "2027-04-02",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/ricardo-arjona-allstate-arena-20270402",
+    "start": "20:00",
+    "url": "https://rosemont.com/allstate/event/ricardo-arjona-lo-que-el-seco-no-dijo-parte-ii/",
+    "status": null
+  },
+  {
+    "venue": "Allstate Arena",
+    "room": null,
+    "title": "Chelo (with Juan Valentin, Mercedes Castro, Graciela Beltrán)",
+    "date": "2027-04-10",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://rosemont.com/allstate/event/chelo-el-adios-de-una-grande/",
     "status": null
   },
   {

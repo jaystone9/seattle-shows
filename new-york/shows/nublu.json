@@ -1,172 +1,162 @@
 [
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Waking Vision",
-  "date": "2026-12-17",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/waking-vision",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Strange Majik (with La Pucelle, Adventure)",
-  "date": "2026-12-18",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/rock-n-roll-holiday-fest",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": "Nublu Classic",
-  "title": "Jonathan Maron (with Moment Machine)",
-  "date": "2026-12-18",
-  "doors": null,
-  "start": "20:00",
-  "url": "https://shotgun.live/events/nc-62-jonathan-maron-2",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Rohit (with Rachel Wu, Matt Jinn, Eila)",
-  "date": "2026-12-19",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/rohit-gravity-album-show",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Arthur Ingram (with Ahk Sair, Y2KAY!, One Lovers)",
-  "date": "2026-12-20",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/arthur-ingram-ahk-sair-y-2-kay-one-lovers",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Nazir Ebo (with Vittorio)",
-  "date": "2026-12-21",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/nazir-ebo-with-vittorio",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Tess Elena (with YAELY, The Corduboys, Good News!)",
-  "date": "2026-12-22",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/tess-elena-s-tis-the-season",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Anthony Ramos",
-  "date": "2026-12-23",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/noches-de-familia-6",
-  "status": "sold out"
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Simaroni",
-  "date": "2026-12-27",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/simaroni-the-finale",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Joey Key Sade",
-  "date": "2026-12-29",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/joey-key-sade-preset-live-experience",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Bear Bosco & The Shiners (with Always Bethany, Madeline Ritter, Kate Nalon)",
-  "date": "2027-01-05",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/live-music-presented-by-nublu",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": "Nublu Classic",
-  "title": "Tsab (with Maze, The Trojan Horns)",
-  "date": "2027-01-07",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/tsab-maze-the-trojan-horns",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "The Mastadonis Project",
-  "date": "2027-01-07",
-  "doors": null,
-  "start": "22:00",
-  "url": "https://shotgun.live/events/the-mastadonis-project-the-woo-factor",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Grace Mincks (with Claire Shutters, Gracie Lou)",
-  "date": "2027-01-08",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/gracie-lou-claire-shutters",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "Joe Vanable (with Bela, The Writer)",
-  "date": "2027-01-11",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/joe-vanable-bela-the-writer-special-guest",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "PAOLA CRUZ (with GRACIE PEDERSEN, KARINA ELENI)",
-  "date": "2027-01-12",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/paola-cruz-gracie-pedersen-karina-eleni",
-  "status": null
- },
- {
-  "venue": "Nublu",
-  "room": null,
-  "title": "STRAM (with The Projections, North by North, Ivy Otto)",
-  "date": "2027-01-21",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://shotgun.live/events/stram-the-projections-north-by-north-chi-and-ivy-otto",
-  "status": null
- }
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Nazir Ebo (with Vittorio)",
+    "date": "2026-12-21",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/nazir-ebo-with-vittorio",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Tess Elena (with YAELY, The Corduboys, Good News!)",
+    "date": "2026-12-22",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/tess-elena-s-tis-the-season",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Anthony Ramos",
+    "date": "2026-12-23",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/noches-de-familia-6",
+    "status": "sold out"
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Simaroni",
+    "date": "2026-12-27",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/simaroni-the-finale",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Joey Key Sade",
+    "date": "2026-12-29",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/joey-key-sade-preset-live-experience",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Bear Bosco & The Shiners (with Always Bethany, Madeline Ritter, Kate Nalon)",
+    "date": "2027-01-05",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/live-music-presented-by-nublu",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": "Nublu Classic",
+    "title": "Tsab (with Maze, The Trojan Horns)",
+    "date": "2027-01-07",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/tsab-maze-the-trojan-horns",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "The Mastadonis Project",
+    "date": "2027-01-07",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://shotgun.live/events/the-mastadonis-project-the-woo-factor",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Grace Mincks (with Claire Shutters, Gracie Lou)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/gracie-lou-claire-shutters",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": "Nublu Classic",
+    "title": "Annsy (with Silent H)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://shotgun.live/events/nc-62-annsy-silent-h",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Joe Vanable (with Bela, The Writer)",
+    "date": "2027-01-11",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/joe-vanable-bela-the-writer-special-guest",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "PAOLA CRUZ (with GRACIE PEDERSEN, KARINA ELENI)",
+    "date": "2027-01-12",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/paola-cruz-gracie-pedersen-karina-eleni",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "STRAM (with The Projections, North by North, Ivy Otto)",
+    "date": "2027-01-21",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/stram-the-projections-north-by-north-chi-and-ivy-otto",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": "Nublu Classic",
+    "title": "Molly Tigre",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/nc-62-molly-tigre-snake-hips",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Mimika (with Imogen Valentine, Via Deroche, Natalie Livingston)",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/mimika",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Purple Gravy (with Sanvi Belwal, Trojan Horns)",
+    "date": "2027-01-25",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/events/purple-gravy-sanvi-belwal-trojan-horns",
+    "status": null
+  }
 ]

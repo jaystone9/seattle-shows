@@ -2,16 +2,6 @@
   {
     "venue": "Outset",
     "room": null,
-    "title": "Thought Process",
-    "date": "2026-12-19",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://hive.co/l/261219thought-process",
-    "status": null
-  },
-  {
-    "venue": "Outset",
-    "room": null,
     "title": "Joey Ca$h (with Casual Affairs, Proxoxie)",
     "date": "2026-12-26",
     "doors": null,
@@ -42,11 +32,11 @@
   {
     "venue": "Outset",
     "room": null,
-    "title": "Klangkarussell",
+    "title": "Anthony Ramos",
     "date": "2027-01-28",
     "doors": "18:30",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43478057-klangkarussell-at-outset",
+    "url": "https://www.ticketmaster.com/anthony-ramos-chicago-illinois-01-28-2027/event/04006591E23E7B20",
     "status": null
   },
   {
@@ -107,6 +97,26 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.axs.com/events/1733551",
+    "status": null
+  },
+  {
+    "venue": "Outset",
+    "room": null,
+    "title": "sophia stel",
+    "date": "2027-04-02",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.ticketmaster.com/sophia-stel-the-greatest-tour-of-chicago-illinois-04-02-2027/event/040065890357BA4A",
+    "status": null
+  },
+  {
+    "venue": "Outset",
+    "room": null,
+    "title": "Nurko",
+    "date": "2027-04-10",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.ticketmaster.com/nurko-chicago-illinois-04-10-2027/event/04006587F438806A",
     "status": null
   }
 ]

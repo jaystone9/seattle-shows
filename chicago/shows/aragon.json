@@ -2,16 +2,6 @@
   {
     "venue": "Aragon Ballroom",
     "room": null,
-    "title": "Meek Mill",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.ticketmaster.com/meek-mill-dream-chasers-nights-chicago-illinois-12-18-2026/event/0400654F0E9BE139",
-    "status": "cancelled"
-  },
-  {
-    "venue": "Aragon Ballroom",
-    "room": null,
     "title": "2hollis (with Lucy Bedroque, Conceal)",
     "date": "2027-02-09",
     "doors": null,
@@ -25,7 +15,7 @@
     "title": "FLO",
     "date": "2027-02-19",
     "doors": null,
-    "start": null,
+    "start": "19:30",
     "url": "https://www.ticketmaster.com/flo-therapy-at-the-club-tour-chicago-illinois-02-19-2027/event/0400653CD0C1B5F2",
     "status": null
   },
@@ -55,7 +45,7 @@
     "title": "Alan Walker",
     "date": "2027-02-26",
     "doors": null,
-    "start": null,
+    "start": "18:00",
     "url": "https://www.ticketmaster.com/alan-walker-chicago-illinois-02-26-2027/event/0400652330E20F3E",
     "status": null
   },
@@ -65,8 +55,18 @@
     "title": "ALLEYCVT (with Kompany, Lucky)",
     "date": "2027-03-05",
     "doors": null,
-    "start": null,
+    "start": "21:00",
     "url": "https://www.ticketmaster.com/alleycvt-beginning-of-forever-tour-chicago-illinois-03-05-2027/event/04006545C531B22D",
+    "status": null
+  },
+  {
+    "venue": "Aragon Ballroom",
+    "room": null,
+    "title": "Dei V",
+    "date": "2027-03-11",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.jambase.com/venue/byline-bank-aragon-ballroom",
     "status": null
   },
   {
@@ -85,8 +85,8 @@
     "title": "PRESIDENT (with Holding Absence, sace6, ando san)",
     "date": "2027-04-09",
     "doors": null,
-    "start": null,
-    "url": "https://songkick.com/festivals/3816589-president-live-across-north-america/id/43549705-president-live-across-north-america-2027",
+    "start": "18:30",
+    "url": "https://www.ticketmaster.com/president-live-across-north-america-2027-chicago-illinois-04-09-2027/event/040065650A69DEB2",
     "status": null
   },
   {
@@ -96,7 +96,7 @@
     "date": "2027-04-10",
     "doors": null,
     "start": "19:00",
-    "url": "https://do312.com/events/2027/4/10/poison-the-well-alexisonfire-tickets",
+    "url": "https://www.ticketmaster.com/poison-the-well-alexisonfire-chicago-illinois-04-10-2027/event/0400655C34F14212",
     "status": null
   },
   {
@@ -105,8 +105,8 @@
     "title": "Carpenter Brut (with Drab Majesty, sacred skin)",
     "date": "2027-05-14",
     "doors": null,
-    "start": null,
-    "url": "https://songkick.com/concerts/43563236-carpenter-brut-at-byline-bank-aragon-ballroom",
+    "start": "18:30",
+    "url": "https://www.ticketmaster.com/carpenter-brut-the-end-complete-tour-chicago-illinois-05-14-2027/event/04006579CEE072F1",
     "status": null
   }
 ]

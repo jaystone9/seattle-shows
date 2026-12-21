@@ -2,56 +2,6 @@
   {
     "venue": "Reggies",
     "room": null,
-    "title": "The Motions (with Squzz, Tired Legs)",
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/the-motions-squzz-tired-legs-reggies-banannas-shack-tickets/14402134",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Delvon Lamarr Organ Trio (with David Zollo & The Body Electric)",
-    "date": "2026-12-18",
-    "doors": "19:30",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/delvon-lamarr-organ-trio-david-reggies-rock-club-tickets/14288574",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Green Room Rockers (with The Operators, Rust Belt Boss Reggae)",
-    "date": "2026-12-18",
-    "doors": "20:00",
-    "start": "20:30",
-    "url": "https://www.ticketweb.com/event/green-room-rockers-the-operators-reggies-music-joint-tickets/14429874",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "The Ashe Brothers",
-    "date": "2026-12-19",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://www.ticketweb.com/event/the-ashe-brothers-reggies-banannas-shack-tickets/14328904",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
-    "title": "Torture (with Draped in Black, Traumatization, Phyxation, Soaked in Torment)",
-    "date": "2026-12-20",
-    "doors": "17:00",
-    "start": "18:00",
-    "url": "https://www.ticketweb.com/event/torture-draped-in-black-traumatization-reggies-rock-club-tickets/15073273",
-    "status": null
-  },
-  {
-    "venue": "Reggies",
-    "room": null,
     "title": "Armored Assault (with Gutnoose, HanzxGruber)",
     "date": "2026-12-26",
     "doors": "18:30",
@@ -73,7 +23,7 @@
     "venue": "Reggies",
     "room": null,
     "title": "Delani Flores (with The Tail Draggerz, Magicks)",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/delani-flores-the-tail-draggerz-reggies-music-joint-tickets/15121513",
@@ -212,6 +162,16 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Nick Wilkinson (with Old Tom, Local Motive, Leepeck)",
+    "date": "2027-01-27",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://www.ticketweb.com/event/nick-wilkinson-old-tom-local-reggies-music-joint-tickets/15133723",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Bleech 9:3",
     "date": "2027-01-29",
     "doors": "19:00",
@@ -232,11 +192,41 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Beauty Saloon (with Mydge, Big Step)",
+    "date": "2027-01-29",
+    "doors": "20:00",
+    "start": "21:00",
+    "url": "https://www.ticketweb.com/event/beauty-saloon-mydge-big-step-reggies-music-joint-tickets/15105433",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Indigenous (with Boneyard Creek)",
     "date": "2027-01-30",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/indigenous-reggies-banannas-shack-tickets/14391284",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Midway Down (with Halfway Down, Cliffhanger, Zuko)",
+    "date": "2027-01-30",
+    "doors": "19:30",
+    "start": "20:30",
+    "url": "https://www.ticketweb.com/event/midway-down-halfway-down-cliffhanger-reggies-music-joint-tickets/15112533",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Plain Suite (with 2 Minute Life, Subliminal Peripheral)",
+    "date": "2027-02-05",
+    "doors": "19:30",
+    "start": "20:30",
+    "url": "https://www.ticketweb.com/event/plain-suite-2-minute-life-reggies-music-joint-tickets/15112813",
     "status": null
   },
   {
@@ -262,10 +252,20 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Brayla (with Isaac Ray)",
+    "date": "2027-02-11",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/brayla-isaac-ray-reggies-music-joint-tickets/15090423",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Still Moves (with Danny)",
     "date": "2027-02-12",
-    "doors": null,
-    "start": null,
+    "doors": "20:00",
+    "start": "21:00",
     "url": "https://www.songkick.com/concerts/43555225-still-moves-at-reggies",
     "status": null
   },
@@ -292,21 +292,21 @@
   {
     "venue": "Reggies",
     "room": null,
-    "title": "Radkey",
+    "title": "Ramblewood",
     "date": "2027-02-20",
-    "doors": null,
-    "start": null,
-    "url": "https://www.reggieslive.com/show/radkey-4/",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.reggieslive.com/show/ramblewood-2/",
     "status": null
   },
   {
     "venue": "Reggies",
     "room": null,
-    "title": "Ramblewood",
+    "title": "Radkey",
     "date": "2027-02-20",
-    "doors": null,
-    "start": null,
-    "url": "https://www.reggieslive.com/show/ramblewood-2/",
+    "doors": "19:30",
+    "start": "20:30",
+    "url": "https://www.reggieslive.com/show/radkey-4/",
     "status": null
   },
   {
@@ -324,8 +324,8 @@
     "room": null,
     "title": "Offside (with Offtide)",
     "date": "2027-02-26",
-    "doors": null,
-    "start": null,
+    "doors": "20:00",
+    "start": "21:00",
     "url": "https://www.songkick.com/concerts/43563240-offside-at-reggies",
     "status": null
   },
@@ -342,11 +342,31 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Rigometrics (with Opliam)",
+    "date": "2027-02-27",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/rigometrics-opliam-tba-reggies-music-joint-tickets/15126033",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "MINKA",
     "date": "2027-03-04",
-    "doors": null,
-    "start": null,
+    "doors": "19:00",
+    "start": "20:00",
     "url": "https://www.songkick.com/concerts/43555219-minka-at-reggies",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Boy Bandicoot (with Maggie Miles, Lace for Leisure)",
+    "date": "2027-03-07",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/boy-bandicoot-maggie-miles-lace-reggies-music-joint-tickets/15108993",
     "status": null
   },
   {
@@ -414,8 +434,8 @@
     "room": null,
     "title": "Kevin Bull Jr.",
     "date": "2027-03-26",
-    "doors": null,
-    "start": null,
+    "doors": "20:00",
+    "start": "21:00",
     "url": "https://www.songkick.com/concerts/43566825-kevin-bull-jr-at-reggies",
     "status": null
   },
@@ -442,6 +462,16 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "Stu Hamm",
+    "date": "2027-04-05",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/stu-hamm-traveling-companion-solo-tour-bass-storytelling/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "David J",
     "date": "2027-04-08",
     "doors": null,
@@ -457,6 +487,26 @@
     "doors": null,
     "start": null,
     "url": "https://www.reggieslive.com/show/guitar-wolf/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Dolphin Hyperspace",
+    "date": "2027-04-09",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/dolphin-hyperspace-reggies-music-joint-tickets/15067223",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Quube (Chad Wackerman, Alex Machacek, Jimmy Haslip, Steve Hunt)",
+    "date": "2027-04-12",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/quube-reggies-banannas-shack-tickets/15079803",
     "status": null
   },
   {
@@ -482,11 +532,41 @@
   {
     "venue": "Reggies",
     "room": null,
+    "title": "ISTA",
+    "date": "2027-04-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.reggieslive.com/show/ista/",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
     "title": "Sean Chambers & Savoy Brown Rhythm Section (with Rave New World)",
     "date": "2027-04-24",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.ticketweb.com/event/sean-chambers-savoy-brown-reggies-banannas-shack-tickets/15050603",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Unto Others (with Pallbearer, Wayfarer)",
+    "date": "2027-05-04",
+    "doors": "18:00",
+    "start": "18:30",
+    "url": "https://www.ticketweb.com/event/unto-others-pallbearer-wayfarer-tba-reggies-rock-club-tickets/15124313",
+    "status": null
+  },
+  {
+    "venue": "Reggies",
+    "room": null,
+    "title": "Korpiklaani (with Trollfest, Nine Treasures)",
+    "date": "2027-05-09",
+    "doors": "18:00",
+    "start": "18:30",
+    "url": "https://www.ticketweb.com/event/korpiklaani-trollfest-nine-treasures-reggies-rock-club-tickets/15125373",
     "status": null
   }
 ]

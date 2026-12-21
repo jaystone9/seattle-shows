@@ -2,46 +2,6 @@
   {
     "venue": "Conor Byrne Pub",
     "room": null,
-    "title": "Whiting Tennis (with Particular Ferns, Susie Philipsen)",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://do206.com/events/2026/12/17/whiting-tennis-particular-ferns-susie-philipsen-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Goldi Locke - Matinee",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "18:00",
-    "url": "https://do206.com/events/2026/12/18/goldi-locke-matinee-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Garage Punk X-Mas Party: The Sinister Six (with Hutchie, Small Yards)",
-    "date": "2026-12-18",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://do206.com/events/2026/12/18/garage-punk-x-mas-party-the-sinister-six-hutchie-small-yards-tickets",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
-    "title": "Si Tu Savais",
-    "date": "2026-12-21",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/si-tu-savais-conor-byrne-pub-20261221",
-    "status": null
-  },
-  {
-    "venue": "Conor Byrne Pub",
-    "room": null,
     "title": "Patrick Porter & Shane Leinster (Surf the Pines) (with Brian Burke) (matinee)",
     "date": "2026-12-27",
     "doors": null,
@@ -57,6 +17,26 @@
     "doors": null,
     "start": "21:00",
     "url": "https://do206.com/events/2026/12/31/new-years-eve-with-lindstrom-and-the-limit-sugar-bones-tickets",
+    "status": null
+  },
+  {
+    "venue": "Conor Byrne Pub",
+    "room": null,
+    "title": "Sean Atkins (with Brand New Companion, Tahoma, Will Roesner)",
+    "date": "2027-01-01",
+    "doors": "20:00",
+    "start": "20:30",
+    "url": "https://ma.to/event/four-bands-at-conor-byrne-01-jan-2027",
+    "status": null
+  },
+  {
+    "venue": "Conor Byrne Pub",
+    "room": null,
+    "title": "Atomic Pines (with Intrinsic, Far Far Far)",
+    "date": "2027-01-07",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://ma.to/event/atomic-pines-intrinsic-more-07-jan-2027",
     "status": null
   },
   {

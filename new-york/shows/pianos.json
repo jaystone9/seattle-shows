@@ -1,32 +1,12 @@
 [
- {
-  "venue": "Pianos",
-  "room": null,
-  "title": "Delicate Steve",
-  "date": "2026-12-17",
-  "doors": null,
-  "start": "19:00",
-  "url": "https://www.jambase.com/show/delicate-steve-pianos-20261217",
-  "status": null
- },
- {
-  "venue": "Pianos",
-  "room": null,
-  "title": "Martin Rev",
-  "date": "2026-12-18",
-  "doors": null,
-  "start": null,
-  "url": "https://www.jambase.com/show/martin-rev-pianos-20261218",
-  "status": null
- },
- {
-  "venue": "Pianos",
-  "room": null,
-  "title": "Only Son (with Jordan Galland)",
-  "date": "2027-01-02",
-  "doors": "19:00",
-  "start": null,
-  "url": "https://www.songkick.com/concerts/43532962-only-son-at-pianos-showroom",
-  "status": null
- }
+  {
+    "venue": "Pianos",
+    "room": null,
+    "title": "Only Son (with Jordan Galland)",
+    "date": "2027-01-02",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43532962-only-son-at-pianos-showroom",
+    "status": null
+  }
 ]

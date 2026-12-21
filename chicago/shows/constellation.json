@@ -1,26 +1,6 @@
 [
   {
     "venue": "Constellation",
-    "room": null,
-    "title": "Zoe Markle, Nolan Ehlers & Friends: bearings",
-    "date": "2026-12-17",
-    "doors": "20:00",
-    "start": "20:30",
-    "url": "https://wl.seetickets.us/event/zoe-markle-nolan-ehlers-and-friends-present-bearings/710799?afflky=ConstellationChicago",
-    "status": null
-  },
-  {
-    "venue": "Constellation",
-    "room": null,
-    "title": "Roscoe Mitchell with Hardedge",
-    "date": "2026-12-19",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://wl.seetickets.us/event/roscoe-mitchell-with-hardedge/713750?afflky=ConstellationChicago",
-    "status": null
-  },
-  {
-    "venue": "Constellation",
     "room": "Comrade",
     "title": "Drake & Zerang: Winter Solstice Sunrise Concert",
     "date": "2026-12-21",
@@ -51,32 +31,12 @@
   },
   {
     "venue": "Constellation",
-    "room": "Comrade",
-    "title": "Drake & Zerang: Winter Solstice Sunrise Concert",
-    "date": "2026-12-22",
-    "doors": "05:30",
-    "start": "06:00",
-    "url": "https://wl.seetickets.us/event/winter-solstice-sunrise-concerts-drake-and-zerang/708530?afflky=ConstellationChicago",
-    "status": null
-  },
-  {
-    "venue": "Constellation",
     "room": null,
     "title": "Drake & Zerang & Guests: Winter Solstice Evening Concert",
     "date": "2026-12-22",
     "doors": "19:30",
     "start": "20:00",
     "url": "https://wl.seetickets.us/event/winter-solstice-evening-concerts-drake-and-zerang-guests/708607?afflky=ConstellationChicago",
-    "status": null
-  },
-  {
-    "venue": "Constellation",
-    "room": "Comrade",
-    "title": "Drake & Zerang: Winter Solstice Sunrise Concert",
-    "date": "2026-12-23",
-    "doors": "05:30",
-    "start": "06:00",
-    "url": "https://wl.seetickets.us/event/winter-solstice-sunrise-concerts-drake-and-zerang/708531?afflky=ConstellationChicago",
     "status": null
   },
   {

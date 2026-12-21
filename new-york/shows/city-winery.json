@@ -3,16 +3,6 @@
     "venue": "City Winery New York",
     "room": "The Loft",
     "title": "The Del Fuegos",
-    "date": "2026-12-20",
-    "doors": "18:00",
-    "start": "19:00",
-    "url": "https://tickets.citywinery.com/event/the-del-fuegos-3y3msh",
-    "status": null
-  },
-  {
-    "venue": "City Winery New York",
-    "room": "The Loft",
-    "title": "The Del Fuegos",
     "date": "2026-12-21",
     "doors": null,
     "start": "19:00",
@@ -21,11 +11,51 @@
   },
   {
     "venue": "City Winery New York",
+    "room": "The Loft",
+    "title": "James Maddock",
+    "date": "2026-12-22",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": null,
+    "title": "Damien Escobar",
+    "date": "2026-12-23",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
     "room": null,
     "title": "David Broza",
     "date": "2026-12-25",
     "doors": null,
-    "start": null,
+    "start": "16:00",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": "The Loft",
+    "title": "Bobby Amaru & Veda",
+    "date": "2026-12-27",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": null,
+    "title": "Chrisette Michele",
+    "date": "2027-01-01",
+    "doors": null,
+    "start": "18:00",
     "url": "https://citywinery.com/pages/events/new-york-city",
     "status": null
   },
@@ -35,8 +65,8 @@
     "title": "Elle Varner",
     "date": "2027-01-09",
     "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43369713-elle-varner-at-city-winery-nyc",
+    "start": "19:00",
+    "url": "https://tickets.citywinery.com/event/elle-varner-live-d357er",
     "status": null
   },
   {
@@ -61,6 +91,26 @@
   },
   {
     "venue": "City Winery New York",
+    "room": "The Loft",
+    "title": "Raina Sokolov-Gonzalez",
+    "date": "2027-01-18",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": null,
+    "title": "Glenn Jones",
+    "date": "2027-01-18",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
     "room": null,
     "title": "Fastball",
     "date": "2027-01-22",
@@ -81,6 +131,26 @@
   },
   {
     "venue": "City Winery New York",
+    "room": "The Loft",
+    "title": "Jesse Clegg & Msaki",
+    "date": "2027-01-31",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": "The Loft",
+    "title": "Jeff Bradshaw",
+    "date": "2027-02-06",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
     "room": null,
     "title": "Jon Bryant",
     "date": "2027-02-15",
@@ -97,6 +167,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43494291-gadan-at-city-winery-nyc",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": "The Loft",
+    "title": "Liz Longley & Will Hoge",
+    "date": "2027-02-23",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://citywinery.com/pages/events/new-york-city",
     "status": null
   },
   {
@@ -127,6 +207,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43518821-todd-rundgren-at-city-winery-nyc",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": "The Loft",
+    "title": "Josh Joplin Group",
+    "date": "2027-04-04",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://citywinery.com/pages/events/new-york-city",
     "status": null
   }
 ]

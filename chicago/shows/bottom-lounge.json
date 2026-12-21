@@ -2,26 +2,6 @@
   {
     "venue": "Bottom Lounge",
     "room": null,
-    "title": "Mustard Plug (with MU330, Doomstompers, The Boy Detective)",
-    "date": "2026-12-19",
-    "doors": "19:00",
-    "start": "19:30",
-    "url": "https://bottomlounge.com/shows/mustard-plug-s-annual-ska-liday-show-december-19-2026-760903/",
-    "status": null
-  },
-  {
-    "venue": "Bottom Lounge",
-    "room": null,
-    "title": "Action/Adventure (with Hit The Lights, Keep Flying, Rematch)",
-    "date": "2026-12-20",
-    "doors": "17:00",
-    "start": "18:00",
-    "url": "https://bottomlounge.com/shows/action-adventure-december-20-2026-798791/",
-    "status": null
-  },
-  {
-    "venue": "Bottom Lounge",
-    "room": null,
     "title": "Local H (with Masonic Wave)",
     "date": "2026-12-31",
     "doors": "21:00",
@@ -37,6 +17,16 @@
     "doors": "18:00",
     "start": "19:00",
     "url": "https://www.ticketweb.com/event/boys-of-fall-wolf-rd-bottom-lounge-tickets/14310254",
+    "status": null
+  },
+  {
+    "venue": "Bottom Lounge",
+    "room": null,
+    "title": "Didjits (with The Evictions, B.O.A)",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/bottom-lounge",
     "status": null
   },
   {
@@ -77,6 +67,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://bottomlounge.com/shows/saxsquatch-the-conspiracy-theory-tour-february-13-2027-778257/",
+    "status": null
+  },
+  {
+    "venue": "Bottom Lounge",
+    "room": null,
+    "title": "Saxsquatch",
+    "date": "2027-02-14",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.axs.com/events/1662455",
     "status": null
   },
   {
@@ -287,6 +287,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://do312.com/events/2027/5/20/cleopatrick-tickets",
+    "status": null
+  },
+  {
+    "venue": "Bottom Lounge",
+    "room": null,
+    "title": "Xana",
+    "date": "2027-06-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/bottom-lounge",
     "status": null
   }
 ]

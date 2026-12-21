@@ -2,31 +2,31 @@
   {
     "venue": "Cubby Bear",
     "room": null,
-    "title": "Leon, the Bandit (with Kitchen Experiment)",
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/leon-the-bandit-special-cubby-bear-tickets/15064753",
-    "status": null
-  },
-  {
-    "venue": "Cubby Bear",
-    "room": null,
-    "title": "Sill Crow (with Tarnations, Tim Swann)",
-    "date": "2026-12-18",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.ticketweb.com/event/sill-crow-tarnations-cubby-bear-tickets/15090133",
-    "status": null
-  },
-  {
-    "venue": "Cubby Bear",
-    "room": null,
     "title": "Silk Parlor (with Stingray Central, Casey at Bat)",
     "date": "2027-01-08",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.cubbybear.com/live-music",
+    "status": null
+  },
+  {
+    "venue": "Cubby Bear",
+    "room": null,
+    "title": "SCUF",
+    "date": "2027-01-09",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/scuf-special-guests-cubby-bear-tickets/15127973",
+    "status": null
+  },
+  {
+    "venue": "Cubby Bear",
+    "room": null,
+    "title": "AB Lag (with Janeece)",
+    "date": "2027-01-15",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.ticketweb.com/event/ab-lag-janeece-cubby-bear-tickets/15128123",
     "status": null
   },
   {

@@ -2,16 +2,6 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
-    "title": "Thee Sinseers (with Taylor Williams)",
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": null,
-    "url": "https://mercuryeastpresents.com/tm-event/thee-sinseers-love-stories-tour/",
-    "status": null
-  },
-  {
-    "venue": "Bowery Ballroom",
-    "room": null,
     "title": "Marc Rebillet",
     "date": "2026-12-29",
     "doors": "19:00",
@@ -77,6 +67,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://mercuryeastpresents.com/tm-event/presley-regier/",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Khantrast",
+    "date": "2027-01-22",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/khantrast-new-york-new-york-01-22-2027/event/00006592D148DA71",
     "status": null
   },
   {
@@ -252,6 +252,16 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
+    "title": "High June",
+    "date": "2027-02-23",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/high-june-new-york-new-york-02-23-2027/event/0000658ABD24C8D5",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
     "title": "Thao",
     "date": "2027-02-24",
     "doors": "19:00",
@@ -267,6 +277,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://mercuryeastpresents.com/tm-event/surfaces/",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Tommy Fleece",
+    "date": "2027-02-26",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/tommy-fleece-new-york-new-york-02-26-2027/event/0000658FC314A5CC",
     "status": null
   },
   {
@@ -372,6 +392,16 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
+    "title": "Lime Garden",
+    "date": "2027-03-17",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/lime-garden-new-york-new-york-03-17-2027/event/0000658ABE9DCCAE",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
     "title": "Beherit (with Pharmakon, Spite)",
     "date": "2027-03-18",
     "doors": "19:00",
@@ -392,6 +422,16 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
+    "title": "Adam Doleac",
+    "date": "2027-03-20",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/adam-doleac-new-york-new-york-03-20-2027/event/00006587B2AF73FC",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
     "title": "Danielle Ponder",
     "date": "2027-03-24",
     "doors": "19:00",
@@ -402,11 +442,41 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
+    "title": "Kumo 99",
+    "date": "2027-03-26",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/kumo-99-up-for-air-tour-new-york-new-york-03-26-2027/event/00006582D4B816D4",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
     "title": "Arthur Hill",
     "date": "2027-03-30",
     "doors": "19:00",
     "start": null,
     "url": "https://mercuryeastpresents.com/tm-event/arthur-hill/",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "sophia stel",
+    "date": "2027-04-04",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.livenation.com/venue/KovZpZA7dkJA/bowery-ballroom-events",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Gotts Street Park",
+    "date": "2027-04-10",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/gotts-street-park-presents-somewhere-here-new-york-new-york-04-10-2027/event/00006579A1D55B6C",
     "status": null
   },
   {
@@ -427,6 +497,46 @@
     "doors": "20:00",
     "start": null,
     "url": "https://mercuryeastpresents.com/tm-event/butcher-brown/",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Absolutely",
+    "date": "2027-04-17",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/absolutely-paracosm-the-tour-new-york-new-york-04-17-2027/event/000065879F2854C0",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Absolutely",
+    "date": "2027-04-18",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/absolutely-paracosm-the-tour-new-york-new-york-04-18-2027/event/0000658AE77D3A49",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Westside Cowboy",
+    "date": "2027-04-19",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/westside-cowboy-new-york-new-york-04-19-2027/event/000065799F295784",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Westside Cowboy",
+    "date": "2027-04-20",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/westside-cowboy-new-york-new-york-04-20-2027/event/00006579A2EB5D28",
     "status": null
   },
   {
@@ -492,11 +602,31 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
+    "title": "The Longest Johns",
+    "date": "2027-05-16",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/the-longest-johns-new-york-new-york-05-16-2027/event/00006583ACECB1F7",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
     "title": "Sydney Ross Mitchell",
     "date": "2027-05-25",
     "doors": "19:00",
     "start": null,
     "url": "https://mercuryeastpresents.com/tm-event/sydney-ross-mitchell-the-veil-is-thinner-on-tour/",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "Nicole Atkins",
+    "date": "2027-05-26",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/nicole-atkins-new-york-new-york-05-26-2027/event/00006587B5C57A4F",
     "status": null
   }
 ]

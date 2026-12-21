@@ -2,21 +2,11 @@
   {
     "venue": "Madison Square Garden",
     "room": null,
-    "title": "Andrea Bocelli",
-    "date": "2026-12-17",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/andrea-bocelli-madison-square-garden-20261217",
-    "status": null
-  },
-  {
-    "venue": "Madison Square Garden",
-    "room": null,
     "title": "Phish",
     "date": "2026-12-30",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/phish-madison-square-garden-20261230",
+    "start": "19:30",
+    "url": "https://www.ticketmaster.com/phish-new-york-new-york-12-30-2026/event/3B00653D12D41F7C",
     "status": null
   },
   {
@@ -25,8 +15,8 @@
     "title": "Phish",
     "date": "2026-12-31",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/phish-madison-square-garden-20261231",
+    "start": "19:30",
+    "url": "https://www.ticketmaster.com/phish-new-york-new-york-12-31-2026/event/3B00653D12DC1F89",
     "status": null
   },
   {
@@ -35,8 +25,8 @@
     "title": "Phish",
     "date": "2027-01-01",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/phish-madison-square-garden-20270101",
+    "start": "19:30",
+    "url": "https://www.ticketmaster.com/phish-new-york-new-york-01-01-2027/event/3B00653D12E41F9F",
     "status": null
   },
   {
@@ -45,8 +35,8 @@
     "title": "Phish",
     "date": "2027-01-02",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/phish-madison-square-garden-20270102",
+    "start": "19:30",
+    "url": "https://www.ticketmaster.com/phish-new-york-new-york-01-02-2027/event/3B00653D12EC1FA9",
     "status": null
   },
   {
@@ -55,8 +45,8 @@
     "title": "Karan Aujla (with Ikky)",
     "date": "2027-02-08",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/karan-aujla-madison-square-garden-20270208",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/karan-aujla-new-york-new-york-02-08-2027/event/3B00652A0114E8EF",
     "status": null
   },
   {
@@ -65,8 +55,8 @@
     "title": "MAU P",
     "date": "2027-03-06",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/mau-p-madison-square-garden-20270306",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/mau-p-presents-generation-rebrand-new-york-new-york-03-06-2027/event/3B00656EEE6E5E03",
     "status": null
   },
   {
@@ -75,8 +65,8 @@
     "title": "Westlife (with O-Town)",
     "date": "2027-03-19",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/westlife-madison-square-garden-20270319",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/westlife-25-the-anniversary-north-american-new-york-new-york-03-19-2027/event/3B006565179B899E",
     "status": null
   },
   {
@@ -85,8 +75,8 @@
     "title": "Cleo Sol",
     "date": "2027-04-13",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/cleo-sol-madison-square-garden-20270413",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/cleo-sol-gentlewoman-tour-new-york-new-york-04-13-2027/event/3B006552761C1115",
     "status": null
   },
   {
@@ -95,8 +85,8 @@
     "title": "Leon Bridges (with El Michels Affair, Mari Froes)",
     "date": "2027-05-01",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/leon-bridges-madison-square-garden-20270501",
+    "start": "19:00",
+    "url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-new-york-new-york-05-01-2027/event/3B006546A82E4535",
     "status": null
   },
   {
@@ -105,8 +95,8 @@
     "title": "Carly Rae Jepsen (with Sarah Kinsley)",
     "date": "2027-05-15",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/carly-rae-jepsen-madison-square-garden-20270515",
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/carly-rae-jepsen-day-and-night-new-york-new-york-05-15-2027/event/3B00653BC1584829",
     "status": null
   },
   {
@@ -115,7 +105,7 @@
     "title": "Ella Langley (with Muscadine Bloodline, Gabriella Rose)",
     "date": "2027-05-27",
     "doors": null,
-    "start": null,
+    "start": "19:00",
     "url": "https://www.songkick.com/concerts/43555157-ella-langley-at-madison-square-garden",
     "status": null
   },
@@ -125,7 +115,7 @@
     "title": "Ella Langley (with Muscadine Bloodline, Gabriella Rose)",
     "date": "2027-05-28",
     "doors": null,
-    "start": null,
+    "start": "19:00",
     "url": "https://www.songkick.com/concerts/43555216-ella-langley-at-madison-square-garden",
     "status": null
   },
@@ -135,8 +125,18 @@
     "title": "Megadeth (with Anthrax, Kerry King)",
     "date": "2027-06-15",
     "doors": null,
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43519294-megadeth-at-madison-square-garden",
+    "start": "19:00",
+    "url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-new-york-new-york-06-15-2027/event/3B006567BF23373F",
+    "status": null
+  },
+  {
+    "venue": "Madison Square Garden",
+    "room": null,
+    "title": "Slayyyter",
+    "date": "2027-06-21",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-new-york-new-york-06-21-2027/event/3B006549F73A83DB",
     "status": null
   }
 ]

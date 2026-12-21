@@ -2,36 +2,6 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Andrew Sa's Lonesome Holiday",
-    "date": "2026-12-17",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/andrew-sa-s-lonesome-holiday-17-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Andrew Sa's Lonesome Holiday",
-    "date": "2026-12-18",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/andrew-sa-s-lonesome-holiday-18-dec-d0c75",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
-    "title": "Advance Base (with bobbie, Moontype)",
-    "date": "2026-12-19",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/advance-base-holiday-show-19-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
     "title": "Liam Kazar & Sima Cunningham",
     "date": "2026-12-21",
     "doors": "19:30",
@@ -67,6 +37,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://www.hideoutchicago.com/shows/wussy-16-jan",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Jeremy Cunningham (with Twin Talk)",
+    "date": "2027-01-21",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/jeremy-cunningham-the-hideout-20270121",
     "status": null
   },
   {
@@ -207,6 +187,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/show/mo-lowda-the-humble-the-hideout-20270411",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Lily Seabird",
+    "date": "2027-04-14",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/lily-seabird-the-hideout-20270414",
     "status": null
   }
 ]

@@ -2,16 +2,6 @@
   {
     "venue": "Lincoln Hall",
     "room": null,
-    "title": "Midwest Blender Company (with The Vacants, The Courts)",
-    "date": "2026-12-17",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-17-2026-midwest-blender-company/",
-    "status": null
-  },
-  {
-    "venue": "Lincoln Hall",
-    "room": null,
     "title": "Neptune's Core (with Sleeper's Bell, Niko Kapetan)",
     "date": "2026-12-29",
     "doors": "19:00",
@@ -107,6 +97,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/01-23-2027-krill-wombo-tnk/",
+    "status": null
+  },
+  {
+    "venue": "Lincoln Hall",
+    "room": null,
+    "title": "Shabazz Palaces",
+    "date": "2027-01-27",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/01-27-2027-shabazz-palaces/",
     "status": null
   },
   {
