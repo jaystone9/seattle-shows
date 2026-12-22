@@ -4,10 +4,10 @@
   "name": "Chicago · Pop — 2 Week Soundcheck",
   "id": "5fhgaqGLzgLom3UWbO7Omv",
   "url": "https://open.spotify.com/playlist/5fhgaqGLzgLom3UWbO7Omv",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 9,
-  "artists": 3,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 6,
+  "artists": 2,
   "per_artist": 3,
   "skipped": []
  },
@@ -16,14 +16,15 @@
   "name": "Chicago · Indie & Rock — 2 Week Soundcheck",
   "id": "0S4sJW9bRNW17CflCxxwxz",
   "url": "https://open.spotify.com/playlist/0S4sJW9bRNW17CflCxxwxz",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 49,
-  "artists": 17,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 45,
+  "artists": 16,
   "per_artist": 3,
   "skipped": [
-   "Peter Cunningham and the Bread and Butter Band",
-   "Waco Brothers [Night 2]"
+   "sunshy",
+   "Webb Wilder & The Beatnecks",
+   "daarling"
   ]
  },
  {
@@ -31,13 +32,13 @@
   "name": "Chicago · Folk & Country — 2 Week Soundcheck",
   "id": "35nQUQI0XJyLOLPRqYbMCl",
   "url": "https://open.spotify.com/playlist/35nQUQI0XJyLOLPRqYbMCl",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 30,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 27,
   "artists": 10,
   "per_artist": 3,
   "skipped": [
-   "Waco Brothers [Night 2]"
+   "Webb Wilder & The Beatnecks"
   ]
  },
  {
@@ -45,10 +46,10 @@
   "name": "Chicago · Electronic — 2 Week Soundcheck",
   "id": "6EoQk3Zh7ktbTBgYMtorU0",
   "url": "https://open.spotify.com/playlist/6EoQk3Zh7ktbTBgYMtorU0",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 45,
-  "artists": 15,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 39,
+  "artists": 13,
   "per_artist": 3,
   "skipped": [
    "Maceo Plex + Ben UFO"
@@ -59,10 +60,10 @@
   "name": "Chicago · Hip-hop & R&B — 2 Week Soundcheck",
   "id": "4JgkU2lu5ytPAP2apnZxgb",
   "url": "https://open.spotify.com/playlist/4JgkU2lu5ytPAP2apnZxgb",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 15,
-  "artists": 5,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 8,
+  "artists": 3,
   "per_artist": 3,
   "skipped": []
  },
@@ -71,10 +72,10 @@
   "name": "Chicago · Punk & Metal — 2 Week Soundcheck",
   "id": "6h4uvj2Wq83EuKD4zq3FLl",
   "url": "https://open.spotify.com/playlist/6h4uvj2Wq83EuKD4zq3FLl",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 18,
-  "artists": 6,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 6,
+  "artists": 2,
   "per_artist": 3,
   "skipped": []
  },
@@ -83,13 +84,12 @@
   "name": "Chicago · Funk & Blues — 2 Week Soundcheck",
   "id": "5J8mAWi9QTtmxvAkXE4iy5",
   "url": "https://open.spotify.com/playlist/5J8mAWi9QTtmxvAkXE4iy5",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 24,
-  "artists": 8,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 27,
+  "artists": 9,
   "per_artist": 3,
   "skipped": [
-   "Peter Cunningham and the Bread and Butter Band",
    "Eric Lindell & The West Side Summer League"
   ]
  },
@@ -98,15 +98,12 @@
   "name": "Chicago · Jazz, World & Classical — 2 Week Soundcheck",
   "id": "00ZyMFHVxZF0rDItopHJvp",
   "url": "https://open.spotify.com/playlist/00ZyMFHVxZF0rDItopHJvp",
-  "start": "2026-12-20",
-  "end": "2027-01-02",
-  "songs": 22,
-  "artists": 8,
+  "start": "2026-12-27",
+  "end": "2027-01-09",
+  "songs": 12,
+  "artists": 4,
   "per_artist": 3,
   "skipped": [
-   "Drake & Zerang",
-   "Drake & Zerang & Guests",
-   "Abram Collier Nonet",
    "Chicago Jazz Composers Collective"
   ]
  }
