@@ -1,1010 +1,325 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "window": "2026-12-27",
  "by": "Sunday-night prep (scheduled task, fired Mon Dec 21)",
- "note": "Headliners Dec 27–Jan 16 with no genres.json entry. NOT looked up yet: Jay's laptop (built-in browser, needed for the public last.fm pages) kept dropping offline, and WebSearch/WebFetch were used up by the venue refresh. Nothing was guessed; these show as Other / Local until a run with the laptop confirms them.",
- "pending": [
-  {
-   "name": "Anna von Hausswolff",
-   "city": "seattle",
-   "date": "2027-01-12",
-   "venue": "Neumos"
-  },
-  {
-   "name": "Aryana León",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Hidden Hall"
-  },
-  {
-   "name": "Atomic Pines",
-   "city": "seattle",
-   "date": "2027-01-07",
-   "venue": "Conor Byrne"
-  },
-  {
-   "name": "Bazaar",
-   "city": "seattle",
-   "date": "2027-01-14",
-   "venue": "Neumos"
-  },
-  {
-   "name": "Bloqueador Solar",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "Hidden Hall"
-  },
-  {
-   "name": "Brake Down",
-   "city": "seattle",
-   "date": "2027-01-10",
-   "venue": "The Funhouse"
-  },
-  {
-   "name": "Clinton Fearon",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "Nectar Lounge"
-  },
-  {
-   "name": "Dingolay and Friends",
-   "city": "seattle",
-   "date": "2027-01-10",
-   "venue": "Royal Room"
-  },
-  {
-   "name": "Elvin Bishop",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Triple Door"
-  },
-  {
-   "name": "Familiar Faces",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "The Crocodile"
-  },
-  {
-   "name": "Frontliner & Vertile",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Substation"
-  },
-  {
-   "name": "Girl Parallel",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "Barboza"
-  },
-  {
-   "name": "Mbrascatu",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Royal Room"
-  },
-  {
-   "name": "Meldrop",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "The Neptune"
-  },
-  {
-   "name": "Ms Vee and a Badass Band",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "Royal Room"
-  },
-  {
-   "name": "Muppet Fuckers",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Darrell's"
-  },
-  {
-   "name": "Palatine Ave",
-   "city": "seattle",
-   "date": "2027-01-14",
-   "venue": "Hidden Hall"
-  },
-  {
-   "name": "Perennial",
-   "city": "seattle",
-   "date": "2027-01-13",
-   "venue": "Belltown Yacht Club"
-  },
-  {
-   "name": "Ranger and the Re-Arrangers",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "Triple Door"
-  },
-  {
-   "name": "Riot in Rhythm",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "The Funhouse"
-  },
-  {
-   "name": "Robo Pumpkin",
-   "city": "seattle",
-   "date": "2027-01-13",
-   "venue": "Black Lodge"
-  },
-  {
-   "name": "Samara Lennoxx",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Barboza"
-  },
-  {
-   "name": "Sean Atkins",
-   "city": "seattle",
-   "date": "2027-01-01",
-   "venue": "Conor Byrne"
-  },
-  {
-   "name": "Sex Mitten",
-   "city": "seattle",
-   "date": "2027-01-14",
-   "venue": "Skylark"
-  },
-  {
-   "name": "Skeleton Suits",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "The Funhouse"
-  },
-  {
-   "name": "Stylust",
-   "city": "seattle",
-   "date": "2027-01-14",
-   "venue": "Substation"
-  },
-  {
-   "name": "Swindler",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Tractor Tavern"
-  },
-  {
-   "name": "Swirlies",
-   "city": "seattle",
-   "date": "2027-01-13",
-   "venue": "Vera Project"
-  },
-  {
-   "name": "Taryn Hadfield",
-   "city": "seattle",
-   "date": "2027-01-11",
-   "venue": "Rabbit Box"
-  },
-  {
-   "name": "The Bale Jumpers",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Skylark"
-  },
-  {
-   "name": "The Stardust Crush",
-   "city": "seattle",
-   "date": "2027-01-14",
-   "venue": "Darrell's"
-  },
-  {
-   "name": "True Widow",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "Substation"
-  },
-  {
-   "name": "Void Dancer",
-   "city": "seattle",
-   "date": "2027-01-15",
-   "venue": "Sunset Tavern"
-  },
-  {
-   "name": "veggi",
-   "city": "seattle",
-   "date": "2027-01-16",
-   "venue": "Hidden Hall"
-  },
-  {
-   "name": "2 Minute Life",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "WC Social Club"
-  },
-  {
-   "name": "AB Lag",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Cubby Bear"
-  },
-  {
-   "name": "ALL(H)OURS",
-   "city": "chicago",
-   "date": "2027-01-11",
-   "venue": "Joe's Live"
-  },
-  {
-   "name": "Allison Mahal & Ben Mulwana",
-   "city": "chicago",
-   "date": "2027-01-14",
-   "venue": "FitzGerald's"
-  },
-  {
-   "name": "Anna von Hausswolff",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Thalia Hall"
-  },
-  {
-   "name": "Antje Duvekot & David Berkeley",
-   "city": "chicago",
-   "date": "2027-01-13",
-   "venue": "SPACE"
-  },
-  {
-   "name": "Apasionado Duo",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Gorton Center"
-  },
-  {
-   "name": "Arman Sangalang Quartet",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Hungry Brain"
-  },
-  {
-   "name": "Astrobrite",
-   "city": "chicago",
-   "date": "2027-01-11",
-   "venue": "Empty Bottle"
-  },
-  {
-   "name": "Black Cross Hotel",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Cobra Lounge"
-  },
-  {
-   "name": "Braxton Keith",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Joe's Live"
-  },
-  {
-   "name": "Chicago Farmer",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Hey Nonny"
-  },
-  {
-   "name": "Chicago Soul Jazz Collective",
-   "city": "chicago",
-   "date": "2027-01-10",
-   "venue": "SPACE"
-  },
-  {
-   "name": "Chrissy Chlapecka",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Lincoln Hall"
-  },
-  {
-   "name": "Chronic",
-   "city": "chicago",
-   "date": "2026-12-27",
-   "venue": "Subterranean"
-  },
-  {
-   "name": "Dennis Cruz",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Radius"
-  },
-  {
-   "name": "Erez Dessel, An Encounter at Nippur",
-   "city": "chicago",
-   "date": "2027-01-10",
-   "venue": "Constellation"
-  },
-  {
-   "name": "Ernst",
-   "city": "chicago",
-   "date": "2027-01-03",
-   "venue": "Hungry Brain"
-  },
-  {
-   "name": "Freddie Dixon Blues Band",
-   "city": "chicago",
-   "date": "2027-01-11",
-   "venue": "SPACE"
-  },
-  {
-   "name": "Gash",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "GMan Tavern"
-  },
-  {
-   "name": "John Roseboro",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Schubas"
-  },
-  {
-   "name": "Kangaroo",
-   "city": "chicago",
-   "date": "2027-01-10",
-   "venue": "The Burlington"
-  },
-  {
-   "name": "Lundberg / Meryhew / Henneman Shaw & Kwan",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Constellation"
-  },
-  {
-   "name": "MANCHO sounds",
-   "city": "chicago",
-   "date": "2027-01-13",
-   "venue": "Empty Bottle"
-  },
-  {
-   "name": "Mike Wheeler Band",
-   "city": "chicago",
-   "date": "2027-01-05",
-   "venue": "FitzGerald's"
-  },
-  {
-   "name": "Nicole Moudaber",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Radius"
-  },
-  {
-   "name": "Night Spice",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Beat Kitchen"
-  },
-  {
-   "name": "North By North",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Empty Bottle"
-  },
-  {
-   "name": "Om In Gold",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Reggies"
-  },
-  {
-   "name": "Organic Music Quartet",
-   "city": "chicago",
-   "date": "2027-01-06",
-   "venue": "Empty Bottle"
-  },
-  {
-   "name": "Parachute Day",
-   "city": "chicago",
-   "date": "2027-01-14",
-   "venue": "Subterranean"
-  },
-  {
-   "name": "Paul Spring",
-   "city": "chicago",
-   "date": "2027-01-12",
-   "venue": "Beat Kitchen"
-  },
-  {
-   "name": "Pouch",
-   "city": "chicago",
-   "date": "2027-01-12",
-   "venue": "The Burlington"
-  },
-  {
-   "name": "Rebirth Brass Band",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "SPACE"
-  },
-  {
-   "name": "Refestramus",
-   "city": "chicago",
-   "date": "2027-01-13",
-   "venue": "Reggies"
-  },
-  {
-   "name": "Regulator Watts",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Empty Bottle"
-  },
-  {
-   "name": "Richard Daza y Caribe Son",
-   "city": "chicago",
-   "date": "2027-01-13",
-   "venue": "Old Town School"
-  },
-  {
-   "name": "Rudolf Buchbinder",
-   "city": "chicago",
-   "date": "2027-01-10",
-   "venue": "Symphony Center"
-  },
-  {
-   "name": "Rufus Sims & Kastaway",
-   "city": "chicago",
-   "date": "2027-01-14",
-   "venue": "Beat Kitchen"
-  },
-  {
-   "name": "Ruptura and Witchhammer",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "The Burlington"
-  },
-  {
-   "name": "SCUF",
-   "city": "chicago",
-   "date": "2027-01-09",
-   "venue": "Cubby Bear"
-  },
-  {
-   "name": "Sam Robinson Quintet",
-   "city": "chicago",
-   "date": "2027-01-10",
-   "venue": "Reggies"
-  },
-  {
-   "name": "Scurvy Jazzby",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Constellation"
-  },
-  {
-   "name": "Stefan Hillesheim Band",
-   "city": "chicago",
-   "date": "2027-01-13",
-   "venue": "Hey Nonny"
-  },
-  {
-   "name": "Sunfallen",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Carol's Pub"
-  },
-  {
-   "name": "Swirlies",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Lincoln Hall"
-  },
-  {
-   "name": "Sybris",
-   "city": "chicago",
-   "date": "2026-12-29",
-   "venue": "Empty Bottle"
-  },
-  {
-   "name": "Taylor Bennett",
-   "city": "chicago",
-   "date": "2027-01-14",
-   "venue": "Garcia's"
-  },
-  {
-   "name": "Telehealth",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Ramova"
-  },
-  {
-   "name": "The Grackles",
-   "city": "chicago",
-   "date": "2027-01-14",
-   "venue": "The Burlington"
-  },
-  {
-   "name": "The Red Rose Jazz Band",
-   "city": "chicago",
-   "date": "2027-01-10",
-   "venue": "Gorton Center"
-  },
-  {
-   "name": "The Roots",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Salt Shed"
-  },
-  {
-   "name": "Them & I",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Schubas"
-  },
-  {
-   "name": "V.V. Lightbody",
-   "city": "chicago",
-   "date": "2027-01-15",
-   "venue": "Sleeping Village"
-  },
-  {
-   "name": "Weaklung",
-   "city": "chicago",
-   "date": "2027-01-14",
-   "venue": "Empty Bottle"
-  },
-  {
-   "name": "Wild Horses",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "SPACE"
-  },
-  {
-   "name": "Wussy",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Hideout"
-  },
-  {
-   "name": "tenmonthsummer",
-   "city": "chicago",
-   "date": "2027-01-14",
-   "venue": "Sleeping Village"
-  },
-  {
-   "name": "zombAe",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Subterranean"
-  },
-  {
-   "name": "ŁASZEWO",
-   "city": "chicago",
-   "date": "2027-01-16",
-   "venue": "Radius"
-  },
-  {
-   "name": "ASTRLPLNE",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Freddy's"
-  },
-  {
-   "name": "Aleksi",
-   "city": "new-york",
-   "date": "2027-01-11",
-   "venue": "Bowery Palace"
-  },
-  {
-   "name": "Amani Burnham",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Mercury Lounge"
-  },
-  {
-   "name": "American Anymen",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Annie Blackman",
-   "city": "new-york",
-   "date": "2027-01-13",
-   "venue": "Mercury Lounge"
-  },
-  {
-   "name": "Annsy",
-   "city": "new-york",
-   "date": "2027-01-08",
-   "venue": "Nublu"
-  },
-  {
-   "name": "Anywhere",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Ara Dinkjian & The New York Gypsy All-Stars",
-   "city": "new-york",
-   "date": "2027-01-13",
-   "venue": "Drom"
-  },
-  {
-   "name": "Ara Dinkjian and Marius Van Den Brink",
-   "city": "new-york",
-   "date": "2027-01-13",
-   "venue": "Drom"
-  },
-  {
-   "name": "Bobby Amaru & Veda",
-   "city": "new-york",
-   "date": "2026-12-27",
-   "venue": "City Winery"
-  },
-  {
-   "name": "Boolymon",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Elsewhere"
-  },
-  {
-   "name": "Brandon Batson",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Bright Eyes",
-   "city": "new-york",
-   "date": "2027-01-11",
-   "venue": "Brooklyn Paramount"
-  },
-  {
-   "name": "Chrisette Michele",
-   "city": "new-york",
-   "date": "2027-01-01",
-   "venue": "City Winery"
-  },
-  {
-   "name": "DJ Goldfinger",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Sony Hall"
-  },
-  {
-   "name": "Damon Locks Black Monument Ensemble",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Roulette"
-  },
-  {
-   "name": "Dan Bern",
-   "city": "new-york",
-   "date": "2027-01-10",
-   "venue": "Mercury Lounge"
-  },
-  {
-   "name": "David Foster",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Doree",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Dr. J",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Elena Schlax",
-   "city": "new-york",
-   "date": "2027-01-10",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Gili Yalo",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Public Records"
-  },
-  {
-   "name": "INK & Ebony Riley",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Blue Note"
-  },
-  {
-   "name": "If The Shoe Fits",
-   "city": "new-york",
-   "date": "2027-01-08",
-   "venue": "Purgatory"
-  },
-  {
-   "name": "Inara George",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Union Pool"
-  },
-  {
-   "name": "Jean-Michel Blais",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Le Poisson Rouge"
-  },
-  {
-   "name": "Jennifer Zetlan",
-   "city": "new-york",
-   "date": "2027-01-10",
-   "venue": "Roulette"
-  },
-  {
-   "name": "Jess Williamson",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Irving Plaza"
-  },
-  {
-   "name": "Joe Vanable",
-   "city": "new-york",
-   "date": "2027-01-11",
-   "venue": "Nublu"
-  },
-  {
-   "name": "Josh Conway",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Baby's All Right"
-  },
-  {
-   "name": "Kota & Friends",
-   "city": "new-york",
-   "date": "2027-01-11",
-   "venue": "Blue Note"
-  },
-  {
-   "name": "Kris Davis Trio",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Village Vanguard"
-  },
-  {
-   "name": "Kunal Merchant & Friends",
-   "city": "new-york",
-   "date": "2027-01-07",
-   "venue": "Public Records"
-  },
-  {
-   "name": "Lakecia Benjamin",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Le Poisson Rouge"
-  },
-  {
-   "name": "Leah Hennessy",
-   "city": "new-york",
-   "date": "2027-01-06",
-   "venue": "TV Eye"
-  },
-  {
-   "name": "Lianne Smith",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Lilah Larson",
-   "city": "new-york",
-   "date": "2027-01-10",
-   "venue": "Union Pool"
-  },
-  {
-   "name": "Marji Shemanski",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Marshy",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Gold Sounds"
-  },
-  {
-   "name": "Mary Prescott",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Roulette"
-  },
-  {
-   "name": "Mayva",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Elsewhere"
-  },
-  {
-   "name": "Mei Semones",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Rough Trade"
-  },
-  {
-   "name": "Messer Chups",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Littlefield"
-  },
-  {
-   "name": "Nappy Roots",
-   "city": "new-york",
-   "date": "2027-01-13",
-   "venue": "Blue Note"
-  },
-  {
-   "name": "Nowhere",
-   "city": "new-york",
-   "date": "2026-12-31",
-   "venue": "Gold Sounds"
-  },
-  {
-   "name": "Obituary",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Saint Vitus"
-  },
-  {
-   "name": "Orchestra of St. Luke's",
-   "city": "new-york",
-   "date": "2027-01-11",
-   "venue": "Carnegie Hall"
-  },
-  {
-   "name": "Otay:onii",
-   "city": "new-york",
-   "date": "2027-01-09",
-   "venue": "TV Eye"
-  },
-  {
-   "name": "Out Of System Transfer",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Outta Pocket",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Gold Sounds"
-  },
-  {
-   "name": "PAOLA CRUZ",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Nublu"
-  },
-  {
-   "name": "Party Pupils",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Le Poisson Rouge"
-  },
-  {
-   "name": "Res",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Public Records"
-  },
-  {
-   "name": "Rose Lee",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Freddy's"
-  },
-  {
-   "name": "Sam Burton",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Elsewhere"
-  },
-  {
-   "name": "Sink or Swim",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Mercury Lounge"
-  },
-  {
-   "name": "Slick Rick",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Brooklyn Bowl"
-  },
-  {
-   "name": "Sofia Victoria",
-   "city": "new-york",
-   "date": "2027-01-10",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Someone Upstairs",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Mercury Lounge"
-  },
-  {
-   "name": "Tender Misfit",
-   "city": "new-york",
-   "date": "2027-01-12",
-   "venue": "Mercury Lounge"
-  },
-  {
-   "name": "Terrace Martin",
-   "city": "new-york",
-   "date": "2027-01-09",
-   "venue": "Blue Note"
-  },
-  {
-   "name": "The Schwegs",
-   "city": "new-york",
-   "date": "2027-01-02",
-   "venue": "Mercury Lounge"
-  },
-  {
-   "name": "The Womack Sisters",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Webster Hall"
-  },
-  {
-   "name": "TimaLikesMusic",
-   "city": "new-york",
-   "date": "2027-01-08",
-   "venue": "Sultan Room"
-  },
-  {
-   "name": "Told Slant",
-   "city": "new-york",
-   "date": "2027-01-13",
-   "venue": "Union Pool"
-  },
-  {
-   "name": "Trouble With Kittens (Casbur solo)",
-   "city": "new-york",
-   "date": "2027-01-16",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "Tsons of Tsunami",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Baby's All Right"
-  },
-  {
-   "name": "Ultra Deluxe",
-   "city": "new-york",
-   "date": "2027-01-15",
-   "venue": "Purgatory"
-  },
-  {
-   "name": "Valentine",
-   "city": "new-york",
-   "date": "2027-01-10",
-   "venue": "Pete's Candy Store"
-  },
-  {
-   "name": "WAIVER.",
-   "city": "new-york",
-   "date": "2027-01-10",
-   "venue": "Gold Sounds"
-  },
-  {
-   "name": "William Parker",
-   "city": "new-york",
-   "date": "2027-01-13",
-   "venue": "Roulette"
-  },
-  {
-   "name": "Yellow Eyes",
-   "city": "new-york",
-   "date": "2027-01-05",
-   "venue": "Union Pool"
-  },
-  {
-   "name": "david halo",
-   "city": "new-york",
-   "date": "2027-01-14",
-   "venue": "Purgatory"
-  }
- ]
+ "note": "Headliners Dec 27–Jan 16 with no genres.json entry, checked on the public last.fm artist pages in the browser pane (the Last.fm API answers 'Pro Required'). Confirmed only where the page is plainly the billed act; the rest are Other / Local with the reason.",
+ "confirmed": {
+  "Anna von Hausswolff": [
+   "Indie & Rock"
+  ],
+  "Clinton Fearon": [
+   "Jazz, World & Classical"
+  ],
+  "Elvin Bishop": [
+   "Funk & Blues"
+  ],
+  "Meldrop": [
+   "Indie & Rock"
+  ],
+  "Robo Pumpkin": [
+   "Indie & Rock",
+   "Punk & Metal"
+  ],
+  "Stylust": [
+   "Electronic"
+  ],
+  "Swirlies": [
+   "Indie & Rock"
+  ],
+  "True Widow": [
+   "Indie & Rock"
+  ],
+  "veggi": [
+   "Electronic"
+  ],
+  "2 Minute Life": [
+   "Punk & Metal"
+  ],
+  "ALL(H)OURS": [
+   "Pop"
+  ],
+  "Astrobrite": [
+   "Indie & Rock"
+  ],
+  "Braxton Keith": [
+   "Folk & Country"
+  ],
+  "Chicago Farmer": [
+   "Folk & Country"
+  ],
+  "Chicago Soul Jazz Collective": [
+   "Jazz, World & Classical"
+  ],
+  "Chrissy Chlapecka": [
+   "Pop"
+  ],
+  "Dennis Cruz": [
+   "Electronic"
+  ],
+  "John Roseboro": [
+   "Indie & Rock",
+   "Folk & Country"
+  ],
+  "Mike Wheeler Band": [
+   "Funk & Blues"
+  ],
+  "Nicole Moudaber": [
+   "Electronic"
+  ],
+  "Night Spice": [
+   "Electronic"
+  ],
+  "North By North": [
+   "Indie & Rock"
+  ],
+  "Parachute Day": [
+   "Indie & Rock"
+  ],
+  "Paul Spring": [
+   "Folk & Country"
+  ],
+  "Rebirth Brass Band": [
+   "Jazz, World & Classical",
+   "Funk & Blues"
+  ],
+  "Regulator Watts": [
+   "Punk & Metal"
+  ],
+  "Rudolf Buchbinder": [
+   "Jazz, World & Classical"
+  ],
+  "Sybris": [
+   "Indie & Rock"
+  ],
+  "Taylor Bennett": [
+   "Hip-hop & R&B"
+  ],
+  "The Roots": [
+   "Hip-hop & R&B"
+  ],
+  "Them & I": [
+   "Indie & Rock"
+  ],
+  "V.V. Lightbody": [
+   "Indie & Rock"
+  ],
+  "Wussy": [
+   "Indie & Rock"
+  ],
+  "zombAe": [
+   "Hip-hop & R&B"
+  ],
+  "ŁASZEWO": [
+   "Electronic"
+  ],
+  "Amani Burnham": [
+   "Funk & Blues"
+  ],
+  "American Anymen": [
+   "Folk & Country"
+  ],
+  "Annie Blackman": [
+   "Indie & Rock",
+   "Folk & Country"
+  ],
+  "Boolymon": [
+   "Hip-hop & R&B"
+  ],
+  "Bright Eyes": [
+   "Indie & Rock",
+   "Folk & Country"
+  ],
+  "Chrisette Michele": [
+   "Hip-hop & R&B"
+  ],
+  "Damon Locks Black Monument Ensemble": [
+   "Jazz, World & Classical"
+  ],
+  "Dan Bern": [
+   "Folk & Country"
+  ],
+  "Gili Yalo": [
+   "Funk & Blues",
+   "Jazz, World & Classical"
+  ],
+  "Inara George": [
+   "Indie & Rock"
+  ],
+  "Jean-Michel Blais": [
+   "Jazz, World & Classical"
+  ],
+  "Jess Williamson": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "Kris Davis Trio": [
+   "Jazz, World & Classical"
+  ],
+  "Lakecia Benjamin": [
+   "Jazz, World & Classical"
+  ],
+  "Lilah Larson": [
+   "Folk & Country"
+  ],
+  "Marshy": [
+   "Indie & Rock"
+  ],
+  "Mei Semones": [
+   "Indie & Rock"
+  ],
+  "Messer Chups": [
+   "Indie & Rock"
+  ],
+  "Nappy Roots": [
+   "Hip-hop & R&B"
+  ],
+  "Obituary": [
+   "Punk & Metal"
+  ],
+  "Orchestra of St. Luke's": [
+   "Jazz, World & Classical"
+  ],
+  "Otay:onii": [
+   "Electronic"
+  ],
+  "Out Of System Transfer": [
+   "Folk & Country"
+  ],
+  "Outta Pocket": [
+   "Punk & Metal"
+  ],
+  "Party Pupils": [
+   "Electronic"
+  ],
+  "Res": [
+   "Hip-hop & R&B"
+  ],
+  "Sam Burton": [
+   "Folk & Country"
+  ],
+  "Slick Rick": [
+   "Hip-hop & R&B"
+  ],
+  "Tender Misfit": [
+   "Pop"
+  ],
+  "Terrace Martin": [
+   "Hip-hop & R&B",
+   "Jazz, World & Classical"
+  ],
+  "The Womack Sisters": [
+   "Hip-hop & R&B"
+  ],
+  "TimaLikesMusic": [
+   "Hip-hop & R&B"
+  ],
+  "Told Slant": [
+   "Indie & Rock"
+  ],
+  "Ultra Deluxe": [
+   "Punk & Metal"
+  ],
+  "William Parker": [
+   "Jazz, World & Classical"
+  ],
+  "Yellow Eyes": [
+   "Punk & Metal"
+  ]
+ },
+ "other_local": {
+  "Aryana León": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Atomic Pines": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Bazaar": "two artists share the name",
+  "Bloqueador Solar": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Brake Down": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Dingolay and Friends": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Familiar Faces": "last.fm page is a German dance act",
+  "Frontliner & Vertile": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Girl Parallel": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Mbrascatu": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ms Vee and a Badass Band": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Muppet Fuckers": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Palatine Ave": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Perennial": "two artists share the name",
+  "Ranger and the Re-Arrangers": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Riot in Rhythm": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Samara Lennoxx": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sean Atkins": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sex Mitten": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Skeleton Suits": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Swindler": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Taryn Hadfield": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Bale Jumpers": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Stardust Crush": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Void Dancer": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "AB Lag": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Allison Mahal & Ben Mulwana": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Antje Duvekot & David Berkeley": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Apasionado Duo": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Arman Sangalang Quartet": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Black Cross Hotel": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Chronic": "last.fm page is an obscure UK punk band",
+  "Erez Dessel, An Encounter at Nippur": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ernst": "last.fm page is a German celtic act",
+  "Freddie Dixon Blues Band": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Gash": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Kangaroo": "several artists share the name",
+  "Lundberg / Meryhew / Henneman Shaw & Kwan": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "MANCHO sounds": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Om In Gold": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Organic Music Quartet": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Pouch": "last.fm page is a Seattle band; this show is in Chicago",
+  "Refestramus": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Richard Daza y Caribe Son": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Rufus Sims & Kastaway": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ruptura and Witchhammer": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "SCUF": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sam Robinson Quintet": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Scurvy Jazzby": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Stefan Hillesheim Band": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sunfallen": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Telehealth": "several artists share the name",
+  "The Grackles": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Red Rose Jazz Band": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Weaklung": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Wild Horses": "last.fm page is the 1978 UK band",
+  "tenmonthsummer": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "ASTRLPLNE": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Aleksi": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Annsy": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Anywhere": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ara Dinkjian & The New York Gypsy All-Stars": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ara Dinkjian and Marius Van Den Brink": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Bobby Amaru & Veda": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Brandon Batson": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "DJ Goldfinger": "last.fm page is a different (hands-up) act",
+  "David Foster": "last.fm page is the famous producer, not this Pete's Candy Store act",
+  "Doree": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Dr. J": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Elena Schlax": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "INK & Ebony Riley": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "If The Shoe Fits": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Jennifer Zetlan": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Joe Vanable": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Josh Conway": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Kota & Friends": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Kunal Merchant & Friends": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Leah Hennessy": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Lianne Smith": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Marji Shemanski": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Mary Prescott": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Mayva": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Nowhere": "several artists share the name",
+  "PAOLA CRUZ": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Rose Lee": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sink or Swim": "several artists share the name",
+  "Sofia Victoria": "last.fm page is a Portuguese Eurovision singer",
+  "Someone Upstairs": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Schwegs": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Trouble With Kittens (Casbur solo)": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Tsons of Tsunami": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Valentine": "several artists share the name",
+  "WAIVER.": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "david halo": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+ }
 }
