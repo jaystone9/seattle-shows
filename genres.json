@@ -16617,5 +16617,37 @@
     "confirmed": "2026-12-17",
     "source": "claude",
     "note": "no reliable source found (last.fm public page: no page or no usable tags/bio)"
+  },
+  "David Benoit": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-22",
+    "source": "claude-web",
+    "note": "Jazz Alley event page: contemporary jazz pianist"
+  },
+  "Kenny G": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-22",
+    "source": "claude-web",
+    "note": "Jazz Alley event page: saxophonist, smooth jazz"
+  },
+  "Pearl Django": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-22",
+    "source": "claude-web",
+    "note": "Jazz Alley event page: Seattle hot club jazz quintet"
+  },
+  "Peter White": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-22",
+    "source": "claude-web",
+    "note": "Jazz Alley event page: contemporary acoustic jazz guitarist"
   }
 }
