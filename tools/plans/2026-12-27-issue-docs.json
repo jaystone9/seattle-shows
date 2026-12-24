@@ -142,28 +142,130 @@
      ]
     },
     {
-     "type": "heading",
+     "type": "imageBlock",
      "attrs": {
-      "id": "24a4ffa6-b856-4141-a4c9-d075d0c13fc8",
-      "anchorEnabled": true,
-      "anchorTitle": "EDITOR'S PICK",
-      "anchorId": "editor-s-pick",
-      "anchorTitleSync": true,
-      "anchorIdSync": true,
-      "textAlign": null,
-      "level": 3
+      "id": "",
+      "url": "https://2weeksoundcheck.com/seattle/shows.html?q=Old%20Coast",
+      "isUploaded": false,
+      "allowExternal": true,
+      "target": "_blank",
+      "captionUrl": "",
+      "captionTarget": null,
+      "src": "https://2weeksoundcheck.com/img/picks/2026-12-27-seattle/pick.jpg",
+      "title": "Editor's pick, Seattle: Old Coast. Seattle Americana with desert roots and a growing rock streak. The new album, Alcatraz, came out in October. Wed Dec 30, Sunset Tavern, Ballard, with Mike Frazier & the MF Band and Brenna Bruce.",
+      "alt": "Editor's pick, Seattle: Old Coast. Seattle Americana with desert roots and a growing rock streak. The new album, Alcatraz, came out in October. Wed Dec 30, Sunset Tavern, Ballard, with Mike Frazier & the MF Band and Brenna Bruce.",
+      "source": "url",
+      "width": "100%",
+      "align": "center",
+      "captionAlign": null,
+      "borderWidthTop": 0,
+      "borderWidthRight": 0,
+      "borderWidthBottom": 0,
+      "borderWidthLeft": 0,
+      "useIndividualBorderWidth": false,
+      "borderTopLeftRadius": 0,
+      "borderTopRightRadius": 0,
+      "borderBottomRightRadius": 0,
+      "borderBottomLeftRadius": 0,
+      "useIndividualBorderRadius": false,
+      "borderColor": null,
+      "borderStyle": "solid"
      },
      "content": [
       {
-       "type": "text",
-       "text": "EDITOR'S PICK",
-       "marks": [
+       "type": "figcaption"
+      }
+     ]
+    },
+    {
+     "type": "columns",
+     "attrs": {
+      "id": "22b255db-d8f4-4122-b324-8b009f35875c",
+      "layout": "custom",
+      "stackOnMobile": false
+     },
+     "content": [
+      {
+       "type": "column",
+       "attrs": {},
+       "content": [
         {
-         "type": "highlight",
+         "type": "imageBlock",
          "attrs": {
-          "color": "rgb(255, 225, 77)",
-          "colorFieldKey": null
-         }
+          "id": "",
+          "url": "https://open.spotify.com/artist/0EZiNCU3XceZUnOoKyy0Ha",
+          "isUploaded": false,
+          "allowExternal": true,
+          "target": "_blank",
+          "captionUrl": "",
+          "captionTarget": null,
+          "src": "https://2weeksoundcheck.com/img/picks/2026-12-27-seattle/btn_spotify.png",
+          "title": "Listen to Old Coast on Spotify",
+          "alt": "Listen to Old Coast on Spotify",
+          "source": "url",
+          "width": "70%",
+          "align": "right",
+          "captionAlign": null,
+          "borderWidthTop": 0,
+          "borderWidthRight": 0,
+          "borderWidthBottom": 0,
+          "borderWidthLeft": 0,
+          "useIndividualBorderWidth": false,
+          "borderTopLeftRadius": 0,
+          "borderTopRightRadius": 0,
+          "borderBottomRightRadius": 0,
+          "borderBottomLeftRadius": 0,
+          "useIndividualBorderRadius": false,
+          "borderColor": null,
+          "borderStyle": "solid"
+         },
+         "content": [
+          {
+           "type": "figcaption"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "attrs": {},
+       "content": [
+        {
+         "type": "imageBlock",
+         "attrs": {
+          "id": "",
+          "url": "https://dice.fm/event/8vevbr-old-coast-mike-frazier-the-mf-band-brenna-bruce-30th-dec-the-sunset-tavern-seattle-tickets",
+          "isUploaded": false,
+          "allowExternal": true,
+          "target": "_blank",
+          "captionUrl": "",
+          "captionTarget": null,
+          "src": "https://2weeksoundcheck.com/img/picks/2026-12-27-seattle/btn_tickets.png",
+          "title": "Get tickets",
+          "alt": "Get tickets",
+          "source": "url",
+          "width": "46%",
+          "align": "left",
+          "captionAlign": null,
+          "borderWidthTop": 0,
+          "borderWidthRight": 0,
+          "borderWidthBottom": 0,
+          "borderWidthLeft": 0,
+          "useIndividualBorderWidth": false,
+          "borderTopLeftRadius": 0,
+          "borderTopRightRadius": 0,
+          "borderBottomRightRadius": 0,
+          "borderBottomLeftRadius": 0,
+          "useIndividualBorderRadius": false,
+          "borderColor": null,
+          "borderStyle": "solid"
+         },
+         "content": [
+          {
+           "type": "figcaption"
+          }
+         ]
         }
        ]
       }
@@ -172,18 +274,13 @@
     {
      "type": "paragraph",
      "attrs": {
-      "id": "5a0d072c-2e27-4140-bf66-396f2fb771ce",
+      "id": "c1b06419-6fc5-4bd5-a8be-0fd9cd06ec6f",
       "textAlign": null
      },
      "content": [
       {
        "type": "text",
-       "text": "[EDITOR'S PICK GOES HERE — Jay's pick for this week]",
-       "marks": [
-        {
-         "type": "bold"
-        }
-       ]
+       "text": "A personal one this week: I'd never heard of Old Coast until the name turned up on 2 Week Soundcheck this fall. I went to the record release show in October and loved it, and I love the new album too. If you're free the night before New Year's Eve, go."
       }
      ]
     },
@@ -943,16 +1040,16 @@
      "content": [
       {
        "type": "text",
-       "text": "Wed Dec 30 · "
+       "text": "Thu Dec 31 · "
       },
       {
        "type": "text",
-       "text": "Old Coast",
+       "text": "The Long Winters",
        "marks": [
         {
          "type": "link",
          "attrs": {
-          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=Old%20Coast",
+          "href": "https://2weeksoundcheck.com/seattle/shows.html?q=The%20Long%20Winters",
           "target": "_blank",
           "rel": "noopener noreferrer nofollow",
           "class": null,
@@ -964,7 +1061,7 @@
       },
       {
        "type": "text",
-       "text": " · Sunset Tavern, Ballard"
+       "text": " · Triple Door, Downtown"
       }
      ]
     },
