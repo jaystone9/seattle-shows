@@ -207,7 +207,7 @@ window.SC = (function () {
         alt.textContent = "Signed up but no confirmation email? Check your spam folder, or enter your email again and we'll resend it.";
         slot.after(alt);
       }
-      try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
+      try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, "p"); } catch (e) {} if (!slot.dataset.sent) { slot.dataset.sent = "1"; track("signup-submitted", { city: B.city || "seattle", page: location.pathname }); } } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
       return;
     }
     if (nl.form_id) {

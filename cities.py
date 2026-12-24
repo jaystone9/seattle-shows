@@ -383,6 +383,7 @@ CITIES = {
         "paused": True,
     },
     "new-york": {
+        "join": True,   # /new-york/join.html, the signup page for ads and flyers
         "name": "New York",
         "tz": "America/New_York",
         "dir": "new-york",

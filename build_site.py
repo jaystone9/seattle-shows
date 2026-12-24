@@ -449,10 +449,24 @@ def city_pages():
             out = f"{slug}/{page}"
             if not glob.glob(out) or open(out).read() != html:
                 open(out, "w").write(html)
+    join_pages()
     home_page()
     contact_root()
     not_found_page()
     seo.write_sitemap(editions())
+
+
+def join_pages():
+    """/<city>/join.html: a short, noindex signup page for ads, flyers and posts (form first, then a
+    few shows). Only for cities with "join": True in cities.py. Not in the menu or the sitemap."""
+    for slug, c in editions():
+        if not c.get("join") or c.get("paused"):
+            continue
+        html = open("templates/join.html").read().replace("<!--CITY_NAME-->", c["name"]).replace("<!--CITY_SLUG-->", slug)
+        html = html.replace("<body>", f'<body data-city="{slug}" data-tz="{c["tz"]}" data-data="../{c["data"]}"{nl_attrs(slug, c)}>' + NL_EARLY)
+        out = f"{slug}/join.html"
+        if not glob.glob(out) or open(out).read() != html:
+            open(out, "w").write(html)
 
 
 def contact_root():
@@ -531,7 +545,7 @@ def stamp_assets(assets=("site.css", "common.js")):
     """Add ?v=<content hash> to the shared CSS/JS links so browsers fetch new copies after each change."""
     import hashlib
     import re
-    pages = ["index.html", "contact.html", "404.html"] + [f"{k}/{p}" for k, _ in editions() for p, _ in PAGES]
+    pages = ["index.html", "contact.html", "404.html"] + [f"{k}/{p}" for k, _ in editions() for p in [q for q, _ in PAGES] + ["join.html"]]
     for page in pages:
         if not glob.glob(page):
             continue

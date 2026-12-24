@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the Sunday email · 2 Week Soundcheck · New York</title>
+<meta name="description" content="Every concert in New York for the next two weeks, with playlists to hear the artists first. Free, every Sunday.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2 Week Soundcheck">
+<meta property="og:url" content="https://2weeksoundcheck.com/new-york/join.html">
+<meta property="og:title" content="2 Week Soundcheck · New York">
+<meta property="og:description" content="Every concert in New York for the next two weeks, with playlists to hear the artists first. Free, every Sunday.">
+<meta property="og:image" content="https://2weeksoundcheck.com/og-image-new-york.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FBFAF5">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=72c9a2c5">
+<style>
+/* Signup page for ads, flyers and posts: the form comes first, then a taste of the shows.
+   No menu and no tip jar on purpose. */
+.join{max-width:600px;margin:0 auto}
+.join h1{margin:28px 0 0;font-family:var(--marker);font-weight:400;font-size:clamp(46px,13vw,76px);line-height:1}
+.join .scribble{display:block;width:100%;max-width:420px;height:20px;margin:6px 0 0}
+.join .pitch{margin:16px 0 0;font-size:clamp(18px,4.6vw,21px);line-height:1.4}
+.join .signup{margin:22px 0 0;padding:22px 18px}
+.join .signup h2{margin:0 0 12px;font-family:var(--marker);font-weight:400;font-size:clamp(28px,7.5vw,36px);line-height:1.05}
+.join .signup .nl-note{max-width:none}
+.join h2.peek{margin:44px 0 0;font-family:var(--marker);font-weight:400;font-size:30px;line-height:1.1}
+.join-list{list-style:none;margin:10px 0 0;padding:0}
+.join-list li{padding:13px 0;border-bottom:1px solid var(--line)}
+.join-list b{display:block;font-weight:400;font-size:20px;line-height:1.25;text-transform:uppercase;letter-spacing:.02em}
+.join-list span{display:block;margin-top:3px;font-size:16px;color:var(--muted)}
+.join .all{display:inline-flex;align-items:center;min-height:48px;margin:20px 0 64px;padding:0 16px;background:var(--hi);color:var(--hi-ink);text-decoration:none;font-size:17px}
+</style>
+</head>
+<body data-city="new-york" data-tz="America/New_York" data-data="../data/new-york.json" data-nl-provider="kit" data-nl-key="sc_kit_ddf61cfd65">
+<script>(function(){try{var b=document.body,d=b.dataset,s=false,v=d.nlKey&&localStorage.getItem(d.nlKey);if(d.nlProvider==="kit"){if(d.nlKey&&/[?&]nl=confirmed\b/.test(location.search)){localStorage.setItem(d.nlKey,"c");v="c";}if(v==="c")s=true;}else if(v)s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
+<div class="wrap">
+  <main class="join">
+    <header class="mast"><div class="brandrow">
+      <a href="./"><img class="brand-mark" src="/logo.png" width="40" height="40" alt="2 Week Soundcheck, New York"></a>
+      <span class="brand">Week<br>Soundcheck</span>
+    </div></header>
+    <h1>New York</h1>
+    <svg class="scribble" viewBox="0 0 220 26" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 30 4, 55 24, 85 12 S 150 6, 180 15 S 210 20, 216 8" fill="none" stroke="#1F4FD8" stroke-width="5" stroke-linecap="round"/></svg>
+    <p class="pitch">Every concert for the next two weeks, with playlists to hear the artists first.</p>
+    <section class="signup" id="newsletter" aria-labelledby="join-h">
+      <h2 id="join-h">Get it every Sunday</h2>
+      <div data-signup></div>
+      <p class="nl-note">Free, one email a week. <b>Last step:</b> tap the button in the email we send you. Check Promotions or spam if you don't see it.</p>
+    </section>
+    <h2 class="peek" id="peek-h" hidden>Coming up</h2>
+    <ul class="join-list" id="peek"></ul>
+    <a class="all" id="all" href="./">See every show →</a>
+  </main>
+</div>
+<script src="../common.js?v=8514436b"></script>
+<script>
+SC.load().then(data => {
+  SC.footer(data);
+  const { esc, todayISO, addDays, fmt } = SC, today = todayISO(), end = addDays(today, 13);
+  const shows = (data.events || []).filter(e => e.date >= today && e.date <= end && !/cancel/i.test(e.status || ""));
+  // Six shows we have a song for, no artist or venue twice, spread over the two weeks.
+  const pool = shows.filter(e => e.preview && !/sold/i.test(e.status || "")), out = [], seen = new Set();
+  const step = Math.max(1, Math.floor(pool.length / 6));
+  for (let s = 0; s < step && out.length < 6; s++)
+    for (let i = s; i < pool.length && out.length < 6; i += step) {
+      const e = pool[i];
+      if (seen.has(e.title) || seen.has(e.venue)) continue;
+      seen.add(e.title); seen.add(e.venue); out.push(e);
+    }
+  out.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+  if (out.length) document.getElementById("peek-h").hidden = false;
+  document.getElementById("peek").innerHTML = out.map(e => {
+    const v = (data.venues || {})[e.venue] || {};
+    return `<li><b>${esc(e.title)}</b><span>${fmt(e.date, { weekday: "short", month: "short", day: "numeric" })} at ${esc(v.short || e.venue)}${v.hood ? ", " + esc(v.hood) : ""}</span></li>`;
+  }).join("");
+  if (shows.length) document.getElementById("all").textContent = `See all ${shows.length} shows →`;
+}).catch(() => {});
+</script>
+</body>
+</html>
