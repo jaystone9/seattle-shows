@@ -191,6 +191,7 @@ window.SC = (function () {
       // the reader clicks the confirm link — Kit's after-confirm redirect lands on ?nl=confirmed, which
       // NL_EARLY turns into "c". Only "c" hides the signup. (A New York reader missed the confirm email
       // and the hidden form left her no way to sign up again, Dec 6, 2026.)
+      // auto_confirm (newsletter.json): Kit's confirmation email is off, so a signup is "c" right away.
       const key = "sc_kit_" + nl.kit_uid;
       let state = null;
       try { state = localStorage.getItem(key); } catch (e) {}
@@ -204,10 +205,12 @@ window.SC = (function () {
       if (state && !(slot.nextElementSibling && slot.nextElementSibling.classList.contains("nl-alt"))) {
         const alt = document.createElement("p");
         alt.className = "nl-alt";
-        alt.textContent = "Signed up but no confirmation email? Check your spam folder, or enter your email again and we'll resend it.";
+        alt.textContent = nl.auto_confirm   // no confirmation email in this city (New York, Dec 24, 2026): entering it again is enough
+          ? "Signed up before but never got the Sunday email? Enter your email again and you're on the list."
+          : "Signed up but no confirmation email? Check your spam folder, or enter your email again and we'll resend it.";
         slot.after(alt);
       }
-      try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
+      try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, nl.auto_confirm ? "c" : "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
       return;
     }
     if (nl.form_id) {
