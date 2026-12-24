@@ -7,5 +7,6 @@
   "subscribe_url": null,
   "embed_url": null,
   "publication_id": null,
-  "transfer_url": "https://www.tunemymusic.com/transfer"
+  "transfer_url": "https://www.tunemymusic.com/transfer",
+  "auto_confirm": true
 }
