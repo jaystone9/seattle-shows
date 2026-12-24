@@ -1962,46 +1962,130 @@
      ]
     },
     {
-     "type": "heading",
+     "type": "imageBlock",
      "attrs": {
-      "id": "3c62b44a-ec18-4d4c-8cc5-e0e43fe63a96",
-      "anchorEnabled": true,
-      "anchorTitle": "EDITOR'S PICK",
-      "anchorId": "editor-s-pick",
-      "anchorTitleSync": true,
-      "anchorIdSync": true,
-      "textAlign": null,
-      "level": 3
+      "id": "",
+      "url": "https://2weeksoundcheck.com/chicago/shows.html?q=Mark%20Lavengood",
+      "isUploaded": false,
+      "allowExternal": true,
+      "target": "_blank",
+      "captionUrl": "",
+      "captionTarget": null,
+      "src": "https://2weeksoundcheck.com/img/picks/2026-12-27-chicago/pick.jpg",
+      "title": "Editor's pick, Chicago: Mark Lavengood. Dobro player and songwriter from Grand Rapids, Michigan, rooted in bluegrass and here with a trio. Sat Jan 2, SPACE, Evanston.",
+      "alt": "Editor's pick, Chicago: Mark Lavengood. Dobro player and songwriter from Grand Rapids, Michigan, rooted in bluegrass and here with a trio. Sat Jan 2, SPACE, Evanston.",
+      "source": "url",
+      "width": "100%",
+      "align": "center",
+      "captionAlign": null,
+      "borderWidthTop": 0,
+      "borderWidthRight": 0,
+      "borderWidthBottom": 0,
+      "borderWidthLeft": 0,
+      "useIndividualBorderWidth": false,
+      "borderTopLeftRadius": 0,
+      "borderTopRightRadius": 0,
+      "borderBottomRightRadius": 0,
+      "borderBottomLeftRadius": 0,
+      "useIndividualBorderRadius": false,
+      "borderColor": null,
+      "borderStyle": "solid"
      },
      "content": [
       {
-       "type": "text",
-       "text": "EDITOR'S PICK",
-       "marks": [
-        {
-         "type": "highlight",
-         "attrs": {
-          "color": "rgb(255, 225, 77)",
-          "colorFieldKey": null
-         }
-        }
-       ]
+       "type": "figcaption"
       }
      ]
     },
     {
-     "type": "paragraph",
+     "type": "columns",
      "attrs": {
-      "id": "2f2ec0cc-7194-4cc1-acb4-3687fae8524a",
-      "textAlign": null
+      "id": "cd54109f-b2b7-4e7c-981a-fb1fa5b67154",
+      "layout": "custom",
+      "stackOnMobile": false
      },
      "content": [
       {
-       "type": "text",
-       "text": "[EDITOR'S PICK GOES HERE — Jay's pick for this week]",
-       "marks": [
+       "type": "column",
+       "attrs": {},
+       "content": [
         {
-         "type": "bold"
+         "type": "imageBlock",
+         "attrs": {
+          "id": "",
+          "url": "https://open.spotify.com/artist/4o7G76HyfYXMdACJI4HOSc",
+          "isUploaded": false,
+          "allowExternal": true,
+          "target": "_blank",
+          "captionUrl": "",
+          "captionTarget": null,
+          "src": "https://2weeksoundcheck.com/img/picks/2026-12-27-chicago/btn_spotify.png",
+          "title": "Listen to Mark Lavengood on Spotify",
+          "alt": "Listen to Mark Lavengood on Spotify",
+          "source": "url",
+          "width": "70%",
+          "align": "right",
+          "captionAlign": null,
+          "borderWidthTop": 0,
+          "borderWidthRight": 0,
+          "borderWidthBottom": 0,
+          "borderWidthLeft": 0,
+          "useIndividualBorderWidth": false,
+          "borderTopLeftRadius": 0,
+          "borderTopRightRadius": 0,
+          "borderBottomRightRadius": 0,
+          "borderBottomLeftRadius": 0,
+          "useIndividualBorderRadius": false,
+          "borderColor": null,
+          "borderStyle": "solid"
+         },
+         "content": [
+          {
+           "type": "figcaption"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "column",
+       "attrs": {},
+       "content": [
+        {
+         "type": "imageBlock",
+         "attrs": {
+          "id": "",
+          "url": "https://www.ticketweb.com/event/mark-lavengood-space-tickets/14424444",
+          "isUploaded": false,
+          "allowExternal": true,
+          "target": "_blank",
+          "captionUrl": "",
+          "captionTarget": null,
+          "src": "https://2weeksoundcheck.com/img/picks/2026-12-27-chicago/btn_tickets.png",
+          "title": "Get tickets",
+          "alt": "Get tickets",
+          "source": "url",
+          "width": "46%",
+          "align": "left",
+          "captionAlign": null,
+          "borderWidthTop": 0,
+          "borderWidthRight": 0,
+          "borderWidthBottom": 0,
+          "borderWidthLeft": 0,
+          "useIndividualBorderWidth": false,
+          "borderTopLeftRadius": 0,
+          "borderTopRightRadius": 0,
+          "borderBottomRightRadius": 0,
+          "borderBottomLeftRadius": 0,
+          "useIndividualBorderRadius": false,
+          "borderColor": null,
+          "borderStyle": "solid"
+         },
+         "content": [
+          {
+           "type": "figcaption"
+          }
+         ]
         }
        ]
       }
