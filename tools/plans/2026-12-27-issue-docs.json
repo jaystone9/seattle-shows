@@ -1832,10 +1832,10 @@
   }
  },
  "chicago": {
-  "title": "Chicago's next two weeks: 123 shows, a playlist for every taste",
+  "title": "Chicago's next two weeks: 121 shows, a playlist for every taste",
   "subtitle": "Hear the artists first, then pick a show. Dec 27–Jan 9.",
   "audience": "Chicago readers",
-  "shows": 123,
+  "shows": 121,
   "playlist_links": [
    "https://open.spotify.com/playlist/6moaNK4s5vkeaQNF0Vb4wx",
    "https://open.spotify.com/playlist/03iBC8ZXxFFgKFv8MqaBYk",
@@ -1862,7 +1862,7 @@
      "content": [
       {
        "type": "text",
-       "text": "CHICAGO · DEC 27–JAN 9 · 123 SHOWS",
+       "text": "CHICAGO · DEC 27–JAN 9 · 121 SHOWS",
        "marks": [
         {
          "type": "bold"
@@ -2265,16 +2265,16 @@
      "content": [
       {
        "type": "text",
-       "text": "Thu Dec 31 · "
+       "text": "Wed Dec 30 · "
       },
       {
        "type": "text",
-       "text": "Roy Davis Jr.",
+       "text": "Mindchatter",
        "marks": [
         {
          "type": "link",
          "attrs": {
-          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Roy%20Davis%20Jr.",
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Mindchatter",
           "target": "_blank",
           "rel": "noopener noreferrer nofollow",
           "class": null,
@@ -2286,7 +2286,7 @@
       },
       {
        "type": "text",
-       "text": " · Ramova, Bridgeport"
+       "text": " · Outset, Bucktown"
       }
      ]
     },
@@ -2299,16 +2299,16 @@
      "content": [
       {
        "type": "text",
-       "text": "Thu Dec 31 · "
+       "text": "Sat Jan 2 · "
       },
       {
        "type": "text",
-       "text": "Dylan Brady",
+       "text": "Odd Mob",
        "marks": [
         {
          "type": "link",
          "attrs": {
-          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Dylan%20Brady",
+          "href": "https://2weeksoundcheck.com/chicago/shows.html?q=Odd%20Mob",
           "target": "_blank",
           "rel": "noopener noreferrer nofollow",
           "class": null,
@@ -2320,7 +2320,7 @@
       },
       {
        "type": "text",
-       "text": " · Concord Music Hall, Logan Square"
+       "text": " · Radius, Pilsen"
       }
      ]
     },
@@ -2333,7 +2333,7 @@
      "content": [
       {
        "type": "text",
-       "text": "all 14 Electronic shows",
+       "text": "all 12 Electronic shows",
        "marks": [
         {
          "type": "link",
@@ -3529,7 +3529,7 @@
      "content": [
       {
        "type": "text",
-       "text": "All 123 shows",
+       "text": "All 121 shows",
        "marks": [
         {
          "type": "link",
