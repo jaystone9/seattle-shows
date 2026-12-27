@@ -3,6 +3,7 @@
 > **All three cities are on Kit (Jay, Sun Dec 27, 2026).** Seattle and Chicago moved from beehiiv: their signup forms, reader
 > lists and issues are in Kit with New York's, sent from hello@2weeksoundcheck.com. This replaces every beehiiv instruction below.
 > - Build each issue with `python3 tools/build_kit_issue.py --city seattle|chicago|new-york`.
+> - The header is `img/newsletter/<city>.jpg` (city name, bandstand photo, taped city drawing; Jay, Dec 27, 2026). The builder adds it by itself.
 > - Send each to its own form only: Subscribed to -> forms -> "Seattle signup" / "Chicago signup" / "New York signup". Never all subscribers.
 > - Only for Sun Jan 3, 2027: after the Kit issues go out, one short "new address" note goes to Seattle and Chicago from beehiiv.
 >   After that beehiiv sends nothing; it is kept only as a backup.

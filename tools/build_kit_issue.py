@@ -113,7 +113,12 @@ def main():
         return p(f"{day(dd)} · {a(q, esc(e['title']))} · {esc(where(e))}")
 
     h = []
-    h.append(f'<a href="{esc(site)}"><img src="https://2weeksoundcheck.com/og-image{"" if slug == "seattle" else "-" + slug}.jpg" width="528" alt="2 Week Soundcheck · {esc(name)}" '
+    # Header: city name, the bandstand photo and a taped drawing of the city (Jay, Dec 27, 2026).
+    # Made by tools/make_newsletter_header.py; a city without one yet falls back to its link-preview image.
+    head = f"img/newsletter/{slug}.jpg"
+    if not os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), head)):
+        head = f'og-image{"" if slug == "seattle" else "-" + slug}.jpg'
+    h.append(f'<a href="{esc(site)}"><img src="https://2weeksoundcheck.com/{head}" width="528" alt="2 Week Soundcheck · {esc(name)}" '
              f'style="display:block;width:100%;max-width:536px;height:auto;margin:0 0 18px;"></a>')
     h.append(f'<h1 style="font-family:Helvetica, Arial, sans-serif;font-size:30px;line-height:1.15;font-weight:800;color:{INK};margin:0 0 8px;">'
              f'{esc(name)}&#8217;s next two weeks: {n_shows} shows, a playlist for every taste</h1>')
