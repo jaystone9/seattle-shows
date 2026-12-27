@@ -15,7 +15,10 @@ const links=p=>p.$$eval('#newsletter a.nl-direct, [data-signup] a.nl-direct',a=>
 for(const c in U){const own='https://2-week-soundcheck.kit.com/'+U[c];let p;
  for(const pg of ['','shows.html','playlists.html','venues.html','contact.html']){p=await open(`/${c}/${pg}`);
   const uids=await p.$$eval('form.formkit-form',f=>f.map(x=>x.dataset.uid));ok(`${c}/${pg||'index'} shows only its own form`,uids.length==1&&uids[0]==U[c],JSON.stringify(uids)+p.errs);
-  await p.click('form.formkit-form button');await p.waitForTimeout(200);const k=await p.evaluate(()=>Object.keys(localStorage).filter(k=>/sc_(kit|bhv)/.test(k)).map(k=>k+'='+localStorage[k]));ok(`${c}/${pg||'index'} signup remembered for this city only`,k.length==1&&k[0]==`sc_kit_${U[c]}=c`,k);
+  ok(`${c}/${pg||'index'} no shows button before signing up`,!(await p.$('.nl-next')));
+  await p.click('form.formkit-form button');await p.waitForTimeout(200);ok(`${c}/${pg||'index'} shows button after signing up`,(await p.$$('.nl-next')).length==1&&await p.isVisible('.nl-next')&&await p.getAttribute('.nl-next','href')==(pg?'./':'#picks'));
+  if(!pg){await (await p.$('#newsletter')).screenshot({path:`/tmp/next-${c}.png`});await p.click('.nl-next');await p.waitForTimeout(900);const y=await p.$eval('#picks',e=>e.getBoundingClientRect().top);ok(`${c} shows button lands on the shows`,Math.abs(y)<60,y);await p.screenshot({path:`/tmp/land-${c}.png`})}
+  const k=await p.evaluate(()=>Object.keys(localStorage).filter(k=>/sc_(kit|bhv)/.test(k)).map(k=>k+'='+localStorage[k]));ok(`${c}/${pg||'index'} signup remembered for this city only`,k.length==1&&k[0]==`sc_kit_${U[c]}=c`,k);
   if(!pg){await p.goto('http://localhost:8123/'+c+'/');await p.waitForTimeout(1200);ok(`${c} returning reader still gets a sign-up-again link`,(await links(p)).join()==own,await links(p));
    for(const d in U)if(d!=c){await p.goto('http://localhost:8123/'+d+'/');await p.waitForTimeout(1200);ok(`  after ${c}, ${d} form still open`,(await p.$$eval('form.formkit-form',f=>f.map(x=>x.dataset.uid))).join()==U[d])}}
   await p.done()}

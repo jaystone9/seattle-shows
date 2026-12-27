@@ -203,6 +203,18 @@ window.SC = (function () {
     help.innerHTML = `Trouble signing up? <a href="${esc(direct)}" target="_blank" rel="noopener" data-nl-direct>Use the form on its own page</a> or <a href="${esc(mailSignup(o.city))}" data-nl-mail>email us</a> and we'll add you.`;
     slot.after(help);
     const drawn = () => !!slot.querySelector("form.formkit-form");
+    // Right after someone signs up, a way on to the shows (Jay, Dec 27, 2026): the form sits near the
+    // bottom of the page, below everything worth exploring. City pages only; nobody sees it before signing up.
+    let next = null;
+    const seeShows = () => {
+      if (next) return;
+      next = document.createElement("a");
+      next.className = "nl-direct nl-next"; next.href = o.shows;
+      next.textContent = "See this week's shows →";
+      next.addEventListener("click", () => track("signup-see-shows", { city: o.slug }));
+      help.hidden = true;
+      slot.after(next);
+    };
     let btn = null;
     const fallback = reason => {
       if (btn || drawn()) return;
@@ -218,6 +230,7 @@ window.SC = (function () {
     try {
       new MutationObserver(() => {
         if (btn && drawn()) { btn.remove(); btn = null; }
+        if (o.shows && slot.querySelector(".formkit-alert-success")) seeShows();
         if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(o.key) !== "c") localStorage.setItem(o.key, o.auto ? "c" : "p"); } catch (e) {} }
       }).observe(slot, { childList: true, subtree: true });
     } catch (e) {}
@@ -240,7 +253,8 @@ window.SC = (function () {
       if (state === "c") { compactSignup(slot, nl, "remembered"); return; }
       slot.innerHTML = "";
       const city = (document.querySelector("#r1") || {}).textContent || (nl.kit_form || "").replace(/ signup$/, "");
-      kitForm(slot, { uid: nl.kit_uid, src: nl.kit_src, key, auto: nl.auto_confirm, city, slug: B.city || "seattle" });
+      kitForm(slot, { uid: nl.kit_uid, src: nl.kit_src, key, auto: nl.auto_confirm, city, slug: B.city || "seattle",
+        shows: document.getElementById("picks") && B.view !== "shows" ? "#picks" : "./" });
       if (state && !(slot.nextElementSibling && slot.nextElementSibling.classList.contains("nl-alt"))) {
         const alt = document.createElement("p");
         alt.className = "nl-alt";
