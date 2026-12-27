@@ -22,3 +22,4 @@
 - 2026-12-25 (Friday check and audit; repo push not available in this run) — Dropped Adam Amram, Pete's Candy Store, Jan 2 (not on the venue's calendar; Bella Cloud plays that night). Window now 121 shows. new-york/issues/2026-12-27-kit.html/.txt rebuilt (121, Folk row now Dar Williams only, REPEATS / VENUES ok). Kit draft for Dec 27 still does not exist.
 - 2026-12-27 (Sunday, from chat): Applied the Dec 25 Friday fixes to main. Took Adam Amram out of the playlist plans (New York 209 songs / 72 artists) and rebuilt the Kit issue.
 - 2026-12-27 (send): Kit 27871881, Subscribed to New York signup, 9 subscribers, sent 7:42am PT. Arrived in Gmail.
+- 2026-12-27 (from chat): Editor's pick for the Jan 3 issue set to The Womack Sisters (Webster Hall, Sat Jan 16, with The Charities). Images in img/picks/2027-01-03-new-york/.
