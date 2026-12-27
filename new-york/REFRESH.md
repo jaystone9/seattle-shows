@@ -48,7 +48,7 @@ New York hadn't been re-collected since Nov 30. Window events 279 → 356; past 
 - **New venues (reader request, Dec 7 vibe check):** Bar Freda (Ridgewood; barfreda.com lists nothing, use
   Songkick 4409565 / JamBase `bar-freda`; schedule mostly via newsletter/Instagram, so coverage is thin) and
   Freddy's Bar (South Slope; freddysbar.com/events works). Gold Sounds was already in. Young Ethel's still on hold.
-- **Music Hall of Williamsburg:** no listings after Dec 6 anywhere; JamBase reports it closes at the end of 2026.
+- **Music Hall of Williamsburg:** closed at the end of 2026 (lease not renewed; JamBase, Dec 18, 2025). Its Bowery Presents page and JamBase list nothing for 2027 (checked Dec 27, 2026). 0 shows is correct; stop looking unless a reopening is announced.
   Confirm and remove at the next refresh.
 - Sources that worked this time: villagevanguard.com, bluenotejazz.com, dromnyc.com, publicrecords.nyc,
   roulette.org/calendar, barclayscenter.com/events, Kings Theatre (atgtickets), Afton Tickets for Arlene's Grocery,
