@@ -1,5 +1,14 @@
 # Sunday run (2 Week Soundcheck · Seattle + Chicago + New York)
 
+> **All three cities are on Kit (Jay, Sun Dec 27, 2026).** Seattle and Chicago moved from beehiiv: their signup forms, reader
+> lists and issues are in Kit with New York's, sent from hello@2weeksoundcheck.com. This replaces every beehiiv instruction below.
+> - Build each issue with `python3 tools/build_kit_issue.py --city seattle|chicago|new-york`.
+> - Send each to its own form only: Subscribed to -> forms -> "Seattle signup" / "Chicago signup" / "New York signup". Never all subscribers.
+> - Only for Sun Jan 3, 2027: after the Kit issues go out, one short "new address" note goes to Seattle and Chicago from beehiiv.
+>   After that beehiiv sends nothing; it is kept only as a backup.
+> - Before and after that send, copy anyone new from beehiiv into Kit and take anyone who unsubscribed there off Kit.
+> - After any change to signup code: `python3 -m http.server 8123 &` then `node tools/test_signups.js` must print ALL PASS.
+
 > **Salt Lake City is PAUSED (Jay, Dec 20, 2026), after its Dec 20 send.** Leave it out of every weekly step:
 > no venue refresh, no `build_ics.py`/`build_site.py --city salt-lake` in the routine, no Spotify playlist refresh,
 > no Kit draft, no send, no `--mark sent:salt-lake`. `check_week.py` no longer expects it. Its /salt-lake/ pages are a

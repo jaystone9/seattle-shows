@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a Kit newsletter issue body for a Kit city (Salt Lake City, New York).
+"""Build a Kit newsletter issue body. Every city is on Kit since Dec 27, 2026: seattle, chicago, new-york.
 
 Usage: python3 tools/build_kit_issue.py --city new-york [--start 2026-12-13]
 
@@ -27,7 +27,7 @@ import sys
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from cities import CITIES  # noqa: E402
+from build_site import editions  # noqa: E402  (Seattle first, then cities.py)
 from issue_picks import check, choose  # noqa: E402
 from tip_note import BODY as TIP_BODY, HEADING as TIP_HEADING, NOTE as TIP_NOTE, donate, label as tip_label  # noqa: E402
 
@@ -85,7 +85,8 @@ def main():
     ap.add_argument("--city", required=True)
     ap.add_argument("--start")
     args = ap.parse_args()
-    c = CITIES[args.city]
+    c = dict(editions())[args.city]
+    c["dir"] = c.get("dir") or "."   # Seattle's files sit at the repo root
     slug, name = args.city, c["name"]
     d = json.load(open(c["data"]))
     pl = d["playlist"]
@@ -112,7 +113,7 @@ def main():
         return p(f"{day(dd)} · {a(q, esc(e['title']))} · {esc(where(e))}")
 
     h = []
-    h.append(f'<a href="{esc(site)}"><img src="https://2weeksoundcheck.com/og-image-{slug}.jpg" width="528" alt="2 Week Soundcheck · {esc(name)}" '
+    h.append(f'<a href="{esc(site)}"><img src="https://2weeksoundcheck.com/og-image{"" if slug == "seattle" else "-" + slug}.jpg" width="528" alt="2 Week Soundcheck · {esc(name)}" '
              f'style="display:block;width:100%;max-width:536px;height:auto;margin:0 0 18px;"></a>')
     h.append(f'<h1 style="font-family:Helvetica, Arial, sans-serif;font-size:30px;line-height:1.15;font-weight:800;color:{INK};margin:0 0 8px;">'
              f'{esc(name)}&#8217;s next two weeks: {n_shows} shows, a playlist for every taste</h1>')

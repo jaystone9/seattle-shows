@@ -53,3 +53,4 @@
 - 2026-12-27 (Sunday, from chat): Applied the Dec 25 Friday fixes to main. Took Dylan Brady (and umru) and Roy Davis Jr. out of the playlist plans (Chicago 251 songs / 85 artists).
 - 2026-12-27 (Sunday, from chat): every Beat Kitchen ticket link now carries ?afflky=BKBGManagementCo; without it the ticket page says the event does not exist. Cancelled shows no longer count in page totals (122 -> 121).
 - 2026-12-27 (send): beehiiv 44497da0, Chicago readers only, 213 recipients, published 7:46am PT.
+- 2026-12-27 (moved to Kit): signup form and reader list moved from beehiiv to Kit on Jay's OK. First Kit issue: Sun Jan 3, 2027. Backup signup links and an email option added to every page.
