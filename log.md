@@ -71,3 +71,4 @@
 - 2026-12-27 (Sunday, from chat): Applied the Dec 25 Friday fixes to main. Added Jazz Alley's Kenny G, Pearl Django and Peter White to the Seattle, Downtown/SoDo and Jazz plans (Seattle 158 songs / 53 artists).
 - 2026-12-27 (Sunday, from chat): all 35 standing playlists refreshed from tools/plans/2026-12-27-plans.json and verified (every song, name and description).
 - 2026-12-27 (Sunday, from chat): Kenny G's Christmas songs swapped for the three most-played others (Forever in Love, Songbird, The Moment) in the city, Downtown/SoDo and Jazz playlists, on Jay's ask. Cancelled shows no longer count in any page total (templates/shows.html).
+- 2026-12-27 (send): beehiiv 2b0e9c7a, Seattle readers only, 297 recipients, published 7:44am PT. Arrived in Gmail.

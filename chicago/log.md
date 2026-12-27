@@ -52,3 +52,4 @@
 - 2026-12-25 (Friday check and audit; repo push not available in this run) — Dropped two NYE DJ parties (Roy Davis Jr. "House Music NYE Party", Ramova Loft; Dylan Brady "BOOTS NYE", Concord). Window now 121 shows. beehiiv draft updated in place: 121 in subject/header/"All 121 shows", Electronic rows Mindchatter (Dec 30, Outset) and Odd Mob (Jan 2, Radius), "all 12" Electronic; Mark Lavengood pick kept; test to hello@.
 - 2026-12-27 (Sunday, from chat): Applied the Dec 25 Friday fixes to main. Took Dylan Brady (and umru) and Roy Davis Jr. out of the playlist plans (Chicago 251 songs / 85 artists).
 - 2026-12-27 (Sunday, from chat): every Beat Kitchen ticket link now carries ?afflky=BKBGManagementCo; without it the ticket page says the event does not exist. Cancelled shows no longer count in page totals (122 -> 121).
+- 2026-12-27 (send): beehiiv 44497da0, Chicago readers only, 213 recipients, published 7:46am PT.
