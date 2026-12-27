@@ -2343,7 +2343,7 @@
     "artist": "23AH13eC6V0NB0QCkV6206",
     "track": "6cl01mVeSioV2jTHRcGe0l",
     "song": "Runaway",
-    "name": "JKYL & HYDE"
+    "name": "Jkyl & Hyde"
   },
   "Storm Boy": {
     "artist": "5QHK2nWIquIDxCGmtVla5L",
@@ -2569,8 +2569,8 @@
   },
   "Nora Brown": {
     "artist": "7h7pPNSsoz0NnyDmIqY7OT",
-    "track": "2KDw3d3BFW67vdKetqthUi",
-    "song": "Wild Goose Chase",
+    "track": "65lo7eEGdL7Pi89mrDnMtx",
+    "song": "The Very Day I'm Gone",
     "name": "Nora Brown"
   },
   "Silvertooth": {
@@ -2581,8 +2581,8 @@
   },
   "Creatura": {
     "artist": "5Od5L0eQp20hnVB31PtiVa",
-    "track": "54N7JG5NO7iAdTPw04iHZR",
-    "song": "Sines",
+    "track": "1MIQGN6srUA4KkmCZLcPGI",
+    "song": "Sometimes",
     "name": "Creatura"
   },
   "Eve's Black Heart": {
@@ -2665,8 +2665,8 @@
   },
   "Azalee Schwartz": {
     "artist": "7v9hacKxcxWosFUDXahyLf",
-    "track": "0ffgatsUth2LQGh4ckgTaI",
-    "song": "WISH YOU WERE DEAD - demo/interlude",
+    "track": "13XVbGpLwa642Y0B4Zrcfr",
+    "song": "ABORT MISSION",
     "name": "Azalee Schwartz"
   },
   "palettes": {
@@ -2726,7 +2726,7 @@
   "WONHO": {
     "artist": "6pC3vnUgNVITdYMMXefi6D",
     "track": "68ql8vGJN8bYP3Rl7s0l9P",
-    "song": "Don’t Wake Me Up!",
+    "song": "Don't Wake Me Up!",
     "name": "WONHO"
   },
   "Charles Wicklander": {
@@ -2737,8 +2737,8 @@
   },
   "Something United": {
     "artist": "0LV178CoczhSytpCg40YG6",
-    "track": "7qFK8XMz5A8Kf5dsS1UEuU",
-    "song": "Never Let You Go",
+    "track": "1OHxuDnshgtztPAxwVAicH",
+    "song": "Figure It Out",
     "name": "Something United"
   },
   "The Fall-Outs": {
@@ -2776,5 +2776,11 @@
     "track": "6Uob2aJYqcqPv5Z2BigRg6",
     "song": "Caravan of Dreams",
     "name": "Peter White"
+  },
+  "Sean Atkins": {
+    "artist": "5DlNqJ72bn4w2pMzs4vrJD",
+    "track": "5nhQq3CJC9Ts0UT2rGUvB7",
+    "song": "Snowball Fight",
+    "name": "Sean Atkins"
   }
 }
