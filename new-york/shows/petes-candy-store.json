@@ -2,46 +2,6 @@
   {
     "venue": "Pete's Candy Store",
     "room": null,
-    "title": "Spare Room and Friends",
-    "date": "2026-12-21",
-    "doors": null,
-    "start": "20:30",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
-    "title": "Rabbit Ambush",
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "20:30",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
-    "title": "Earthquake Lights",
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "21:30",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
-    "title": "Catherine Berdie",
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "22:30",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
     "title": "AMBALEMA",
     "date": "2026-12-27",
     "doors": null,
@@ -92,16 +52,6 @@
   {
     "venue": "Pete's Candy Store",
     "room": null,
-    "title": "Danny Hanrahan",
-    "date": "2027-01-01",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
     "title": "ATLI",
     "date": "2027-01-01",
     "doors": null,
@@ -116,26 +66,6 @@
     "date": "2027-01-02",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
-    "title": "Tom Henry",
-    "date": "2027-01-02",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
-    "title": "Frances De Vargas",
-    "date": "2027-01-02",
-    "doors": null,
-    "start": "22:00",
     "url": "https://www.petescandystore.com/calendar",
     "status": null
   },
@@ -212,6 +142,16 @@
   {
     "venue": "Pete's Candy Store",
     "room": null,
+    "title": "Valentine (with Antarcticans)",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "23:00",
+    "url": "https://www.petescandystore.com/calendar",
+    "status": null
+  },
+  {
+    "venue": "Pete's Candy Store",
+    "room": null,
     "title": "Squirrels From Hell",
     "date": "2027-01-09",
     "doors": null,
@@ -256,16 +196,6 @@
     "date": "2027-01-10",
     "doors": null,
     "start": "21:30",
-    "url": "https://www.petescandystore.com/calendar",
-    "status": null
-  },
-  {
-    "venue": "Pete's Candy Store",
-    "room": null,
-    "title": "Valentine",
-    "date": "2027-01-10",
-    "doors": null,
-    "start": "22:30",
     "url": "https://www.petescandystore.com/calendar",
     "status": null
   },
@@ -692,6 +622,36 @@
   {
     "venue": "Pete's Candy Store",
     "room": null,
+    "title": "Shy Holly",
+    "date": "2027-02-09",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://www.petescandystore.com/calendar",
+    "status": null
+  },
+  {
+    "venue": "Pete's Candy Store",
+    "room": null,
+    "title": "Something Willing",
+    "date": "2027-02-09",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.petescandystore.com/calendar",
+    "status": null
+  },
+  {
+    "venue": "Pete's Candy Store",
+    "room": null,
+    "title": "Christian Pace",
+    "date": "2027-02-09",
+    "doors": null,
+    "start": "22:30",
+    "url": "https://www.petescandystore.com/calendar",
+    "status": null
+  },
+  {
+    "venue": "Pete's Candy Store",
+    "room": null,
     "title": "Adam LaGreca",
     "date": "2027-02-11",
     "doors": null,
@@ -912,8 +872,38 @@
   {
     "venue": "Pete's Candy Store",
     "room": null,
+    "title": "Nett",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": "22:45",
+    "url": "https://www.petescandystore.com/calendar",
+    "status": null
+  },
+  {
+    "venue": "Pete's Candy Store",
+    "room": null,
+    "title": "Mike Death",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": "23:30",
+    "url": "https://www.petescandystore.com/calendar",
+    "status": null
+  },
+  {
+    "venue": "Pete's Candy Store",
+    "room": null,
     "title": "Angie Glasscock",
     "date": "2027-04-03",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.petescandystore.com/calendar",
+    "status": null
+  },
+  {
+    "venue": "Pete's Candy Store",
+    "room": null,
+    "title": "Lyle Brewer",
+    "date": "2027-04-17",
     "doors": null,
     "start": "20:00",
     "url": "https://www.petescandystore.com/calendar",

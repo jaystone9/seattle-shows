@@ -138,5 +138,35 @@
     "start": "20:00",
     "url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-new-york-new-york-06-21-2027/event/3B006549F73A83DB",
     "status": null
+  },
+  {
+    "venue": "Madison Square Garden",
+    "room": null,
+    "title": "Slayyyter",
+    "date": "2027-06-22",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/madison-square-garden",
+    "status": null
+  },
+  {
+    "venue": "Madison Square Garden",
+    "room": null,
+    "title": "Def Leppard (with Goo Goo Dolls, The Struts)",
+    "date": "2027-06-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/madison-square-garden",
+    "status": null
+  },
+  {
+    "venue": "Madison Square Garden",
+    "room": null,
+    "title": "Lizzy McAlpine (with Searows, Post Animal)",
+    "date": "2027-06-24",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/madison-square-garden",
+    "status": null
   }
 ]

@@ -2,6 +2,16 @@
   {
     "venue": "Racket",
     "room": null,
+    "title": "Solar Federation",
+    "date": "2027-01-16",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/racket-2",
+    "status": null
+  },
+  {
+    "venue": "Racket",
+    "room": null,
     "title": "Dead Pioneers",
     "date": "2027-01-22",
     "doors": null,
@@ -127,6 +137,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43551429-backfires-at-racket",
+    "status": null
+  },
+  {
+    "venue": "Racket",
+    "room": null,
+    "title": "Gaby Moreno",
+    "date": "2027-04-15",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/racket-2",
     "status": null
   },
   {

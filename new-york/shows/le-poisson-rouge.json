@@ -42,6 +42,16 @@
   {
     "venue": "Le Poisson Rouge",
     "room": null,
+    "title": "The Greyboy Allstars (with Marc Ribot)",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43515341-greyboy-allstars-at-le-poisson-rouge",
+    "status": null
+  },
+  {
+    "venue": "Le Poisson Rouge",
+    "room": null,
     "title": "Party Pupils",
     "date": "2027-01-16",
     "doors": null,
@@ -67,6 +77,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43298911-cortoalto-at-le-poisson-rouge",
+    "status": null
+  },
+  {
+    "venue": "Le Poisson Rouge",
+    "room": null,
+    "title": "Stef Nava",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43588079-stef-nava-at-le-poisson-rouge",
     "status": null
   },
   {
@@ -237,6 +257,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43563612-bell-x1-at-le-poisson-rouge",
+    "status": null
+  },
+  {
+    "venue": "Le Poisson Rouge",
+    "room": null,
+    "title": "The Rescues",
+    "date": "2027-03-15",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43585167-rescues-at-le-poisson-rouge",
     "status": null
   },
   {

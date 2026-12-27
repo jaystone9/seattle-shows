@@ -2,26 +2,6 @@
   {
     "venue": "The Royal Room",
     "room": null,
-    "title": "Fresh Ears Featuring the Nate Wuethrich Quartet",
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://theroyalroomseattle.com/event/fresh-ears-featuring-the-nate-wuethrich-quartet/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
-    "title": "Pigpen & The Royal We",
-    "date": "2026-12-26",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://theroyalroomseattle.com/event/pigpen-the-royal-we-2/",
-    "status": null
-  },
-  {
-    "venue": "The Royal Room",
-    "room": null,
     "title": "Pigpen & The Royal We",
     "date": "2026-12-27",
     "doors": null,
@@ -142,6 +122,16 @@
   {
     "venue": "The Royal Room",
     "room": null,
+    "title": "Olli Soikkeli Django Trio",
+    "date": "2027-01-28",
+    "doors": "18:30",
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/olli-soikkeli-django-trio/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
     "title": "Nordus & Sam Cobra",
     "date": "2027-01-30",
     "doors": null,
@@ -157,6 +147,46 @@
     "doors": null,
     "start": "19:30",
     "url": "https://theroyalroomseattle.com/event/9279/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Trio Subtonic: The Space Around You Album Release",
+    "date": "2027-02-12",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/trio-subtonic-the-space-around-you-album-release-show/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "The pH Factor Big Band",
+    "date": "2027-02-16",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://theroyalroomseattle.com/event/the-ph-factor-big-band/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Moraine",
+    "date": "2027-02-17",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://theroyalroomseattle.com/event/moraine/",
+    "status": null
+  },
+  {
+    "venue": "The Royal Room",
+    "room": null,
+    "title": "Tomo Nakayama (with Naomi Siegel)",
+    "date": "2027-02-18",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://theroyalroomseattle.com/event/tomo-nakayama-and-naomi-siegel-bands/",
     "status": null
   },
   {

@@ -44,8 +44,8 @@
     "room": null,
     "title": "Azalee Schwartz (with KingDow, Witcher)",
     "date": "2027-01-07",
-    "doors": null,
-    "start": "19:00",
+    "doors": "19:00",
+    "start": "19:30",
     "url": "https://www.tixr.com/groups/hiddenhall/events/azalee-schwartz-with-kingdow-witcher-210920",
     "status": null
   },
@@ -92,16 +92,6 @@
   {
     "venue": "Hidden Hall",
     "room": null,
-    "title": "veggi (with Mia Maya)",
-    "date": "2027-01-16",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://www.tixr.com/groups/hiddenhall/events/veggi-with-mia-maya-210594",
-    "status": null
-  },
-  {
-    "venue": "Hidden Hall",
-    "room": null,
     "title": "Taper's Choice (2 sets)",
     "date": "2027-01-21",
     "doors": null,
@@ -127,6 +117,16 @@
     "doors": "19:00",
     "start": "19:30",
     "url": "https://www.tixr.com/groups/hiddenhall/events/the-lichen-hearts-with-guest-directors-and-ladyfingers-216838",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Lindstrom & The Limit (with General Mojos, Bonkonomics)",
+    "date": "2027-01-29",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/lindstrom-the-limit-with-general-mojos-bonkonomics-218852",
     "status": null
   },
   {
@@ -177,6 +177,26 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.tixr.com/groups/hiddenhall/events/romare-live-plus-kid-hops-207704",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Sideboob",
+    "date": "2027-02-18",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/sideboob-lead-by-shook-twins-megan-letts-members-of-kuinka--217824",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Mara Cara - Single Release Show (with The OuttaTowners, Payten Redwood)",
+    "date": "2027-02-21",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/mara-cara-single-release-show-with-the-outtatowners-payten-redwood-219432",
     "status": null
   },
   {
@@ -287,6 +307,16 @@
     "doors": null,
     "start": "17:00",
     "url": "https://www.tixr.com/groups/hiddenhall/events/sicard-hollow-with-the-high-seagrass-210159",
+    "status": null
+  },
+  {
+    "venue": "Hidden Hall",
+    "room": null,
+    "title": "Crunchy Frog (with Kye Alfred Hillig, Jackie Tulsa)",
+    "date": "2027-04-04",
+    "doors": null,
+    "start": "18:30",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/crunchy-frog-with-kye-alfred-hillig-jackie-tulsa-219590",
     "status": null
   }
 ]

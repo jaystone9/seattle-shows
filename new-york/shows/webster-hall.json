@@ -112,6 +112,16 @@
   {
     "venue": "Webster Hall",
     "room": null,
+    "title": "Hurray for the Riff Raff",
+    "date": "2027-03-16",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/webster-hall",
+    "status": null
+  },
+  {
+    "venue": "Webster Hall",
+    "room": null,
     "title": "Valley (with Moody Joody)",
     "date": "2027-03-17",
     "doors": null,
@@ -127,6 +137,16 @@
     "doors": null,
     "start": null,
     "url": "https://songkick.com/concerts/43557905-lennon-stella-at-webster-hall",
+    "status": null
+  },
+  {
+    "venue": "Webster Hall",
+    "room": null,
+    "title": "Luke Chiang",
+    "date": "2027-03-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/webster-hall",
     "status": null
   },
   {
@@ -232,6 +252,16 @@
   {
     "venue": "Webster Hall",
     "room": null,
+    "title": "Marc Scibilia",
+    "date": "2027-04-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/webster-hall",
+    "status": null
+  },
+  {
+    "venue": "Webster Hall",
+    "room": null,
     "title": "Racing Mount Pleasant",
     "date": "2027-04-21",
     "doors": null,
@@ -322,11 +352,31 @@
   {
     "venue": "Webster Hall",
     "room": null,
+    "title": "Alarm Will Sound",
+    "date": "2027-05-12",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/webster-hall",
+    "status": null
+  },
+  {
+    "venue": "Webster Hall",
+    "room": null,
     "title": "Antony Szmierek (with Getdown Services)",
     "date": "2027-05-13",
     "doors": null,
     "start": null,
     "url": "https://songkick.com/concerts/43507107-antony-szmierek-at-webster-hall",
+    "status": null
+  },
+  {
+    "venue": "Webster Hall",
+    "room": null,
+    "title": "Chuwi",
+    "date": "2027-05-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/webster-hall",
     "status": null
   }
 ]

@@ -2,16 +2,6 @@
   {
     "venue": "Darrell's Tavern",
     "room": null,
-    "title": "Vexing Left (with Sines and Waves)",
-    "date": "2026-12-26",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://darrellstavern.com/live-music-calendar/",
-    "status": null
-  },
-  {
-    "venue": "Darrell's Tavern",
-    "room": null,
     "title": "Delusionaries (with Spider Lounge, The Sliding Eights)",
     "date": "2027-01-02",
     "doors": null,
@@ -106,6 +96,96 @@
     "date": "2027-01-30",
     "doors": null,
     "start": "20:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "Primal Beast",
+    "date": "2027-02-04",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "Surf the Pines (with Mid Century Mods, Worry Surfer)",
+    "date": "2027-02-05",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "Johnny Astro (with Nonmodern)",
+    "date": "2027-02-06",
+    "doors": null,
+    "start": null,
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "The Hidden Fees (with Massive Erratic, Sucralose)",
+    "date": "2027-02-11",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "I-90 Fiasco (with Lipstitch, The Skeleton Suits)",
+    "date": "2027-02-12",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "The Mrs Bill Larsens (with Garlic Man, Jack Mozie, Party Cats)",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "The Basement (with Full Life Crisis, Blighter)",
+    "date": "2027-02-18",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "The Drolls (with Radio Weekend)",
+    "date": "2027-02-19",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://darrellstavern.com/live-music-calendar/",
+    "status": null
+  },
+  {
+    "venue": "Darrell's Tavern",
+    "room": null,
+    "title": "Old Dirty Buzzard (with Stuntmen, Late Night Shiner)",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": "19:00",
     "url": "https://darrellstavern.com/live-music-calendar/",
     "status": null
   }

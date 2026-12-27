@@ -2,26 +2,6 @@
   {
     "venue": "Radius",
     "room": null,
-    "title": "Green Velvet (with Carl Craig b2b HoneyLuv, Slugg, DJ Heather)",
-    "date": "2026-12-26",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1681872/green-velvet-la-la-land-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
-    "title": "HiTech (with DJ Slugo, Gio Sandz)",
-    "date": "2026-12-26",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://www.axs.com/events/1690254/hitech-tickets?skin=radius",
-    "status": null
-  },
-  {
-    "venue": "Radius",
-    "room": null,
     "title": "I Hate Models (with Daria Kolosova, Valentina Cappellari)",
     "date": "2026-12-27",
     "doors": "22:00",
@@ -242,6 +222,16 @@
   {
     "venue": "Radius",
     "room": null,
+    "title": "WhoMadeWho",
+    "date": "2027-02-05",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1754860/whomadewho-hybrid-dj-set-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
     "title": "CID",
     "date": "2027-02-06",
     "doors": "22:00",
@@ -387,6 +377,16 @@
     "doors": "22:00",
     "start": null,
     "url": "https://www.axs.com/events/1686681/lsdream-bee-here-now-tour-tickets?skin=radius",
+    "status": null
+  },
+  {
+    "venue": "Radius",
+    "room": null,
+    "title": "Green Velvet",
+    "date": "2027-04-17",
+    "doors": "22:00",
+    "start": null,
+    "url": "https://www.axs.com/events/1681872/green-velvet-la-la-land-tickets?skin=radius",
     "status": null
   },
   {

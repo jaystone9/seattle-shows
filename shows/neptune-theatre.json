@@ -12,16 +12,6 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "Meldrop (with Daughters of Venus, Missmanaged, Aurora Ave)",
-    "date": "2027-01-15",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.jambase.com/venue/neptune-theatre",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
     "title": "TesseracT (with Entheos, Sunborn)",
     "date": "2027-01-27",
     "doors": "19:00",
@@ -95,8 +85,8 @@
     "title": "Lennon Stella",
     "date": "2027-02-24",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/lennon-stella/",
     "status": null
   },
   {
@@ -115,8 +105,8 @@
     "title": "Yasuharu Takanashi",
     "date": "2027-03-03",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/yasuharu-takanashi/",
     "status": null
   },
   {
@@ -127,6 +117,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.stgpresents.org/events/oteil-friends/",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "Chinmayi Sripada",
+    "date": "2027-03-14",
+    "doors": "17:30",
+    "start": "18:30",
+    "url": "https://www.stgpresents.org/events/chinmayi-sripada-live/",
     "status": null
   },
   {
@@ -165,8 +165,8 @@
     "title": "Yoke Lore",
     "date": "2027-03-22",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/yoke-lore/",
     "status": null
   },
   {
@@ -195,8 +195,8 @@
     "title": "This Is Lorelei (with Greg Freeman)",
     "date": "2027-04-06",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/this-is-lorelei/",
     "status": null
   },
   {
@@ -225,8 +225,8 @@
     "title": "Enter Shikari (with letlive., Initiate)",
     "date": "2027-04-09",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/enter-shikari/",
     "status": null
   },
   {
@@ -257,6 +257,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.stgpresents.org/events/sona-jobarteh/",
+    "status": null
+  },
+  {
+    "venue": "The Neptune Theatre",
+    "room": null,
+    "title": "Shabaka",
+    "date": "2027-04-14",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/shabaka/",
     "status": null
   },
   {
@@ -305,8 +315,8 @@
     "title": "Jacob Banks",
     "date": "2027-05-02",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "19:00",
+    "url": "https://www.stgpresents.org/events/jacob-banks/",
     "status": null
   },
   {
@@ -372,16 +382,6 @@
   {
     "venue": "The Neptune Theatre",
     "room": null,
-    "title": "The Aces (with Gatlin)",
-    "date": "2027-05-21",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
-    "status": null
-  },
-  {
-    "venue": "The Neptune Theatre",
-    "room": null,
     "title": "Hazlett (with Hunter Metts)",
     "date": "2027-05-25",
     "doors": "19:00",
@@ -405,8 +405,8 @@
     "title": "Yo La Tengo",
     "date": "2027-06-08",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/an-evening-with-yo-la-tengo/",
     "status": null
   },
   {
@@ -415,8 +415,8 @@
     "title": "Yo La Tengo",
     "date": "2027-06-09",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/an-evening-with-yo-la-tengo/",
     "status": null
   },
   {
@@ -425,8 +425,8 @@
     "title": "They Might Be Giants",
     "date": "2027-06-10",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/they-might-be-giants/",
     "status": null
   },
   {
@@ -435,8 +435,8 @@
     "title": "They Might Be Giants",
     "date": "2027-06-11",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/they-might-be-giants/",
     "status": null
   },
   {
@@ -445,8 +445,8 @@
     "title": "They Might Be Giants",
     "date": "2027-06-12",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/they-might-be-giants/",
     "status": null
   },
   {
@@ -455,8 +455,8 @@
     "title": "They Might Be Giants",
     "date": "2027-06-13",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/neptune-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/they-might-be-giants/",
     "status": null
   }
 ]

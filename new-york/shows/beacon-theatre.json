@@ -218,5 +218,25 @@
     "start": "19:30",
     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-new-york-new-york-06-09-2027/event/3B00657884A81A28",
     "status": null
+  },
+  {
+    "venue": "Beacon Theatre",
+    "room": null,
+    "title": "Earth, Wind & Fire",
+    "date": "2027-06-25",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/earth-wind-fire-beacon-theatre-20270625",
+    "status": null
+  },
+  {
+    "venue": "Beacon Theatre",
+    "room": null,
+    "title": "Earth, Wind & Fire",
+    "date": "2027-06-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/earth-wind-fire-beacon-theatre-20270626",
+    "status": null
   }
 ]

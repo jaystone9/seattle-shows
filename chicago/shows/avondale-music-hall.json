@@ -16,7 +16,7 @@
     "date": "2027-01-17",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.songkick.com/concerts/43551001-vax-at-backline-at-avondale-music-hall",
+    "url": "https://wl.eventim.us/event/vax/712870?afflky=AvondaleMusicHall",
     "status": null
   },
   {
@@ -56,7 +56,17 @@
     "date": "2027-02-20",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.axs.com/events/1744079",
+    "url": "https://wl.eventim.us/event/protect-ball-hog-for-life/713812?afflky=AvondaleMusicHall",
+    "status": null
+  },
+  {
+    "venue": "Avondale Music Hall",
+    "room": null,
+    "title": "ffawty",
+    "date": "2027-02-22",
+    "doors": null,
+    "start": null,
+    "url": "https://wl.eventim.us/event/ffawty/715049?afflky=AvondaleMusicHall",
     "status": null
   },
   {
@@ -86,7 +96,7 @@
     "date": "2027-03-10",
     "doors": "20:00",
     "start": null,
-    "url": "https://www.axs.com/events/1730895",
+    "url": "https://wl.eventim.us/event/andrea-bejar/712390?afflky=AvondaleMusicHall",
     "status": null
   },
   {
@@ -96,7 +106,7 @@
     "date": "2027-04-13",
     "doors": null,
     "start": "20:00",
-    "url": "https://www.axs.com/events/1746636",
+    "url": "https://wl.eventim.us/event/warlord-colossus/714173?afflky=AvondaleMusicHall",
     "status": null
   },
   {

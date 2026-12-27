@@ -2,16 +2,6 @@
   {
     "venue": "Outset",
     "room": null,
-    "title": "Joey Ca$h (with Casual Affairs, Proxoxie)",
-    "date": "2026-12-26",
-    "doors": null,
-    "start": "22:00",
-    "url": "https://hive.co/l/transitionsoutset",
-    "status": null
-  },
-  {
-    "venue": "Outset",
-    "room": null,
     "title": "Mindchatter (with Smoko Ono, NOTE2SELF)",
     "date": "2026-12-30",
     "doors": null,
@@ -107,6 +97,16 @@
     "doors": "18:30",
     "start": null,
     "url": "https://www.ticketmaster.com/sophia-stel-the-greatest-tour-of-chicago-illinois-04-02-2027/event/040065890357BA4A",
+    "status": null
+  },
+  {
+    "venue": "Outset",
+    "room": null,
+    "title": "Lynnic (with itsarius)",
+    "date": "2027-04-07",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.ticketmaster.com/event/04006587DE5868B0",
     "status": null
   },
   {

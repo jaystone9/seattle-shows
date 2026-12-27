@@ -2,36 +2,6 @@
   {
     "venue": "Nublu",
     "room": null,
-    "title": "Nazir Ebo (with Vittorio)",
-    "date": "2026-12-21",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://shotgun.live/events/nazir-ebo-with-vittorio",
-    "status": null
-  },
-  {
-    "venue": "Nublu",
-    "room": null,
-    "title": "Tess Elena (with YAELY, The Corduboys, Good News!)",
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://shotgun.live/events/tess-elena-s-tis-the-season",
-    "status": null
-  },
-  {
-    "venue": "Nublu",
-    "room": null,
-    "title": "Anthony Ramos",
-    "date": "2026-12-23",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://shotgun.live/events/noches-de-familia-6",
-    "status": "sold out"
-  },
-  {
-    "venue": "Nublu",
-    "room": null,
     "title": "Simaroni",
     "date": "2026-12-27",
     "doors": null,
@@ -47,6 +17,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://shotgun.live/events/joey-key-sade-preset-live-experience",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Johannes Ravn (with Joshua Quddus)",
+    "date": "2027-01-02",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/en/events/johannes-ravn-joshua-quddus",
     "status": null
   },
   {
@@ -97,6 +77,16 @@
     "doors": null,
     "start": "22:00",
     "url": "https://shotgun.live/events/nc-62-annsy-silent-h",
+    "status": null
+  },
+  {
+    "venue": "Nublu",
+    "room": null,
+    "title": "Daiela (with Stav, Entifan)",
+    "date": "2027-01-09",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://shotgun.live/en/events/daiela-with-stav-entifan",
     "status": null
   },
   {

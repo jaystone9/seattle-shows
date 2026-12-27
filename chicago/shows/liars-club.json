@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "venue": "Liar's Club",
+    "room": null,
+    "title": "Canning",
+    "date": "2026-12-27",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43584357-canning-at-liars-club",
+    "status": null
+  },
+  {
+    "venue": "Liar's Club",
+    "room": null,
+    "title": "No Men (with Stake Weight, Speed Babes, Maximum Wage)",
+    "date": "2027-01-09",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43584754-no-men-at-liars-club",
+    "status": null
+  },
+  {
+    "venue": "Liar's Club",
+    "room": null,
+    "title": "Mulva (with lowground)",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43592345-mulva-at-liars-club",
+    "status": null
+  }
+]

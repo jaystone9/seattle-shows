@@ -2,31 +2,21 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
-    "title": "Gabe Morehouse",
-    "date": "2026-12-21",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/gabe-morehouse-tractor-tavern-20261221",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
-    "title": "Ayron Jones (with guests)",
-    "date": "2026-12-26",
-    "doors": "20:00",
-    "start": "20:30",
-    "url": "https://app.opendate.io/e/ayron-jones-w-guests-benefitting-treehouse-december-26-2026-795731",
-    "status": null
-  },
-  {
-    "venue": "Tractor Tavern",
-    "room": null,
     "title": "Glitterfox (with guests)",
     "date": "2026-12-29",
     "doors": "19:30",
     "start": "20:00",
     "url": "https://app.opendate.io/e/glitterfox-w-guests-december-29-2026-794953",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Jenny Don't and the Spurs",
+    "date": "2026-12-30",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
     "status": null
   },
   {
@@ -57,6 +47,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://app.opendate.io/e/riley-downing-w-stephanie-anne-johnson-january-03-2027-778486",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Hayden Everett (with Nat Meek)",
+    "date": "2027-01-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
     "status": null
   },
   {
@@ -152,6 +152,16 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "Rhett Miller (with Robbie Fulks, Tift Merritt)",
+    "date": "2027-02-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "Reverend Horton Heat presents The Sub Pop Years (El Corazon presents: The Sea-Tac Tour)",
     "date": "2027-02-11",
     "doors": "19:00",
@@ -212,11 +222,31 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "Leroy from the North",
+    "date": "2027-02-24",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "The Po' Ramblin' Boys",
     "date": "2027-02-25",
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/show/the-po-ramblin-boys-tractor-tavern-20270225",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Eldridge Gravy & the Court Supreme (with Johnny Franco, Fire Marshall Ventura)",
+    "date": "2027-02-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
     "status": null
   },
   {
@@ -292,6 +322,26 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "The Lowest Pair",
+    "date": "2027-03-25",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Delicate Steve",
+    "date": "2027-03-27",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "D.A.N. (JP)",
     "date": "2027-03-27",
     "doors": "20:00",
@@ -317,6 +367,26 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://app.opendate.io/e/tractor-and-daydream-state-present-hudson-freeman-this-tour-is-doomed-march-31-2027-793955",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Gwenifer Raymond (with Beefheart & McQuinn)",
+    "date": "2027-04-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "Nicole Atkins",
+    "date": "2027-04-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
     "status": null
   },
   {
@@ -352,6 +422,16 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "Under The Rug (with Byland)",
+    "date": "2027-04-18",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "Kaitlin Butts (with Fancy Hagood)",
     "date": "2027-05-01",
     "doors": "19:30",
@@ -372,11 +452,31 @@
   {
     "venue": "Tractor Tavern",
     "room": null,
+    "title": "Marc Ribot",
+    "date": "2027-05-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
     "title": "Clem Snide",
     "date": "2027-05-15",
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/show/clem-snide-tractor-tavern-20270515",
+    "status": null
+  },
+  {
+    "venue": "Tractor Tavern",
+    "room": null,
+    "title": "The Felice Brothers",
+    "date": "2027-05-22",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/tractor-tavern",
     "status": null
   }
 ]

@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "venue": "Sea Monster Lounge",
+    "room": null,
+    "title": "Dylan Hayes",
+    "date": "2026-12-27",
+    "doors": null,
+    "start": "17:00",
+    "url": "https://www.seamonsterlounge.com/event-info/dylan-hayes-3",
+    "status": null
+  },
+  {
+    "venue": "Sea Monster Lounge",
+    "room": null,
+    "title": "Dylan Hughes Yin Band",
+    "date": "2026-12-29",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.seamonsterlounge.com/event-info/dylan-hughes-yin-band-3",
+    "status": null
+  },
+  {
+    "venue": "Sea Monster Lounge",
+    "room": null,
+    "title": "Bi Tyrant",
+    "date": "2026-12-30",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.seamonsterlounge.com/event-info/bi-tyrant",
+    "status": null
+  },
+  {
+    "venue": "Sea Monster Lounge",
+    "room": null,
+    "title": "Midpak (with Geneva, Prettyfunkdub)",
+    "date": "2026-12-31",
+    "doors": null,
+    "start": "21:30",
+    "url": "https://www.seamonsterlounge.com/event-info/midpak-geneva-prettyfunkdub",
+    "status": null
+  },
+  {
+    "venue": "Sea Monster Lounge",
+    "room": null,
+    "title": "Taytonic",
+    "date": "2027-01-01",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.seamonsterlounge.com/event-info/taytonic-6",
+    "status": null
+  },
+  {
+    "venue": "Sea Monster Lounge",
+    "room": null,
+    "title": "House of Cards",
+    "date": "2027-01-02",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.seamonsterlounge.com/event-info/house-of-cards-2",
+    "status": null
+  },
+  {
+    "venue": "Sea Monster Lounge",
+    "room": null,
+    "title": "Freakbeam",
+    "date": "2027-01-08",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.seamonsterlounge.com/event-info/freakbeam-1",
+    "status": null
+  }
+]

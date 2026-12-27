@@ -2,16 +2,6 @@
   {
     "venue": "Buddy Guy's Legends",
     "room": null,
-    "title": "Demetria Taylor",
-    "date": "2026-12-26",
-    "doors": null,
-    "start": "21:00",
-    "url": "https://www.etix.com/ticket/p/59160781/demetria-taylor-chicago-buddy-guys-legends",
-    "status": null
-  },
-  {
-    "venue": "Buddy Guy's Legends",
-    "room": null,
     "title": "Dave Specter",
     "date": "2026-12-27",
     "doors": null,
@@ -57,7 +47,7 @@
     "doors": "17:00",
     "start": "20:30",
     "url": "https://www.etix.com/ticket/p/85802594/buddy-guy-wbobby-rush-chicago-buddy-guys-legends",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Buddy Guy's Legends",
@@ -67,7 +57,7 @@
     "doors": "17:00",
     "start": "20:30",
     "url": "https://www.etix.com/ticket/p/61870129/buddy-guy-wbilly-branch-chicago-buddy-guys-legends",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Buddy Guy's Legends",
@@ -147,7 +137,7 @@
     "doors": "17:00",
     "start": "20:30",
     "url": "https://www.etix.com/ticket/p/82139566/buddy-guy-wisaiah-sharkey-chicago-buddy-guys-legends?partner_id=100",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Buddy Guy's Legends",

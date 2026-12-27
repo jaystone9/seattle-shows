@@ -2,16 +2,6 @@
   {
     "venue": "United Palace",
     "room": null,
-    "title": "Bulin 47",
-    "date": "2026-12-26",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://songkick.com/concerts/43508202-bulin-47-at-united-palace",
-    "status": "cancelled"
-  },
-  {
-    "venue": "United Palace",
-    "room": null,
     "title": "Elvis Martinez",
     "date": "2027-02-13",
     "doors": null,
@@ -42,11 +32,41 @@
   {
     "venue": "United Palace",
     "room": null,
+    "title": "Dei V",
+    "date": "2027-03-13",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43575395-dei-v-at-united-palace",
+    "status": null
+  },
+  {
+    "venue": "United Palace",
+    "room": null,
+    "title": "Chelo",
+    "date": "2027-04-09",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43575859-chelo-at-united-palace",
+    "status": null
+  },
+  {
+    "venue": "United Palace",
+    "room": null,
     "title": "Sin Bandera",
     "date": "2027-04-10",
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/show/sin-bandera-united-palace-theatre-20270410",
+    "status": null
+  },
+  {
+    "venue": "United Palace",
+    "room": null,
+    "title": "Rosario",
+    "date": "2027-04-23",
+    "doors": null,
+    "start": null,
+    "url": "https://songkick.com/concerts/43532757-rosario-at-united-palace",
     "status": null
   },
   {

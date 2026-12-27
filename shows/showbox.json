@@ -16,7 +16,7 @@
     "date": "2027-01-02",
     "doors": null,
     "start": "21:00",
-    "url": "https://www.showboxpresents.com/events",
+    "url": "https://www.showboxpresents.com/events/detail/1601658",
     "status": null
   },
   {
@@ -471,10 +471,10 @@
   },
   {
     "venue": "The Showbox",
-    "room": "Showbox at the Market",
+    "room": "Showbox SoDo",
     "title": "Mass of the Fermenting Dregs",
     "date": "2027-04-24",
-    "doors": null,
+    "doors": "19:00",
     "start": "20:00",
     "url": "https://www.showboxpresents.com/events/detail/1556878",
     "status": null
@@ -677,6 +677,16 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.showboxpresents.com/events/detail/1439169",
+    "status": null
+  },
+  {
+    "venue": "The Showbox",
+    "room": "Showbox at the Market",
+    "title": "A Heartwell Ending",
+    "date": "2027-06-23",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.showboxpresents.com/events/detail/1738347",
     "status": null
   }
 ]

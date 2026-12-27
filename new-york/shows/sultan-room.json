@@ -12,6 +12,16 @@
   {
     "venue": "The Sultan Room",
     "room": null,
+    "title": "Busy's Dead Collective",
+    "date": "2027-01-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-sultan-room",
+    "status": null
+  },
+  {
+    "venue": "The Sultan Room",
+    "room": null,
     "title": "Naia",
     "date": "2027-01-22",
     "doors": null,
@@ -62,6 +72,16 @@
   {
     "venue": "The Sultan Room",
     "room": null,
+    "title": "Slater",
+    "date": "2027-02-18",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-sultan-room",
+    "status": null
+  },
+  {
+    "venue": "The Sultan Room",
+    "room": null,
     "title": "Claud",
     "date": "2027-02-19",
     "doors": null,
@@ -82,6 +102,26 @@
   {
     "venue": "The Sultan Room",
     "room": null,
+    "title": "The Criticals",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-sultan-room",
+    "status": null
+  },
+  {
+    "venue": "The Sultan Room",
+    "room": null,
+    "title": "Cannibal Kids (with Yellow Shoots)",
+    "date": "2027-03-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-sultan-room",
+    "status": null
+  },
+  {
+    "venue": "The Sultan Room",
+    "room": null,
     "title": "Alt Bloom (with DOUBLECAMP)",
     "date": "2027-04-02",
     "doors": null,
@@ -97,6 +137,36 @@
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/show/gyedu-blay-ambolley-the-sultan-room-20270421",
+    "status": null
+  },
+  {
+    "venue": "The Sultan Room",
+    "room": null,
+    "title": "Bad Static",
+    "date": "2027-04-24",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-sultan-room",
+    "status": null
+  },
+  {
+    "venue": "The Sultan Room",
+    "room": null,
+    "title": "NERIAH",
+    "date": "2027-04-30",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-sultan-room",
+    "status": null
+  },
+  {
+    "venue": "The Sultan Room",
+    "room": null,
+    "title": "Zephyr Love",
+    "date": "2027-05-07",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/the-sultan-room",
     "status": null
   }
 ]

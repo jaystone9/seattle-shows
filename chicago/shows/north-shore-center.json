@@ -32,6 +32,16 @@
   {
     "venue": "North Shore Center for the Performing Arts",
     "room": "George Van Dusen Theatre",
+    "title": "Third Coast Symphony",
+    "date": "2027-02-04",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/third-coast-symphony-north-shore-center-for-the-performing-arts-van-dusen-theatre-20270204",
+    "status": null
+  },
+  {
+    "venue": "North Shore Center for the Performing Arts",
+    "room": "George Van Dusen Theatre",
     "title": "Jim Brickman",
     "date": "2027-02-05",
     "doors": null,
@@ -77,6 +87,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://www.ticketmaster.com/event/07006550CBDF9AB6",
+    "status": null
+  },
+  {
+    "venue": "North Shore Center for the Performing Arts",
+    "room": "George Van Dusen Theatre",
+    "title": "Rome (with Donavon Frankenreiter)",
+    "date": "2027-03-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/rome-north-shore-center-for-the-performing-arts-van-dusen-theatre-20270320",
     "status": null
   },
   {

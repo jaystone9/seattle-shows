@@ -2,46 +2,6 @@
   {
     "venue": "City Winery New York",
     "room": "The Loft",
-    "title": "The Del Fuegos",
-    "date": "2026-12-21",
-    "doors": null,
-    "start": "19:00",
-    "url": "https://citywinery.com/pages/genre/the-del-fuegos-nyc-multishow",
-    "status": null
-  },
-  {
-    "venue": "City Winery New York",
-    "room": "The Loft",
-    "title": "James Maddock",
-    "date": "2026-12-22",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://citywinery.com/pages/events/new-york-city",
-    "status": null
-  },
-  {
-    "venue": "City Winery New York",
-    "room": null,
-    "title": "Damien Escobar",
-    "date": "2026-12-23",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://citywinery.com/pages/events/new-york-city",
-    "status": null
-  },
-  {
-    "venue": "City Winery New York",
-    "room": null,
-    "title": "David Broza",
-    "date": "2026-12-25",
-    "doors": null,
-    "start": "16:00",
-    "url": "https://citywinery.com/pages/events/new-york-city",
-    "status": null
-  },
-  {
-    "venue": "City Winery New York",
-    "room": "The Loft",
     "title": "Bobby Amaru & Veda",
     "date": "2026-12-27",
     "doors": null,
@@ -141,6 +101,26 @@
   },
   {
     "venue": "City Winery New York",
+    "room": null,
+    "title": "Bebel Gilberto",
+    "date": "2027-02-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/bebel-gilberto-city-winery-20270201",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": null,
+    "title": "Bebel Gilberto",
+    "date": "2027-02-02",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/bebel-gilberto-city-winery-20270202",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
     "room": "The Loft",
     "title": "Jeff Bradshaw",
     "date": "2027-02-06",
@@ -177,6 +157,16 @@
     "doors": null,
     "start": "19:30",
     "url": "https://citywinery.com/pages/events/new-york-city",
+    "status": null
+  },
+  {
+    "venue": "City Winery New York",
+    "room": null,
+    "title": "Valerie June",
+    "date": "2027-03-14",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/valerie-june-city-winery-20270314",
     "status": null
   },
   {

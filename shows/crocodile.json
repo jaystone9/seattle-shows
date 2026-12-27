@@ -22,21 +22,11 @@
   {
     "venue": "The Crocodile",
     "room": null,
-    "title": "Familiar Faces",
-    "date": "2027-01-15",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/the-crocodile",
-    "status": null
-  },
-  {
-    "venue": "The Crocodile",
-    "room": null,
     "title": "Dark Chisme (with MYXA)",
     "date": "2027-01-21",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/dark-chisme-the-crocodile-20270121",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://calendar.thecrocodile.com/shows/3-and-free-21-jan",
     "status": null
   },
   {
@@ -107,6 +97,26 @@
     "doors": "17:00",
     "start": "18:00",
     "url": "https://calendar.thecrocodile.com/shows/marian-hill-act-two-the-tour-27-feb",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Bonny Doon",
+    "date": "2027-03-02",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://calendar.thecrocodile.com/shows/bonny-doon-02-mar",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "BBYMUTHA (with DJ Haram)",
+    "date": "2027-03-04",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://calendar.thecrocodile.com/shows/bbymutha-dj-haram-04-mar",
     "status": null
   },
   {
@@ -192,6 +202,16 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Warlord Colossus - The Castle in the Sky",
+    "date": "2027-03-19",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://calendar.thecrocodile.com/shows/warlord-colossus-the-castle-in-the-sky-19-mar",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Winyah",
     "date": "2027-03-23",
     "doors": null,
@@ -202,11 +222,41 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Johnnie Guilbert",
+    "date": "2027-03-23",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://calendar.thecrocodile.com/shows/johnnie-guilbert-23-mar",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "That Handsome Devil & Moon Walker",
+    "date": "2027-03-24",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://calendar.thecrocodile.com/shows/moon-walker-that-handsome-devil-24-mar",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Saxsquatch - The Conspiracy Theory Tour",
     "date": "2027-03-25",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://calendar.thecrocodile.com/shows/saxsquatch-the-conspiracy-theory-tour-25-mar",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Islandman",
+    "date": "2027-03-26",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://calendar.thecrocodile.com/shows/islandman-26-mar",
     "status": null
   },
   {
@@ -262,11 +312,41 @@
   {
     "venue": "The Crocodile",
     "room": null,
+    "title": "Wild Pink",
+    "date": "2027-04-01",
+    "doors": null,
+    "start": "20:30",
+    "url": "https://calendar.thecrocodile.com/shows/wild-pink-01-apr",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
     "title": "Thao - \"Show Me\" Tour",
     "date": "2027-04-03",
     "doors": "17:00",
     "start": "18:00",
     "url": "https://calendar.thecrocodile.com/shows/thao-show-me-tour-03-apr",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Brennan Wedl",
+    "date": "2027-04-04",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://calendar.thecrocodile.com/shows/brennan-wedl-04-apr",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Jack & Jack",
+    "date": "2027-04-10",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://calendar.thecrocodile.com/shows/jack-jack-10-apr",
     "status": null
   },
   {
@@ -287,6 +367,16 @@
     "doors": "17:00",
     "start": "18:00",
     "url": "https://calendar.thecrocodile.com/shows/clap-your-hands-say-yeah-17-apr",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Shayfer James - Distress Call, Andromeda Tour 2027 (with Candi Carpenter)",
+    "date": "2027-04-19",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://calendar.thecrocodile.com/shows/shayfer-james-19-apr",
     "status": null
   },
   {
@@ -397,6 +487,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.jambase.com/venue/the-crocodile",
+    "status": null
+  },
+  {
+    "venue": "The Crocodile",
+    "room": null,
+    "title": "Boogie Belgique",
+    "date": "2027-06-24",
+    "doors": null,
+    "start": "20:30",
+    "url": "https://calendar.thecrocodile.com/shows/boogie-belgique-24-jun",
     "status": null
   }
 ]

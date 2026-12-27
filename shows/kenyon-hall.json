@@ -6,7 +6,47 @@
     "date": "2027-01-09",
     "doors": null,
     "start": "19:30",
-    "url": "https://www.kenyonhall.org/events",
+    "url": "https://www.kenyonhall.org/events/clashvalian",
+    "status": null
+  },
+  {
+    "venue": "Kenyon Hall",
+    "room": null,
+    "title": "Tobi Kunkel (with Radon Radar, Teagan Nguyen)",
+    "date": "2027-01-22",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.kenyonhall.org/events/tobi-kunkel-jan27",
+    "status": null
+  },
+  {
+    "venue": "Kenyon Hall",
+    "room": null,
+    "title": "Ray Skjelbred",
+    "date": "2027-02-05",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.kenyonhall.org/events/rayskjelbred-27",
+    "status": null
+  },
+  {
+    "venue": "Kenyon Hall",
+    "room": null,
+    "title": "Rik Wright's Fundamental Forces (with Quadrilicious, Ari Joshua Group)",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.kenyonhall.org/events/fundamental-forces",
+    "status": null
+  },
+  {
+    "venue": "Kenyon Hall",
+    "room": null,
+    "title": "The Horsenecks",
+    "date": "2027-02-27",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.kenyonhall.org/events/thehorsenecks27",
     "status": null
   }
 ]

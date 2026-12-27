@@ -2,16 +2,6 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
-    "title": "True Loves (with mega cat)",
-    "date": "2026-12-26",
-    "doors": null,
-    "start": "20:00",
-    "url": "https://www.tixr.com/groups/nectarlounge/events/true-loves-with-guests-mega-cat-205620",
-    "status": null
-  },
-  {
-    "venue": "Nectar Lounge",
-    "room": null,
     "title": "Knowmads (with Karma Knows)",
     "date": "2026-12-27",
     "doors": null,
@@ -97,6 +87,36 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.tixr.com/groups/nectarlounge/events/ott-with-mfinity-plus-luke-rain-207416",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "Jordan T & Samory I",
+    "date": "2027-02-07",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/jordan-t-samory-i-with-special-guests-218597",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "Boldy James (with Apollo Brown, Skyzoo)",
+    "date": "2027-02-10",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/boldy-james-with-apollo-brown-skyzoo-219434",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "El Khat",
+    "date": "2027-02-11",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/el-khat-with-special-guests-216844",
     "status": null
   },
   {
@@ -212,6 +232,16 @@
   {
     "venue": "Nectar Lounge",
     "room": null,
+    "title": "Natalie Jinju (with Yaretzi)",
+    "date": "2027-03-20",
+    "doors": null,
+    "start": "17:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/natalie-jinju-the-make-me-blush-tour-plus-yaretzi-215890",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
     "title": "Bayaan (with Special Guests)",
     "date": "2027-03-21",
     "doors": null,
@@ -257,6 +287,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.tixr.com/groups/nectarlounge/events/babes-in-canyon-with-smokey-brights-camp-bedford-213937",
+    "status": null
+  },
+  {
+    "venue": "Nectar Lounge",
+    "room": null,
+    "title": "Las Cafeteras",
+    "date": "2027-05-08",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/las-cafeteras-with-special-guests-219309",
     "status": null
   },
   {

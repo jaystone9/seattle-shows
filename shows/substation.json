@@ -36,7 +36,7 @@
     "date": "2027-01-08",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.axs.com/events/1735375",
+    "url": "https://www.eventbrite.com/e/mycon-heldscalla-echo-expanse-substation-tickets-2006007987892",
     "status": null
   },
   {
@@ -96,7 +96,7 @@
     "date": "2027-01-22",
     "doors": null,
     "start": "22:00",
-    "url": "https://ra.co/events/2598621",
+    "url": "https://www.eventbrite.com/e/the-frim-tickets-2005305586992",
     "status": null
   },
   {
@@ -107,6 +107,16 @@
     "doors": null,
     "start": "22:00",
     "url": "https://www.eventbrite.com/e/sander-van-doorn-tickets-2005104649984",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Com Truise",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.eventbrite.com/e/com-truise-tickets-2006599822084",
     "status": null
   },
   {
@@ -126,7 +136,7 @@
     "date": "2027-01-29",
     "doors": null,
     "start": "19:00",
-    "url": "https://www.axs.com/events/1730713",
+    "url": "https://www.eventbrite.com/e/alien-ant-farm-tickets-2005719779854",
     "status": null
   },
   {
@@ -215,8 +225,18 @@
     "title": "Party Pupils",
     "date": "2027-02-27",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/substation",
+    "start": "15:00",
+    "url": "https://www.eventbrite.com/e/party-pupils-presents-yacht-house-substation-tickets-2005723256252",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Party Pupils",
+    "date": "2027-02-28",
+    "doors": null,
+    "start": "15:00",
+    "url": "https://www.eventbrite.com/e/party-pupils-presents-yacht-house-day-2-substation-tickets-2006349047009",
     "status": null
   },
   {
@@ -232,11 +252,81 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "TDJ (with Cult Member, Gabriel & Dresden, Shadow Wizard Money Gang)",
+    "date": "2027-03-06",
+    "doors": null,
+    "start": null,
+    "url": "https://www.eventbrite.com/e/tdj-cult-member-gabriel-dresden-shadow-wizard-money-gang-tickets-2005667864574",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "Extermination Dismemberment (with Organectomy)",
     "date": "2027-03-09",
     "doors": null,
     "start": null,
-    "url": "https://www.jambase.com/venue/substation",
+    "url": "https://www.eventbrite.com/e/extermination-dismemberment-tickets-2005645243915",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Brant Bjork",
+    "date": "2027-03-12",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://www.eventbrite.com/e/brant-bjork-tickets-2006753010274",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Neon Indian (DJ Set)",
+    "date": "2027-03-12",
+    "doors": null,
+    "start": "22:00",
+    "url": "https://www.eventbrite.com/e/neon-indian-dj-set-tickets-2005988504617",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Jason Joshua",
+    "date": "2027-03-13",
+    "doors": null,
+    "start": "17:00",
+    "url": "https://www.eventbrite.com/e/jason-joshua-tickets-2006895627847",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Joshwa",
+    "date": "2027-03-13",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.eventbrite.com/e/joshwa-tickets-2005664922775",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Conducta",
+    "date": "2027-03-18",
+    "doors": null,
+    "start": null,
+    "url": "https://www.eventbrite.com/e/conducta-open-to-close-tickets-2006742391513",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Helen",
+    "date": "2027-03-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.eventbrite.com/e/helen-tickets-2005304032342",
     "status": null
   },
   {
@@ -262,6 +352,36 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "Guitar Wolf",
+    "date": "2027-03-31",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.eventbrite.com/e/guitar-wolf-tickets-2006079306207",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Lynnic & ItsArius",
+    "date": "2027-03-31",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.eventbrite.com/e/lynnic-x-itsarius-tickets-2003933324518",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Her New Knife & Flooding",
+    "date": "2027-04-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.eventbrite.com/e/her-new-knife-x-flooding-tickets-2005942004534",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "Narrow Head (with Horse Jumper of Love, Knumears, Worlds Worst)",
     "date": "2027-04-02",
     "doors": "19:00",
@@ -272,11 +392,31 @@
   {
     "venue": "Substation",
     "room": null,
+    "title": "The Floozies",
+    "date": "2027-04-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.eventbrite.com/e/the-floozies-tickets-2004733983310",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
     "title": "WAAX",
     "date": "2027-04-15",
     "doors": "19:00",
     "start": "19:30",
     "url": "https://www.eventbrite.com/e/waax-tickets-1998251547169",
+    "status": null
+  },
+  {
+    "venue": "Substation",
+    "room": null,
+    "title": "Tiedye Ky & Motifv",
+    "date": "2027-04-15",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.eventbrite.com/e/tiedye-ky-x-motifv-tickets-2006896703063",
     "status": null
   },
   {

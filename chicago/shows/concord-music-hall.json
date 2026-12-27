@@ -2,21 +2,21 @@
   {
     "venue": "Concord Music Hall",
     "room": null,
-    "title": "Conrad Taylor",
-    "date": "2026-12-26",
-    "doors": "22:00",
-    "start": null,
-    "url": "https://concordmusichall.com/calendar/conrad-taylor/",
-    "status": null
-  },
-  {
-    "venue": "Concord Music Hall",
-    "room": null,
     "title": "TYNAN (with HerShe, Wolfie)",
     "date": "2027-01-22",
     "doors": "22:00",
     "start": null,
     "url": "https://concordmusichall.com/calendar/tynan360-set/",
+    "status": null
+  },
+  {
+    "venue": "Concord Music Hall",
+    "room": null,
+    "title": "TDJ (with Cult Member, Shadow Wizard Money Gang)",
+    "date": "2027-01-23",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://concordmusichall.com/calendar/tdj/",
     "status": null
   },
   {
@@ -86,7 +86,7 @@
     "date": "2027-03-23",
     "doors": "18:00",
     "start": null,
-    "url": "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
+    "url": "https://concordmusichall.com/calendar/power-trip/",
     "status": null
   },
   {
@@ -116,7 +116,7 @@
     "date": "2027-04-16",
     "doors": "22:00",
     "start": null,
-    "url": "https://americanarenas.com/venue/concord-music-hall/",
+    "url": "https://concordmusichall.com/calendar/ravenscoon-2/",
     "status": null
   },
   {
@@ -132,11 +132,21 @@
   {
     "venue": "Concord Music Hall",
     "room": null,
+    "title": "MIKE",
+    "date": "2027-05-06",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://concordmusichall.com/calendar/mike/",
+    "status": null
+  },
+  {
+    "venue": "Concord Music Hall",
+    "room": null,
     "title": "Infekt",
     "date": "2027-05-22",
     "doors": "22:00",
     "start": null,
-    "url": "https://americanarenas.com/venue/concord-music-hall/",
+    "url": "https://concordmusichall.com/calendar/infekt/",
     "status": null
   }
 ]

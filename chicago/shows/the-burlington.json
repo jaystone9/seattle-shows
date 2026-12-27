@@ -2,21 +2,21 @@
   {
     "venue": "The Burlington",
     "room": null,
-    "title": "Kacie Brown & The Vision",
-    "date": "2026-12-21",
+    "title": "Lynyn",
+    "date": "2026-12-29",
     "doors": null,
     "start": null,
-    "url": "https://www.songkick.com/concerts/43482793-kacie-brown-and-the-vision-at-burlington",
+    "url": "https://www.songkick.com/concerts/43565091-lynyn-at-burlington",
     "status": null
   },
   {
     "venue": "The Burlington",
     "room": null,
-    "title": "Cabeza De Chivo",
-    "date": "2026-12-22",
+    "title": "Second Shot",
+    "date": "2026-12-30",
     "doors": null,
     "start": null,
-    "url": "https://www.songkick.com/concerts/43515850-cabeza-de-chivo-at-burlington-bar",
+    "url": "https://www.songkick.com/concerts/43564582-second-shot-at-burlington",
     "status": null
   },
   {
@@ -27,6 +27,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43538847-breathing-light-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Cloud Houses (with Daylongsigh)",
+    "date": "2027-01-01",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43586275-cloud-houses-at-burlington",
     "status": null
   },
   {
@@ -44,7 +54,7 @@
     "room": null,
     "title": "Brass Calf (with Blue Stoplights)",
     "date": "2027-01-07",
-    "doors": null,
+    "doors": "20:00",
     "start": null,
     "url": "https://www.songkick.com/concerts/43460508-brass-calf-at-burlington",
     "status": null
@@ -142,11 +152,31 @@
   {
     "venue": "The Burlington",
     "room": null,
+    "title": "Kent Avenue Carpool",
+    "date": "2027-01-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43564598-kent-avenue-carpool-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
     "title": "Reprisal and Sticky Bit",
     "date": "2027-01-27",
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43519067-reprisal-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Stalled",
+    "date": "2027-01-28",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43586277-stalled-at-burlington",
     "status": null
   },
   {
@@ -182,11 +212,41 @@
   {
     "venue": "The Burlington",
     "room": null,
+    "title": "Retina Sky (with Soft Fiction)",
+    "date": "2027-02-11",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43564613-retina-sky-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
     "title": "Black Season Witch and [melter]",
     "date": "2027-02-13",
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43517786-black-season-witch-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Beach Trash",
+    "date": "2027-02-17",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43586278-beach-trash-at-burlington",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "ange1grr1 (with Hazelboy)",
+    "date": "2027-02-19",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43564620-ange1grr1-at-burlington",
     "status": null
   },
   {
@@ -217,6 +277,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43528136-second-summer-at-burlington-bar",
+    "status": null
+  },
+  {
+    "venue": "The Burlington",
+    "room": null,
+    "title": "Jesse Beaman",
+    "date": "2027-03-10",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43588386-jesse-beaman-at-burlington",
     "status": null
   }
 ]

@@ -32,6 +32,16 @@
   {
     "venue": "Brooklyn Bowl",
     "room": null,
+    "title": "Anemone & Sauce City (with Smores)",
+    "date": "2027-01-28",
+    "doors": "18:00",
+    "start": "20:00",
+    "url": "https://brooklyn.brooklynbowl.com/events/detail/tealeaf-thursday-anemone-sauce-city-w-support-from-smores-k7vgf_btx3hyb",
+    "status": null
+  },
+  {
+    "venue": "Brooklyn Bowl",
+    "room": null,
     "title": "Silverada (with Abe Partridge)",
     "date": "2027-02-10",
     "doors": "18:00",
@@ -57,6 +67,16 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://brooklyn.brooklynbowl.com/events/detail/surfer-girl-k7vgf_klo_48u",
+    "status": null
+  },
+  {
+    "venue": "Brooklyn Bowl",
+    "room": null,
+    "title": "SunSquabi",
+    "date": "2027-03-12",
+    "doors": "18:00",
+    "start": "20:00",
+    "url": "https://brooklyn.brooklynbowl.com/events/detail/sunsquabi-k7vgf__5g-w5i",
     "status": null
   },
   {

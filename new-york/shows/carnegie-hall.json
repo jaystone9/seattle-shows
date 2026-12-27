@@ -72,6 +72,16 @@
   {
     "venue": "Carnegie Hall",
     "room": "Stern Auditorium",
+    "title": "Arkadi Dumikyan",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43534096-arkadi-dumikyan-at-stern-auditorium-carnegie-hall",
+    "status": null
+  },
+  {
+    "venue": "Carnegie Hall",
+    "room": "Stern Auditorium",
     "title": "Orchestra of St. Luke's (with Dennis Russell Davies, Robert McDuffie, Zachary James)",
     "date": "2027-01-31",
     "doors": null,

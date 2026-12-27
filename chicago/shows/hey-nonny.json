@@ -2,32 +2,12 @@
   {
     "venue": "Hey Nonny",
     "room": null,
-    "title": "Paul Marinaro: Holiday Show",
-    "date": "2026-12-23",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/paul-marinaro-holiday-show-23-dec",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
-    "title": "Hello Dave",
-    "date": "2026-12-26",
-    "doors": null,
-    "start": "19:30",
-    "url": "https://www.heynonny.com/shows/hello-dave-26-dec",
-    "status": null
-  },
-  {
-    "venue": "Hey Nonny",
-    "room": null,
     "title": "Hello Dave",
     "date": "2026-12-27",
     "doors": null,
     "start": "19:30",
     "url": "https://www.heynonny.com/shows/hello-dave-27-dec-8c250",
-    "status": null
+    "status": "sold out"
   },
   {
     "venue": "Hey Nonny",
@@ -127,6 +107,26 @@
     "doors": null,
     "start": "19:30",
     "url": "https://www.heynonny.com/shows/sawyer-fredericks-26-jan",
+    "status": null
+  },
+  {
+    "venue": "Hey Nonny",
+    "room": null,
+    "title": "Dan Peters Band",
+    "date": "2027-01-27",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.heynonny.com/shows/dan-peters-band-27-jan",
+    "status": null
+  },
+  {
+    "venue": "Hey Nonny",
+    "room": null,
+    "title": "The Dave Specter Band (with Brother John Kattke)",
+    "date": "2027-01-29",
+    "doors": null,
+    "start": "19:30",
+    "url": "https://www.heynonny.com/shows/the-dave-specter-band-featuring-brother-john-kattke-29-jan",
     "status": null
   },
   {

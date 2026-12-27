@@ -62,6 +62,16 @@
   {
     "venue": "Metro",
     "room": null,
+    "title": "Ladytron",
+    "date": "2027-02-26",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://do312.com/events/2027/2/26/ladytron-tickets",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
     "title": "The Flaming Lips",
     "date": "2027-02-27",
     "doors": "19:00",
@@ -87,6 +97,16 @@
     "doors": null,
     "start": null,
     "url": "https://www.songkick.com/concerts/43570531-sincere-engineer-at-metro",
+    "status": null
+  },
+  {
+    "venue": "Metro",
+    "room": null,
+    "title": "The Tossers",
+    "date": "2027-03-12",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://do312.com/events/2027/3/12/the-tossers-tickets",
     "status": null
   },
   {

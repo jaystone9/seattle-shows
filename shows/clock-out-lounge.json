@@ -14,9 +14,29 @@
     "room": null,
     "title": "The Briefs",
     "date": "2027-02-05",
-    "doors": null,
+    "doors": "20:30",
     "start": null,
-    "url": "https://www.jambase.com/venue/clock-out-lounge",
+    "url": "https://www.ticketweb.com/event/clock-out-lounge-presents-the-clock-out-lounge-tickets/15117203",
+    "status": null
+  },
+  {
+    "venue": "Clock-Out Lounge",
+    "room": null,
+    "title": "The Mummies",
+    "date": "2027-02-06",
+    "doors": "20:30",
+    "start": null,
+    "url": "https://www.ticketweb.com/event/sold-out-clock-out-lounge-clock-out-lounge-tickets/15136713",
+    "status": "sold out"
+  },
+  {
+    "venue": "Clock-Out Lounge",
+    "room": null,
+    "title": "The Mummies",
+    "date": "2027-02-07",
+    "doors": "19:30",
+    "start": null,
+    "url": "https://www.ticketweb.com/event/clock-out-lounge-presents-2nd-clock-out-lounge-tickets/15140073",
     "status": null
   },
   {
@@ -54,9 +74,9 @@
     "room": null,
     "title": "Sex Mex (with Wimps)",
     "date": "2027-05-06",
-    "doors": null,
-    "start": null,
-    "url": "https://songkick.com/venues/3806339-clockout-lounge",
+    "doors": "20:00",
+    "start": "20:30",
+    "url": "https://www.ticketweb.com/event/clock-out-lounge-presents-sex-clock-out-lounge-tickets/15138853",
     "status": null
   }
 ]

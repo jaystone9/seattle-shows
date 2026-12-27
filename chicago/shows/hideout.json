@@ -2,16 +2,6 @@
   {
     "venue": "Hideout",
     "room": null,
-    "title": "Liam Kazar & Sima Cunningham",
-    "date": "2026-12-21",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://www.hideoutchicago.com/shows/liam-kazar-sima-cunningham-21-dec",
-    "status": null
-  },
-  {
-    "venue": "Hideout",
-    "room": null,
     "title": "Waco Brothers [Night 1] (with The Handcuffs)",
     "date": "2026-12-29",
     "doors": "19:00",
@@ -32,6 +22,16 @@
   {
     "venue": "Hideout",
     "room": null,
+    "title": "Temp Wishes (with Reid Coker, The Father Costume)",
+    "date": "2027-01-07",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://www.hideoutchicago.com/shows/temp-wishes-07-jan",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
     "title": "Wussy (with Chris Brokaw)",
     "date": "2027-01-16",
     "doors": "19:30",
@@ -44,9 +44,9 @@
     "room": null,
     "title": "Jeremy Cunningham (with Twin Talk)",
     "date": "2027-01-21",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/show/jeremy-cunningham-the-hideout-20270121",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://www.hideoutchicago.com/shows/jeremy-cunningham-twin-talk-21-jan",
     "status": null
   },
   {
@@ -57,6 +57,16 @@
     "doors": "19:00",
     "start": "19:30",
     "url": "https://www.hideoutchicago.com/shows/maisy-owen-jordan-day-27-jan",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "Duffy x Uhlmann",
+    "date": "2027-01-28",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://www.hideoutchicago.com/shows/duffy-x-uhlmann-28-jan",
     "status": null
   },
   {
@@ -132,6 +142,26 @@
   {
     "venue": "Hideout",
     "room": null,
+    "title": "The Flat Five [Matinee]",
+    "date": "2027-02-28",
+    "doors": "15:30",
+    "start": "16:30",
+    "url": "https://www.hideoutchicago.com/shows/the-flat-five-matinee-28-feb",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
+    "title": "The Flat Five",
+    "date": "2027-02-28",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.hideoutchicago.com/shows/the-flat-five-28-feb",
+    "status": null
+  },
+  {
+    "venue": "Hideout",
+    "room": null,
     "title": "Javier Reyes (of Post Animal)",
     "date": "2027-03-04",
     "doors": "19:30",
@@ -154,9 +184,9 @@
     "room": null,
     "title": "Javier Reyes (of Post Animal)",
     "date": "2027-03-06",
-    "doors": null,
+    "doors": "19:30",
     "start": "20:00",
-    "url": "https://app.opendate.io/e/javier-reyes-night-3-march-06-2027-806078",
+    "url": "https://www.hideoutchicago.com/shows/javier-reyes-night-3-06-mar",
     "status": null
   },
   {
@@ -164,9 +194,9 @@
     "room": null,
     "title": "The Besnard Lakes",
     "date": "2027-03-21",
-    "doors": null,
+    "doors": "19:30",
     "start": "20:00",
-    "url": "https://app.opendate.io/e/the-besnard-lakes-march-21-2027-794140",
+    "url": "https://www.hideoutchicago.com/shows/the-besnard-lakes-21-mar",
     "status": null
   },
   {

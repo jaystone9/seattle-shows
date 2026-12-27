@@ -2,36 +2,6 @@
   {
     "venue": "Schubas",
     "room": null,
-    "title": "MIRIAH (with Ausar, DJ Ca$h Era)",
-    "date": "2026-12-21",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-21-2026-miriah/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Josh Spinner (with Mondegreen, Nick Wilkinson)",
-    "date": "2026-12-22",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-22-2026-josh-spinner/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Rolled Oats (with Marble Teeth, Rundown)",
-    "date": "2026-12-23",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/12-23-2026-rolled-oats/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
     "title": "Camp Edwards (with Background Character, What's Vital, Furlough)",
     "date": "2026-12-30",
     "doors": "19:00",
@@ -92,6 +62,16 @@
   {
     "venue": "Schubas",
     "room": null,
+    "title": "Red Pk (with Perren, Able Baker)",
+    "date": "2027-01-14",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/01-14-2027-red-pk-tnk/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
     "title": "John Roseboro",
     "date": "2027-01-15",
     "doors": "19:00",
@@ -137,6 +117,16 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://lh-st.com/shows/01-19-2027-jon-spencer/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Pool Hall",
+    "date": "2027-01-21",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/01-21-2027-pool-hall-tnk/",
     "status": null
   },
   {
@@ -197,6 +187,16 @@
     "doors": "20:00",
     "start": "21:00",
     "url": "https://lh-st.com/shows/01-30-2027-big-sis-tnk/",
+    "status": null
+  },
+  {
+    "venue": "Schubas",
+    "room": null,
+    "title": "Schlupp (with Jenny Scara, Sabina)",
+    "date": "2027-01-31",
+    "doors": "19:30",
+    "start": "20:00",
+    "url": "https://lh-st.com/shows/01-31-2027-schlupp/",
     "status": null
   },
   {
@@ -567,16 +567,6 @@
     "doors": "19:30",
     "start": "20:00",
     "url": "https://lh-st.com/shows/04-02-2027-the-backfires/",
-    "status": null
-  },
-  {
-    "venue": "Schubas",
-    "room": null,
-    "title": "Hayd",
-    "date": "2027-04-03",
-    "doors": "19:30",
-    "start": "20:00",
-    "url": "https://lh-st.com/shows/04-03-2027-hayd/",
     "status": null
   },
   {

@@ -2,16 +2,6 @@
   {
     "venue": "The Funhouse",
     "room": null,
-    "title": "Boydream (with Splitshift, Modern Bird)",
-    "date": "2026-12-26",
-    "doors": "19:00",
-    "start": "20:00",
-    "url": "https://www.elcorazonseattle.com/shows/boydream-26-dec",
-    "status": null
-  },
-  {
-    "venue": "The Funhouse",
-    "room": null,
     "title": "Sick Moranis (with Minor Keys, Seismic Shift, Blighter)",
     "date": "2027-01-03",
     "doors": "18:00",
@@ -132,6 +122,16 @@
   {
     "venue": "The Funhouse",
     "room": null,
+    "title": "Energy Pyramid (with Self-Deprecator, Vanished, Martin Radio)",
+    "date": "2027-02-05",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/energy-pyramid-self-deprecator-vanished-martin-radio-05-feb",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
     "title": "Zombeast (with Dark Ride)",
     "date": "2027-02-13",
     "doors": "19:00",
@@ -147,6 +147,16 @@
     "doors": "19:00",
     "start": "19:30",
     "url": "https://www.elcorazonseattle.com/shows/jeffrey-nothing-the-purifuckation-tour-17-feb",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "James Bruner",
+    "date": "2027-02-20",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/james-bruner-20-feb",
     "status": null
   },
   {
@@ -207,6 +217,26 @@
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/drakulas-midnight-city-dispatch-tour-2027-14-apr",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "FarReaches (with Hexecutioner, Electric Head, CofGod)",
+    "date": "2027-04-20",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/420-stoner-metal-show-farreaches-hexecutioner-electric-head-cofgod-20-apr",
+    "status": null
+  },
+  {
+    "venue": "The Funhouse",
+    "room": null,
+    "title": "Stu Hamm - Traveling Companion Solo Tour",
+    "date": "2027-04-27",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/stu-hamm-traveling-companion-solo-tour-bass-storytelling-27-apr",
     "status": null
   },
   {

@@ -33,7 +33,7 @@
     "venue": "El Corazón",
     "room": null,
     "title": "Haunt Me (with Midi Memory, Stare Away, Datura)",
-    "date": "2027-02-07",
+    "date": "2027-02-06",
     "doors": "19:00",
     "start": "20:00",
     "url": "https://www.elcorazonseattle.com/shows/haunt-me-07-feb",
@@ -122,6 +122,16 @@
   {
     "venue": "El Corazón",
     "room": null,
+    "title": "Angelmaker - Dissentient Thirteen and a Half Year Anniversary Tour (with Mental Cruelty, Netherwalker, Thus Spoke Zarathustra)",
+    "date": "2027-03-04",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.elcorazonseattle.com/shows/angelmaker-dissentient-thirteen-and-a-half-year-anniversary-tour-04-mar",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
     "title": "Boundaries (with Spite, The Callous Daoboys, Your Spirit Dies)",
     "date": "2027-03-10",
     "doors": "18:00",
@@ -192,11 +202,31 @@
   {
     "venue": "El Corazón",
     "room": null,
+    "title": "David J (with Dusty Gannon)",
+    "date": "2027-04-02",
+    "doors": "19:00",
+    "start": "20:00",
+    "url": "https://www.elcorazonseattle.com/shows/david-j-02-apr",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
     "title": "Four Year Strong (with Drug Church, Heart Attack Man, Sunbloc)",
     "date": "2027-04-03",
     "doors": "18:00",
     "start": "19:00",
     "url": "https://www.elcorazonseattle.com/shows/four-year-strong-rise-or-die-trying-25-year-anniversary-tour-03-apr",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "LA's Wasted Youth",
+    "date": "2027-04-10",
+    "doors": "19:00",
+    "start": "19:30",
+    "url": "https://www.elcorazonseattle.com/shows/la-s-wasted-youth-10-apr",
     "status": null
   },
   {
@@ -212,21 +242,11 @@
   {
     "venue": "El Corazón",
     "room": null,
-    "title": "Aesthetic Perfection",
-    "date": "2027-04-13",
-    "doors": "20:30",
-    "start": null,
-    "url": "https://www.songkick.com/concerts/43543542-aesthetic-perfection-at-el-corazon",
-    "status": null
-  },
-  {
-    "venue": "El Corazón",
-    "room": null,
-    "title": "Council Hill",
-    "date": "2027-04-14",
-    "doors": "20:00",
-    "start": null,
-    "url": "https://songkick.com/concerts/43543554-council-hill-at-el-corazon",
+    "title": "Soulfly (with Nailbomb, Incite)",
+    "date": "2027-04-17",
+    "doors": "18:00",
+    "start": "19:00",
+    "url": "https://www.elcorazonseattle.com/shows/soulfly-17-apr",
     "status": null
   },
   {
@@ -287,6 +307,16 @@
     "doors": "18:00",
     "start": "18:30",
     "url": "https://www.elcorazonseattle.com/shows/seven-spires-aether-realm-the-pale-bones-and-bloodshed-tour-2027-13-may",
+    "status": null
+  },
+  {
+    "venue": "El Corazón",
+    "room": null,
+    "title": "Unto Others - Nothing Lasts Forever (with Pallbearer, Wayfarer)",
+    "date": "2027-05-15",
+    "doors": "18:00",
+    "start": "18:45",
+    "url": "https://www.elcorazonseattle.com/shows/unto-others-nothing-lasts-forever-north-america-2027-15-may",
     "status": null
   },
   {

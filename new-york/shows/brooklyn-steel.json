@@ -132,6 +132,16 @@
   {
     "venue": "Brooklyn Steel",
     "room": null,
+    "title": "Nu Genea",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/nu-genea-brooklyn-steel-20270220",
+    "status": null
+  },
+  {
+    "venue": "Brooklyn Steel",
+    "room": null,
     "title": "Westend",
     "date": "2027-02-26",
     "doors": null,
@@ -377,6 +387,26 @@
     "doors": null,
     "start": "20:00",
     "url": "https://concertfix.com/concerts/brooklyn-ny+brooklyn-steel",
+    "status": null
+  },
+  {
+    "venue": "Brooklyn Steel",
+    "room": null,
+    "title": "Whitney (with Tyler Ballgame)",
+    "date": "2027-06-18",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/whitney-brooklyn-steel-20270618",
+    "status": null
+  },
+  {
+    "venue": "Brooklyn Steel",
+    "room": null,
+    "title": "Joshua Slone (with Phil Kane)",
+    "date": "2027-06-24",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/joshua-slone-brooklyn-steel-20270624",
     "status": null
   }
 ]

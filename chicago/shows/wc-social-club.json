@@ -42,11 +42,31 @@
   {
     "venue": "WC Social Club",
     "room": null,
+    "title": "The Nightworks Project (with Heroine Sentinel)",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": null,
+    "url": "https://www.skeletix.com/5000-the-nightworks-project-the-wc-social-club/",
+    "status": null
+  },
+  {
+    "venue": "WC Social Club",
+    "room": null,
     "title": "(hed) p.e. (with Primer 55)",
     "date": "2027-02-25",
     "doors": null,
     "start": null,
     "url": "https://www.skeletix.com/4987-hed-pe-still-broke-in-amerika-tour-the/",
+    "status": null
+  },
+  {
+    "venue": "WC Social Club",
+    "room": null,
+    "title": "Silent Civilian (with Heartsick, Dizasterpiece)",
+    "date": "2027-02-26",
+    "doors": null,
+    "start": null,
+    "url": "https://www.skeletix.com/4991-silent-civilian-rebirth-of-the-temple-tour/",
     "status": null
   },
   {

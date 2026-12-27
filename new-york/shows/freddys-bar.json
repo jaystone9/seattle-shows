@@ -2,11 +2,11 @@
   {
     "venue": "Freddy's Bar",
     "room": null,
-    "title": "Penny (with inoculated City)",
-    "date": "2026-12-26",
+    "title": "Nate Rappaport",
+    "date": "2027-01-01",
     "doors": null,
     "start": "20:00",
-    "url": "https://www.freddysbar.com/events/penny-inoculated-city",
+    "url": "https://www.freddysbar.com/events/nate-rappaports-solo-album-presentation",
     "status": null
   },
   {
@@ -17,6 +17,16 @@
     "doors": null,
     "start": "18:45",
     "url": "https://www.freddysbar.com/events/josh-carus-acoustic-solo-set",
+    "status": null
+  },
+  {
+    "venue": "Freddy's Bar",
+    "room": null,
+    "title": "Function",
+    "date": "2027-01-02",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.freddysbar.com/events/high-energy-funk-music-with-function",
     "status": null
   },
   {
@@ -112,6 +122,16 @@
   {
     "venue": "Freddy's Bar",
     "room": null,
+    "title": "The Skeleton Crew",
+    "date": "2027-02-12",
+    "doors": null,
+    "start": "18:00",
+    "url": "https://www.freddysbar.com/events/the-skeleton-crew-1",
+    "status": null
+  },
+  {
+    "venue": "Freddy's Bar",
+    "room": null,
     "title": "The Jane Fonda Experience & Lady King And The Aces",
     "date": "2027-02-12",
     "doors": null,
@@ -127,6 +147,26 @@
     "doors": null,
     "start": "20:00",
     "url": "https://www.freddysbar.com/events/6stringlova-valentines-day-performance",
+    "status": null
+  },
+  {
+    "venue": "Freddy's Bar",
+    "room": null,
+    "title": "Red Foot & Friends",
+    "date": "2027-02-20",
+    "doors": null,
+    "start": "20:00",
+    "url": "https://www.freddysbar.com/events/red-foot-friends-1",
+    "status": null
+  },
+  {
+    "venue": "Freddy's Bar",
+    "room": null,
+    "title": "Kool Ranch",
+    "date": "2027-03-05",
+    "doors": null,
+    "start": "21:00",
+    "url": "https://www.freddysbar.com/events/kool-ranch-5",
     "status": null
   },
   {

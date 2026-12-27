@@ -8,5 +8,35 @@
     "start": "20:00",
     "url": "https://www.ticketmaster.com/dar-williams-brooklyn-new-york-12-29-2026/event/3000653CC31A85FC",
     "status": null
+  },
+  {
+    "venue": "The Bell House",
+    "room": null,
+    "title": "Lisa LeBlanc",
+    "date": "2027-03-05",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43480102-lisa-leblanc-at-bell-house",
+    "status": null
+  },
+  {
+    "venue": "The Bell House",
+    "room": null,
+    "title": "Robbie Fulks",
+    "date": "2027-04-09",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43523547-robbie-fulks-at-bell-house",
+    "status": null
+  },
+  {
+    "venue": "The Bell House",
+    "room": null,
+    "title": "The Last Revel (with Last Wild Buffalo)",
+    "date": "2027-04-17",
+    "doors": null,
+    "start": null,
+    "url": "https://www.songkick.com/concerts/43474906-last-revel-at-bell-house",
+    "status": null
   }
 ]

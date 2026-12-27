@@ -32,6 +32,16 @@
   {
     "venue": "Terminal 5",
     "room": null,
+    "title": "Imran Khan",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/venue/terminal-5",
+    "status": null
+  },
+  {
+    "venue": "Terminal 5",
+    "room": null,
     "title": "Alan Walker (with TELYKAST)",
     "date": "2027-02-11",
     "doors": null,

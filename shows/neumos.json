@@ -144,9 +144,9 @@
     "room": "Barboza",
     "title": "Blackheart Honeymoon",
     "date": "2027-01-29",
-    "doors": null,
+    "doors": "18:00",
     "start": null,
-    "url": "https://songkick.com/venues/1674423-barboza/calendar",
+    "url": "https://www.thebarboza.com/events/detail/blackheart-honeymoon-tickets-1704237",
     "status": null
   },
   {
@@ -437,6 +437,16 @@
     "doors": "18:30",
     "start": null,
     "url": "https://www.neumos.com/events/detail/vincent-lima-tickets-1664472",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": "Barboza",
+    "title": "Baby Jane (with Waxwitch)",
+    "date": "2027-03-06",
+    "doors": "18:30",
+    "start": null,
+    "url": "https://www.thebarboza.com/events/detail/baby-jane-tickets-1597393",
     "status": null
   },
   {
@@ -972,6 +982,16 @@
   {
     "venue": "Neumos",
     "room": null,
+    "title": "MIKE",
+    "date": "2027-04-29",
+    "doors": "19:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/mike-tickets-1746804",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
     "title": "Snotty Nose Rez Kids (with Chloe Star, BLXCKPUNKS)",
     "date": "2027-04-30",
     "doors": "19:00",
@@ -1076,7 +1096,17 @@
     "date": "2027-06-18",
     "doors": "18:00",
     "start": null,
-    "url": "https://songkick.com/venues/1674423-barboza/calendar",
+    "url": "https://www.thebarboza.com/events/detail/vlad-holiday-tickets-1644159",
+    "status": null
+  },
+  {
+    "venue": "Neumos",
+    "room": null,
+    "title": "Natanya",
+    "date": "2027-06-25",
+    "doors": "20:00",
+    "start": null,
+    "url": "https://www.neumos.com/events/detail/natanya-tickets-1722430",
     "status": null
   }
 ]

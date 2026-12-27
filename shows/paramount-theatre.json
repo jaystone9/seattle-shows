@@ -62,26 +62,6 @@
   {
     "venue": "The Paramount Theatre",
     "room": null,
-    "title": "J Mascis",
-    "date": "2027-01-29",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/paramount-theatre",
-    "status": null
-  },
-  {
-    "venue": "The Paramount Theatre",
-    "room": null,
-    "title": "J Mascis",
-    "date": "2027-01-30",
-    "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/paramount-theatre",
-    "status": null
-  },
-  {
-    "venue": "The Paramount Theatre",
-    "room": null,
     "title": "Yuridia",
     "date": "2027-02-04",
     "doors": "19:00",
@@ -175,8 +155,8 @@
     "title": "Flyleaf",
     "date": "2027-04-02",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/paramount-theatre",
+    "start": "19:30",
+    "url": "https://www.stgpresents.org/events/flyleaf/",
     "status": null
   },
   {
@@ -205,8 +185,8 @@
     "title": "PRESIDENT (with Holding Absence, sace6, ando san)",
     "date": "2027-04-18",
     "doors": null,
-    "start": null,
-    "url": "https://songkick.com/venues/529-paramount-theatre/calendar",
+    "start": "18:30",
+    "url": "https://www.stgpresents.org/events/president-2027/",
     "status": null
   },
   {
@@ -225,8 +205,8 @@
     "title": "Tove Lo",
     "date": "2027-05-04",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/paramount-theatre",
+    "start": "19:30",
+    "url": "https://www.stgpresents.org/events/tove-lo/",
     "status": null
   },
   {
@@ -295,8 +275,8 @@
     "title": "Mary Chapin Carpenter (with Kathleen Edwards)",
     "date": "2027-06-11",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/paramount-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/mary-chapin-carpenter/",
     "status": null
   },
   {
@@ -305,8 +285,8 @@
     "title": "Stewart Copeland",
     "date": "2027-06-12",
     "doors": null,
-    "start": null,
-    "url": "https://www.jambase.com/venue/paramount-theatre",
+    "start": "20:00",
+    "url": "https://www.stgpresents.org/events/stewart-copeland-police-deranged/",
     "status": null
   }
 ]

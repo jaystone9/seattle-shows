@@ -62,6 +62,36 @@
   {
     "venue": "Black Lodge",
     "room": null,
+    "title": "Tony Jupiter",
+    "date": "2027-02-03",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://app.discotech.me/events/38322395-tony-jupiter-at-the-black-lodge",
+    "status": null
+  },
+  {
+    "venue": "Black Lodge",
+    "room": null,
+    "title": "Generación Suicida",
+    "date": "2027-02-12",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://app.discotech.me/events/38331823-generacion-suicida-at-the-black-lodge",
+    "status": null
+  },
+  {
+    "venue": "Black Lodge",
+    "room": null,
+    "title": "Picket Line (with Bribed, Birds With Arms)",
+    "date": "2027-02-19",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://app.discotech.me/events/38334427-picket-line-bribed-birds-with-arms-more-at-the-black-lodge",
+    "status": null
+  },
+  {
+    "venue": "Black Lodge",
+    "room": null,
     "title": "The Body & Cel Genesis",
     "date": "2027-03-12",
     "doors": null,

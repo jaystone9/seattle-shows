@@ -142,6 +142,16 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
+    "title": "bloodsports (with Cortisa Star, Suzy Clue, Drook)",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/bloodsports-bowery-ballroom-20270130",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
     "title": "Monsune",
     "date": "2027-02-01",
     "doors": "19:00",
@@ -217,7 +227,7 @@
     "doors": "19:00",
     "start": null,
     "url": "https://mercuryeastpresents.com/tm-event/nemzzz-2/",
-    "status": null
+    "status": "postponed"
   },
   {
     "venue": "Bowery Ballroom",
@@ -452,6 +462,16 @@
   {
     "venue": "Bowery Ballroom",
     "room": null,
+    "title": "Cowboy Hunters",
+    "date": "2027-03-29",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/cowboy-hunters-bowery-ballroom-20270329",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
     "title": "Arthur Hill",
     "date": "2027-03-30",
     "doors": "19:00",
@@ -467,6 +487,16 @@
     "doors": "19:00",
     "start": null,
     "url": "https://www.livenation.com/venue/KovZpZA7dkJA/bowery-ballroom-events",
+    "status": null
+  },
+  {
+    "venue": "Bowery Ballroom",
+    "room": null,
+    "title": "sophia stel",
+    "date": "2027-04-05",
+    "doors": null,
+    "start": null,
+    "url": "https://www.jambase.com/show/sophia-stel-bowery-ballroom-20270405",
     "status": null
   },
   {

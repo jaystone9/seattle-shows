@@ -111,6 +111,16 @@
   },
   {
     "venue": "Elsewhere",
+    "room": "Zone One",
+    "title": "Partygirl (with Boyscoutmarie, Weathergirl)",
+    "date": "2027-01-23",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.elsewhere.club/events/2006940739778",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
     "room": "Hall",
     "title": "Bree Runway",
     "date": "2027-01-27",
@@ -147,6 +157,16 @@
     "doors": null,
     "start": "22:30",
     "url": "https://www.elsewhere.club/events/2002089160574",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
+    "room": "Zone One",
+    "title": "Paul Spring (with Maya Donovan)",
+    "date": "2027-01-30",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.elsewhere.club/events/2007920968669",
     "status": null
   },
   {
@@ -221,6 +241,16 @@
   },
   {
     "venue": "Elsewhere",
+    "room": "Hall",
+    "title": "Dahi",
+    "date": "2027-02-13",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.elsewhere.club/events/2006741033451",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
     "room": "Zone One",
     "title": "isobel",
     "date": "2027-02-17",
@@ -257,6 +287,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.elsewhere.club/events/2001022137078",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
+    "room": "Zone One",
+    "title": "ffawty",
+    "date": "2027-02-19",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.elsewhere.club/events/2007099291009",
     "status": null
   },
   {
@@ -331,6 +371,16 @@
   },
   {
     "venue": "Elsewhere",
+    "room": "Zone One",
+    "title": "Kami Kehoe",
+    "date": "2027-03-05",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.elsewhere.club/events/2006797504357",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
     "room": null,
     "title": "Petit Biscuit",
     "date": "2027-03-06",
@@ -367,6 +417,16 @@
     "doors": null,
     "start": "19:00",
     "url": "https://www.elsewhere.club/events/2004131655732",
+    "status": null
+  },
+  {
+    "venue": "Elsewhere",
+    "room": "Zone One",
+    "title": "Golden Cats",
+    "date": "2027-03-14",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.elsewhere.club/events/2005721555164",
     "status": null
   },
   {
