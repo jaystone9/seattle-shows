@@ -1,8 +1,13 @@
 {
-  "provider": "beehiiv",
-  "form_id": "6f1e11ac-c4f2-4bf8-8769-bdf4b88650d1",
+  "provider": "kit",
+  "form_id": null,
+  "kit_uid": "7566191bc8",
+  "kit_src": "https://2-week-soundcheck.kit.com/7566191bc8/index.js",
+  "kit_form": "Chicago signup",
   "subscribe_url": null,
   "embed_url": null,
-  "publication_id": "26448a31-644a-49f3-b3d3-c1d96a7c5469",
-  "transfer_url": "https://www.tunemymusic.com/transfer"
+  "publication_id": null,
+  "transfer_url": "https://www.tunemymusic.com/transfer",
+  "auto_confirm": true,
+  "old_beehiiv_form_id": "6f1e11ac-c4f2-4bf8-8769-bdf4b88650d1"
 }

@@ -362,7 +362,10 @@ def nl_attrs(slug, c):
     except FileNotFoundError:
         return ""
     if nl.get("provider") == "kit" and nl.get("kit_uid"):
-        return f' data-nl-provider="kit" data-nl-key="sc_kit_{nl["kit_uid"]}"'
+        # Cities that moved from beehiiv (Seattle, Chicago; Dec 27, 2026): a browser that signed up
+        # there counts as signed up here, so NL_EARLY copies its old flag to the new key.
+        old = f' data-nl-old="sc_bhv_{nl["old_beehiiv_form_id"]}"' if nl.get("old_beehiiv_form_id") else ""
+        return f' data-nl-provider="kit" data-nl-key="sc_kit_{nl["kit_uid"]}"{old}'
     if nl.get("form_id"):
         return f' data-nl-provider="beehiiv" data-nl-key="sc_bhv_{nl["form_id"]}"'
     return ""
@@ -376,7 +379,8 @@ def nl_attrs(slug, c):
 # Kit cities use double opt-in, so only a confirmed reader ("c", set when Kit's after-confirm
 # redirect lands here with ?nl=confirmed) is hidden; a pending signup ("p") still sees the form.
 NL_EARLY = ('\n<script>(function(){try{var b=document.body,d=b.dataset,s=false,v=d.nlKey&&localStorage.getItem(d.nlKey);'
-            'if(d.nlProvider==="kit"){if(d.nlKey&&/[?&]nl=confirmed\\b/.test(location.search)){localStorage.setItem(d.nlKey,"c");v="c";}if(v==="c")s=true;}'
+            'if(d.nlProvider==="kit"){if(d.nlKey&&/[?&]nl=confirmed\\b/.test(location.search)){localStorage.setItem(d.nlKey,"c");v="c";}'
+            'if(!v&&d.nlOld&&localStorage.getItem(d.nlOld)){localStorage.setItem(d.nlKey,"c");v="c";}if(v==="c")s=true;}'
             'else if(v)s=true;'
             'if(s)b.classList.add("nl-sub");}catch(e){}})();</script>')
 
@@ -517,7 +521,8 @@ def home_page():
                     f'<span class="city-meta">{stats}</span><span class="city-go">see the shows →</span></a>'))
         nl = d.get("newsletter") or {}
         forms[slug] = {"name": c["name"], "form_id": nl.get("form_id"), "publication_id": nl.get("publication_id"),
-                       "provider": nl.get("provider"), "kit_uid": nl.get("kit_uid"), "kit_src": nl.get("kit_src")}
+                       "provider": nl.get("provider"), "kit_uid": nl.get("kit_uid"), "kit_src": nl.get("kit_src"),
+                       "auto_confirm": bool(nl.get("auto_confirm")), "old_form_id": nl.get("old_beehiiv_form_id")}
     tpl = open("templates/home.html").read()
     out = seo.seo_home(tpl, editions())
     out = (out.replace("<!--CITY_ROWS-->", "\n".join(r for _, r in sorted(rows)).strip())

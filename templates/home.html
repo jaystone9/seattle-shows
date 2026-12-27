@@ -168,11 +168,12 @@
         sc.setAttribute("data-uid", FORMS[s].kit_uid);
         const key = "sc_kit_" + FORMS[s].kit_uid; let done = false;
         // Only a confirmed reader ("c") is shown as subscribed; a pending signup ("p") gets the form again (see common.js).
-        try { done = localStorage.getItem(key) === "c"; } catch (e) {}
+        // A browser that signed up on this city's old beehiiv form counts too (moved to Kit Dec 27, 2026).
+        try { if (!localStorage.getItem(key) && FORMS[s].old_form_id && localStorage.getItem("sc_bhv_" + FORMS[s].old_form_id)) localStorage.setItem(key, "c"); done = localStorage.getItem(key) === "c"; } catch (e) {}
         if (done) again(slot, s, true);
         else {
           slot.appendChild(sc);
-          try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
+          try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, FORMS[s].auto_confirm ? "c" : "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
         }
       } else if (FORMS[s].form_id) {
         const sc = document.createElement("script");
