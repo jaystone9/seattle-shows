@@ -8,7 +8,7 @@ python3 tools/make_share.py --city "SALT LAKE CITY" --slug salt-lake --artist "M
 Photo: only one Jay supplies, in color, no album-title text. No photo: the yellow "2" badge.
 Line breaks are balanced (text-wrap: balance): a name that wraps splits evenly, e.g. "Delvon Lamarr / Organ Trio", never one word alone on a line.
 Story (Jay, Dec 27, 2026): the taped city drawing overlaps the photo's bottom corner, and a box in the space
-under the show details holds the site address, sized for an Instagram link sticker to go on top.
+under the show details says "Paste link here", sized for an Instagram link sticker to go on top. The address is in the bottom bar.
 A city without a drawing in make_newsletter_header.py gets the centered photo only. The post is unchanged.
 No pronouns for the artist. Needs Special Elite + Permanent Marker installed.
 """
@@ -68,7 +68,6 @@ render("share-post.png", 1080, 1350, 500, 56, 840)
 def story(name):
     n = len(a.artist)
     size = 120 if n <= 16 else (92 if n <= 20 else 76)
-    city = a.city.title()
     art = CITIES.get(a.slug)
     sup = f'<div style="font-size:40px;margin-top:8px">with {e(a.support)}</div>' if a.support else ""
     drawing = taped(672, 792, 330, 280, 5, '<svg width="100%" height="100%" viewBox="0 0 600 505" preserveAspectRatio="xMidYMid slice" '
@@ -89,8 +88,8 @@ body{{width:1080px;height:1920px;background:#FBFAF5;color:#121212;font-family:'S
  <div style="font-size:42px;margin-top:14px;white-space:nowrap">{e(a.where)}</div>
  {sup}
 </div>
-<div style="position:absolute;top:1500px;left:170px;width:740px;height:150px;background:#fff;border:5px solid #121212;border-radius:26px;box-shadow:9px 9px 0 #1F4FD8;display:flex;align-items:center;justify-content:center;font-size:38px;letter-spacing:.5px">2weeksoundcheck.com/{e(a.slug)}</div>
-<div style="position:absolute;bottom:0;left:0;right:0;height:90px;background:#FFE14D;display:flex;align-items:center;justify-content:center;font-size:33px;padding-top:6px">Every concert in {e(city)}, the next two weeks</div>
+<div style="position:absolute;top:1500px;left:170px;width:740px;height:150px;background:#fff;border:5px solid #121212;border-radius:26px;box-shadow:9px 9px 0 #1F4FD8;display:flex;align-items:center;justify-content:center;font-size:50px;letter-spacing:1px;padding-top:8px">Paste link here</div>
+<div style="position:absolute;bottom:0;left:0;right:0;height:90px;background:#FFE14D;display:flex;align-items:center;justify-content:center;font-size:36px;letter-spacing:1px">2weeksoundcheck.com/{e(a.slug)}</div>
 </body></html>"""
     open("/tmp/_share.html", "w").write(page)
     subprocess.run(["google-chrome", "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
