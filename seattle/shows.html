@@ -205,14 +205,17 @@
     const upcoming = data.events.filter(e=>e.date>=today);
     const soon = upcoming.filter(e=>e.date<=end), later = upcoming.filter(e=>e.date>end);
     const windowShows = data.events.filter(e=>e.date>=start && e.date<=end);  // incl. days already past
+    // Cancelled shows stay in the list (crossed out, so nobody turns up) but never count in a total,
+    // so the page and the newsletter give the same number (Jay, Dec 27, 2026).
+    const live = l => l.filter(e=>e.status!=="cancelled"), nLive = live(soon).length;
     footer(data);
 
     // hero
     const cityName = data.edition||"Seattle";
     $("#r1").textContent = cityName;
     $("#r1").classList.toggle("long", cityName.length>9);  // long names (Salt Lake City) get a smaller size
-    const nVen = new Set(soon.map(e=>e.venue)).size;
-    $("#r2").textContent = `${range(start,end)} / ${soon.length} show${soon.length===1?"":"s"} / ${nVen} venue${nVen===1?"":"s"}`;
+    const nVen = new Set(live(soon).map(e=>e.venue)).size;
+    $("#r2").textContent = `${range(start,end)} / ${nLive} show${nLive===1?"":"s"} / ${nVen} venue${nVen===1?"":"s"}`;
 
     // meter
     const byDay = {}; windowShows.forEach(e=>(byDay[e.date]=byDay[e.date]||[]).push(e));
@@ -220,7 +223,7 @@
     // Past days are crossed out, today is circled, and tapping a date filters the list to that night.
     let m="";
     for(let i=0;i<days;i++){
-      const iso=addDays(start,i), past=iso<today, n=(byDay[iso]||[]).length;
+      const iso=addDays(start,i), past=iso<today, n=live(byDay[iso]||[]).length;
       const label = `${fmt(iso,{weekday:"long",month:"long",day:"numeric"})}: ${n} show${n===1?"":"s"}${past?" (already happened)":""}`;
       m += `<button type="button" class="ch${past?" past":""}${iso===today?" today":""}"${past?" disabled":""} aria-pressed="false" aria-label="${label}" data-day="${iso}"><span class="w">${fmt(iso,{weekday:"short"})}</span><span class="n">${fmt(iso,{day:"numeric"})}</span><span class="c">${past?"":n}</span></button>`;
     }
@@ -347,7 +350,7 @@
     // still work. Last picks are saved in the browser (sc-genres-<city>) and offered, not applied.
     const GEN = data.genres || [], gwin = data.genre_window || [];
     const gOf = e => !e.genres ? null : e.genres.length ? e.genres : ["Other / Local"];
-    const gCount = g => soon.filter(e=>(gOf(e)||[]).includes(g)).length;
+    const gCount = g => live(soon).filter(e=>(gOf(e)||[]).includes(g)).length;
     const gOpts = GEN.length && soon.some(e=>e.genres) ? GEN.filter(g=>gCount(g.genre)) : [];
     const gPicked = new Set();
     const gOk = sl => gOpts.some(g=>g.slug===sl);
@@ -421,12 +424,12 @@
       const vb=$("#venue-btn");
       vb.textContent = !picked.size ? "All venues" : af ? af : picked.size===1 ? venues[[...picked][0]].short : picked.size+" venues";
       vb.classList.toggle("on", picked.size>0);
-      drawVenues(k=>soon.filter(e=>e.venue===k && match(e,q,null,dr,gp)).length);
+      drawVenues(k=>live(soon).filter(e=>e.venue===k && match(e,q,null,dr,gp)).length);
       // genre button, list and line (counts respect the search, date and venue filters)
       const gb=$("#genre-btn");
       gb.textContent = !gs.length ? "All genres" : gs.length===1 ? genreName(gs[0]) : gs.length+" genres";
       gb.classList.toggle("on", gs.length>0);
-      drawGenres(g=>soon.filter(e=>(gOf(e)||[]).includes(g) && match(e,q,picked,dr,null)).length);
+      drawGenres(g=>live(soon).filter(e=>(gOf(e)||[]).includes(g) && match(e,q,picked,dr,null)).length);
       $("#g-n").textContent = gs.length ? gs.length+" picked" : "Showing every genre";
       const gl=$("#genre-line");
       gl.classList.toggle("keep", !gs.length && gSaved.length>0); gl.classList.toggle("offer", !gs.length && gSaved.length>0);
@@ -456,16 +459,16 @@
       for(let i=0;iso_ok(i);i++){
         const iso=addDays(today,i), dayAll=(byDay[iso]||[]), list=dayAll.filter(e=>match(e,q,picked,dr,gp));
         if(filtered && !list.length) continue;
-        count += list.length;
+        const nDay = live(list).length; count += nDay;
         const name = i===0?"Today":i===1?"Tomorrow":fmt(iso,{weekday:"long"});
         // Days fold: today and tomorrow start open, the rest are one line each ("Saturday / November 14 · 17 shows").
         // Any filter opens every day that still has a match.
         const isOpen = filtered || i<2 || openDays.has("d-"+iso);
-        html += `<details class="day${i===0?" today":""}" id="d-${iso}"${isOpen?" open":""}><summary><h3>${name}<small>${fmt(iso,{month:"long",day:"numeric"})}</small><span class="cnt">${filtered?`${list.length} of ${dayAll.length} shows`:`${list.length} show${list.length===1?"":"s"}`}</span><span class="tog" aria-hidden="true"></span></h3></summary>${list.length?list.map(e=>showRow(e,venues,false,{save:true})).join(""):`<p class="empty">No concerts at our venues. A good night for the playlist.</p>`}</details>`;
+        html += `<details class="day${i===0?" today":""}" id="d-${iso}"${isOpen?" open":""}><summary><h3>${name}<small>${fmt(iso,{month:"long",day:"numeric"})}</small><span class="cnt">${filtered?`${nDay} of ${live(dayAll).length} shows`:`${nDay} show${nDay===1?"":"s"}`}</span><span class="tog" aria-hidden="true"></span></h3></summary>${list.length?list.map(e=>showRow(e,venues,false,{save:true})).join(""):`<p class="empty">No concerts at our venues. A good night for the playlist.</p>`}</details>`;
       }
       $("#lineup").innerHTML = html ? html : (dr && dr[0] > end ? "" : `<p class="empty">${dr?"No shows match on those dates.":`Nothing matches through ${fmt(end,{month:"long",day:"numeric"})}. Check Further out below, or clear the filters.`}</p>`);
       $("#lineup-h").textContent = `Now through ${fmt(end,{month:"long",day:"numeric"})}`;
-      $("#lineup-count").textContent = dr && dr[0] > end ? `${fmt(dr[0],{month:"long",day:"numeric"})} is further out, below` : filtered ? `${count} match${count===1?"":"es"}` : `${soon.length} shows at ${new Set(soon.map(e=>e.venue)).size} venues`;
+      $("#lineup-count").textContent = dr && dr[0] > end ? `${fmt(dr[0],{month:"long",day:"numeric"})} is further out, below` : filtered ? `${count} match${count===1?"":"es"}` : `${nLive} shows at ${nVen} venues`;
       // Phones: the four filter rows fold behind this one line, so shows start near the top of the
       // screen (Jay, Nov 20, 2026). Arriving from a newsletter link, the line names the filter that came with it.
       const bits=[];
@@ -487,14 +490,14 @@
       $("#all").innerHTML = out || `<p class="empty">${gf?"Genres cover the next two weeks. Shows further out aren't sorted by genre yet.":filtered?"No later shows match.":"Nothing further out yet."}</p>`;
       const shut = !foOpen && !filtered && rows.length>0;
       $("#all").hidden = shut; $("#fo-open").hidden = !shut;
-      $("#fo-open").textContent = `Show the ${rows.length} shows further out`;
+      $("#fo-open").textContent = `Show the ${live(rows).length} shows further out`;
       $("#more").hidden = shut || rows.length<=limit;
-      $("#all-count").textContent = gf ? "" : filtered ? `${rows.length} match${rows.length===1?"":"es"}` : `${later.length} more shows through ${fmt(later.at(-1)?.date||end,{month:"long"})}`;
+      $("#all-count").textContent = gf ? "" : filtered ? `${rows.length} match${rows.length===1?"":"es"}` : `${live(later).length} more shows through ${fmt(later.at(-1)?.date||end,{month:"long"})}`;
       // keep the filter in the URL so it can be shared
       const u = new URL(location.href); q?u.searchParams.set("q",$("#q").value.trim()):u.searchParams.delete("q"); u.searchParams.delete("venue"); u.searchParams.delete("area"); if(af) u.searchParams.set("area",slug(af)); else [...picked].forEach(k=>u.searchParams.append("venue",k)); u.searchParams.delete("genre"); gs.forEach(g=>u.searchParams.append("genre",g)); const wv=$("#when").value==="pick"?$("#when-pick").value:$("#when").value; wv?u.searchParams.set("date",wv):u.searchParams.delete("date");
       if(VIEW==="shows") history.replaceState(null,"",u);
     }
-    $("#to-shows").textContent = `See all ${soon.length} shows, by date, venue or genre →`;
+    $("#to-shows").textContent = `See all ${nLive} shows, by date, venue or genre →`;
 
     // Saved shows (on trial from Dec 4, 2026, a reader's idea): a star on every row of the Shows page,
     // and a folded "your saved shows" list that only appears once something is saved. This browser only.
@@ -538,17 +541,17 @@
       const rows = (list,n) => list.slice(0,n).map(e=>showRow(e,venues,false)).join("");
       // these lists are a sample: say so ("4 of 19 shows") so nobody thinks the rest are missing
       const cnt = (n,all) => n<all ? `${n} of ${all} shows` : `${all} show${all===1?"":"s"}`;
-      const first = soon.length ? soon[0].date : null;
+      const first = nLive ? live(soon)[0].date : null;
       let html = "";
       if(first){
-        const all = soon.filter(e=>e.date===first), pick = all.filter(ok).slice(0, all.length<=8 ? 8 : 4);  // a short night is shown whole
+        const all = live(soon).filter(e=>e.date===first), pick = all.filter(ok).slice(0, all.length<=8 ? 8 : 4);  // a short night is shown whole
         const name = first===today ? "tonight" : fmt(first,{weekday:"long"}).toLowerCase();
         const more = all.length - pick.length;
         html += `<div class="pick${first===today?" today":""}"><h2><span class="mk">${name}</span><span>${fmt(first,{weekday:"short",month:"short",day:"numeric"}).replace(",","")} · ${cnt(pick.length,all.length)}</span></h2>${rows(pick,8)}${more>0?`<a class="pick-more" href="shows.html?date=${first}">See all ${all.length} shows ${name==="tonight"?"tonight":"on "+fmt(first,{weekday:"long"})}&nbsp;→</a>`:""}</div>`;
         const wd = D(first).getUTCDay();                       // 0 = Sunday
         const sat = addDays(first, wd===6 ? 0 : 6-wd), sun = addDays(sat,1);
         const wdays = [addDays(sat,-1),sat,sun].filter(d=>d>first && d<=end);   // the weekend is Fri + Sat + Sun (Jay, Nov 18, 2026), same as the All shows date filter
-        const wAll = soon.filter(e=>wdays.includes(e.date));
+        const wAll = live(soon).filter(e=>wdays.includes(e.date));
         const per = wdays.map(d=>wAll.filter(e=>e.date===d && ok(e)));
         const dayAll = wdays.map(d=>wAll.filter(e=>e.date===d).length);
         const take = per.map((l,i)=>l.slice(0, dayAll[i]<=8 ? 8 : per.length===3 ? 2 : per.length===2 ? (i?2:3) : 5));  // a short day is shown whole
