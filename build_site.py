@@ -371,6 +371,17 @@ def nl_attrs(slug, c):
     return ""
 
 
+def signup_page(slug, c):
+    """This city's Kit signup form on its own page. Built into every page as a plain link, so
+    signing up works even if our script, our data file or Kit's embed never loads (Dec 27, 2026)."""
+    f = "newsletter.json" if slug == "seattle" else f"{c.get('dir', slug)}/newsletter.json"
+    try:
+        nl = json.load(open(f))
+    except FileNotFoundError:
+        return ""
+    return f'https://2-week-soundcheck.kit.com/{nl["kit_uid"]}' if nl.get("provider") == "kit" and nl.get("kit_uid") else ""
+
+
 # Runs first thing in <body>, before the header is drawn: marks subscribers (the city flag
 # common.js saves after a signup) so CSS hides the "Get the Sunday email" buttons from the first
 # paint. beehiiv's own cookie no longer counts (Dec 11, 2026): Seattle and Chicago share it, and
@@ -437,6 +448,12 @@ def city_pages():
                 subs.append(("with playlists by genre and neighborhood.", "with playlists by genre."))
             for a, b in subs:
                 html = html.replace(a, b)
+            own = signup_page(slug, c)
+            if own:
+                html = html.replace('<div id="signup-slot" data-signup></div>',
+                                    f'<div id="signup-slot" data-signup><a class="nl-direct" href="{own}" target="_blank" rel="noopener">Sign up for the {name} Sunday email →</a></div>')
+                html = html.replace('<a data-nl-again href="#" target="_blank" rel="noopener" hidden>',
+                                    f'<a data-nl-again href="{own}" target="_blank" rel="noopener">')
             if page == "shows.html":
                 for a, b in [('<body data-city', '<body data-view="shows" data-city'),
                              ('<a href="./" aria-current="page">Home</a>', '<a href="./">Home</a>'),
@@ -527,6 +544,9 @@ def home_page():
     out = seo.seo_home(tpl, editions())
     out = (out.replace("<!--CITY_ROWS-->", "\n".join(r for _, r in sorted(rows)).strip())
               .replace("<!--WINDOW-->", window or "the next two weeks")
+              .replace('<div id="nl-slots"></div>', '<div id="nl-slots">' + "".join(
+                  f'<a class="nl-direct" href="{signup_page(k, c)}" target="_blank" rel="noopener">{H.escape(c["name"])} Sunday email →</a>'
+                  for k, c in editions() if k in forms and signup_page(k, c)) + '</div>')
               .replace("/*CITY_FORMS*/{}", json.dumps(forms, ensure_ascii=False)))
     if not glob.glob("index.html") or open("index.html").read() != out:
         open("index.html", "w").write(out)

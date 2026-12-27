@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=72c9a2c5">
+<link rel="stylesheet" href="site.css?v=f1ee46a2">
 <style>
 .home-hero{padding:20px 0 0;display:flex;flex-wrap:wrap;gap:32px 40px;align-items:center}
 .home-hero > div{flex:1 1 380px;min-width:0}
@@ -102,7 +102,7 @@
       </h2>
       <p class="sub" id="nl-sub"></p>
       <div class="nl-form">
-        <div id="nl-slots"></div>
+        <div id="nl-slots"><a class="nl-direct" href="https://2-week-soundcheck.kit.com/df7a587439" target="_blank" rel="noopener">Seattle Sunday email →</a><a class="nl-direct" href="https://2-week-soundcheck.kit.com/7566191bc8" target="_blank" rel="noopener">Chicago Sunday email →</a><a class="nl-direct" href="https://2-week-soundcheck.kit.com/ddf61cfd65" target="_blank" rel="noopener">New York Sunday email →</a></div>
         <p class="nl-note">Using Gmail? Your first email may land in Promotions. Drag it to Primary so the playlist shows up in your inbox every Sunday.</p>
       </div>
     </section>
@@ -115,7 +115,7 @@
   </footer>
 </div>
 
-<script src="common.js?v=ddfa1f8f"></script>
+<script src="common.js?v=d850b2dd"></script>
 <script>
 (function () {
   // Each city's signup form (from its newsletter.json), filled in by build_site.py: beehiiv for
@@ -125,6 +125,7 @@
   const slugs = Object.keys(FORMS);
   const tabs = document.getElementById("nl-city");
   const slots = document.getElementById("nl-slots");
+  if (window.SC && SC.kitForm) slots.textContent = "";   // built-in plain links, there only in case this script never runs
   const sub = document.getElementById("nl-sub");
   const KEY = "sc-city";
   let saved = null;
@@ -165,18 +166,15 @@
       slot = document.createElement("div");
       slot.dataset.slot = s;
       if (FORMS[s].provider === "kit" && FORMS[s].kit_uid) {
-        const sc = document.createElement("script");
-        sc.async = true;
-        sc.src = FORMS[s].kit_src;
-        sc.setAttribute("data-uid", FORMS[s].kit_uid);
         const key = "sc_kit_" + FORMS[s].kit_uid; let done = false;
         // Only a confirmed reader ("c") is shown as subscribed; a pending signup ("p") gets the form again (see common.js).
         // A browser that signed up on this city's old beehiiv form counts too (moved to Kit Dec 27, 2026).
         try { if (!localStorage.getItem(key) && FORMS[s].old_form_id && localStorage.getItem("sc_bhv_" + FORMS[s].old_form_id)) localStorage.setItem(key, "c"); done = localStorage.getItem(key) === "c"; } catch (e) {}
         if (done) again(slot, s, true);
         else {
-          slot.appendChild(sc);
-          try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, FORMS[s].auto_confirm ? "c" : "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
+          // Same form and same failsafes as the city pages (kitForm in common.js).
+          const wrap = document.createElement("div"); slot.appendChild(wrap);
+          SC.kitForm(wrap, { uid: FORMS[s].kit_uid, src: FORMS[s].kit_src, key, auto: FORMS[s].auto_confirm, city: FORMS[s].name, slug: s });
         }
       } else if (FORMS[s].form_id) {
         const sc = document.createElement("script");

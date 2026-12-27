@@ -182,6 +182,48 @@ window.SC = (function () {
     track("signup-already-subscribed", { city: B.city || "seattle", how });
   }
 
+  // Failsafe for Kit forms (Jay, Dec 27, 2026: nobody who wants to sign up may get stuck). Kit's
+  // script can be blocked (ad blockers, privacy browsers), slow, or load without drawing a form. Then
+  // the empty slot becomes a button to the same form on its own page plus an email address, since
+  // whatever blocked the script may block that page too. If the form turns up late, it wins.
+  // Shared by the city pages and the home page. "key" gets "c" (or "p") when Kit reports success.
+  const HELLO = "hello@2weeksoundcheck.com";
+  function mailSignup(city) {
+    return `mailto:${HELLO}?subject=${encodeURIComponent("Sign me up: " + city)}&body=${encodeURIComponent("Please add me to the " + city + " Sunday email.")}`;
+  }
+  function kitForm(slot, o) {
+    const direct = "https://2-week-soundcheck.kit.com/" + encodeURIComponent(o.uid);
+    const sc = document.createElement("script");
+    sc.async = true;
+    sc.src = o.src;
+    sc.setAttribute("data-uid", o.uid);
+    slot.appendChild(sc);
+    const help = document.createElement("p");
+    help.className = "nl-help";
+    help.innerHTML = `Trouble signing up? <a href="${esc(direct)}" target="_blank" rel="noopener" data-nl-direct>Use the form on its own page</a> or <a href="${esc(mailSignup(o.city))}" data-nl-mail>email us</a> and we'll add you.`;
+    slot.after(help);
+    const drawn = () => !!slot.querySelector("form.formkit-form");
+    let btn = null;
+    const fallback = reason => {
+      if (btn || drawn()) return;
+      btn = document.createElement("a");
+      btn.className = "nl-direct"; btn.href = direct; btn.target = "_blank"; btn.rel = "noopener";
+      btn.setAttribute("data-nl-direct", "");
+      btn.textContent = `Sign up for the ${o.city} Sunday email →`;
+      slot.appendChild(btn);
+      track("signup-form-blocked", { city: o.slug, reason, provider: "kit" });
+    };
+    sc.addEventListener("error", () => fallback("script-error"), { once: true });
+    setTimeout(() => fallback("timeout"), 6000);
+    try {
+      new MutationObserver(() => {
+        if (btn && drawn()) { btn.remove(); btn = null; }
+        if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(o.key) !== "c") localStorage.setItem(o.key, o.auto ? "c" : "p"); } catch (e) {} }
+      }).observe(slot, { childList: true, subtree: true });
+    } catch (e) {}
+    return help;
+  }
+
   function fillSignup(slot, nl) {
     if (nl.form_id && alreadySubscribed(nl)) { compactSignup(slot, nl, "remembered"); return; }
     // Kit (kit.com) editions: Kit's script draws the form where the script tag sits.
@@ -197,11 +239,8 @@ window.SC = (function () {
       try { state = localStorage.getItem(key); } catch (e) {}
       if (state === "c") { compactSignup(slot, nl, "remembered"); return; }
       slot.innerHTML = "";
-      const sc = document.createElement("script");
-      sc.async = true;
-      sc.src = nl.kit_src;
-      sc.setAttribute("data-uid", nl.kit_uid);
-      slot.appendChild(sc);
+      const city = (document.querySelector("#r1") || {}).textContent || (nl.kit_form || "").replace(/ signup$/, "");
+      kitForm(slot, { uid: nl.kit_uid, src: nl.kit_src, key, auto: nl.auto_confirm, city, slug: B.city || "seattle" });
       if (state && !(slot.nextElementSibling && slot.nextElementSibling.classList.contains("nl-alt"))) {
         const alt = document.createElement("p");
         alt.className = "nl-alt";
@@ -210,7 +249,6 @@ window.SC = (function () {
           : "Signed up but no confirmation email? Check your spam folder, or enter your email again and we'll resend it.";
         slot.after(alt);
       }
-      try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, nl.auto_confirm ? "c" : "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
       return;
     }
     if (nl.form_id) {
@@ -373,6 +411,7 @@ window.SC = (function () {
       else if (t.matches(".where a.map")) track("map-click", { city });
       else if (t.id === "pl-transfer") track("copy-playlist", { city });
       else if (t.hasAttribute("data-nl-direct")) track("signup-direct-link", { city });
+      else if (t.hasAttribute("data-nl-mail")) track("signup-by-email", { city });
       else if (t.hasAttribute("data-nl-again") && !t.closest("footer")) track("signup-again", { city, where: "band" });
       else if (t.hasAttribute("data-tip-jar")) track("tip-jar-click", { city });
       else if (t.classList.contains("nl-cta")) track("sunday-email-button", { city });
@@ -382,5 +421,5 @@ window.SC = (function () {
     });
   })();
 
-  return { esc, todayISO, addDays, D, fmt, range, time, load, showRow, saved, addToCalendar, footer, previews, slide, track };
+  return { esc, todayISO, addDays, D, fmt, range, time, load, showRow, saved, addToCalendar, footer, previews, slide, track, kitForm };
 })();

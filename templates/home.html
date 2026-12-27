@@ -122,6 +122,7 @@
   const slugs = Object.keys(FORMS);
   const tabs = document.getElementById("nl-city");
   const slots = document.getElementById("nl-slots");
+  if (window.SC && SC.kitForm) slots.textContent = "";   // built-in plain links, there only in case this script never runs
   const sub = document.getElementById("nl-sub");
   const KEY = "sc-city";
   let saved = null;
@@ -162,18 +163,15 @@
       slot = document.createElement("div");
       slot.dataset.slot = s;
       if (FORMS[s].provider === "kit" && FORMS[s].kit_uid) {
-        const sc = document.createElement("script");
-        sc.async = true;
-        sc.src = FORMS[s].kit_src;
-        sc.setAttribute("data-uid", FORMS[s].kit_uid);
         const key = "sc_kit_" + FORMS[s].kit_uid; let done = false;
         // Only a confirmed reader ("c") is shown as subscribed; a pending signup ("p") gets the form again (see common.js).
         // A browser that signed up on this city's old beehiiv form counts too (moved to Kit Dec 27, 2026).
         try { if (!localStorage.getItem(key) && FORMS[s].old_form_id && localStorage.getItem("sc_bhv_" + FORMS[s].old_form_id)) localStorage.setItem(key, "c"); done = localStorage.getItem(key) === "c"; } catch (e) {}
         if (done) again(slot, s, true);
         else {
-          slot.appendChild(sc);
-          try { new MutationObserver(() => { if (slot.querySelector(".formkit-alert-success")) { try { if (localStorage.getItem(key) !== "c") localStorage.setItem(key, FORMS[s].auto_confirm ? "c" : "p"); } catch (e) {} } }).observe(slot, { childList: true, subtree: true }); } catch (e) {}
+          // Same form and same failsafes as the city pages (kitForm in common.js).
+          const wrap = document.createElement("div"); slot.appendChild(wrap);
+          SC.kitForm(wrap, { uid: FORMS[s].kit_uid, src: FORMS[s].kit_src, key, auto: FORMS[s].auto_confirm, city: FORMS[s].name, slug: s });
         }
       } else if (FORMS[s].form_id) {
         const sc = document.createElement("script");
