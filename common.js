@@ -97,7 +97,7 @@ window.SC = (function () {
   function previews(root) {
     root.addEventListener("click", ev => {
       const b = ev.target.closest(".pv"); if (!b) return;
-      const row = b.closest(".show"), open = root.querySelector(".pv-player");
+      const row = b.closest(".show,.ep"), open = root.querySelector(".pv-player");
       const wasThis = open && open.previousElementSibling === row;
       if (open) { open.remove(); root.querySelectorAll('.pv[aria-expanded="true"]').forEach(x => { x.setAttribute("aria-expanded", "false"); x.querySelector("span").textContent = "Hear them"; }); }
       if (wasThis) return;
@@ -419,7 +419,9 @@ window.SC = (function () {
     document.addEventListener("click", ev => {
       const t = ev.target.closest ? ev.target.closest("a,button") : null; if (!t) return;
       const city = B.city || "seattle";
-      if (t.classList.contains("pv")) track("hear-them", { city });
+      if (t.classList.contains("pv")) track(t.closest(".ep") ? "pick-hear" : "hear-them", { city });
+      else if (t.closest(".ep,.ep-side") && t.matches(".go a.tickets")) track("pick-tickets", { city });
+      else if (t.classList.contains("ep-hear")) track("pick-hear", { city });
       else if (t.matches(".go a.tickets")) track("tickets-click", { city });
       else if (t.matches(".go a.details")) track("details-click", { city });
       else if (t.matches(".where a.map")) track("map-click", { city });

@@ -192,6 +192,20 @@ def use_city(slug):
         v["area"] = next((a for a, hoods in AREAS.items() if v["hood"] in hoods), CITY["name"])
 
 
+def site_picks(events, today):
+    """Editor's picks for the city page (Jay, Dec 27, 2026), from <city>/picks.json. A pick shows from
+    its newsletter's Sunday ("start") until its show has passed; the page checks both dates itself, so
+    nothing needs a rebuild. Each must match a listed show by date and artist, or the page leaves it out."""
+    f = path("picks.json")
+    if not glob.glob(f):
+        return []
+    picks = sorted((p for p in json.load(open(f)) if p["date"] >= today.isoformat()), key=lambda p: p["date"])
+    for p in picks:
+        if not any(e["date"] == p["date"] and e["title"] == p["artist"] for e in events):
+            print(f"WARNING: Editor's pick {p['artist']} ({p['date']}) matches no listed show, so the page won't show it.")
+    return picks
+
+
 def main(src="shows", pl="playlists.json", out="data/seattle.json"):
     if CITY:
         src, pl, out = path("shows"), path("playlists.json"), CITY["data"]
@@ -310,6 +324,7 @@ def main(src="shows", pl="playlists.json", out="data/seattle.json"):
         # Same table as the calendar feed: build_ics.ADDR for Seattle, cities.py "addr" for the rest.
         "venues": {k: dict(v, map=_venue_addr().get(k, "")) for k, v in VENUES.items()},
         "events": events,
+        "picks": site_picks(events, today),
     }
     import os
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)

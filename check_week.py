@@ -113,6 +113,16 @@ def check(week):
         if built != week:
             gaps.append(f"{city}: the built site data shows a playlist starting {built}, not {week} "
                         f"(run build_site.py for this city and push)")
+        # The newsletter's Editor's pick also goes on the city page (Jay, Dec 27, 2026).
+        ed = load(os.path.join(folder, "editors_pick.json"), {})
+        if ed.get("start") == week:
+            sp = next((p for p in load(os.path.join(folder, "picks.json"), []) if p.get("start") == week and p.get("artist") == ed.get("artist")), None)
+            if not sp or not os.path.exists(os.path.join(ROOT, sp["photo"].lstrip("/"))):
+                gaps.append(f"{city}: Editor's pick {ed.get('artist')} isn't on the city page "
+                            f"(picks.json entry or photo missing; tools/make_pick.py --date --spotify --tickets)")
+            elif not any(e["date"] == sp["date"] and e["title"] == sp["artist"] for e in load(f"data/{city}.json", {}).get("events", [])) \
+                    and sp["date"] >= datetime.date.today().isoformat():
+                gaps.append(f"{city}: Editor's pick {sp['artist']} matches no listed show on {sp['date']}, so the city page hides it")
     w = status()["weeks"].get(week, {})
     if not w.get("genres_refreshed"):
         gaps.append("standing genre playlists on Spotify: no record of this week's refresh "

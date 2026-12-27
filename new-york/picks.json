@@ -1,0 +1,27 @@
+[
+ {
+  "start": "2026-12-27",
+  "date": "2027-01-01",
+  "artist": "Parlour Magic",
+  "bio": "Synth-pop from New York City with an art-rock streak. The third album, The Embassy, came out in June.",
+  "support": [
+   "Ryal",
+   "Gold Casio"
+  ],
+  "photo": "/img/picks/2026-12-27-new-york/photo.jpg",
+  "artist_url": "https://open.spotify.com/artist/4fHPUzzsOpzSuU5ztODXHL",
+  "ticket_url": "https://www.eventbrite.com/e/parlour-magic-ryal-gold-casio-tickets-2000289873859"
+ },
+ {
+  "start": "2027-01-03",
+  "date": "2027-01-16",
+  "artist": "The Womack Sisters",
+  "bio": "Classic soul in close harmony from a Los Angeles trio. The debut album came out in August on Daptone Records.",
+  "support": [
+   "The Charities"
+  ],
+  "photo": "/img/picks/2027-01-03-new-york/photo.jpg",
+  "artist_url": "https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s",
+  "ticket_url": "https://www.axs.com/events/1644571/the-womack-sisters-tickets"
+ }
+]

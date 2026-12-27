@@ -524,3 +524,43 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
   .pl-browse .pl-stage{grid-column:2;grid-row:1}
   .pl-stage iframe{height:560px}
 }
+
+/* Editor's picks on the city page (Jay, Dec 27, 2026): a taped print with a yellow "editor's pick" note.
+   Wide screens: beside the city name, above the player (.ep-side). One column: taped into the
+   pick's own day in the list (.ep). The template draws one or the other. */
+.ep-side{display:none}
+.ep-ph,.ep-two{position:relative}
+.ep-side .print,.ep .print{display:flex;flex-direction:column;align-items:center;transform:rotate(-3deg)}
+.ep-side .print.r{transform:rotate(2.5deg);margin-top:14px}
+.ep-side .print::before,.ep .print::before{content:"";width:84px;height:26px;background:#B9B8B0;opacity:.9;margin-bottom:-13px;position:relative;z-index:1}
+.ep-side .print img,.ep .print img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:8px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.ep-note{position:absolute;z-index:2;left:-6px;bottom:-20px;padding:8px 12px 6px;background:var(--hi);color:var(--hi-ink);font-family:var(--marker);font-size:20px;line-height:1.05;white-space:nowrap;box-shadow:0 3px 9px rgba(0,0,0,.2);transform:rotate(-4deg)}
+.ep .go,.ep-cap .go{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}
+.ep{padding:22px 0 20px;border-top:1px solid var(--line)}
+.pick h3 + .ep{border-top:0;padding-top:12px}
+.pick .ep + .show{border-top:1px solid var(--line)}
+.ep-top{display:grid;grid-template-columns:148px minmax(0,1fr);gap:20px;align-items:start}
+.ep-txt{padding-top:14px}
+.ep h4,.ep-side h3{margin:0;font-family:var(--marker);font-size:27px;line-height:1.08;letter-spacing:0;text-transform:none;text-wrap:balance;overflow-wrap:break-word}
+.ep p,.ep-cap p{margin:6px 0 0;font-size:16px;line-height:1.35;text-wrap:balance}
+.ep .ep-bio{margin:36px 0 12px;max-width:34em}
+@media (min-width:641px) and (max-width:1099.98px){
+  .ep-top{grid-template-columns:190px minmax(0,1fr);gap:28px}
+  .ep h4{font-size:36px}
+}
+@media (min-width:1100px){
+  body:not([data-view="shows"]) .ep-side:not([hidden]){display:block;margin-top:52px}
+  body:not([data-view="shows"]) .ep-side:not([hidden]) + .listen{margin-top:48px}
+  .ep-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .ep-two.caps{margin-top:36px}
+  .ep-two .ep-note{left:50%;bottom:-18px;transform:translateX(-50%) rotate(-4deg);font-size:25px;padding:9px 16px 7px}
+  .ep-one{display:grid;grid-template-columns:208px minmax(0,1fr);gap:26px;align-items:start}
+  .ep-one .ep-note{bottom:-22px;font-size:25px;padding:9px 16px 7px}
+  .ep-one .ep-cap{padding-top:14px}
+  .ep-one{padding-bottom:22px}
+  .ep-side h3{font-size:26px}
+  .ep-cap .d{margin-top:8px;letter-spacing:.08em;text-transform:uppercase}
+  .ep-cap .d + p{margin-top:0}
+  .ep-cap .go{gap:0 8px;margin-top:4px}
+  .ep-cap .go .ep-hear{padding:0}
+}
