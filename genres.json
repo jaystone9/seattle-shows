@@ -17624,5 +17624,1260 @@
     ],
     "confirmed": "2026-12-22",
     "source": "last.fm public artist page (tags + bio)"
+  },
+  "Point of Arches": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Great Jade Labyrinth": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Holz": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "Alec Estes": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Warlochs": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Freakbeam": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "EFB & the Esteemed Gentlemen": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Ve'ondre Mitchell": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Great Comma Thanks": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Rainbow Jackson": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Jachen": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Skiimo": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Jesse Cook": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Cupcake": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Ismael Loutfi": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Diana Gale": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Greg Rekus": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Forest Service": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Henry Mansfield": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Divorced Horses": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Zack Static Sect": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Stan Hall & The Damn Near Decents": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Destroy All Humans": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Evangelos Lascos & The '76 Tigers": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Tomo Nakayama": {
+    "genres": [
+      "Folk & Country",
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Red Sky Riot": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Immersion": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "44phantom": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Miko Marks": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Black Flag": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Marinero": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Bodysnatchers": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: last.fm page is the 1980 UK 2 Tone band; unclear it's this act"
+  },
+  "Dark Chisme": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Gifted Youngstaz": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Charles Zaid": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Stetson Heat Seeker": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Raineiros": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Mark Mackay": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Red Carpet Killers": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Almighty Conman the Third": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Dillinja": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Filthy Traitors": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Gripin": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Tara Clerkin Trio": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Tobi Kunkel": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Youth Fountain": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Violent Beauregarde": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Spiral": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "Satsang (full band)": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "FLO": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "The Georgetown Orbits": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "The Frim": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Jon Bryant": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Tinsley": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Sander Van Doorn": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Com Truise": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Dub FX": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "No Men": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Paul Asaro Quartet": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Sounds Of The Good Life": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Jason Stein / Chris Dammann / Stefan Gonzalez": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Leo + Mush": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Red Pk": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Karass and Fecto Glen": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Smino": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Peter Asher & Jeremy Clyde": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Vax": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "Calvin Arsenia": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Fresh Bears": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Presley Regier": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "ktwheels": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Toadvine": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Groovy Magic": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Annisokay": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Wolves In The Throne Room": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Fancy Hagood": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Sylvia Ivy Spirit Ensemble": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Moe's N Co.": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Todd Kessler Band": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Mollie Elizabeth": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "The Dirty Wellies": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Flail": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Sulkworm": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Jesse Clegg & Msaki": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Amelia Day": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Nature Club": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Bottom Bracket": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "@": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "On A Winter's Night": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Pool Hall": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Stalled": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Louisahhh": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "American Motors, Temps, and Stander": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Boys of Fall": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Fifteen0Eight": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Seb Lowe": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Choose Your Character": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Sleeps While Walking": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Darling Range": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Scoochie Boochie": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "TWINSICK": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "The Western Elstons": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "State Radio": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "The Jimmys": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: two artists share the name"
+  },
+  "Almost Heaven & Harmony Index": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Amy Kelly & The Beaver Moon Band": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "TYNAN": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Vs Self": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Don Was and the Pan-Detroit Ensemble": {
+    "genres": [
+      "Jazz, World & Classical",
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Didjits": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Mid-Air": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Starkill": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Jesus Christ Taxi Driver": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "LowDown Brass Band": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Six Foot Blonde": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "TDJ": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Deltaz": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Rob Thomas": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Strapped": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Wombo": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Heathers": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "S.G. Goodman": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "The Second Summer": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Anna Webber, Angelica Sanchez & Adam Shead": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Melody Angel": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Neu Blume": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Patrick Bale & the Pale Ales": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Daiela": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Busy's Dead Collective": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Skeeter de Milo": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Greyboy Allstars": {
+    "genres": [
+      "Funk & Blues",
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Magos Herrera": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Crys": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "Late Cambrian": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Funkrust Brass Band": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "60 Across": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Autography": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Harper O'Neill": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "The Blackbyrds": {
+    "genres": [
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Raina Sokolov-Gonzalez": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Glenn Jones": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: two musicians share the name"
+  },
+  "STOUT & Friends": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Hannah Stone": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Rachel Baldwin": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Surprise Baby": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Cleveland Orchestra": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Two Dark Birds": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Conjunto Amalia": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Thursday": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Yaya Bey": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Joe Martin": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Nir Felder, Matt Penman & Keith Carlock": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Ravi Coltrane & Miguel Atwood-Ferguson": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Samantha Marie": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Ori Rakib": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Ruth B": {
+    "genres": [
+      "Pop"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Yulianna Avdeeva": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Omar": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Claudio Sanchez": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "NF3": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Michael Gordon": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Truman Flyer": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Temachii": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Andrew Synowiec, Noam Tanzer & Clint de Ganon": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "NIGHT HAWK & Sneaky Miles": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Jean-Yves Thibaudet": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Ollabelle": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Luci": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "Jon B": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Talon": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "STRAM": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Black Iris Quartet (Nir Felder, Ben Wendel, Matt Penman, Keith Carlock)": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Mobéy Lola Irizarry": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Bleech 9:3": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Roxi Jane": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Fastball": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "corto.alto": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Stef Nava": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Leo Sawikin": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Elderbrook": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Sunami": {
+    "genres": [
+      "Punk & Metal"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Yonder Mountain String Band": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Naia": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Puzzle": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "The Jack Wharff Band": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Cooper Moore": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Shabazz Palaces": {
+    "genres": [
+      "Hip-hop & R&B"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Sofía Campoamor & Isaac Scobey-Thal": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Molly Tigre": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Surya Botofasina": {
+    "genres": [
+      "Jazz, World & Classical"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Katalyst": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "Red Foot & Friends": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Michael Cantor": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Luke Wesley": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Bryan Dunn": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Horsepower": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: several artists share the name"
+  },
+  "Or Best Offer": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Arkadi Dumikyan": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Ringing": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Fatboy Slim": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Rammor": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Sameer Joshi": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Richard Thompson": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Chronophage": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Isabel van Gelder": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Partygirl": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Mimika": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Jackson Lynch": {
+    "genres": [
+      "Folk & Country"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Dani Murcia": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Rainer Maria": {
+    "genres": [
+      "Indie & Rock"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Grace Potter": {
+    "genres": [
+      "Indie & Rock",
+      "Funk & Blues"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "SABAI": {
+    "genres": [
+      "Electronic"
+    ],
+    "confirmed": "2026-12-27",
+    "source": "last.fm public artist page (tags + bio)"
+  },
+  "Leeward": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Tom Leaf": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "John Cushing": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Set Piece": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Both": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
   }
 }

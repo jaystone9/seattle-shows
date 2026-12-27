@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-27",
+ "window": "2027-01-03",
+ "by": "Sunday-night prep (run from chat)",
+ "note": "Headliners Jan 3–23 with no genres.json entry, checked on the public last.fm artist pages in the browser pane. Confirmed only where the page is plainly the billed act; the rest are Other / Local with the reason.",
+ "confirmed": {
+  "Jesse Cook": [
+   "Jazz, World & Classical"
+  ],
+  "Tomo Nakayama": [
+   "Folk & Country",
+   "Indie & Rock"
+  ],
+  "44phantom": [
+   "Pop"
+  ],
+  "Miko Marks": [
+   "Folk & Country"
+  ],
+  "Black Flag": [
+   "Punk & Metal"
+  ],
+  "Marinero": [
+   "Indie & Rock"
+  ],
+  "Dark Chisme": [
+   "Electronic"
+  ],
+  "Dillinja": [
+   "Electronic"
+  ],
+  "Filthy Traitors": [
+   "Punk & Metal"
+  ],
+  "Gripin": [
+   "Indie & Rock"
+  ],
+  "Tara Clerkin Trio": [
+   "Jazz, World & Classical"
+  ],
+  "Youth Fountain": [
+   "Punk & Metal"
+  ],
+  "Satsang (full band)": [
+   "Folk & Country"
+  ],
+  "The Georgetown Orbits": [
+   "Jazz, World & Classical"
+  ],
+  "The Frim": [
+   "Electronic"
+  ],
+  "Jon Bryant": [
+   "Folk & Country"
+  ],
+  "Sander Van Doorn": [
+   "Electronic"
+  ],
+  "Com Truise": [
+   "Electronic"
+  ],
+  "Dub FX": [
+   "Electronic"
+  ],
+  "No Men": [
+   "Punk & Metal"
+  ],
+  "Smino": [
+   "Hip-hop & R&B"
+  ],
+  "Presley Regier": [
+   "Indie & Rock"
+  ],
+  "Annisokay": [
+   "Punk & Metal"
+  ],
+  "Wolves In The Throne Room": [
+   "Punk & Metal"
+  ],
+  "Fancy Hagood": [
+   "Pop"
+  ],
+  "Mollie Elizabeth": [
+   "Pop"
+  ],
+  "Amelia Day": [
+   "Folk & Country"
+  ],
+  "Bottom Bracket": [
+   "Indie & Rock"
+  ],
+  "Louisahhh": [
+   "Electronic"
+  ],
+  "Boys of Fall": [
+   "Punk & Metal"
+  ],
+  "Seb Lowe": [
+   "Indie & Rock"
+  ],
+  "TWINSICK": [
+   "Pop"
+  ],
+  "State Radio": [
+   "Indie & Rock"
+  ],
+  "TYNAN": [
+   "Electronic"
+  ],
+  "Vs Self": [
+   "Punk & Metal"
+  ],
+  "Don Was and the Pan-Detroit Ensemble": [
+   "Jazz, World & Classical",
+   "Funk & Blues"
+  ],
+  "Didjits": [
+   "Punk & Metal"
+  ],
+  "Starkill": [
+   "Punk & Metal"
+  ],
+  "LowDown Brass Band": [
+   "Funk & Blues"
+  ],
+  "Rob Thomas": [
+   "Pop"
+  ],
+  "Wombo": [
+   "Indie & Rock"
+  ],
+  "S.G. Goodman": [
+   "Folk & Country"
+  ],
+  "Neu Blume": [
+   "Folk & Country"
+  ],
+  "Daiela": [
+   "Hip-hop & R&B"
+  ],
+  "The Greyboy Allstars": [
+   "Funk & Blues",
+   "Jazz, World & Classical"
+  ],
+  "Magos Herrera": [
+   "Jazz, World & Classical"
+  ],
+  "Late Cambrian": [
+   "Indie & Rock"
+  ],
+  "Funkrust Brass Band": [
+   "Funk & Blues"
+  ],
+  "Harper O'Neill": [
+   "Folk & Country"
+  ],
+  "The Blackbyrds": [
+   "Funk & Blues"
+  ],
+  "Raina Sokolov-Gonzalez": [
+   "Hip-hop & R&B"
+  ],
+  "Cleveland Orchestra": [
+   "Jazz, World & Classical"
+  ],
+  "Two Dark Birds": [
+   "Indie & Rock"
+  ],
+  "Thursday": [
+   "Punk & Metal"
+  ],
+  "Yaya Bey": [
+   "Hip-hop & R&B"
+  ],
+  "Joe Martin": [
+   "Jazz, World & Classical"
+  ],
+  "Ruth B": [
+   "Pop"
+  ],
+  "Yulianna Avdeeva": [
+   "Jazz, World & Classical"
+  ],
+  "Omar": [
+   "Hip-hop & R&B"
+  ],
+  "Claudio Sanchez": [
+   "Indie & Rock"
+  ],
+  "Michael Gordon": [
+   "Jazz, World & Classical"
+  ],
+  "Temachii": [
+   "Indie & Rock"
+  ],
+  "Jean-Yves Thibaudet": [
+   "Jazz, World & Classical"
+  ],
+  "Ollabelle": [
+   "Folk & Country"
+  ],
+  "Jon B": [
+   "Hip-hop & R&B"
+  ],
+  "Fastball": [
+   "Indie & Rock"
+  ],
+  "corto.alto": [
+   "Jazz, World & Classical"
+  ],
+  "Elderbrook": [
+   "Electronic"
+  ],
+  "Sunami": [
+   "Punk & Metal"
+  ],
+  "Yonder Mountain String Band": [
+   "Folk & Country"
+  ],
+  "The Jack Wharff Band": [
+   "Folk & Country"
+  ],
+  "Shabazz Palaces": [
+   "Hip-hop & R&B"
+  ],
+  "Surya Botofasina": [
+   "Jazz, World & Classical"
+  ],
+  "Luke Wesley": [
+   "Indie & Rock"
+  ],
+  "Bryan Dunn": [
+   "Folk & Country"
+  ],
+  "Or Best Offer": [
+   "Indie & Rock"
+  ],
+  "Fatboy Slim": [
+   "Electronic"
+  ],
+  "Richard Thompson": [
+   "Folk & Country"
+  ],
+  "Chronophage": [
+   "Indie & Rock"
+  ],
+  "Jackson Lynch": [
+   "Folk & Country"
+  ],
+  "Rainer Maria": [
+   "Indie & Rock"
+  ],
+  "Grace Potter": [
+   "Indie & Rock",
+   "Funk & Blues"
+  ],
+  "SABAI": [
+   "Electronic"
+  ]
+ },
+ "other_local": {
+  "Point of Arches": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Great Jade Labyrinth": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Holz": "several artists share the name",
+  "Alec Estes": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Warlochs": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Freakbeam": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "EFB & the Esteemed Gentlemen": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ve'ondre Mitchell": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Great Comma Thanks": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Rainbow Jackson": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Jachen": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Skiimo": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Cupcake": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ismael Loutfi": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Diana Gale": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Greg Rekus": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Forest Service": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Henry Mansfield": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Divorced Horses": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Zack Static Sect": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Stan Hall & The Damn Near Decents": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Destroy All Humans": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Evangelos Lascos & The '76 Tigers": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Red Sky Riot": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Immersion": "several artists share the name",
+  "Bodysnatchers": "last.fm page is the 1980 UK 2 Tone band; unclear it's this act",
+  "Gifted Youngstaz": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Charles Zaid": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Stetson Heat Seeker": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Raineiros": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Mark Mackay": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Red Carpet Killers": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Almighty Conman the Third": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Tobi Kunkel": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Violent Beauregarde": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Spiral": "several artists share the name",
+  "FLO": "several artists share the name",
+  "Tinsley": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Paul Asaro Quartet": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sounds Of The Good Life": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Jason Stein / Chris Dammann / Stefan Gonzalez": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Leo + Mush": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Red Pk": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Karass and Fecto Glen": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Peter Asher & Jeremy Clyde": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Vax": "several artists share the name",
+  "Calvin Arsenia": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Fresh Bears": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "ktwheels": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Toadvine": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Groovy Magic": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sylvia Ivy Spirit Ensemble": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Moe's N Co.": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Todd Kessler Band": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Dirty Wellies": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Flail": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sulkworm": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Jesse Clegg & Msaki": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Nature Club": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "@": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "On A Winter's Night": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Pool Hall": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Stalled": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "American Motors, Temps, and Stander": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Fifteen0Eight": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Choose Your Character": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sleeps While Walking": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Darling Range": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Scoochie Boochie": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Western Elstons": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Jimmys": "two artists share the name",
+  "Almost Heaven & Harmony Index": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Amy Kelly & The Beaver Moon Band": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Mid-Air": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Jesus Christ Taxi Driver": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Six Foot Blonde": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "TDJ": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "The Deltaz": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Strapped": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Heathers": "several artists share the name",
+  "The Second Summer": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Anna Webber, Angelica Sanchez & Adam Shead": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Melody Angel": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Patrick Bale & the Pale Ales": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Busy's Dead Collective": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Skeeter de Milo": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Crys": "several artists share the name",
+  "60 Across": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Autography": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Glenn Jones": "two musicians share the name",
+  "STOUT & Friends": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Hannah Stone": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Rachel Baldwin": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Surprise Baby": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Conjunto Amalia": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Nir Felder, Matt Penman & Keith Carlock": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ravi Coltrane & Miguel Atwood-Ferguson": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Samantha Marie": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ori Rakib": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "NF3": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Truman Flyer": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Andrew Synowiec, Noam Tanzer & Clint de Ganon": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "NIGHT HAWK & Sneaky Miles": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Luci": "several artists share the name",
+  "Talon": "several artists share the name",
+  "STRAM": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Black Iris Quartet (Nir Felder, Ben Wendel, Matt Penman, Keith Carlock)": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Mobéy Lola Irizarry": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Bleech 9:3": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Roxi Jane": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Stef Nava": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Leo Sawikin": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Naia": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Puzzle": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Cooper Moore": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sofía Campoamor & Isaac Scobey-Thal": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Molly Tigre": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Katalyst": "several artists share the name",
+  "Red Foot & Friends": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Michael Cantor": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Horsepower": "several artists share the name",
+  "Arkadi Dumikyan": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Ringing": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Rammor": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Sameer Joshi": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Isabel van Gelder": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Partygirl": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Mimika": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Dani Murcia": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Leeward": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Tom Leaf": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "John Cushing": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Set Piece": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)",
+  "Both": "no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+ }
+}
