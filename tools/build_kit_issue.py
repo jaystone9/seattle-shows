@@ -151,9 +151,13 @@ def main():
         h.append(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#FBFAF5;margin:24px 0 8px;">'
                  f'<tr><td><a href="{esc(q)}"><img src="{base}pick.jpg" width="600" alt="{esc(pk.get("alt") or pk["artist"])}" '
                  f'style="display:block;width:100%;max-width:600px;height:auto;border:0;"></a></td></tr>'
+                 # The two buttons sit side by side in their own table: the Kit template makes every image
+                 # display:block, which stacked them (fixed Dec 27, 2026).
                  f'<tr><td align="center" style="padding:4px 0 18px;">'
-                 f'<a href="{esc(pk["artist_url"])}"><img src="{base}btn_spotify.png" width="178" alt="Listen to {esc(pk["artist"])} on Spotify" style="border:0;vertical-align:middle;"></a>'
-                 f'&nbsp;&nbsp;<a href="{esc(pk["ticket_url"])}"><img src="{base}btn_tickets.png" width="117" alt="Get tickets" style="border:0;vertical-align:middle;"></a>'
+                 f'<table role="presentation" align="center" cellpadding="0" cellspacing="0" style="margin:0 auto;"><tr>'
+                 f'<td style="padding:0 6px 0 0;"><a href="{esc(pk["artist_url"])}"><img src="{base}btn_spotify.png" width="178" alt="Listen to {esc(pk["artist"])} on Spotify" style="display:block;border:0;"></a></td>'
+                 f'<td style="padding:0 0 0 6px;"><a href="{esc(pk["ticket_url"])}"><img src="{base}btn_tickets.png" width="117" alt="Get tickets" style="display:block;border:0;"></a></td>'
+                 f'</tr></table>'
                  f'</td></tr></table>')
     else:
         h.append(heading("Editor's pick"))
