@@ -73,3 +73,4 @@
 - 2026-12-27 (Sunday, from chat): Kenny G's Christmas songs swapped for the three most-played others (Forever in Love, Songbird, The Moment) in the city, Downtown/SoDo and Jazz playlists, on Jay's ask. Cancelled shows no longer count in any page total (templates/shows.html).
 - 2026-12-27 (send): beehiiv 2b0e9c7a, Seattle readers only, 297 recipients, published 7:44am PT. Arrived in Gmail.
 - 2026-12-27 (moved to Kit): signup form and reader list moved from beehiiv to Kit on Jay's OK. First Kit issue: Sun Jan 3, 2027. Backup signup links and an email option added to every page.
+- 2026-12-27: editors_pick.json added for Seattle's Kit issue (Jan 3: Dear Nora).

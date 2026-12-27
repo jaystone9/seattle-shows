@@ -54,3 +54,4 @@
 - 2026-12-27 (Sunday, from chat): every Beat Kitchen ticket link now carries ?afflky=BKBGManagementCo; without it the ticket page says the event does not exist. Cancelled shows no longer count in page totals (122 -> 121).
 - 2026-12-27 (send): beehiiv 44497da0, Chicago readers only, 213 recipients, published 7:46am PT.
 - 2026-12-27 (moved to Kit): signup form and reader list moved from beehiiv to Kit on Jay's OK. First Kit issue: Sun Jan 3, 2027. Backup signup links and an email option added to every page.
+- 2026-12-27 (from chat): Editor's pick for the Jan 3 issue set to Hollow Bastion (Schubas, Sat Jan 9, with Astrachan and Girly Pants). Images in img/picks/2027-01-03-chicago/.
