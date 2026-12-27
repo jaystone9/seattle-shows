@@ -32,6 +32,26 @@
   {
     "venue": "Slim's Last Chance",
     "room": null,
+    "title": "X-Ray (with Fire to Wolves, Ruby Thicket, Angel Itenchi, Dan Montello)",
+    "date": "2027-01-09",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
+    "title": "Three Fingers (with Very Mad!, The Wednesdays)",
+    "date": "2027-01-15",
+    "doors": null,
+    "start": "19:00",
+    "url": "https://www.slimslastchance.com/shows",
+    "status": null
+  },
+  {
+    "venue": "Slim's Last Chance",
+    "room": null,
     "title": "Reverend Horton Heat",
     "date": "2027-02-10",
     "doors": "19:00",

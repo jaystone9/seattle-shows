@@ -18879,5 +18879,10 @@
     "genres": [],
     "confirmed": "2026-12-27",
     "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
+  },
+  "Three Fingers": {
+    "genres": [],
+    "confirmed": "2026-12-27",
+    "source": "claude: no usable last.fm page (missing, no tags, or too few listeners to be sure it's this act)"
   }
 }
