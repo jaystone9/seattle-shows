@@ -195,13 +195,13 @@ def use_city(slug):
 def site_picks(events, today):
     """Editor's picks for the city page (Jay, Dec 27, 2026), from <city>/picks.json. A pick shows from
     its newsletter's Sunday ("start") until its show has passed; the page checks both dates itself, so
-    nothing needs a rebuild. Each must match a listed show by date and artist, or the page leaves it out."""
+    nothing needs a rebuild. "also" lists any further nights. Each must match a listed show by date and artist, or the page leaves it out."""
     f = path("picks.json")
     if not glob.glob(f):
         return []
-    picks = sorted((p for p in json.load(open(f)) if p["date"] >= today.isoformat()), key=lambda p: p["date"])
+    picks = sorted((p for p in json.load(open(f)) if max([p["date"]] + p.get("also", [])) >= today.isoformat()), key=lambda p: p["date"])
     for p in picks:
-        if not any(e["date"] == p["date"] and e["title"] == p["artist"] for e in events):
+        if not any(e["date"] in [p["date"]] + p.get("also", []) and e["title"] == p["artist"] for e in events):
             print(f"WARNING: Editor's pick {p['artist']} ({p['date']}) matches no listed show, so the page won't show it.")
     return picks
 

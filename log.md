@@ -78,3 +78,5 @@
 - 2026-12-27: Editor's pick story (tools/make_share.py) now has the taped city drawing and a link box for the Instagram sticker, every city with a drawing (Jay). The post is unchanged.
 - 2026-12-27 (second venue pass, from chat via Claude in Chrome): Slim's Last Chance +2 in the Jan 3–16 window (X-Ray Jan 9, Three Fingers Jan 15; open mics and the motorcycle meetup skipped). Jules Maes +1 (Strange Religion, Feb 27; the rest is trivia, karaoke, drag, film and recurring nights).
 - 2026-12-27: Editor's picks on the city pages (Jay): `<city>/picks.json`, up from the newsletter's Sunday until the show has passed; wide screens beside the city name, phones inside the pick's own day. make_pick.py adds them, check_week.py checks them.
+- 2026-12-27: Editor's picks also get a yellow "editor's pick" tag on their date: a tagged row on the wide city page, and on All shows at every size (Jay).
+- 2026-12-27: Dec 20 picks still to come added to the pages (Kat Edmonson, Mindchatter, Ian Asher); picks.json takes "also" for further nights (Ian Asher Dec 31 + Jan 2).

@@ -13,7 +13,7 @@ In the email: pick.jpg full width, then the two buttons in one row under the tex
 (left padding 236px), Spotify button -> the artist's Spotify page, tickets -> the show's ticket page.
 
 With --date, --spotify and --tickets it also puts the pick on the city page (Jay, Dec 27, 2026): saves a
-square photo.jpg and adds the pick to <city>/picks.json, read from the --out folder name. The page shows
+square photo.jpg and adds the pick to <city>/picks.json, read from the --out folder name. More nights: add "also": ["YYYY-MM-DD"] to the entry by hand. The page shows
 it from that Sunday until the show has passed. --artist must be the title in the listings. Then run
 build_site.py for the city.
 
