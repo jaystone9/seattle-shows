@@ -81,3 +81,4 @@
 - 2026-12-27: Editor's picks also get a yellow "editor's pick" tag on their date: a tagged row on the wide city page, and on All shows at every size (Jay).
 - 2026-12-27: Dec 20 picks still to come added to the pages (Kat Edmonson, Mindchatter, Ian Asher); picks.json takes "also" for further nights (Ian Asher Dec 31 + Jan 2).
 - 2026-12-27: wide city page: "or just press play" starts level with "tonight" while a pick is up (Jay); with no pick it goes back to the top.
+- 2026-12-27: level with "tonight" felt too empty (Jay), so the player sits 96px under the Editor's picks on wide city pages.
