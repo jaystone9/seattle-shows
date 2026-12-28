@@ -567,3 +567,16 @@ body.nl-sub li:has(> a[href="#newsletter"]:only-child){display:none!important}
 /* The same pick in a plain show row (wide city page, and All shows at every size): a small yellow tag. */
 .ep-tag{display:inline-block;margin-left:14px;padding:6px 11px 4px;background:var(--hi);color:var(--hi-ink);font-family:var(--marker);font-size:18px;line-height:1.05;letter-spacing:0;text-transform:none;white-space:nowrap;vertical-align:4px;box-shadow:0 2px 6px rgba(0,0,0,.18);transform:rotate(-3deg)}
 @media (max-width:640px){.ep-tag{margin-left:10px;padding:5px 9px 3px;font-size:16px;vertical-align:2px}}
+/* Wide city page: "or just press play" starts level with "tonight", so the top right holds only the
+   Editor's picks (Jay, Dec 27, 2026: the page felt crowded). With no pick up, the player moves back
+   to the top instead of leaving a hole there. */
+@media (min-width:1100px){
+  body:not([data-view="shows"]) .wide .col-main,body:not([data-view="shows"]) .wide .col-side{display:contents}
+  body:not([data-view="shows"]) .wide .cols > * > *{grid-column:1;min-width:0}
+  body:not([data-view="shows"]) .wide .col-main > .hero{grid-row:1}
+  body:not([data-view="shows"]) .wide .col-main > #picks{grid-row:2}
+  body:not([data-view="shows"]) .wide .col-main > .all-shows{grid-row:3}
+  body:not([data-view="shows"]) .wide .col-side > .ep-side{grid-column:2;grid-row:1}
+  body:not([data-view="shows"]) .wide .col-side > .listen{grid-column:2;grid-row:1 / span 3;margin-top:56px}
+  body:not([data-view="shows"]) .wide .col-side > .ep-side:not([hidden]) + .listen{grid-row:2 / span 2;margin-top:48px}
+}
