@@ -88,7 +88,7 @@ window.SC = (function () {
     const sv = opts.save ? `<button class="sv" type="button" data-key="${esc(saved.key(e))}" aria-pressed="${on}" title="${on ? "Saved. Tap to remove" : "Save this show"}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><span class="visually-hidden">${on ? "Saved: " : "Save "}${esc(title)}</span></button>` : "";
     const cal = opts.cal && !cancelled ? `<button class="cal" type="button" data-key="${esc(saved.key(e))}">+ calendar<span class="visually-hidden"> (add to your calendar) for ${esc(title)}</span></button>` : "";
     return `<div class="show${cancelled ? " cancelled" : ""}">${d}
-      <div><div class="who">${esc(title)}${flag}</div>${e.support.length ? `<div class="with">with ${esc(e.support.join(", "))}</div>` : ""}</div>
+      <div><div class="who">${esc(title)}${flag}${e.pick ? `<span class="ep-tag">editor’s pick</span>` : ""}</div>${e.support.length ? `<div class="with">with ${esc(e.support.join(", "))}</div>` : ""}</div>
       <div class="where">${t}${v.map ? `<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(v.map)}" target="_blank" rel="noopener">${esc(v.short)}<span class="visually-hidden"> (map)</span></a>` : esc(v.short)}<span style="color:var(--muted)">, ${esc(v.hood || "")}</span></div>
       <div class="go">${pv}${btn}${cal}${sv}</div></div>`;
   }
@@ -97,7 +97,7 @@ window.SC = (function () {
   function previews(root) {
     root.addEventListener("click", ev => {
       const b = ev.target.closest(".pv"); if (!b) return;
-      const row = b.closest(".show"), open = root.querySelector(".pv-player");
+      const row = b.closest(".show,.ep"), open = root.querySelector(".pv-player");
       const wasThis = open && open.previousElementSibling === row;
       if (open) { open.remove(); root.querySelectorAll('.pv[aria-expanded="true"]').forEach(x => { x.setAttribute("aria-expanded", "false"); x.querySelector("span").textContent = "Hear them"; }); }
       if (wasThis) return;
@@ -419,7 +419,9 @@ window.SC = (function () {
     document.addEventListener("click", ev => {
       const t = ev.target.closest ? ev.target.closest("a,button") : null; if (!t) return;
       const city = B.city || "seattle";
-      if (t.classList.contains("pv")) track("hear-them", { city });
+      if (t.classList.contains("pv")) track(t.closest(".ep") || (t.closest(".show") && t.closest(".show").querySelector(".ep-tag")) ? "pick-hear" : "hear-them", { city });
+      else if ((t.closest(".ep,.ep-side") || (t.closest(".show") && t.closest(".show").querySelector(".ep-tag"))) && t.matches(".go a.tickets")) track("pick-tickets", { city });
+      else if (t.classList.contains("ep-hear")) track("pick-hear", { city });
       else if (t.matches(".go a.tickets")) track("tickets-click", { city });
       else if (t.matches(".go a.details")) track("details-click", { city });
       else if (t.matches(".where a.map")) track("map-click", { city });

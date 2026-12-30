@@ -4,12 +4,18 @@ Gmail drops web fonts, so the on-theme part is an image made in the site's real 
 Usage:
 python3 tools/make_pick.py --city SEATTLE --artist "Star Anna" \
   --bio "One or two sentences." --day "Fri Dec 18" --where "Tractor Tavern, Ballard" \
-  [--with "Widower + Sister Swimmer"] [--photo photo.jpg] --out img/picks/2026-12-13-seattle
+  [--with "Widower + Sister Swimmer"] [--photo photo.jpg] --out img/picks/2026-12-13-seattle \
+  --date 2026-12-18 --spotify <artist page> --tickets <ticket page>
 
 Writes pick.jpg (600 wide, 2x; height grows with the bio), btn_spotify.png, btn_tickets.png.
 Served at https://2weeksoundcheck.com/img/picks/<start>-<city>/... once pushed.
 In the email: pick.jpg full width, then the two buttons in one row under the text column
 (left padding 236px), Spotify button -> the artist's Spotify page, tickets -> the show's ticket page.
+
+With --date, --spotify and --tickets it also puts the pick on the city page (Jay, Dec 27, 2026): saves a
+square photo.jpg and adds the pick to <city>/picks.json, read from the --out folder name. More nights: add "also": ["YYYY-MM-DD"] to the entry by hand. The page shows
+it from that Sunday until the show has passed. --artist must be the title in the listings. Then run
+build_site.py for the city.
 
 Brand standard: every wrapped line is balanced (text-wrap: balance), never one word alone on a line.
 Copy: no pronouns for the artist anywhere (bio, buttons, emails); use the name instead.
@@ -26,6 +32,8 @@ for k in ("city", "artist", "bio", "day", "where", "out"):
     ap.add_argument("--" + k, required=True)
 ap.add_argument("--with", dest="support", default="")
 ap.add_argument("--photo")
+for k in ("date", "spotify", "tickets"):
+    ap.add_argument("--" + k)
 a = ap.parse_args()
 os.makedirs(a.out, exist_ok=True)
 e = html.escape
@@ -90,3 +98,22 @@ def btn(name, label, bg, fg, w):
 
 btn("btn_spotify.png", "Listen on Spotify", "#1F4FD8", "#FFFFFF", 196)
 btn("btn_tickets.png", "Get tickets", "#FFE14D", "#121212", 130)
+
+# The city page: square photo + an entry in <city>/picks.json (the page handles the dates itself).
+if a.date and a.spotify and a.tickets:
+    import json
+    folder = os.path.basename(os.path.normpath(a.out))
+    start, slug = folder[:10], folder[11:]
+    im = Image.open(a.photo or "logo.png").convert("RGB")
+    s = min(im.size)
+    x, y = (im.width - s) // 2, (im.height - s) // 2
+    im.crop((x, y, x + s, y + s)).resize((400, 400), Image.LANCZOS).save(os.path.join(a.out, "photo.jpg"), quality=88)
+    f = "picks.json" if slug == "seattle" else f"{slug}/picks.json"
+    picks = [p for p in (json.load(open(f)) if os.path.exists(f) else []) if p["start"] != start]
+    picks.append({"start": start, "date": a.date, "artist": a.artist, "bio": a.bio,
+                  "support": [x.strip() for x in a.support.split(" + ") if x.strip()],
+                  "photo": f"/img/picks/{folder}/photo.jpg", "artist_url": a.spotify, "ticket_url": a.tickets})
+    json.dump(sorted(picks, key=lambda p: p["start"]), open(f, "w"), ensure_ascii=False, indent=1)
+    print(f"{a.artist} is in {f}: on the {slug} page from {start} until {a.date}.")
+else:
+    print("NOT on the city page: pass --date, --spotify and --tickets to add it.")

@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=e8afe451">
+<link rel="stylesheet" href="../site.css?v=20a2d3b6">
 </head>
 <body data-city="new-york" data-tz="America/New_York" data-data="../data/new-york.json" data-nl-provider="kit" data-nl-key="sc_kit_ddf61cfd65">
 <script>(function(){try{var b=document.body,d=b.dataset,s=false,v=d.nlKey&&localStorage.getItem(d.nlKey);if(d.nlProvider==="kit"){if(d.nlKey&&/[?&]nl=confirmed\b/.test(location.search)){localStorage.setItem(d.nlKey,"c");v="c";}if(!v&&d.nlOld&&localStorage.getItem(d.nlOld)){localStorage.setItem(d.nlKey,"c");v="c";}if(v==="c")s=true;}else if(v)s=true;if(s)b.classList.add("nl-sub");}catch(e){}})();</script>
@@ -75,7 +75,8 @@
   <p class="all-shows"><a class="to-shows" id="to-shows" href="shows.html">See all the shows →</a></p>
   </div>
 
-  <aside class="col-side" aria-label="Playlist">
+  <aside class="col-side" aria-label="Editor's picks and playlist">
+  <section class="ep-side" id="ep-side" aria-label="Editor's picks" hidden></section>
 
   <section class="listen" id="playlist" aria-labelledby="listen-h">
     <div>
@@ -182,7 +183,7 @@
   </footer>
 </div>
 
-<script src="../common.js?v=47c4141b"></script>
+<script src="../common.js?v=e1d0ceef"></script>
 <script>
 (function(){
   const {esc,todayISO,addDays,D,fmt,range,showRow,load,footer} = SC;
@@ -208,6 +209,19 @@
     // Cancelled shows stay in the list (crossed out, so nobody turns up) but never count in a total,
     // so the page and the newsletter give the same number (Jay, Dec 27, 2026).
     const live = l => l.filter(e=>e.status!=="cancelled"), nLive = live(soon).length;
+    // Editor's picks (Jay, Dec 27, 2026): up from the newsletter's Sunday until the show has passed, soonest
+    // first. e.pick puts the yellow "editor's pick" tag on that show's row, here and on All shows.
+    // A pick can play more than one night ("also"): every night gets the tag, the photo goes on the next one.
+    const eps = (data.picks||[]).filter(p=>p.start<=today).map(p=>{
+      const nights = [p.date, ...(p.also||[])].filter(d=>d>=today).map(d=>live(upcoming).find(e=>e.date===d && e.title===p.artist)).filter(Boolean);
+      if(!nights.length) return null;
+      nights.forEach(e=>{
+        e.pick = true;
+        if(e.date===p.date){ e.url = p.ticket_url; e.link = "tickets"; }
+        if(p.support && p.support.length) e.support = p.support;
+      });
+      return Object.assign({}, p, {e:nights[0], nights, date:nights[0].date, support:nights[0].support, ticket_url:nights[0].url||p.ticket_url});
+    }).filter(Boolean).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0).slice(0,2);
     footer(data);
 
     // hero
@@ -541,31 +555,69 @@
       const rows = (list,n) => list.slice(0,n).map(e=>showRow(e,venues,false)).join("");
       // these lists are a sample: say so ("4 of 19 shows") so nobody thinks the rest are missing
       const cnt = (n,all) => n<all ? `${n} of ${all} shows` : `${all} show${all===1?"":"s"}`;
-      const first = nLive ? live(soon)[0].date : null;
-      let html = "";
-      if(first){
-        const all = live(soon).filter(e=>e.date===first), pick = all.filter(ok).slice(0, all.length<=8 ? 8 : 4);  // a short night is shown whole
-        const name = first===today ? "tonight" : fmt(first,{weekday:"long"}).toLowerCase();
-        const more = all.length - pick.length;
-        html += `<div class="pick${first===today?" today":""}"><h2><span class="mk">${name}</span><span>${fmt(first,{weekday:"short",month:"short",day:"numeric"}).replace(",","")} · ${cnt(pick.length,all.length)}</span></h2>${rows(pick,8)}${more>0?`<a class="pick-more" href="shows.html?date=${first}">See all ${all.length} shows ${name==="tonight"?"tonight":"on "+fmt(first,{weekday:"long"})}&nbsp;→</a>`:""}</div>`;
-        const wd = D(first).getUTCDay();                       // 0 = Sunday
-        const sat = addDays(first, wd===6 ? 0 : 6-wd), sun = addDays(sat,1);
-        const wdays = [addDays(sat,-1),sat,sun].filter(d=>d>first && d<=end);   // the weekend is Fri + Sat + Sun (Jay, Nov 18, 2026), same as the All shows date filter
-        const wAll = live(soon).filter(e=>wdays.includes(e.date));
-        const per = wdays.map(d=>wAll.filter(e=>e.date===d && ok(e)));
-        const dayAll = wdays.map(d=>wAll.filter(e=>e.date===d).length);
-        const take = per.map((l,i)=>l.slice(0, dayAll[i]<=8 ? 8 : per.length===3 ? 2 : per.length===2 ? (i?2:3) : 5));  // a short day is shown whole
-        const shown = take.reduce((a,l)=>a+l.length,0);
-        if(shown){
-          const label = wd===0 ? "next weekend" : wdays.length>=2 ? "this weekend" : fmt(wdays[0],{weekday:"long"}).toLowerCase();
-          const href = wdays.length===1 ? `shows.html?date=${wdays[0]}` : wd===0 ? "shows.html?date=next-weekend" : "shows.html?date=weekend";
-          const wm = wAll.length - shown;
-          html += `<div class="pick"><h2><span class="mk">${label}</span><span>${wdays.map(d=>fmt(d,{weekday:"short"})).join(" + ")} · ${cnt(shown,wAll.length)}</span></h2>`
-            + wdays.map((d,i)=>take[i].length?`<h3>${fmt(d,{weekday:"long",month:"long",day:"numeric"})}${take[i].length<dayAll[i]?` <span class="of">${take[i].length} of ${dayAll[i]} shows</span>`:""}</h3>${rows(take[i],8)}`:"").join("")
-            + (wm>0?`<a class="pick-more" href="${href}">See all ${wAll.length} shows ${label.replace(" ","&nbsp;")}&nbsp;→</a>`:"") + `</div>`;
+
+      // Editor's picks: wide screens get the taped photo beside the city name plus a tagged row on the
+      // pick's date; one column gets the photo taped into the pick's own day.
+      const epAt = p => { const v=venues[p.e.venue]||{short:p.e.venue}; return `${esc(v.short)}${v.hood?`, ${esc(v.hood)}`:""}`; };
+      const epPhoto = (p,i) => `<div class="print ${i?"r":"l"}"><img src="${esc(p.photo)}" width="400" height="400" alt="${esc(p.artist)}"></div>`;
+      const epNote = n => `<span class="ep-note">editor’s pick${n>1?"s":""}</span>`;
+      const epTix = p => `<a class="tickets" href="${esc(p.ticket_url)}" target="_blank" rel="noopener">Tickets<span class="visually-hidden"> for ${esc(p.artist)}</span></a>`;
+      const epHear = p => `<a class="ep-hear" href="${esc(p.artist_url)}" target="_blank" rel="noopener">Hear them<span class="visually-hidden">: ${esc(p.artist)} on Spotify</span></a>`;
+      const epCap = p => `<div class="ep-cap"><h3>${esc(p.artist)}</h3><p class="d">${p.nights.map(e=>fmt(e.date,{weekday:"short",month:"short",day:"numeric"}).replace(",","").replace(/ /g,"&nbsp;")).join(" + ")}</p><p>${epAt(p)}</p><div class="go">${epHear(p)}${epTix(p)}</div></div>`;
+      $("#ep-side").innerHTML = eps.length>1
+        ? `<div class="ep-two">${eps.map(epPhoto).join("")}${epNote(2)}</div><div class="ep-two caps">${eps.map(epCap).join("")}</div>`
+        : eps.length ? `<div class="ep-one"><div class="ep-ph">${epPhoto(eps[0],0)}${epNote(1)}</div>${epCap(eps[0])}</div>` : "";
+      $("#ep-side").hidden = !eps.length;
+      const epRow = p => {
+        const pv = p.e.preview ? `<button class="pv" type="button" data-track="${esc(p.e.preview.track)}" aria-expanded="false" aria-label="Preview ${esc(p.artist)}: ${esc(p.e.preview.song||"top song")}"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4 2.5v11l9-5.5z"/><rect class="i-stop" x="3.5" y="3.5" width="9" height="9" rx="1.5"/></svg><span>Hear them</span></button>` : epHear(p);
+        return `<div class="ep"><div class="ep-top"><div class="ep-ph">${epPhoto(p,0)}${epNote(1)}</div><div class="ep-txt"><h4>${esc(p.artist)}</h4><p>${p.e.time?`${SC.time(p.e.time)} at `:""}${epAt(p)}</p>${p.support.length?`<p>with ${esc(p.support.join(", "))}</p>`:""}</div></div><p class="ep-bio">${esc(p.bio)}</p><div class="go">${pv}${epTix(p)}</div></div>`;
+      };
+
+      const wide = matchMedia("(min-width:1100px)");
+      const drawPicks = () => {
+        const nights = eps.flatMap(p=>p.nights.map(e=>({p,e}))), on = d => nights.filter(n=>n.e.date===d);
+        const row1 = n => wide.matches || n.e!==n.p.e ? showRow(n.e,venues,false) : epRow(n.p);
+        const isEp = e => !!e.pick;
+        const first = nLive ? live(soon)[0].date : null;
+        const parts = [];   // [date, html], put in date order at the end
+        const placed = new Set();
+        if(first){
+          const all = live(soon).filter(e=>e.date===first), top = on(first);
+          const pick = all.filter(e=>ok(e)&&!isEp(e)).slice(0, all.length<=8 ? 8 : 4);  // a short night is shown whole
+          const name = first===today ? "tonight" : fmt(first,{weekday:"long"}).toLowerCase();
+          const n = pick.length+top.length, more = all.length - n;
+          placed.add(first);
+          parts.push([first, `<div class="pick${first===today?" today":""}"><h2><span class="mk">${name}</span><span>${fmt(first,{weekday:"short",month:"short",day:"numeric"}).replace(",","")} · ${cnt(n,all.length)}</span></h2>${top.map(row1).join("")}${rows(pick,8)}${more>0?`<a class="pick-more" href="shows.html?date=${first}">See all ${all.length} shows ${name==="tonight"?"tonight":"on "+fmt(first,{weekday:"long"})}&nbsp;→</a>`:""}</div>`]);
+          const wd = D(first).getUTCDay();                       // 0 = Sunday
+          const sat = addDays(first, wd===6 ? 0 : 6-wd), sun = addDays(sat,1);
+          const wdays = [addDays(sat,-1),sat,sun].filter(d=>d>first && d<=end);   // the weekend is Fri + Sat + Sun (Jay, Nov 18, 2026), same as the All shows date filter
+          const wAll = live(soon).filter(e=>wdays.includes(e.date));
+          const per = wdays.map(d=>wAll.filter(e=>e.date===d && ok(e) && !isEp(e)));
+          const dayAll = wdays.map(d=>wAll.filter(e=>e.date===d).length);
+          const take = per.map((l,i)=>l.slice(0, dayAll[i]<=8 ? 8 : per.length===3 ? 2 : per.length===2 ? (i?2:3) : 5));  // a short day is shown whole
+          const nDay = wdays.map((d,i)=>take[i].length+on(d).length);
+          const shown = nDay.reduce((a,n)=>a+n,0);
+          if(shown){
+            wdays.forEach(d=>placed.add(d));
+            const label = wd===0 ? "next weekend" : wdays.length>=2 ? "this weekend" : fmt(wdays[0],{weekday:"long"}).toLowerCase();
+            const href = wdays.length===1 ? `shows.html?date=${wdays[0]}` : wd===0 ? "shows.html?date=next-weekend" : "shows.html?date=weekend";
+            const wm = wAll.length - shown;
+            parts.push([wdays[0], `<div class="pick"><h2><span class="mk">${label}</span><span>${wdays.map(d=>fmt(d,{weekday:"short"})).join(" + ")} · ${cnt(shown,wAll.length)}</span></h2>`
+              + wdays.map((d,i)=>nDay[i]?`<h3>${fmt(d,{weekday:"long",month:"long",day:"numeric"})}${nDay[i]<dayAll[i]?` <span class="of">${nDay[i]} of ${dayAll[i]} shows</span>`:""}</h3>${on(d).map(row1).join("")}${rows(take[i],8)}`:"").join("")
+              + (wm>0?`<a class="pick-more" href="${href}">See all ${wAll.length} shows ${label.replace(" ","&nbsp;")}&nbsp;→</a>`:"") + `</div>`]);
+          }
         }
-      }
-      $("#picks").innerHTML = html;
+        // a pick on any other day gets a section of its own, in date order
+        [...new Set(nights.map(n=>n.e.date))].sort().filter(d=>!placed.has(d)).forEach(d=>{
+          const all = live(upcoming).filter(e=>e.date===d).length, n = on(d).length;
+          const near = d < addDays(today,7), day = fmt(d,{weekday:"long"}), short = fmt(d,{weekday:"short",month:"short",day:"numeric"});
+          parts.push([d, `<div class="pick"><h2><span class="mk">${near?day.toLowerCase():short.toLowerCase()}</span><span>${near?short.replace(",","")+" · ":""}${cnt(n,all)}</span></h2>${on(d).map(row1).join("")}`
+            + (all>n?`<a class="pick-more" href="shows.html?date=${d}">See all ${all} shows on ${near?day:fmt(d,{month:"long",day:"numeric"})}&nbsp;→</a>`:"") + `</div>`]);
+        });
+        $("#picks").innerHTML = parts.sort((a,b)=>a[0]<b[0]?-1:1).map(x=>x[1]).join("");
+      };
+      drawPicks();
+      wide.addEventListener("change", drawPicks);
       SC.previews(document.getElementById("picks"));
     }
     const foldBar = on => { $("#filters").classList.toggle("folded", on); const b=$("#fbar-toggle"); b.textContent = on ? "Filter" : "Hide"; b.setAttribute("aria-expanded", String(!on)); };
